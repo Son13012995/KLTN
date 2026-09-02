@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "KLTN: kiểm tra môi trường",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["-X", "utf8", "-B", "${workspaceFolder}/CHAY_THUC_NGHIEM.py", "--check"],
+      "problemMatcher": []
+    },
+    {
+      "label": "KLTN: toàn bộ bảng và kiểm chứng đã lưu",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["-X", "utf8", "-B", "${workspaceFolder}/CHAY_THUC_NGHIEM.py", "--section", "all"],
+      "problemMatcher": []
+    }
+  ]
+}

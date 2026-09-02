@@ -1,0 +1,56 @@
+# ==============================================================================
+# .gitignore cho Khoa Luan Tot Nghiep (KLTN)
+# ==============================================================================
+
+# 1. Moi truong cuc bo, virtualenv & runtime dependencies
+/.venv-thesis/
+**/.venv/
+**/.venv-*/
+**/_runtime/
+**/_plot_runtime/
+**/python_deps/
+**/node_modules/
+
+# 2. Python bytecode & compiled binaries
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.dll
+*.so
+*.dylib
+
+# 3. Ket qua chay thuc nghiem tu sinh & checkpoint mo hinh nang (>10GB)
+/thesis_protocol/results/
+/thesis_protocol/_cache/
+**/outputs/convergence/
+**/outputs/v2/final/
+**/outputs/v2/development/
+*.pkl
+*.joblib
+!graph_topic_duration_study/outputs/v1/prepared.joblib
+
+# 4. Du lieu tho qua tai so luong tep (135.000 frame sensor text) & file nen lon (>100MB)
+*.zip
+duckworth_reproduction/raw/text/*/robot/
+duckworth_reproduction/raw/text/*/skeleton/
+
+# 5. Tep render ban dung tam, scratch data & cache cong cu
+**/_work/render_*/
+**/_work/smoke_render/
+**/_work/temp/
+.chart-data-*/
+**/.chart-data-*/
+.report_validation_*/
+_tmp_docx_render/
+
+# 6. Luan van mau cua nguoi khac & bai bao ngoai (tranh ban quyen)
+part1/*.pdf
+part2/*.pdf
+Part 3/*.pdf
+
+# 7. Dau vet AI & cong cu tro ly (tranh gay nghi ngo hoc thuat)
+GEMINI.md
+.agents/
+**/.openai/
+**/report-app/src/components/icons/dashboard-icon-chatgpt.tsx

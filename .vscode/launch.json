@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "KLTN: đối chiếu nhanh kết quả cũ — 0 lượt học mới",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CHAY_THUC_NGHIEM.py",
+      "python": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["--section", "quick"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "KLTN: học mới Chương 4 — 5 seed, 1730 lượt fit (chạy lâu)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CHAY_THUC_NGHIEM.py",
+      "python": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["--fresh", "--family", "chapter4", "--profiles", "all", "--split", "all", "--seeds", "initial"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "KLTN: toàn bộ bảng và kiểm chứng đã lưu",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CHAY_THUC_NGHIEM.py",
+      "python": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["--section", "all"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "KLTN: học mới TriG-LDA toàn tập seed501",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CHAY_THUC_NGHIEM.py",
+      "python": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["--fresh", "--profiles", "map_joint_spectral_r1", "--split", "full", "--seeds", "501"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "KLTN: học mới giữ lại ngày 08-04 seed501",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CHAY_THUC_NGHIEM.py",
+      "python": "${workspaceFolder}/.venv-thesis/Scripts/python.exe",
+      "args": ["--fresh", "--profiles", "map_joint_spectral_r1", "--split", "2016-04-08", "--seeds", "501"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ]
+}
