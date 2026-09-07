@@ -1,0 +1,19 @@
+{
+  "name": "word_topic_manifold_v6",
+  "source": "Same supplied Duckworth 2017 thesis, original Leeds QSR graphlets and Gibbs LDA",
+  "seeds": [110, 111, 112, 113, 114, 115, 116, 117, 118, 119],
+  "neighbor_rule": "ceil(sqrt(number_of_original_clips))",
+  "word_graph_weight": 0.5,
+  "spectral_seed": 20261015,
+  "shuffle_seed": 20261016,
+  "profiles": ["source_consensus", "topic_graph", "word_graph", "shuffled_fusion", "fused"],
+  "primary_profile": "fused",
+  "gate_against": ["source_consensus", "word_graph", "shuffled_fusion"],
+  "minimum_absolute_gain": 0.01,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261017,
+  "confirmation_batches_if_positive": [[120, 121, 122, 123, 124, 125, 126, 127, 128, 129], [130, 131, 132, 133, 134, 135, 136, 137, 138, 139], [140, 141, 142, 143, 144, 145, 146, 147, 148, 149], [150, 151, 152, 153, 154, 155, 156, 157, 158, 159]],
+  "labels_used_for_fits_neighbors_fusion_or_partitioning": false,
+  "known_source_class_count_retained": 11,
+  "new_seeds_are_not_unseen_data": true
+}

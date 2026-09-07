@@ -1,0 +1,65 @@
+{
+  "condition": "Supplied Duckworth 2017 B1 autonomous objects, public-author-code QSR graphlets + Gibbs LDA",
+  "checks": {
+    "only_three_human_allowed_documents": true,
+    "selected_supplied_pdf_hash": true,
+    "all_original_clip_ids_dates_classes": true,
+    "all_original_observations_recovered": true,
+    "all_493_original_docs_67486_frames_parsed": true,
+    "all_source_preprocessing_within_1e_12": true,
+    "effective_source_qsr_parameters": true,
+    "original_lda_parameters_and_input_audit": true,
+    "model_probabilities_assignments_and_masks": true,
+    "current_source_extraction_signature_matches": true,
+    "current_features_match_frozen_lda_input": true,
+    "current_lda_runner_matches_executed_plan": true,
+    "current_lda_config_matches_executed_plan": true,
+    "reextracted_observations_and_every_count_unchanged": true,
+    "recomputed_source_seed_metrics_in_predeclared_intervals": true
+  },
+  "evidence_sha256": {
+    "cohort": "659186061b56dc1df6f540a8edecbb5eb7af6737f7f08893e491f4d50c54af63",
+    "acquisition": "74e2579dec7519d1e454a832c93794a097565b1d4a5eea049e5dbb5a0c730afd",
+    "lsa_audit": "299759700cc3cee572268ab85cc0a18cc3f4ff8b530db81d23077d47a40d743c",
+    "preprocessing": "baaddb9ca4a823558a5c27382fc31461a424cdce36b79e0d71a29d45c55fd320",
+    "qsr_contract": "2de2b597a96e09b7237428c46987642e8ccc4b9432de1ea215da3d2e26e50552",
+    "lda_contract": "14744f14fa2988592500bceedd5a6e25ff8ea00449a628bc8f8657b08cdb6bed",
+    "lda_results": "56911ffcd1dbbc0e866d8c323e43916f4229ea28bd84ea60d5cb49a071b04eaf"
+  },
+  "approximately_reproduced_public_code_lda": true,
+  "source_seed_1_recomputed_metrics": {
+    "classified": 486,
+    "v_measure": 0.6218485354957448,
+    "homogeneity": 0.6140220117652664,
+    "completeness": 0.6298771540121887,
+    "mutual_information": 1.376650274129041,
+    "nmi_geometric": 0.6218990571399385,
+    "nmi_arithmetic": 0.6218485354957448
+  },
+  "numeric_checks": {
+    "v_measure": true,
+    "homogeneity": true,
+    "completeness": true,
+    "classified": true
+  },
+  "source_target": {
+    "classified": 487,
+    "v_measure": 0.63,
+    "homogeneity": 0.62,
+    "completeness": 0.63,
+    "mutual_information": 1.4
+  },
+  "raw_vocabulary_delta": 10,
+  "filtered_vocabulary_delta": -1,
+  "exact_thesis_vocabulary_verified": false,
+  "primary_lsa_reproduction_verified": false,
+  "all_thesis_prose_settings_identical": false,
+  "scope": "Near-source numerical reproduction with audited original data and source-code condition, not bitwise identity or verification of every thesis experiment",
+  "residuals": [
+    "Raw/filtered vocabulary cardinalities differ by +10/-1",
+    "Prose and public code describe some settings differently",
+    "Original Python 2 ROS dependency environment was not executed"
+  ],
+  "improvement_verified": false,
+  "goal_complete": false
+}

@@ -1,0 +1,6 @@
+# Separate from the frozen source environment: tomotopy 0.13 Windows wheels need NumPy 1.x.
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+lda==3.0.2
+tomotopy==0.13.0

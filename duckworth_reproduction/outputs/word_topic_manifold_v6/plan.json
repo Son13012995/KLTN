@@ -1,0 +1,162 @@
+{
+  "config": {
+    "name": "word_topic_manifold_v6",
+    "source": "Same supplied Duckworth 2017 thesis, original Leeds QSR graphlets and Gibbs LDA",
+    "seeds": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "neighbor_rule": "ceil(sqrt(number_of_original_clips))",
+    "word_graph_weight": 0.5,
+    "spectral_seed": 20261015,
+    "shuffle_seed": 20261016,
+    "profiles": [
+      "source_consensus",
+      "topic_graph",
+      "word_graph",
+      "shuffled_fusion",
+      "fused"
+    ],
+    "primary_profile": "fused",
+    "gate_against": [
+      "source_consensus",
+      "word_graph",
+      "shuffled_fusion"
+    ],
+    "minimum_absolute_gain": 0.01,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 20261017,
+    "confirmation_batches_if_positive": [
+      [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ]
+    ],
+    "labels_used_for_fits_neighbors_fusion_or_partitioning": false,
+    "known_source_class_count_retained": 11,
+    "new_seeds_are_not_unseen_data": true
+  },
+  "source_lda_config": {
+    "name": "within_source_lda_control",
+    "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+    "n_topics": 11,
+    "n_iter": 1000,
+    "alpha": 0.5,
+    "eta": 0.03,
+    "class_threshold": 0.3,
+    "minimum_document_frequency": 6,
+    "source_primary_seed": 1,
+    "robustness_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_target": {
+      "classified": 487,
+      "v_measure": 0.63,
+      "homogeneity": 0.62,
+      "completeness": 0.63,
+      "mutual_information": 1.4
+    },
+    "diagnostic_acceptance": {
+      "v_measure": [
+        0.6,
+        0.66
+      ],
+      "homogeneity": [
+        0.59,
+        0.65
+      ],
+      "completeness": [
+        0.6,
+        0.66
+      ],
+      "classified": [
+        482,
+        492
+      ]
+    },
+    "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+  },
+  "original_features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+  "source_qualified_reproduction_review_sha256": "e6a5d8063d2a1c425234e4203c42e03e78275a9ed88fa94b5aec27c87b91283a",
+  "implementation_sha256": {
+    "run_manifold.py": "8adeac05df9bd8906a0ad2ae002ea6d2bfa9b8c6deadfce970c7848952b4f2e2",
+    "run_temporal.py": "4f4e9c63961423510165935a965bdd0e582a35913bcf2059ed3667f336a57128",
+    "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+    "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+    "extension/learning.py": "b248ae44216dce05e9fbf17843d067e506dbbde78d0754ef0527a65bd9135f5d",
+    "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+    "manifold/__init__.py": "3c995e9487820f3f79b79a2beae89641cb1e49b39b941fa738325ce9832d694c",
+    "manifold/model.py": "db0b8671cc9a42809f322a910b5e600b47d118d05dfb9dd1b9e179dd25319185"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lda": "3.0.2"
+  },
+  "labels_used_in_features_fits_graphs_and_partitioning": false,
+  "earlier_v1_to_v5_outcomes_known_and_preserved": true,
+  "a_new_baseline_paper": false,
+  "created_utc": "2026-10-06T10:39:02.266840+00:00"
+}

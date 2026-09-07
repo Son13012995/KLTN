@@ -1,0 +1,17 @@
+{
+  "name": "temporal_consensus_confirmation_v5",
+  "primary_profile": "static_phase4",
+  "profiles": ["source", "static_phase4_shuffled", "static_phase4"],
+  "batches": [[70,71,72,73,74,75,76,77,78,79],[80,81,82,83,84,85,86,87,88,89],[90,91,92,93,94,95,96,97,98,99],[100,101,102,103,104,105,106,107,108,109]],
+  "shuffle_seeds": [20261010,20261011,20261012,20261013],
+  "minimum_mean_absolute_gain": 0.01,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261014,
+  "gate_against": ["source", "static_phase4_shuffled"],
+  "hypothesis_selected_after_v4_feedback": true,
+  "original_v4_individual_primary_failure_retained": true,
+  "static_fraction_bins_source_marginals_and_prior_mass_unchanged": true,
+  "primary_not_replaced_by_best_phase_only_ablation": true,
+  "ten_fits_per_profile_per_batch_equal_budget": true,
+  "new_seeds_and_shuffles_on_same_original_cohort_not_unseen_data": true
+}

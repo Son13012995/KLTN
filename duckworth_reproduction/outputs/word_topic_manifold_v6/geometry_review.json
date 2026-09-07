@@ -1,0 +1,29 @@
+{
+  "clips": 493,
+  "source_words": 2875,
+  "source_tokens": 164069,
+  "neighbors": 23,
+  "word_graph_components": 1,
+  "word_graph_edges": 7327,
+  "word_graph_degree_range": [
+    0.6538619488690918,
+    2.7930030022765284
+  ],
+  "word_bandwidth_range": [
+    0.9888662328228399,
+    1.4027985763564919
+  ],
+  "labels_read": false,
+  "topic_graph_components": 1,
+  "source_argmax_agreement_along_word_neighbors": 0.7560631448981392,
+  "word_and_topic_neighbor_set_jaccard_mean": 0.3193023045111978,
+  "source_consensus_normalized_entropy_mean": 0.5566234899906344,
+  "partition_pairwise_ari_without_gt": {
+    "source_consensus": 1.0,
+    "topic_graph": 0.5480830511545881,
+    "word_graph": 0.44184817579007885,
+    "shuffled_fusion": 0.3488451807379582,
+    "fused": 0.4299741146851383
+  },
+  "all_partitions_saved_before_labels": true
+}

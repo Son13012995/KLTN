@@ -1,0 +1,311 @@
+{
+  "plan": {
+    "config": {
+      "name": "within_source_lda_control",
+      "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+      "n_topics": 11,
+      "n_iter": 1000,
+      "alpha": 0.5,
+      "eta": 0.03,
+      "class_threshold": 0.3,
+      "minimum_document_frequency": 6,
+      "source_primary_seed": 1,
+      "robustness_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_target": {
+        "classified": 487,
+        "v_measure": 0.63,
+        "homogeneity": 0.62,
+        "completeness": 0.63,
+        "mutual_information": 1.4
+      },
+      "diagnostic_acceptance": {
+        "v_measure": [
+          0.6,
+          0.66
+        ],
+        "homogeneity": [
+          0.59,
+          0.65
+        ],
+        "completeness": [
+          0.6,
+          0.66
+        ],
+        "classified": [
+          482,
+          492
+        ]
+      },
+      "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+    },
+    "features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+    "implementation_sha256": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+    "lda_version": "3.0.2",
+    "labels_used_in_training": false,
+    "source_primary_is_seed_1_not_best_run": true,
+    "score_intervals_and_5_clip_tolerance_are_ours_not_author_confidence": true
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "primary": {
+        "classified": 485,
+        "v_measure": 0.5954459031321588,
+        "homogeneity": 0.5893466172989246,
+        "completeness": 0.6016727550447165,
+        "mutual_information": 1.3238199210871848,
+        "nmi_geometric": 0.5954777937979955,
+        "nmi_arithmetic": 0.5954459031321587
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.5885586682565608,
+        "homogeneity": 0.5824179009775982,
+        "completeness": 0.5948303066757068,
+        "mutual_information": 1.3081846265947,
+        "nmi_geometric": 0.5885913851322716,
+        "nmi_arithmetic": 0.5885586682565608
+      }
+    },
+    {
+      "seed": 1,
+      "primary": {
+        "classified": 486,
+        "v_measure": 0.6218485354957448,
+        "homogeneity": 0.6140220117652664,
+        "completeness": 0.6298771540121887,
+        "mutual_information": 1.376650274129041,
+        "nmi_geometric": 0.6218990571399385,
+        "nmi_arithmetic": 0.6218485354957448
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6176069437380668,
+        "homogeneity": 0.6095390155833581,
+        "completeness": 0.6258913127693861,
+        "mutual_information": 1.3691020968919132,
+        "nmi_geometric": 0.6176610515870555,
+        "nmi_arithmetic": 0.6176069437380667
+      }
+    },
+    {
+      "seed": 2,
+      "primary": {
+        "classified": 485,
+        "v_measure": 0.6035730307957596,
+        "homogeneity": 0.5986251566492021,
+        "completeness": 0.6086033789034798,
+        "mutual_information": 1.3438552766214744,
+        "nmi_geometric": 0.6035936489338911,
+        "nmi_arithmetic": 0.6035730307957595
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.5999452689097703,
+        "homogeneity": 0.5958917177875059,
+        "completeness": 0.6040543462810205,
+        "mutual_information": 1.3384485315720172,
+        "nmi_geometric": 0.5999591503114242,
+        "nmi_arithmetic": 0.5999452689097703
+      }
+    },
+    {
+      "seed": 3,
+      "primary": {
+        "classified": 482,
+        "v_measure": 0.626138764740215,
+        "homogeneity": 0.6187613832098271,
+        "completeness": 0.6336941874299902,
+        "mutual_information": 1.3932410471929566,
+        "nmi_geometric": 0.6261832734481241,
+        "nmi_arithmetic": 0.626138764740215
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.61604188286694,
+        "homogeneity": 0.6100241984069623,
+        "completeness": 0.6221794750611016,
+        "mutual_information": 1.3701918791768697,
+        "nmi_geometric": 0.6160718590711747,
+        "nmi_arithmetic": 0.6160418828669401
+      }
+    },
+    {
+      "seed": 4,
+      "primary": {
+        "classified": 483,
+        "v_measure": 0.5999412197101878,
+        "homogeneity": 0.5944949628017634,
+        "completeness": 0.6054881871847021,
+        "mutual_information": 1.333863114056668,
+        "nmi_geometric": 0.5999663968234192,
+        "nmi_arithmetic": 0.5999412197101877
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.596925070714461,
+        "homogeneity": 0.5925328626996414,
+        "completeness": 0.6013828803539658,
+        "mutual_information": 1.3309041161590838,
+        "nmi_geometric": 0.5969414708953393,
+        "nmi_arithmetic": 0.596925070714461
+      }
+    },
+    {
+      "seed": 5,
+      "primary": {
+        "classified": 488,
+        "v_measure": 0.6170941460317877,
+        "homogeneity": 0.5977286985746416,
+        "completeness": 0.6377564274578654,
+        "mutual_information": 1.3449913030044727,
+        "nmi_geometric": 0.61741826940252,
+        "nmi_arithmetic": 0.6170941460317877
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6112455784640636,
+        "homogeneity": 0.5936271010389745,
+        "completeness": 0.6299418548458102,
+        "mutual_information": 1.3333619145388096,
+        "nmi_geometric": 0.6115149688398747,
+        "nmi_arithmetic": 0.6112455784640637
+      }
+    },
+    {
+      "seed": 6,
+      "primary": {
+        "classified": 487,
+        "v_measure": 0.6462047277106326,
+        "homogeneity": 0.6274822890018608,
+        "completeness": 0.666078785439729,
+        "mutual_information": 1.4106742450545662,
+        "nmi_geometric": 0.6464925683589103,
+        "nmi_arithmetic": 0.6462047277106325
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6420351659237654,
+        "homogeneity": 0.6244333132951183,
+        "completeness": 0.6606581429866019,
+        "mutual_information": 1.4025565825073867,
+        "nmi_geometric": 0.6422903963010219,
+        "nmi_arithmetic": 0.6420351659237655
+      }
+    },
+    {
+      "seed": 7,
+      "primary": {
+        "classified": 485,
+        "v_measure": 0.6207536564450398,
+        "homogeneity": 0.6111503554763166,
+        "completeness": 0.6306635781138554,
+        "mutual_information": 1.3726388113070505,
+        "nmi_geometric": 0.620830306887678,
+        "nmi_arithmetic": 0.6207536564450398
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6124355724670345,
+        "homogeneity": 0.6044891015804766,
+        "completeness": 0.6205937512728654,
+        "mutual_information": 1.3577593482347958,
+        "nmi_geometric": 0.6124884971600627,
+        "nmi_arithmetic": 0.6124355724670346
+      }
+    },
+    {
+      "seed": 8,
+      "primary": {
+        "classified": 484,
+        "v_measure": 0.616151172143695,
+        "homogeneity": 0.6064039726126349,
+        "completeness": 0.6262168391856747,
+        "mutual_information": 1.362382737487026,
+        "nmi_geometric": 0.6162307838781836,
+        "nmi_arithmetic": 0.6161511721436951
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6106929561154069,
+        "homogeneity": 0.6029061632662963,
+        "completeness": 0.6186835203283445,
+        "mutual_information": 1.3542038676014179,
+        "nmi_geometric": 0.6107438968317634,
+        "nmi_arithmetic": 0.6106929561154069
+      }
+    },
+    {
+      "seed": 9,
+      "primary": {
+        "classified": 481,
+        "v_measure": 0.6553212334966241,
+        "homogeneity": 0.6369312481045392,
+        "completeness": 0.6748047322340858,
+        "mutual_information": 1.4274096273343444,
+        "nmi_geometric": 0.6555945548345452,
+        "nmi_arithmetic": 0.6553212334966241
+      },
+      "all_clips_diagnostic": {
+        "classified": 493,
+        "v_measure": 0.6378830523592344,
+        "homogeneity": 0.6199505541835673,
+        "completeness": 0.6568838722824342,
+        "mutual_information": 1.392487735817381,
+        "nmi_geometric": 0.6381500769064771,
+        "nmi_arithmetic": 0.6378830523592344
+      }
+    }
+  ],
+  "source_seed_1": {
+    "seed": 1,
+    "primary": {
+      "classified": 486,
+      "v_measure": 0.6218485354957448,
+      "homogeneity": 0.6140220117652664,
+      "completeness": 0.6298771540121887,
+      "mutual_information": 1.376650274129041,
+      "nmi_geometric": 0.6218990571399385,
+      "nmi_arithmetic": 0.6218485354957448
+    },
+    "all_clips_diagnostic": {
+      "classified": 493,
+      "v_measure": 0.6176069437380668,
+      "homogeneity": 0.6095390155833581,
+      "completeness": 0.6258913127693861,
+      "mutual_information": 1.3691020968919132,
+      "nmi_geometric": 0.6176610515870555,
+      "nmi_arithmetic": 0.6176069437380667
+    }
+  },
+  "acceptance_checks": {
+    "v_measure": true,
+    "homogeneity": true,
+    "completeness": true,
+    "classified": true
+  },
+  "robustness_mean": {
+    "classified": 484.6,
+    "v_measure": 0.6202472389701846,
+    "homogeneity": 0.6094946695494977,
+    "completeness": 0.6314856025006288,
+    "mutual_information": 1.3689526357274784,
+    "nmi_geometric": 0.6203686653505206,
+    "nmi_arithmetic": 0.6202472389701844
+  },
+  "baseline_verified": false,
+  "improvement_verified": false,
+  "verification_note": "Within-source control only; feature/source configuration gates remain",
+  "goal_complete": false
+}

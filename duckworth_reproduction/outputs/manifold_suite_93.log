@@ -1,0 +1,109 @@
+test_changed_gate_not_hidden (test_author_history.HistoryTests.test_changed_gate_not_hidden) ... ok
+test_original_style_signature_and_gate (test_author_history.HistoryTests.test_original_style_signature_and_gate) ... ok
+test_matching_cohort_is_not_a_verified_model (test_cohort_verification.CohortTests.test_matching_cohort_is_not_a_verified_model) ... ok
+test_same_classes_wrong_date_fails (test_cohort_verification.CohortTests.test_same_classes_wrong_date_fails) ... ok
+test_same_count_wrong_label_fails (test_cohort_verification.CohortTests.test_same_count_wrong_label_fails) ... ok
+test_constant_positive_and_zero_differences (test_confirmation_statistics.ConfirmationTests.test_constant_positive_and_zero_differences) ... ok
+test_paired_bootstrap_identical_models_has_no_false_gain (test_confirmation_statistics.ConfirmationTests.test_paired_bootstrap_identical_models_has_no_false_gain) ... ok
+test_exception_restores_library_function (test_extension.CaptureTests.test_exception_restores_library_function) ... ok
+test_instrumented_selections_exactly_preserve_counts (test_extension.CaptureTests.test_instrumented_selections_exactly_preserve_counts) ... ok
+test_lower_reliability_cannot_add_occurrence_mass (test_extension.CaptureTests.test_lower_reliability_cannot_add_occurrence_mass) ... ok
+test_unrecognized_source_function_is_not_instrumented (test_extension.CaptureTests.test_unrecognized_source_function_is_not_instrumented) ... ok
+test_consensus_rejects_non_distributions (test_extension.ConsensusTests.test_consensus_rejects_non_distributions) ... ok
+test_topic_permutation_does_not_change_consensus (test_extension.ConsensusTests.test_topic_permutation_does_not_change_consensus) ... ok
+test_combined_tpcc_plane_and_occurrence_use_original_joint_identities (test_extension.ReliabilityTests.test_combined_tpcc_plane_and_occurrence_use_original_joint_identities) ... ok
+test_isolated_pose_spike_and_invalid_depth_are_downweighted (test_extension.ReliabilityTests.test_isolated_pose_spike_and_invalid_depth_are_downweighted) ... ok
+test_stationary_valid_pose_has_full_reliability (test_extension.ReliabilityTests.test_stationary_valid_pose_has_full_reliability) ... ok
+test_all_one_weights_are_exactly_the_source_integer_counts (test_extension.WeightingTests.test_all_one_weights_are_exactly_the_source_integer_counts) ... ok
+test_group_weights_are_bounded_and_label_free (test_extension.WeightingTests.test_group_weights_are_bounded_and_label_free) ... ok
+test_invalid_mass_is_not_silently_dropped (test_extension.WeightingTests.test_invalid_mass_is_not_silently_dropped) ... ok
+test_weighting_preserves_document_mass_and_zero_support (test_extension.WeightingTests.test_weighting_preserves_document_mass_and_zero_support) ... ok
+test_missing_call_site_is_not_verified (test_lda_contract.ContractTests.test_missing_call_site_is_not_verified) ... ok
+test_snapshot_is_taken_at_lda_call_not_later_online_parameters (test_lda_contract.ContractTests.test_snapshot_is_taken_at_lda_call_not_later_online_parameters) ... ok
+test_distribution_and_determinism (test_lda_control.TopicTests.test_distribution_and_determinism) ... ok
+test_input_counts_not_modified (test_lda_control.TopicTests.test_input_counts_not_modified) ... ok
+test_invalid_event_counts_fail (test_lda_control.TopicTests.test_invalid_event_counts_fail) ... ok
+test_duplicate_clip_roots_fail (test_leeds_audit.AuditTests.test_duplicate_clip_roots_fail) ... ok
+test_full_download_response_rejected_before_reading (test_leeds_audit.AuditTests.test_full_download_response_rejected_before_reading) ... ok
+test_label_is_separate_ground_truth (test_leeds_audit.AuditTests.test_label_is_separate_ground_truth) ... ok
+test_malformed_label_rejected (test_leeds_audit.AuditTests.test_malformed_label_rejected) ... ok
+test_missing_frame_is_not_complete (test_leeds_audit.AuditTests.test_missing_frame_is_not_complete) ... ok
+test_oversized_range_rejected (test_leeds_audit.AuditTests.test_oversized_range_rejected) ... ok
+test_partial_response_accepts_only_pinned_archive (test_leeds_audit.AuditTests.test_partial_response_accepts_only_pinned_archive) ... ok
+test_real_layout_and_non_observation_media (test_leeds_audit.AuditTests.test_real_layout_and_non_observation_media) ... ok
+test_structural_audit_is_not_model_verification (test_leeds_audit.AuditTests.test_structural_audit_is_not_model_verification) ... ok
+test_unsafe_paths_fail (test_leeds_audit.AuditTests.test_unsafe_paths_fail) ... ok
+test_low_rank_dense_and_sparse (test_legacy_svd.LegacySvdTests.test_low_rank_dense_and_sparse) ... ok
+test_pinned_port_identity (test_legacy_svd.LegacySvdTests.test_pinned_port_identity) ... ok
+test_sign_rule_and_seed_determinism (test_legacy_svd.LegacySvdTests.test_sign_rule_and_seed_determinism) ... ok
+test_exact_source_tfidf (test_observations_learning.LearningTests.test_exact_source_tfidf) ... ok
+test_invalid_counts_rejected (test_observations_learning.LearningTests.test_invalid_counts_rejected) ... ok
+test_scores_invariant_to_cluster_names (test_observations_learning.LearningTests.test_scores_invariant_to_cluster_names) ... ok
+test_signed_u_assignment_and_document_filter (test_observations_learning.LearningTests.test_signed_u_assignment_and_document_filter) ... ok
+test_complete_skeleton (test_observations_learning.ObservationTests.test_complete_skeleton) ... ok
+test_map_transform_matches_source_matrix (test_observations_learning.ObservationTests.test_map_transform_matches_source_matrix) ... ok
+test_median_padding_and_depth_repair (test_observations_learning.ObservationTests.test_median_padding_and_depth_repair) ... ok
+test_reject_invalid_skeleton (test_observations_learning.ObservationTests.test_reject_invalid_skeleton) ... ok
+test_robot_yaw (test_observations_learning.ObservationTests.test_robot_yaw) ... ok
+test_zero_quaternion_rejected (test_observations_learning.ObservationTests.test_zero_quaternion_rejected) ... ok
+test_effective_shared_override_is_used_without_source_file_output (test_qsr_contract.QsrContractTests.test_effective_shared_override_is_used_without_source_file_output) ... INFO:RefactoringTool:Skipping optional fixer: buffer
+INFO:RefactoringTool:Skipping optional fixer: idioms
+INFO:RefactoringTool:Skipping optional fixer: set_literal
+INFO:RefactoringTool:Skipping optional fixer: ws_comma
+ok
+test_missing_region_is_not_verified (test_qsr_contract.QsrContractTests.test_missing_region_is_not_verified) ... INFO:RefactoringTool:Skipping optional fixer: buffer
+INFO:RefactoringTool:Skipping optional fixer: idioms
+INFO:RefactoringTool:Skipping optional fixer: set_literal
+INFO:RefactoringTool:Skipping optional fixer: ws_comma
+ok
+test_allen_direction_and_meeting (test_qsrlib_source.GraphEncodingTests.test_allen_direction_and_meeting) ... ok
+test_dict_order_is_not_a_new_word (test_qsrlib_source.GraphEncodingTests.test_dict_order_is_not_a_new_word) ... ok
+test_hash_seed_does_not_change_identifier (test_qsrlib_source.GraphEncodingTests.test_hash_seed_does_not_change_identifier) ... ok
+test_relation_change_is_a_new_word (test_qsrlib_source.GraphEncodingTests.test_relation_change_is_a_new_word) ... ok
+test_vertex_permutation (test_qsrlib_source.GraphEncodingTests.test_vertex_permutation) ... ok
+test_warning_policy_is_not_modified (test_qsrlib_source.GraphEncodingTests.test_warning_policy_is_not_modified) ... ok
+test_author_qdc_fixtures (test_qsrlib_source.SourceFixtureTests.test_author_qdc_fixtures) ... ok
+test_author_qtc_fixtures (test_qsrlib_source.SourceFixtureTests.test_author_qtc_fixtures) ... D:\KLTN\portability_checks\20261006\duckworth_reproduction\vendor\qsrlib\src\qsrlib_qsrs\qsr_qtc_simplified_abstractclass.py:332: RuntimeWarning: invalid value encountered in scalar divide
+  d = np.abs(
+ok
+test_author_qtc_source_no_collapse_no_validate (test_qsrlib_source.SourceFixtureTests.test_author_qtc_source_no_collapse_no_validate) ... ok
+test_author_tpcc_fixtures (test_qsrlib_source.SourceFixtureTests.test_author_tpcc_fixtures) ... ok
+test_euler_and_quaternion_order_match_independent_library (test_ros_dependency.RosDependencyTests.test_euler_and_quaternion_order_match_independent_library) ... ok
+test_historical_source_and_excerpts_match_provenance (test_ros_dependency.RosDependencyTests.test_historical_source_and_excerpts_match_provenance) ... ok
+test_compatible_metrics_are_not_reported_as_a_contradiction (test_source_metrics.SourceMetricTests.test_compatible_metrics_are_not_reported_as_a_contradiction) ... ok
+test_identity_survives_averaging_on_a_fixed_cohort (test_source_metrics.SourceMetricTests.test_identity_survives_averaging_on_a_fixed_cohort) ... ok
+test_invalid_or_constant_cohorts_are_not_audited_as_normal_cases (test_source_metrics.SourceMetricTests.test_invalid_or_constant_cohorts_are_not_audited_as_normal_cases) ... ok
+test_rounding_envelopes_conservatively_include_both_boundaries (test_source_metrics.SourceMetricTests.test_rounding_envelopes_conservatively_include_both_boundaries) ... ok
+test_source_lsa_metrics_have_disjoint_rounding_intervals (test_source_metrics.SourceMetricTests.test_source_lsa_metrics_have_disjoint_rounding_intervals) ... ok
+test_shuffle_rejects_out_of_clock_interval (test_confirmation_audit.ConfirmationAuditTests.test_shuffle_rejects_out_of_clock_interval) ... ok
+test_shuffled_encoding_keeps_per_word_marginals (test_confirmation_audit.ConfirmationAuditTests.test_shuffled_encoding_keeps_per_word_marginals) ... ok
+test_topic_permutation_has_identical_consensus (test_confirmation_audit.ConfirmationAuditTests.test_topic_permutation_has_identical_consensus) ... ok
+test_callback_restored_on_exception (test_encoding.TemporalTests.test_callback_restored_on_exception) ... ok
+test_clock_reversal_reverses_phases (test_encoding.TemporalTests.test_clock_reversal_reverses_phases) ... ok
+test_full_clip_occurrence_is_uniform_not_duration_amplified (test_encoding.TemporalTests.test_full_clip_occurrence_is_uniform_not_duration_amplified) ... ok
+test_integer_allocation_rejects_changed_marginals (test_encoding.TemporalTests.test_integer_allocation_rejects_changed_marginals) ... ok
+test_invalid_clock_does_not_get_clipped (test_encoding.TemporalTests.test_invalid_clock_does_not_get_clipped) ... ok
+test_mixed_encoding_keeps_zero_words_and_exact_marginals (test_encoding.TemporalTests.test_mixed_encoding_keeps_zero_words_and_exact_marginals) ... ok
+test_short_and_cross_boundary_occurrences (test_encoding.TemporalTests.test_short_and_cross_boundary_occurrences) ... ok
+test_shuffle_preserves_word_and_phase_marginals (test_encoding.TemporalTests.test_shuffle_preserves_word_and_phase_marginals) ... ok
+test_source_selection_instrumentation_retains_histogram_and_intervals (test_encoding.TemporalTests.test_source_selection_instrumentation_retains_histogram_and_intervals) ... ok
+test_time_order_changes_features_but_not_word_marginals (test_encoding.TemporalTests.test_time_order_changes_features_but_not_word_marginals) ... ok
+test_all_profile_marginals_and_dimensions (test_pipeline.PipelineTests.test_all_profile_marginals_and_dimensions) ... ok
+test_model_keeps_zero_columns_and_declared_prior_budget (test_pipeline.PipelineTests.test_model_keeps_zero_columns_and_declared_prior_budget) ... WARNING:lda:all zero column in document-term matrix found
+ok
+test_model_rejects_stale_cache_signature (test_pipeline.PipelineTests.test_model_rejects_stale_cache_signature) ... ok
+test_duplicate_documents_have_finite_bandwidths (test_model.ManifoldTests.test_duplicate_documents_have_finite_bandwidths) ... ok
+test_fusion_matches_extreme_weights_and_preserves_mass (test_model.ManifoldTests.test_fusion_matches_extreme_weights_and_preserves_mass) ... ok
+test_graph_permutation_preserves_edge_and_degree_multisets (test_model.ManifoldTests.test_graph_permutation_preserves_edge_and_degree_multisets) ... ok
+test_identical_documents_have_finite_graph (test_model.ManifoldTests.test_identical_documents_have_finite_graph) ... ok
+test_invalid_input_is_not_silently_repaired (test_model.ManifoldTests.test_invalid_input_is_not_silently_repaired) ... ok
+test_local_graph_symmetric_nonnegative_zero_diagonal (test_model.ManifoldTests.test_local_graph_symmetric_nonnegative_zero_diagonal) ... ok
+test_scaling_does_not_change_local_graph (test_model.ManifoldTests.test_scaling_does_not_change_local_graph) ... ok
+test_spectral_recovers_two_connected_groups (test_model.ManifoldTests.test_spectral_recovers_two_connected_groups) ... ok
+test_topic_permutation_does_not_change_graph (test_model.ManifoldTests.test_topic_permutation_does_not_change_graph) ... ok
+test_word_graph_ignores_document_scale (test_model.ManifoldTests.test_word_graph_ignores_document_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 93 tests in 34.753s
+
+OK

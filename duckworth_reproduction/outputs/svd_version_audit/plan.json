@@ -1,0 +1,32 @@
+{
+  "features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+  "versions": [
+    "sklearn_0.17.1_function_port",
+    "installed_sklearn"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "components": 11,
+  "n_iter": 5,
+  "threshold": 0.01,
+  "minimum_document_frequency": 6,
+  "assignment": "argmax signed U",
+  "author_actual_dependency_version_unknown": true,
+  "scoring_masks": [
+    "source threshold",
+    "all-clips diagnostic"
+  ],
+  "change_baseline_after_observing_scores": false,
+  "improvement_claim": false,
+  "created_utc": "2026-10-06T05:23:25.023856+00:00"
+}

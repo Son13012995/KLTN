@@ -1,0 +1,52 @@
+{
+  "author_repository": "https://github.com/PDuckworth/thesis_repo",
+  "source_file": "ch6_2/src/ch6_2/LSA.py",
+  "history_is_shallow": false,
+  "versions": [
+    {
+      "commit": "4deef922cb99e4b5b4026eabb91b5bded2d3a1f2",
+      "source_sha256": "28b91e3f112ab0d3b2e1bcc2aa37be4e52348fd35584a7ec4bc52b59e3d76aa2",
+      "defaults": {
+        "n_comps": 11,
+        "threshold": 0.01,
+        "random": false
+      },
+      "assignment_gates": [
+        "np.max(abs(doc)) > threshold",
+        "np.max(abs(doc))>threshold"
+      ],
+      "all_gates_use_strict_greater_than_threshold": true
+    },
+    {
+      "commit": "e1a38eb5eaf971a43a25d3f3d5c0536fee14bf96",
+      "source_sha256": "b0e5829aec399e63297143519919243381e70958311cd99c5ea4db4e82434361",
+      "defaults": {
+        "threshold": 0.01,
+        "random": false
+      },
+      "assignment_gates": [
+        "np.max(abs(doc)) > threshold",
+        "np.max(abs(doc))>threshold"
+      ],
+      "all_gates_use_strict_greater_than_threshold": true
+    },
+    {
+      "commit": "4779fa76376df5e85c9eed8db988e89560d7690b",
+      "source_sha256": "3da479711c382e14fab73ed6170db0dccb179e9c2a82f6fd58cfb65120bfafaa",
+      "defaults": {
+        "threshold": 0.01,
+        "random": false
+      },
+      "assignment_gates": [
+        "np.max(abs(doc)) > threshold",
+        "np.max(abs(doc))>threshold"
+      ],
+      "all_gates_use_strict_greater_than_threshold": true
+    }
+  ],
+  "threshold_001_in_all_recorded_versions": true,
+  "historical_threshold_change_explains_493_coverage": false,
+  "author_runtime_not_executed": true,
+  "baseline_verified": false,
+  "goal_complete": false
+}

@@ -1,0 +1,61 @@
+{
+  "author_commit": "1269d134fdf398f0755265e06aedf67bbcd9148d",
+  "source_file": "ch6_2/scripts/learn_topics.py",
+  "source_file_sha256": "514adfda235a95c25d4b3145460be961e99b1f48c495166d00a5519447e3b96f",
+  "source_contract": {
+    "n_topics": 11,
+    "n_iter": 1000,
+    "alpha": 0.5,
+    "eta": 0.03,
+    "class_threshold": 0.3,
+    "source_primary_seed": 1,
+    "low_pass_instance": 5
+  },
+  "parameter_checks": {
+    "n_topics": true,
+    "n_iter": true,
+    "alpha": true,
+    "eta": true,
+    "class_threshold": true,
+    "source_primary_seed": true,
+    "document_frequency_cutoff": true
+  },
+  "checks": {
+    "original_493_clip_pose_cohort": true,
+    "fitted_features_match_plan": true,
+    "executed_code_matches_plan": true,
+    "parameters_match_author_call_site": true,
+    "numeric_targets_pass_predeclared_checks": true
+  },
+  "source_seed_1": {
+    "seed": 1,
+    "primary": {
+      "classified": 486,
+      "v_measure": 0.6218485354957448,
+      "homogeneity": 0.6140220117652664,
+      "completeness": 0.6298771540121887,
+      "mutual_information": 1.376650274129041,
+      "nmi_geometric": 0.6218990571399385,
+      "nmi_arithmetic": 0.6218485354957448
+    },
+    "all_clips_diagnostic": {
+      "classified": 493,
+      "v_measure": 0.6176069437380668,
+      "homogeneity": 0.6095390155833581,
+      "completeness": 0.6258913127693861,
+      "mutual_information": 1.3691020968919132,
+      "nmi_geometric": 0.6176610515870555,
+      "nmi_arithmetic": 0.6176069437380667
+    }
+  },
+  "within_source_lda_numerical_reproduction_verified": true,
+  "exact_thesis_feature_vocabulary_verified": false,
+  "primary_lsa_reproduction_verified": false,
+  "residuals": [
+    "Source raw/filtered vocabularies differ by +10/-1",
+    "Public code vs thesis prose settings differ"
+  ],
+  "baseline_verified": false,
+  "improvement_verified": false,
+  "goal_complete": false
+}

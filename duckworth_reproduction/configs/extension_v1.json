@@ -1,0 +1,21 @@
+{
+  "name": "reliability_scale_consensus_v1",
+  "allowed_source": "Supplied Duckworth 2017 thesis Chapter 6.2 / B1",
+  "status": "Candidate improvement; no measured benefit claimed before evaluation",
+  "noise_floor_metres": 0.02,
+  "outlier_mad_cutoff": 3.0,
+  "scale_balance_exponent": 0.5,
+  "scale_balance_cap": 2.0,
+  "profiles": ["source", "reliability", "scale", "reliability_scale"],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "primary_candidate": "reliability_scale, all 493 clips, mean individual-seed V-measure; consensus reported as an additional component",
+  "scoring": "Original fixed 493-clip cohort for every variant; source posterior rejection only a secondary diagnostic",
+  "source_vocabulary": "Freeze original words with document frequency >=6; no label-based selection",
+  "integer_weighting": "Normalize to the original document's event mass, then deterministic largest-remainder integer allocation",
+  "consensus": "Medoid and weights from inter-run predicted-cluster ARI only; Hungarian alignment of topic-word distributions; weighted average of aligned topic posteriors",
+  "gain_rule": "Report paired seed differences and 95% t intervals conditional on this fixed dataset; do not call dependent consensus jackknife runs independent replications",
+  "hyperparameters_chosen_without_new_candidate_scores": true,
+  "no_global_literature_novelty_claim": true,
+  "improvement_verified": false,
+  "goal_complete": false
+}

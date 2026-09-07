@@ -1,0 +1,26 @@
+{
+  "clips": 493,
+  "paired_frames": 67486,
+  "source_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "source_observation_bytes_match": true,
+  "scoring_label_bytes_match": true,
+  "no_sibling_author_repository_used": true,
+  "no_ros_required": true,
+  "frozen_source_models_and_candidate_inputs_unchanged": true,
+  "v7_frozen_artifacts_match_independent_audit": true,
+  "v7_gain_confirmation_passed": true,
+  "v7_mean_v": {
+    "source_consensus": 0.625138721840617,
+    "local_word_graph": 0.6979418162939452,
+    "global_bandwidth": 0.7048921982893377,
+    "shuffled_word_graph": 0.04398661780526137
+  },
+  "v7_scope": "Original transductive cohort; not unseen people/days or online robot validation",
+  "all_experiments_present": true,
+  "experiment_scope": "source, v1, v2, and v6/v7 when --with-manifold is set; v3/v4/v5 use their documented optional runners",
+  "v1_primary_candidate_passed": false,
+  "v2_gain_confirmation_passed": false,
+  "pipeline_seconds": 79.48399999993853,
+  "experiment_success_not_automatically_research_goal_completion": true,
+  "goal_complete": false
+}

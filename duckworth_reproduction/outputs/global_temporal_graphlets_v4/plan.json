@@ -1,0 +1,184 @@
+{
+  "config": {
+    "name": "global_temporal_graphlets_v4",
+    "primary_profile": "static_phase4",
+    "profiles": [
+      "source",
+      "phase4_only",
+      "static_phase4_shuffled",
+      "static_phase4"
+    ],
+    "seeds": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "phase_bins": 4,
+    "static_fraction": 0.5,
+    "shuffle_seed": 20261008,
+    "minimum_mean_absolute_gain": 0.01,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 20261009,
+    "gate_against": [
+      "source",
+      "static_phase4_shuffled"
+    ],
+    "temporal_support": "Hull of the actual selected source episode intervals, not cumulative source graphlet_timepoints metadata",
+    "one_occurrence_one_mass": true,
+    "keep_each_original_graphword_marginal_exact": true,
+    "eta_rule": "source eta times source vocabulary width divided by augmented vocabulary width; keep total topic-word prior mass fixed",
+    "rationale": "Retain relative global temporal support absent from the source bag-of-graphlets, without discarding object context; compare with interval-word permutation at identical vocabulary/token/prior budgets",
+    "no_fourth_baseline_paper": true,
+    "new_seeds_are_not_unseen_data": true,
+    "positive_development_requires_new_seed_and_shuffle_confirmation": true
+  },
+  "source_config": {
+    "name": "author_2017",
+    "reference": "Pinned thesis_repo ch6_2/scripts/qsr_ecai.py and learn_topics.py",
+    "selected_object_ids": [
+      "21",
+      "13",
+      "17",
+      "19",
+      "4",
+      "22",
+      "18",
+      "15",
+      "23",
+      "3",
+      "11",
+      "24",
+      "16",
+      "12"
+    ],
+    "pose_median_window": 11,
+    "qsr_median_window": 5,
+    "map_joints": [
+      "left_hand",
+      "right_hand"
+    ],
+    "tpcc_joints": [
+      "left_hand",
+      "right_hand",
+      "left_shoulder",
+      "right_shoulder",
+      "left_knee",
+      "right_knee"
+    ],
+    "qdc_thresholds": {
+      "Touch": 0.25,
+      "Near": 0.5,
+      "Away": 1.0,
+      "Ignore": 10.0
+    },
+    "qtc_quantisation_factor": 0.1,
+    "map_graphlet_params": {
+      "min_rows": 1,
+      "max_rows": 2,
+      "max_eps": 4
+    },
+    "camera_graphlet_params": {
+      "min_rows": 1,
+      "max_rows": 2,
+      "max_eps": 4
+    },
+    "effective_args_note": "The shared qstag dictionary is overwritten to max_eps=4 before both source map and TPCC requests.",
+    "minimum_document_frequency": 6,
+    "lsa_components": 11,
+    "lsa_assignment_threshold": 0.01,
+    "acceptance": {
+      "v_measure": [
+        0.65,
+        0.71
+      ],
+      "homogeneity": [
+        0.63,
+        0.69
+      ],
+      "completeness": [
+        0.67,
+        0.73
+      ],
+      "clips": 493
+    },
+    "result_label": "Author-code condition; source/text discrepancies must be reconciled before claiming faithful thesis reproduction"
+  },
+  "source_lda_config": {
+    "name": "within_source_lda_control",
+    "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+    "n_topics": 11,
+    "n_iter": 1000,
+    "alpha": 0.5,
+    "eta": 0.03,
+    "class_threshold": 0.3,
+    "minimum_document_frequency": 6,
+    "source_primary_seed": 1,
+    "robustness_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_target": {
+      "classified": 487,
+      "v_measure": 0.63,
+      "homogeneity": 0.62,
+      "completeness": 0.63,
+      "mutual_information": 1.4
+    },
+    "diagnostic_acceptance": {
+      "v_measure": [
+        0.6,
+        0.66
+      ],
+      "homogeneity": [
+        0.59,
+        0.65
+      ],
+      "completeness": [
+        0.6,
+        0.66
+      ],
+      "classified": [
+        482,
+        492
+      ]
+    },
+    "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+  },
+  "source_features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+  "source_extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "source_selection_sha256": "53f3da0d333edb100994a0c6c5d5e44c19edd0e9fa0cbdba5fb003bab4848487",
+  "implementation_sha256": {
+    "run_temporal.py": "4f4e9c63961423510165935a965bdd0e582a35913bcf2059ed3667f336a57128",
+    "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+    "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+    "extension/capture.py": "82252f6875e3078c51188440ad7a75d508fbe5927bb0f232ad7d03f09b78a7d8",
+    "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+    "temporal/__init__.py": "00a66979730dbf6f35b5361279171f9704cd5b389a8e8b26cec67eea1522f2a5",
+    "temporal/encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lda": "3.0.2"
+  },
+  "labels_used_for_features_or_training": false,
+  "source_graphlet_timepoints_cumulative_metadata_used": false,
+  "new_seed_initializations_not_unseen_test_data": true,
+  "created_utc": "2026-10-06T09:37:13.532716+00:00"
+}

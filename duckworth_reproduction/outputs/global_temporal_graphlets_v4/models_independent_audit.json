@@ -1,0 +1,61 @@
+{
+  "all_40_fits_audited": true,
+  "integer_document_and_word_topic_counts_recovered": true,
+  "posterior_statistics_match_actual_feature_marginals_alpha_and_eta": true,
+  "same_token_and_total_prior_budgets_all_profiles": true,
+  "maximum_integer_count_residual": 9.117684385273606e-10,
+  "all_primary_and_diagnostic_metrics_and_paired_intervals_recomputed": true,
+  "active_cluster_counts": {
+    "source": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "phase4_only": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "static_phase4_shuffled": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "static_phase4": [
+      11,
+      11,
+      10,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ]
+  },
+  "development_gain_passed": false,
+  "improvement_verified": false,
+  "goal_complete": false
+}

@@ -1,0 +1,431 @@
+{
+  "plan": {
+    "config": {
+      "name": "word_topic_manifold_v6",
+      "source": "Same supplied Duckworth 2017 thesis, original Leeds QSR graphlets and Gibbs LDA",
+      "seeds": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "neighbor_rule": "ceil(sqrt(number_of_original_clips))",
+      "word_graph_weight": 0.5,
+      "spectral_seed": 20261015,
+      "shuffle_seed": 20261016,
+      "profiles": [
+        "source_consensus",
+        "topic_graph",
+        "word_graph",
+        "shuffled_fusion",
+        "fused"
+      ],
+      "primary_profile": "fused",
+      "gate_against": [
+        "source_consensus",
+        "word_graph",
+        "shuffled_fusion"
+      ],
+      "minimum_absolute_gain": 0.01,
+      "bootstrap_repetitions": 1000,
+      "bootstrap_seed": 20261017,
+      "confirmation_batches_if_positive": [
+        [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129
+        ],
+        [
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139
+        ],
+        [
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149
+        ],
+        [
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159
+        ]
+      ],
+      "labels_used_for_fits_neighbors_fusion_or_partitioning": false,
+      "known_source_class_count_retained": 11,
+      "new_seeds_are_not_unseen_data": true
+    },
+    "source_lda_config": {
+      "name": "within_source_lda_control",
+      "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+      "n_topics": 11,
+      "n_iter": 1000,
+      "alpha": 0.5,
+      "eta": 0.03,
+      "class_threshold": 0.3,
+      "minimum_document_frequency": 6,
+      "source_primary_seed": 1,
+      "robustness_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_target": {
+        "classified": 487,
+        "v_measure": 0.63,
+        "homogeneity": 0.62,
+        "completeness": 0.63,
+        "mutual_information": 1.4
+      },
+      "diagnostic_acceptance": {
+        "v_measure": [
+          0.6,
+          0.66
+        ],
+        "homogeneity": [
+          0.59,
+          0.65
+        ],
+        "completeness": [
+          0.6,
+          0.66
+        ],
+        "classified": [
+          482,
+          492
+        ]
+      },
+      "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+    },
+    "original_features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+    "source_qualified_reproduction_review_sha256": "e6a5d8063d2a1c425234e4203c42e03e78275a9ed88fa94b5aec27c87b91283a",
+    "implementation_sha256": {
+      "run_manifold.py": "8adeac05df9bd8906a0ad2ae002ea6d2bfa9b8c6deadfce970c7848952b4f2e2",
+      "run_temporal.py": "4f4e9c63961423510165935a965bdd0e582a35913bcf2059ed3667f336a57128",
+      "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+      "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+      "extension/learning.py": "b248ae44216dce05e9fbf17843d067e506dbbde78d0754ef0527a65bd9135f5d",
+      "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+      "manifold/__init__.py": "3c995e9487820f3f79b79a2beae89641cb1e49b39b941fa738325ce9832d694c",
+      "manifold/model.py": "db0b8671cc9a42809f322a910b5e600b47d118d05dfb9dd1b9e179dd25319185"
+    },
+    "environment": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lda": "3.0.2"
+    },
+    "labels_used_in_features_fits_graphs_and_partitioning": false,
+    "earlier_v1_to_v5_outcomes_known_and_preserved": true,
+    "a_new_baseline_paper": false
+  },
+  "geometry": {
+    "clips": 493,
+    "source_words": 2875,
+    "source_tokens": 164069,
+    "neighbors": 23,
+    "word_graph_components": 1,
+    "word_graph_edges": 7327,
+    "word_graph_degree_range": [
+      0.6538619488690918,
+      2.7930030022765284
+    ],
+    "word_bandwidth_range": [
+      0.9888662328228399,
+      1.4027985763564919
+    ],
+    "labels_read": false,
+    "topic_graph_components": 1,
+    "source_argmax_agreement_along_word_neighbors": 0.7560631448981392,
+    "word_and_topic_neighbor_set_jaccard_mean": 0.3193023045111978,
+    "source_consensus_normalized_entropy_mean": 0.5566234899906344,
+    "partition_pairwise_ari_without_gt": {
+      "source_consensus": 1.0,
+      "topic_graph": 0.5480830511545881,
+      "word_graph": 0.44184817579007885,
+      "shuffled_fusion": 0.3488451807379582,
+      "fused": 0.4299741146851383
+    },
+    "all_partitions_saved_before_labels": true
+  },
+  "scores": {
+    "source_consensus": {
+      "classified": 493,
+      "v_measure": 0.6578852910412597,
+      "homogeneity": 0.6319779002563494,
+      "completeness": 0.6860075821943381,
+      "mutual_information": 1.4195026836834028,
+      "nmi_geometric": 0.6584387833011607,
+      "nmi_arithmetic": 0.6578852910412597
+    },
+    "topic_graph": {
+      "classified": 493,
+      "v_measure": 0.671827089120644,
+      "homogeneity": 0.6902812837419324,
+      "completeness": 0.6543339224414217,
+      "mutual_information": 1.5504594929199869,
+      "nmi_geometric": 0.6720673031614904,
+      "nmi_arithmetic": 0.6718270891206439
+    },
+    "word_graph": {
+      "classified": 493,
+      "v_measure": 0.6979418162939452,
+      "homogeneity": 0.7172508562921381,
+      "completeness": 0.6796451556759756,
+      "mutual_information": 1.611036580500553,
+      "nmi_geometric": 0.6981948652657057,
+      "nmi_arithmetic": 0.6979418162939454
+    },
+    "shuffled_fusion": {
+      "classified": 493,
+      "v_measure": 0.4777927429432666,
+      "homogeneity": 0.4933461373964987,
+      "completeness": 0.4631900590483192,
+      "mutual_information": 1.108118125230495,
+      "nmi_geometric": 0.47803036149594563,
+      "nmi_arithmetic": 0.4777927429432667
+    },
+    "fused": {
+      "classified": 493,
+      "v_measure": 0.6632478335561518,
+      "homogeneity": 0.6809801951088655,
+      "completeness": 0.6464155177897583,
+      "mutual_information": 1.5295680657506823,
+      "nmi_geometric": 0.663472806847325,
+      "nmi_arithmetic": 0.6632478335561518
+    }
+  },
+  "source_single_fit_scores": [
+    {
+      "classified": 493,
+      "v_measure": 0.6291830477573854,
+      "homogeneity": 0.6072244246968449,
+      "completeness": 0.6527894046351652,
+      "mutual_information": 1.363903231593456,
+      "nmi_geometric": 0.6295948464511,
+      "nmi_arithmetic": 0.6291830477573855
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6095254727739441,
+      "homogeneity": 0.599386652821452,
+      "completeness": 0.6200131974293301,
+      "mutual_information": 1.3462985998386026,
+      "nmi_geometric": 0.6096126927093073,
+      "nmi_arithmetic": 0.6095254727739441
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6346639484325212,
+      "homogeneity": 0.6224893009607498,
+      "completeness": 0.647324319260973,
+      "mutual_information": 1.3981900837348342,
+      "nmi_geometric": 0.6347853676571761,
+      "nmi_arithmetic": 0.6346639484325213
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6057636420146159,
+      "homogeneity": 0.5997978123917963,
+      "completeness": 0.6118493409746258,
+      "mutual_information": 1.3472221164889302,
+      "nmi_geometric": 0.605793608607703,
+      "nmi_arithmetic": 0.6057636420146157
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6477663112552463,
+      "homogeneity": 0.6229686226666159,
+      "completeness": 0.6746200186983754,
+      "mutual_information": 1.399266701204446,
+      "nmi_geometric": 0.64828011219831,
+      "nmi_arithmetic": 0.6477663112552463
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.5994842975050787,
+      "homogeneity": 0.597517917721359,
+      "completeness": 0.6014636623932186,
+      "mutual_information": 1.3421011833014111,
+      "nmi_geometric": 0.5994875437723943,
+      "nmi_arithmetic": 0.5994842975050788
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6095734000382771,
+      "homogeneity": 0.6044849715997488,
+      "completeness": 0.6147482223817067,
+      "mutual_information": 1.3577500717731912,
+      "nmi_geometric": 0.6095949981318761,
+      "nmi_arithmetic": 0.6095734000382771
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6212594902790028,
+      "homogeneity": 0.6144246252529162,
+      "completeness": 0.6282481280740954,
+      "mutual_information": 1.3800757971345232,
+      "nmi_geometric": 0.6212979322819062,
+      "nmi_arithmetic": 0.6212594902790028
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6150849587490254,
+      "homogeneity": 0.6061489641626507,
+      "completeness": 0.6242883688247334,
+      "mutual_information": 1.361487610550592,
+      "nmi_geometric": 0.6151518089885643,
+      "nmi_arithmetic": 0.6150849587490254
+    },
+    {
+      "classified": 493,
+      "v_measure": 0.6219330594232436,
+      "homogeneity": 0.6056979113454891,
+      "completeness": 0.6390625134674868,
+      "mutual_information": 1.3604744885977766,
+      "nmi_geometric": 0.6221565957429489,
+      "nmi_arithmetic": 0.6219330594232436
+    }
+  ],
+  "source_single_fit_mean_v": 0.6194237628228341,
+  "v_differences": {
+    "source_consensus": 0.005362542514892099,
+    "word_graph": -0.03469398273779345,
+    "shuffled_fusion": 0.18545509061288518
+  },
+  "conditional_bootstraps": {
+    "source_consensus": {
+      "lower": -0.029030717499014827,
+      "upper": 0.03612265027549121,
+      "repetitions": 1000,
+      "seed": 20261017,
+      "conditional_on_fitted_models_and_this_cohort": true,
+      "out_of_sample_generalization_interval": false
+    },
+    "word_graph": {
+      "lower": -0.05765367717389465,
+      "upper": -0.005205266677612865,
+      "repetitions": 1000,
+      "seed": 20261017,
+      "conditional_on_fitted_models_and_this_cohort": true,
+      "out_of_sample_generalization_interval": false
+    },
+    "shuffled_fusion": {
+      "lower": 0.13742811583291525,
+      "upper": 0.20975845908596433,
+      "repetitions": 1000,
+      "seed": 20261017,
+      "conditional_on_fitted_models_and_this_cohort": true,
+      "out_of_sample_generalization_interval": false
+    }
+  },
+  "development_checks": {
+    "absolute_gain_vs_source_consensus": false,
+    "conditional_bootstrap_positive_vs_source_consensus": false,
+    "absolute_gain_vs_word_graph": false,
+    "conditional_bootstrap_positive_vs_word_graph": false,
+    "absolute_gain_vs_shuffled_fusion": true,
+    "conditional_bootstrap_positive_vs_shuffled_fusion": true,
+    "same_493_scored_clips_all_profiles": true
+  },
+  "development_gain_passed": false,
+  "model_timings": [
+    {
+      "seed": 110,
+      "seconds": 29.655999999959022,
+      "cached": false
+    },
+    {
+      "seed": 111,
+      "seconds": 30.405999999959022,
+      "cached": false
+    },
+    {
+      "seed": 112,
+      "seconds": 30.07799999997951,
+      "cached": false
+    },
+    {
+      "seed": 113,
+      "seconds": 29.82799999997951,
+      "cached": false
+    },
+    {
+      "seed": 114,
+      "seconds": 31.344000000040978,
+      "cached": false
+    },
+    {
+      "seed": 115,
+      "seconds": 30.79700000002049,
+      "cached": false
+    },
+    {
+      "seed": 116,
+      "seconds": 30.719000000040978,
+      "cached": false
+    },
+    {
+      "seed": 117,
+      "seconds": 30.844000000040978,
+      "cached": false
+    },
+    {
+      "seed": 118,
+      "seconds": 29.51500000001397,
+      "cached": false
+    },
+    {
+      "seed": 119,
+      "seconds": 29.42200000002049,
+      "cached": false
+    }
+  ],
+  "source_fits_per_primary_and_consensus_control": 10,
+  "extra_graph_and_spectral_compute_not_equal_runtime": true,
+  "wall_seconds": 100.31200000003446,
+  "requires_new_batch_confirmation": true,
+  "improvement_verified": false,
+  "goal_complete": false
+}

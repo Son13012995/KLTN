@@ -1,0 +1,21 @@
+{
+  "source_counts_exact_all_493_before_encoding": true,
+  "source_graphword_marginals_exact_after_encoding_all_profiles": true,
+  "original_token_mass_all_profiles": 164069,
+  "fixed_source_words": 2875,
+  "clips": 493,
+  "paired_frames": 67486,
+  "raw_occurrences_observed": 198230,
+  "maximum_shuffle_phase_marginal_error_before_integer_allocation": 5.4569682106375694e-12,
+  "word_marginals_preserved_but_phase_marginals_can_shift_under_integer_rounding": true,
+  "profile_dimensions": {
+    "source": 2875,
+    "phase4_only": 11500,
+    "static_phase4_shuffled": 14375,
+    "static_phase4": 14375
+  },
+  "realized_static_mass_fraction_primary": 0.6145828889064967,
+  "feature_wall_seconds": 210.03200000000652,
+  "source_observation_digests_rechecked_all_493": true,
+  "labels_read": false
+}

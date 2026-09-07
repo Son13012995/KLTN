@@ -1,0 +1,85 @@
+{
+  "config": {
+    "name": "author_2017",
+    "reference": "Pinned thesis_repo ch6_2/scripts/qsr_ecai.py and learn_topics.py",
+    "selected_object_ids": [
+      "21",
+      "13",
+      "17",
+      "19",
+      "4",
+      "22",
+      "18",
+      "15",
+      "23",
+      "3",
+      "11",
+      "24",
+      "16",
+      "12"
+    ],
+    "pose_median_window": 11,
+    "qsr_median_window": 5,
+    "map_joints": [
+      "left_hand",
+      "right_hand"
+    ],
+    "tpcc_joints": [
+      "left_hand",
+      "right_hand",
+      "left_shoulder",
+      "right_shoulder",
+      "left_knee",
+      "right_knee"
+    ],
+    "qdc_thresholds": {
+      "Touch": 0.25,
+      "Near": 0.5,
+      "Away": 1.0,
+      "Ignore": 10.0
+    },
+    "qtc_quantisation_factor": 0.1,
+    "map_graphlet_params": {
+      "min_rows": 1,
+      "max_rows": 2,
+      "max_eps": 4
+    },
+    "camera_graphlet_params": {
+      "min_rows": 1,
+      "max_rows": 2,
+      "max_eps": 4
+    },
+    "effective_args_note": "The shared qstag dictionary is overwritten to max_eps=4 before both source map and TPCC requests.",
+    "minimum_document_frequency": 6,
+    "lsa_components": 11,
+    "lsa_assignment_threshold": 0.01,
+    "acceptance": {
+      "v_measure": [
+        0.65,
+        0.71
+      ],
+      "homogeneity": [
+        0.63,
+        0.69
+      ],
+      "completeness": [
+        0.67,
+        0.73
+      ],
+      "clips": 493
+    },
+    "result_label": "Author-code condition; source/text discrepancies must be reconciled before claiming faithful thesis reproduction"
+  },
+  "extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "clips": 493,
+  "raw_codebook_words": 20647,
+  "filtered_codebook_words": 2875,
+  "source_target_raw_words": 20637,
+  "source_target_filtered_words": 2876,
+  "source_vocabulary_counts_match": false,
+  "graphlet_occurrences": 198230,
+  "extraction_seconds_sum": 776.8810000007506,
+  "baseline_verified": false,
+  "improvement_verified": false,
+  "goal_complete": false
+}

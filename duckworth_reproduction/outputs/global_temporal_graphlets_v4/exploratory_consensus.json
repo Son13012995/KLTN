@@ -1,0 +1,151 @@
+{
+  "analysis_post_hoc_after_v4_individual_scores": true,
+  "failed_v4_primary_unchanged": true,
+  "all_profiles_equal_ten_fit_budget": true,
+  "primary_representation_not_changed_to_best_ablation": "static_phase4",
+  "models_sha256": {
+    "outputs/global_temporal_graphlets_v4/source/seed_60.npz": "970907ec9a32376473030cb2421adabb128a257658feaf3be725f2cc33b8e727",
+    "outputs/global_temporal_graphlets_v4/source/seed_61.npz": "31acb8292313405a64c1000789edf6ee1acb0f1bf5960138f6b0826ead6d45bc",
+    "outputs/global_temporal_graphlets_v4/source/seed_62.npz": "e8f12df43c44117ceca6adb2a2ff68b35e492b4ff70e8945c934f3f30b1ae5f7",
+    "outputs/global_temporal_graphlets_v4/source/seed_63.npz": "38d9f4575c0199fee33e55fab3a3566d5234cc789a1a0220c4f6bb005148a80b",
+    "outputs/global_temporal_graphlets_v4/source/seed_64.npz": "443b75f83d2de6390b49ec5d4c372c3a3ee6551be4264116e882f138801539df",
+    "outputs/global_temporal_graphlets_v4/source/seed_65.npz": "4bc3be03289bdd0427ffb88f7823b80ab27acc6006eee1784a5e9bfcc9892ab3",
+    "outputs/global_temporal_graphlets_v4/source/seed_66.npz": "1c7694a463e9c7510585b7015eb9c95e31fd8284704d4d2fde06cfbb7519f6f6",
+    "outputs/global_temporal_graphlets_v4/source/seed_67.npz": "071d712ba83168e4e2cfd931201a6af043a1ad5e295e963abc131c1990187b89",
+    "outputs/global_temporal_graphlets_v4/source/seed_68.npz": "01883db4b43edc3e646c48d7d5d204344f6405089eb36694e4b3429838f0f2d7",
+    "outputs/global_temporal_graphlets_v4/source/seed_69.npz": "9dd65872d34e67d8138970d3b833f3b818b01ad9aaffcecf0042c6ea5a3c5b81",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_60.npz": "c83c88f2f238f09961f2184e3144c7509bb56770a79cb2f18d9c78c89544e36a",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_61.npz": "68bf5556612b9d2efcbacd6ab57ba4519436dc38ede83fdb61fc201fedfe9ce5",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_62.npz": "b09411d374b0819e8cbadcae43f448aab4ff7fb40bdd94904b96c403dfffa5c8",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_63.npz": "2293057260d6426a9d52e528df1fa855e8190ca2f29b80184fa89dd75453e48f",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_64.npz": "567c6f97cc69573f7e0f5ed610c3a58a5203807bdf7b9481957b289b5c353ee0",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_65.npz": "be0e0db0b9cf20f56f4e2632945bf4d7eef9ea77d1f996bbabf81219aa51c9b0",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_66.npz": "734df03575676f9af1af16ef4189e0f81f3af024499fc1983895fd1a664fb3b9",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_67.npz": "878d42dd9dee02f5c9d8de93401a52801131ef63a340e7309ac5848c441e7d38",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_68.npz": "d0e2f403e5a0ce85a57fb9cf54bd3b16568664b89c43d599785d6b67ae4368f5",
+    "outputs/global_temporal_graphlets_v4/phase4_only/seed_69.npz": "b38c0f6b8e0cadf84021777ec7fba552f89a264bfdcd22bbf7e79aae120e9571",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_60.npz": "f46f0c04c7dd28f682423d347b0fcab4d6e075ce9cd7794321f636358bdc64e3",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_61.npz": "cd45442bd2eda846afce850f635d2878850a9578e0fc6edfdcf09b0406b5a6f5",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_62.npz": "5b07f76f25f9ff69e72f8d942f8b98f051354830ce6ea3ba15491aaedad73138",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_63.npz": "b1bf8682f09222ed93be1ddc10ab9c881116d5bcaf8bad8e75249e295efc233e",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_64.npz": "ac16486dae00ab7c2a5af9fc8c7d7dff02e9a9ea4353721e8e7adae10b524e03",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_65.npz": "090a08e8defe24f1950513df2da0f31ccf046106a5a38629172b7f963da13c39",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_66.npz": "574530d26210f499699be6145b7bfebcb62fe4cd98004d0f4d54b21bf41367df",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_67.npz": "4567b313e8ece5e312285b92d554bf9851cc4750ed3f9db63d1e4d20fb7137eb",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_68.npz": "86f6fdcfdd8883dd577b0ba9ae1128b7199b237867d062b3766fc636664155d3",
+    "outputs/global_temporal_graphlets_v4/static_phase4_shuffled/seed_69.npz": "847ee45488c64f6bcdf7e485aa45f254790d14532340e0b9a23d853e4f6d6f5e",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_60.npz": "f2c4dba15a3998da8a2383eb84e8083433f49ad30726df58878400f98ebc85f6",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_61.npz": "ebdf440d861cf80d628b9bffe948e55e9cf93ea53befbd3ba2cf1f6dfbe60f67",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_62.npz": "32a9185c2a386d8208feaf648a97e700d036092406534ed7954166abfff82364",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_63.npz": "68ec15a6537f8afbbd1cfdaf22109829b0c8496cfbe0ef6dedd7067e74b1517e",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_64.npz": "a8b5ae23894ea84ecfcb81e3a5f75bf3d158cd884f8e2f88f81667dc3bcc4530",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_65.npz": "3035c6c54aa2821d2d311138d0da2e197c95e2c184796ea81e6228eab0cf8712",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_66.npz": "48e6edb2f38fe7b53f991b574740d11d4cd3a7b07b4fd80b3370aa827e4d2164",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_67.npz": "97b96e3663245f73f8a9e8e33324a3f8ab48ffb802e8c4f7aea173f0b1abc514",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_68.npz": "c55e1df7ff1019dc090292c12e69edaa4944cc51cbc7a614f929537428ccf8cf",
+    "outputs/global_temporal_graphlets_v4/static_phase4/seed_69.npz": "f1c3eeb1ad32bb07f80ceaf34cf13e0a38f1d061b2b3378e93da17b06f86dfdd"
+  },
+  "scores": {
+    "source": {
+      "all_493": {
+        "classified": 493,
+        "v_measure": 0.6252812298028385,
+        "homogeneity": 0.6203782018518357,
+        "completeness": 0.630262375228299,
+        "mutual_information": 1.3934482868311613,
+        "nmi_geometric": 0.6253007588664826,
+        "nmi_arithmetic": 0.6252812298028384
+      },
+      "medoid_seed": 68,
+      "unlabelled_weights": [
+        0.10269970149731826,
+        0.10374597067861209,
+        0.10416161916023162,
+        0.09909919945796739,
+        0.10276299003112163,
+        0.10392351544703726,
+        0.10166113151626872,
+        0.09040775363125376,
+        0.10466407906883837,
+        0.08687403951135088
+      ]
+    },
+    "phase4_only": {
+      "all_493": {
+        "classified": 493,
+        "v_measure": 0.6565868870133247,
+        "homogeneity": 0.6295862269448004,
+        "completeness": 0.6860072387711644,
+        "mutual_information": 1.4141306814617103,
+        "nmi_geometric": 0.6571915315300085,
+        "nmi_arithmetic": 0.6565868870133247
+      },
+      "medoid_seed": 64,
+      "unlabelled_weights": [
+        0.10108972304589087,
+        0.07332788609737574,
+        0.09221309382986333,
+        0.10738178483703412,
+        0.11158029572241157,
+        0.10943263496132674,
+        0.1054814134416993,
+        0.09672141356715373,
+        0.10136242437934477,
+        0.10140933011789975
+      ]
+    },
+    "static_phase4_shuffled": {
+      "all_493": {
+        "classified": 493,
+        "v_measure": 0.6220878432876561,
+        "homogeneity": 0.5958569657082048,
+        "completeness": 0.6507345475047127,
+        "mutual_information": 1.3383704739851752,
+        "nmi_geometric": 0.6226915070543838,
+        "nmi_arithmetic": 0.6220878432876561
+      },
+      "medoid_seed": 62,
+      "unlabelled_weights": [
+        0.07412381173754251,
+        0.10654492194908662,
+        0.10800726953410364,
+        0.10677746977287714,
+        0.09153319258671237,
+        0.1070035540933441,
+        0.10306749631955608,
+        0.09351424901875843,
+        0.10233283592100936,
+        0.1070951990670097
+      ]
+    },
+    "static_phase4": {
+      "all_493": {
+        "classified": 493,
+        "v_measure": 0.6523126019760915,
+        "homogeneity": 0.62765992425172,
+        "completeness": 0.6789810250251891,
+        "mutual_information": 1.409803960794255,
+        "nmi_geometric": 0.6528163438025012,
+        "nmi_arithmetic": 0.6523126019760915
+      },
+      "medoid_seed": 65,
+      "unlabelled_weights": [
+        0.10778211026356942,
+        0.07763268256649064,
+        0.10661374423131917,
+        0.10300469584436081,
+        0.10400624373936007,
+        0.10886322101399111,
+        0.0998719566017066,
+        0.08302374460189683,
+        0.10052281107551381,
+        0.10867879006179157
+      ]
+    }
+  },
+  "primary_delta_vs_source": 0.02703137217325302,
+  "primary_delta_vs_time_shuffled": 0.030224758688435438,
+  "a_signal_requires_new_seeds_and_new_shuffles": true,
+  "improvement_verified": false,
+  "goal_complete": false
+}

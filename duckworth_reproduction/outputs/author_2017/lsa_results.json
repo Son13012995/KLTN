@@ -1,0 +1,223 @@
+{
+  "feature_summary": {
+    "config": {
+      "name": "author_2017",
+      "reference": "Pinned thesis_repo ch6_2/scripts/qsr_ecai.py and learn_topics.py",
+      "selected_object_ids": [
+        "21",
+        "13",
+        "17",
+        "19",
+        "4",
+        "22",
+        "18",
+        "15",
+        "23",
+        "3",
+        "11",
+        "24",
+        "16",
+        "12"
+      ],
+      "pose_median_window": 11,
+      "qsr_median_window": 5,
+      "map_joints": [
+        "left_hand",
+        "right_hand"
+      ],
+      "tpcc_joints": [
+        "left_hand",
+        "right_hand",
+        "left_shoulder",
+        "right_shoulder",
+        "left_knee",
+        "right_knee"
+      ],
+      "qdc_thresholds": {
+        "Touch": 0.25,
+        "Near": 0.5,
+        "Away": 1.0,
+        "Ignore": 10.0
+      },
+      "qtc_quantisation_factor": 0.1,
+      "map_graphlet_params": {
+        "min_rows": 1,
+        "max_rows": 2,
+        "max_eps": 4
+      },
+      "camera_graphlet_params": {
+        "min_rows": 1,
+        "max_rows": 2,
+        "max_eps": 4
+      },
+      "effective_args_note": "The shared qstag dictionary is overwritten to max_eps=4 before both source map and TPCC requests.",
+      "minimum_document_frequency": 6,
+      "lsa_components": 11,
+      "lsa_assignment_threshold": 0.01,
+      "acceptance": {
+        "v_measure": [
+          0.65,
+          0.71
+        ],
+        "homogeneity": [
+          0.63,
+          0.69
+        ],
+        "completeness": [
+          0.67,
+          0.73
+        ],
+        "clips": 493
+      },
+      "result_label": "Author-code condition; source/text discrepancies must be reconciled before claiming faithful thesis reproduction"
+    },
+    "extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+    "clips": 493,
+    "raw_codebook_words": 20647,
+    "filtered_codebook_words": 2875,
+    "source_target_raw_words": 20637,
+    "source_target_filtered_words": 2876,
+    "source_vocabulary_counts_match": false,
+    "graphlet_occurrences": 198230,
+    "extraction_seconds_sum": 776.8810000007506,
+    "baseline_verified": false,
+    "improvement_verified": false,
+    "goal_complete": false
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "runs": [
+    {
+      "classified": 433,
+      "v_measure": 0.6924141332623233,
+      "homogeneity": 0.6700836210736166,
+      "completeness": 0.7162842807465467,
+      "mutual_information": 1.4888047924167849,
+      "nmi_geometric": 0.6927989351613909,
+      "nmi_arithmetic": 0.6924141332623233,
+      "seed": 0
+    },
+    {
+      "classified": 433,
+      "v_measure": 0.6930229468570328,
+      "homogeneity": 0.6695232901846797,
+      "completeness": 0.7182322433477192,
+      "mutual_information": 1.4875598383744044,
+      "nmi_geometric": 0.6934502250939778,
+      "nmi_arithmetic": 0.6930229468570328,
+      "seed": 1
+    },
+    {
+      "classified": 432,
+      "v_measure": 0.690347251132114,
+      "homogeneity": 0.6698393432630376,
+      "completeness": 0.7121505661299438,
+      "mutual_information": 1.4878736658030183,
+      "nmi_geometric": 0.6906710269881617,
+      "nmi_arithmetic": 0.6903472511321138,
+      "seed": 2
+    },
+    {
+      "classified": 434,
+      "v_measure": 0.6888594375287425,
+      "homogeneity": 0.6668354150061215,
+      "completeness": 0.7123879544623839,
+      "mutual_information": 1.4823034529714212,
+      "nmi_geometric": 0.6892354585040484,
+      "nmi_arithmetic": 0.6888594375287426,
+      "seed": 3
+    },
+    {
+      "classified": 434,
+      "v_measure": 0.6891884334072549,
+      "homogeneity": 0.6656908887913964,
+      "completeness": 0.7144055056637592,
+      "mutual_information": 1.4812480012442146,
+      "nmi_geometric": 0.6896181813313617,
+      "nmi_arithmetic": 0.6891884334072549,
+      "seed": 4
+    },
+    {
+      "classified": 433,
+      "v_measure": 0.6924141332623233,
+      "homogeneity": 0.6700836210736166,
+      "completeness": 0.7162842807465467,
+      "mutual_information": 1.4888047924167849,
+      "nmi_geometric": 0.6927989351613909,
+      "nmi_arithmetic": 0.6924141332623233,
+      "seed": 5
+    },
+    {
+      "classified": 434,
+      "v_measure": 0.6880643063037065,
+      "homogeneity": 0.6668354150061215,
+      "completeness": 0.7106892981956161,
+      "mutual_information": 1.482303452971421,
+      "nmi_geometric": 0.6884132429745108,
+      "nmi_arithmetic": 0.6880643063037065,
+      "seed": 6
+    },
+    {
+      "classified": 432,
+      "v_measure": 0.688735970074785,
+      "homogeneity": 0.6661720207675464,
+      "completeness": 0.7128820369188172,
+      "mutual_information": 1.4812757557294014,
+      "nmi_geometric": 0.6891313859512518,
+      "nmi_arithmetic": 0.688735970074785,
+      "seed": 7
+    },
+    {
+      "classified": 434,
+      "v_measure": 0.6891593255959556,
+      "homogeneity": 0.6674942246358949,
+      "completeness": 0.7122779893713259,
+      "mutual_information": 1.483767915966469,
+      "nmi_geometric": 0.6895226205431024,
+      "nmi_arithmetic": 0.6891593255959555,
+      "seed": 8
+    },
+    {
+      "classified": 434,
+      "v_measure": 0.6828890777756544,
+      "homogeneity": 0.6610419213350696,
+      "completeness": 0.7062296702415429,
+      "mutual_information": 1.4707854686791364,
+      "nmi_geometric": 0.6832623347736226,
+      "nmi_arithmetic": 0.6828890777756546,
+      "seed": 9
+    }
+  ],
+  "mean": {
+    "classified": 433.3,
+    "v_measure": 0.6895095015199892,
+    "homogeneity": 0.6673599761137101,
+    "completeness": 0.7131823825824202,
+    "mutual_information": 1.4834727136573056,
+    "nmi_geometric": 0.6898902346482819,
+    "nmi_arithmetic": 0.6895095015199892
+  },
+  "std": {
+    "classified": 0.7810249675906654,
+    "v_measure": 0.0027764209953481233,
+    "homogeneity": 0.002652299585696453,
+    "completeness": 0.003215590812655901,
+    "mutual_information": 0.005162351558514982,
+    "nmi_geometric": 0.0027843947894631523,
+    "nmi_arithmetic": 0.0027764209953480886
+  },
+  "baseline_verified": false,
+  "verification_note": "Scoring does not resolve source/text configuration discrepancies",
+  "improvement_verified": false,
+  "goal_complete": false
+}

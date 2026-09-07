@@ -1,0 +1,57 @@
+{
+  "source": "part1/20217 Unsupervised Human Activity Analysis for Intelligent mobile robots.pdf",
+  "source_pdf_sha256": "361a1396ff03093c922f3025c5a15623aba45337a5e13f9c4314bc263759e2c5",
+  "cohort_audit_sha256": "659186061b56dc1df6f540a8edecbb5eb7af6737f7f08893e491f4d50c54af63",
+  "class_counts": {
+    "microwaving_food": 19,
+    "openning_double_doors": 11,
+    "printing_interface": 35,
+    "printing_take_printout": 24,
+    "take_from_fridge": 81,
+    "take_paper_towel": 45,
+    "take_tea_bag": 35,
+    "throw_trash": 65,
+    "use_kettle": 70,
+    "use_water_cooler": 26,
+    "washing_up": 82
+  },
+  "table_6_4_clips_excluding_na": 493,
+  "figure_6_13a_lsa_claim": {
+    "classified": 493,
+    "homogeneity": 0.66,
+    "mutual_information": 1.46
+  },
+  "identity": "homogeneity = mutual_information / entropy(true_labels)",
+  "metric_definition_source": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/0.17.1/sklearn/metrics/cluster/supervised.py",
+  "author_metric_call_site": "ch6_2/src/ch6_2/visualisations.py, print_results",
+  "author_commit": "1269d134fdf398f0755265e06aedf67bbcd9148d",
+  "assumptions": [
+    "Table 6.4's fixed 493 labelled clips, excluding the 77 NA clips",
+    "Standard sklearn homogeneity and mutual_info_score with natural logarithms",
+    "Both reported metrics round to two decimals on this same fixed cohort",
+    "Averages, if any, use this same cohort for every run"
+  ],
+  "check": {
+    "ground_truth_entropy_nats": 2.246127092589171,
+    "homogeneity_rounding_envelope": [
+      0.655,
+      0.665
+    ],
+    "mi_rounding_envelope": [
+      1.455,
+      1.465
+    ],
+    "mi_implied_by_homogeneity_envelope": [
+      1.471213245645907,
+      1.4936745165717988
+    ],
+    "disjoint_interval_gap_nats": 0.006213245645906973,
+    "compatible_under_stated_assumptions": false
+  },
+  "interpretation": "The reported LSA homogeneity and MI cannot jointly describe this fixed 493-clip class distribution under the stated assumptions. At least one table entry, scoring cohort or metric protocol differs. This does not identify which entry is wrong, prove that the public-code rejection mask generated the table, or establish our reproduction as correct.",
+  "applies_to_lda_subset": false,
+  "changes_predeclared_lsa_gates": false,
+  "baseline_verified": false,
+  "improvement_verified": false,
+  "goal_complete": false
+}

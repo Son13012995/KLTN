@@ -1,0 +1,376 @@
+{
+  "author_commit": "1269d134fdf398f0755265e06aedf67bbcd9148d",
+  "source_file": "ch6_2/scripts/qsr_ecai.py",
+  "source_sha256": "a638eeb6784b1e0aed7ea20b5770c740200a5b92caa131dfe9202755b589c52e",
+  "source_effective_profile": {
+    "selected_object_ids": [
+      "21",
+      "13",
+      "17",
+      "19",
+      "4",
+      "22",
+      "18",
+      "15",
+      "23",
+      "3",
+      "11",
+      "24",
+      "16",
+      "12"
+    ],
+    "data_subset": false,
+    "frame_rate_reduce": 1,
+    "pose_median_window": 11,
+    "qsr_median_window": 5,
+    "map_joints": [
+      "left_hand",
+      "right_hand"
+    ],
+    "tpcc_joints": [
+      "left_hand",
+      "right_hand",
+      "left_shoulder",
+      "right_shoulder",
+      "left_knee",
+      "right_knee"
+    ],
+    "which_map_qsr": [
+      "argd",
+      "qtcbs"
+    ],
+    "dynamic_args": {
+      "qtcbs": {
+        "qsrs_for": [
+          [
+            "object_11_11",
+            "left_hand"
+          ],
+          [
+            "object_12_12",
+            "left_hand"
+          ],
+          [
+            "object_13_13",
+            "left_hand"
+          ],
+          [
+            "object_15_15",
+            "left_hand"
+          ],
+          [
+            "object_16_16",
+            "left_hand"
+          ],
+          [
+            "object_17_17",
+            "left_hand"
+          ],
+          [
+            "object_18_18",
+            "left_hand"
+          ],
+          [
+            "object_19_19",
+            "left_hand"
+          ],
+          [
+            "object_21_21",
+            "left_hand"
+          ],
+          [
+            "object_22_22",
+            "left_hand"
+          ],
+          [
+            "object_23_23",
+            "left_hand"
+          ],
+          [
+            "object_24_24",
+            "left_hand"
+          ],
+          [
+            "object_3_3",
+            "left_hand"
+          ],
+          [
+            "object_4_4",
+            "left_hand"
+          ],
+          [
+            "object_11_11",
+            "right_hand"
+          ],
+          [
+            "object_12_12",
+            "right_hand"
+          ],
+          [
+            "object_13_13",
+            "right_hand"
+          ],
+          [
+            "object_15_15",
+            "right_hand"
+          ],
+          [
+            "object_16_16",
+            "right_hand"
+          ],
+          [
+            "object_17_17",
+            "right_hand"
+          ],
+          [
+            "object_18_18",
+            "right_hand"
+          ],
+          [
+            "object_19_19",
+            "right_hand"
+          ],
+          [
+            "object_21_21",
+            "right_hand"
+          ],
+          [
+            "object_22_22",
+            "right_hand"
+          ],
+          [
+            "object_23_23",
+            "right_hand"
+          ],
+          [
+            "object_24_24",
+            "right_hand"
+          ],
+          [
+            "object_3_3",
+            "right_hand"
+          ],
+          [
+            "object_4_4",
+            "right_hand"
+          ]
+        ],
+        "no_collapse": true,
+        "quantisation_factor": 0.1,
+        "validate": false
+      },
+      "argd": {
+        "qsrs_for": [
+          [
+            "object_11_11",
+            "left_hand"
+          ],
+          [
+            "object_12_12",
+            "left_hand"
+          ],
+          [
+            "object_13_13",
+            "left_hand"
+          ],
+          [
+            "object_15_15",
+            "left_hand"
+          ],
+          [
+            "object_16_16",
+            "left_hand"
+          ],
+          [
+            "object_17_17",
+            "left_hand"
+          ],
+          [
+            "object_18_18",
+            "left_hand"
+          ],
+          [
+            "object_19_19",
+            "left_hand"
+          ],
+          [
+            "object_21_21",
+            "left_hand"
+          ],
+          [
+            "object_22_22",
+            "left_hand"
+          ],
+          [
+            "object_23_23",
+            "left_hand"
+          ],
+          [
+            "object_24_24",
+            "left_hand"
+          ],
+          [
+            "object_3_3",
+            "left_hand"
+          ],
+          [
+            "object_4_4",
+            "left_hand"
+          ],
+          [
+            "object_11_11",
+            "right_hand"
+          ],
+          [
+            "object_12_12",
+            "right_hand"
+          ],
+          [
+            "object_13_13",
+            "right_hand"
+          ],
+          [
+            "object_15_15",
+            "right_hand"
+          ],
+          [
+            "object_16_16",
+            "right_hand"
+          ],
+          [
+            "object_17_17",
+            "right_hand"
+          ],
+          [
+            "object_18_18",
+            "right_hand"
+          ],
+          [
+            "object_19_19",
+            "right_hand"
+          ],
+          [
+            "object_21_21",
+            "right_hand"
+          ],
+          [
+            "object_22_22",
+            "right_hand"
+          ],
+          [
+            "object_23_23",
+            "right_hand"
+          ],
+          [
+            "object_24_24",
+            "right_hand"
+          ],
+          [
+            "object_3_3",
+            "right_hand"
+          ],
+          [
+            "object_4_4",
+            "right_hand"
+          ]
+        ],
+        "qsr_relations_and_values": {
+          "Touch": 0.25,
+          "Near": 0.5,
+          "Away": 1.0,
+          "Ignore": 10
+        }
+      },
+      "qstag": {
+        "params": {
+          "min_rows": 1,
+          "max_rows": 2,
+          "max_eps": 4
+        },
+        "object_types": {
+          "head": "head",
+          "torso": "torso",
+          "left_knee": "knee",
+          "right_knee": "knee",
+          "left_shoulder": "shoulder",
+          "right_shoulder": "shoulder",
+          "left_hand": "hand",
+          "right_hand": "hand",
+          "object_11_11": "object_11",
+          "object_12_12": "object_12",
+          "object_13_13": "object_13",
+          "object_15_15": "object_15",
+          "object_16_16": "object_16",
+          "object_17_17": "object_17",
+          "object_18_18": "object_18",
+          "object_19_19": "object_19",
+          "object_21_21": "object_21",
+          "object_22_22": "object_22",
+          "object_23_23": "object_23",
+          "object_24_24": "object_24",
+          "object_3_3": "object_3",
+          "object_4_4": "object_4",
+          "head-torso": "tpcc-plane"
+        }
+      },
+      "filters": {
+        "median_filter": {
+          "window": 5
+        }
+      },
+      "tpcc": {
+        "qsrs_for": [
+          [
+            "head",
+            "torso",
+            "left_hand"
+          ],
+          [
+            "head",
+            "torso",
+            "right_hand"
+          ],
+          [
+            "head",
+            "torso",
+            "left_shoulder"
+          ],
+          [
+            "head",
+            "torso",
+            "right_shoulder"
+          ],
+          [
+            "head",
+            "torso",
+            "left_knee"
+          ],
+          [
+            "head",
+            "torso",
+            "right_knee"
+          ]
+        ]
+      }
+    }
+  },
+  "checks": {
+    "selected_object_ids": true,
+    "pose_median_window": true,
+    "qsr_median_window": true,
+    "map_joints": true,
+    "tpcc_joints": true,
+    "original_all_frames_condition": true,
+    "both_requests_use_effective_overridden_graphlet_params": true,
+    "qdc_thresholds": true,
+    "qtc_quantisation": true,
+    "qtc_no_collapse_no_validate": true,
+    "map_relations": true,
+    "tpcc_object_type": true
+  },
+  "source_parameter_contract_verified": true,
+  "thesis_prose_condition_identical": false,
+  "exact_original_vocabulary_verified": false,
+  "note": "The public-code condition is explicitly reproduced; discrepancies with prose are retained, not optimized on labels",
+  "goal_complete": false
+}

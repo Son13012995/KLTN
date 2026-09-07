@@ -1,0 +1,21 @@
+{
+  "name": "global_temporal_graphlets_v4",
+  "primary_profile": "static_phase4",
+  "profiles": ["source", "phase4_only", "static_phase4_shuffled", "static_phase4"],
+  "seeds": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69],
+  "phase_bins": 4,
+  "static_fraction": 0.5,
+  "shuffle_seed": 20261008,
+  "minimum_mean_absolute_gain": 0.01,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261009,
+  "gate_against": ["source", "static_phase4_shuffled"],
+  "temporal_support": "Hull of the actual selected source episode intervals, not cumulative source graphlet_timepoints metadata",
+  "one_occurrence_one_mass": true,
+  "keep_each_original_graphword_marginal_exact": true,
+  "eta_rule": "source eta times source vocabulary width divided by augmented vocabulary width; keep total topic-word prior mass fixed",
+  "rationale": "Retain relative global temporal support absent from the source bag-of-graphlets, without discarding object context; compare with interval-word permutation at identical vocabulary/token/prior budgets",
+  "no_fourth_baseline_paper": true,
+  "new_seeds_are_not_unseen_data": true,
+  "positive_development_requires_new_seed_and_shuffle_confirmation": true
+}

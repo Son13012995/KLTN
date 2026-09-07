@@ -1,0 +1,4459 @@
+{
+  "author_commit": "1269d134fdf398f0755265e06aedf67bbcd9148d",
+  "source_file": "ch6_2/scripts/qsr_ecai.py",
+  "source_sha256": "a638eeb6784b1e0aed7ea20b5770c740200a5b92caa131dfe9202755b589c52e",
+  "clips": 493,
+  "paired_frames": 67486,
+  "all_source_functions_match_within_1e_12": true,
+  "all_frame_indices_contiguous_from_one": true,
+  "camera_max_absolute_error": 0.0,
+  "map_max_absolute_error": 3.552713678800501e-15,
+  "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+  "records": [
+    {
+      "clip": "vid1",
+      "frames": 316,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid2",
+      "frames": 250,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid3",
+      "frames": 317,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid4",
+      "frames": 496,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid5",
+      "frames": 147,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid6",
+      "frames": 270,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid7",
+      "frames": 95,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid8",
+      "frames": 74,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid9",
+      "frames": 112,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid10",
+      "frames": 251,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid11",
+      "frames": 50,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid12",
+      "frames": 179,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid13",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid14",
+      "frames": 30,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid15",
+      "frames": 172,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid16",
+      "frames": 142,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid17",
+      "frames": 15,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid18",
+      "frames": 26,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid19",
+      "frames": 51,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid20",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid21",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid22",
+      "frames": 118,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid23",
+      "frames": 296,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid24",
+      "frames": 27,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid25",
+      "frames": 128,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid26",
+      "frames": 67,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid27",
+      "frames": 540,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid28",
+      "frames": 41,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid29",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid30",
+      "frames": 145,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid31",
+      "frames": 79,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid32",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid33",
+      "frames": 102,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid34",
+      "frames": 180,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid35",
+      "frames": 239,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid36",
+      "frames": 49,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid37",
+      "frames": 143,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid38",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid39",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid40",
+      "frames": 161,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid41",
+      "frames": 62,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid42",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid43",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid44",
+      "frames": 275,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid45",
+      "frames": 31,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid46",
+      "frames": 18,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid47",
+      "frames": 105,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid48",
+      "frames": 219,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid49",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid50",
+      "frames": 77,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid51",
+      "frames": 26,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid52",
+      "frames": 47,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid53",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid54",
+      "frames": 268,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid55",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid56",
+      "frames": 158,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid57",
+      "frames": 888,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid58",
+      "frames": 103,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid59",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid60",
+      "frames": 23,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid61",
+      "frames": 17,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid62",
+      "frames": 89,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid63",
+      "frames": 80,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid64",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid65",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid66",
+      "frames": 32,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid67",
+      "frames": 15,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid68",
+      "frames": 64,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid69",
+      "frames": 32,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid70",
+      "frames": 6,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid71",
+      "frames": 60,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid72",
+      "frames": 60,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid73",
+      "frames": 24,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid74",
+      "frames": 28,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid75",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid76",
+      "frames": 28,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid77",
+      "frames": 338,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid78",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid79",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid80",
+      "frames": 58,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid81",
+      "frames": 272,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid82",
+      "frames": 64,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid83",
+      "frames": 94,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid84",
+      "frames": 216,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid85",
+      "frames": 110,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid86",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid87",
+      "frames": 168,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid88",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid89",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid90",
+      "frames": 36,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid91",
+      "frames": 142,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid92",
+      "frames": 121,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid93",
+      "frames": 32,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid94",
+      "frames": 32,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid95",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid96",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid97",
+      "frames": 203,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid98",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid99",
+      "frames": 33,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid100",
+      "frames": 42,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid101",
+      "frames": 1240,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid102",
+      "frames": 85,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid103",
+      "frames": 106,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid104",
+      "frames": 124,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid105",
+      "frames": 90,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid106",
+      "frames": 622,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid107",
+      "frames": 133,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid108",
+      "frames": 416,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid109",
+      "frames": 189,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid110",
+      "frames": 120,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid111",
+      "frames": 90,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid112",
+      "frames": 62,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid113",
+      "frames": 25,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid114",
+      "frames": 82,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid115",
+      "frames": 87,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid116",
+      "frames": 61,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid117",
+      "frames": 93,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid118",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid119",
+      "frames": 77,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid120",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid121",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid122",
+      "frames": 71,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid123",
+      "frames": 57,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid124",
+      "frames": 48,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid125",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid126",
+      "frames": 35,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid127",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid128",
+      "frames": 163,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid129",
+      "frames": 98,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid130",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid131",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid132",
+      "frames": 30,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid133",
+      "frames": 108,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid134",
+      "frames": 14,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid135",
+      "frames": 35,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid136",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid137",
+      "frames": 14,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid138",
+      "frames": 146,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid139",
+      "frames": 105,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid140",
+      "frames": 23,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid141",
+      "frames": 377,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid142",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid143",
+      "frames": 55,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid144",
+      "frames": 88,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid145",
+      "frames": 92,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid146",
+      "frames": 110,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid147",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid148",
+      "frames": 26,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid149",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid150",
+      "frames": 177,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid151",
+      "frames": 172,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid152",
+      "frames": 188,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid153",
+      "frames": 88,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid154",
+      "frames": 110,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid155",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid156",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid157",
+      "frames": 45,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid158",
+      "frames": 41,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid159",
+      "frames": 64,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid160",
+      "frames": 19,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid161",
+      "frames": 43,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid162",
+      "frames": 249,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid163",
+      "frames": 343,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid164",
+      "frames": 100,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid165",
+      "frames": 60,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid166",
+      "frames": 42,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid167",
+      "frames": 62,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid168",
+      "frames": 552,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid169",
+      "frames": 14,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid170",
+      "frames": 64,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid171",
+      "frames": 497,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid172",
+      "frames": 256,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid173",
+      "frames": 93,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid174",
+      "frames": 283,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid175",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid176",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid177",
+      "frames": 171,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid178",
+      "frames": 336,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid179",
+      "frames": 78,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid180",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid181",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid182",
+      "frames": 96,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid183",
+      "frames": 377,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid184",
+      "frames": 161,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid185",
+      "frames": 235,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid186",
+      "frames": 214,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid187",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid188",
+      "frames": 50,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid189",
+      "frames": 25,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid190",
+      "frames": 30,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid191",
+      "frames": 199,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid192",
+      "frames": 130,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid193",
+      "frames": 564,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid194",
+      "frames": 139,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid195",
+      "frames": 160,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid196",
+      "frames": 2561,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid197",
+      "frames": 31,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid198",
+      "frames": 526,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid199",
+      "frames": 30,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid200",
+      "frames": 196,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid201",
+      "frames": 278,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid202",
+      "frames": 232,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid203",
+      "frames": 331,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid204",
+      "frames": 27,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid205",
+      "frames": 17,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid206",
+      "frames": 17,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid207",
+      "frames": 40,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid208",
+      "frames": 108,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid209",
+      "frames": 255,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid210",
+      "frames": 111,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid211",
+      "frames": 1317,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid212",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid213",
+      "frames": 201,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid214",
+      "frames": 15,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid215",
+      "frames": 128,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid216",
+      "frames": 153,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid217",
+      "frames": 151,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid218",
+      "frames": 241,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid219",
+      "frames": 164,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid220",
+      "frames": 141,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid221",
+      "frames": 210,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid222",
+      "frames": 124,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid223",
+      "frames": 226,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid224",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid225",
+      "frames": 40,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid226",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid227",
+      "frames": 103,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid228",
+      "frames": 367,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid229",
+      "frames": 48,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid230",
+      "frames": 28,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid231",
+      "frames": 45,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid232",
+      "frames": 22,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid233",
+      "frames": 71,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid234",
+      "frames": 283,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid235",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid236",
+      "frames": 61,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid237",
+      "frames": 158,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid238",
+      "frames": 81,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid239",
+      "frames": 103,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid240",
+      "frames": 138,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid241",
+      "frames": 100,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid242",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid243",
+      "frames": 8,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid244",
+      "frames": 210,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid245",
+      "frames": 35,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid246",
+      "frames": 541,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid247",
+      "frames": 219,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid248",
+      "frames": 101,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid249",
+      "frames": 104,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid250",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid251",
+      "frames": 167,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid252",
+      "frames": 199,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid253",
+      "frames": 502,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid254",
+      "frames": 98,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid255",
+      "frames": 268,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid256",
+      "frames": 17,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid257",
+      "frames": 25,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid258",
+      "frames": 189,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid259",
+      "frames": 27,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid260",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid261",
+      "frames": 139,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid262",
+      "frames": 55,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid263",
+      "frames": 82,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid264",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid265",
+      "frames": 84,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid266",
+      "frames": 87,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid267",
+      "frames": 128,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid268",
+      "frames": 115,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid269",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid270",
+      "frames": 179,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid271",
+      "frames": 84,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid272",
+      "frames": 50,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid273",
+      "frames": 30,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid274",
+      "frames": 57,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid275",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid276",
+      "frames": 68,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid277",
+      "frames": 51,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid278",
+      "frames": 48,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid279",
+      "frames": 297,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid280",
+      "frames": 222,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid281",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid282",
+      "frames": 108,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid283",
+      "frames": 640,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid284",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid285",
+      "frames": 153,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid286",
+      "frames": 75,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid287",
+      "frames": 105,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid288",
+      "frames": 203,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid289",
+      "frames": 79,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid290",
+      "frames": 486,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid291",
+      "frames": 26,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid292",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid293",
+      "frames": 234,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid294",
+      "frames": 100,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid295",
+      "frames": 48,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid296",
+      "frames": 291,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid297",
+      "frames": 713,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid298",
+      "frames": 118,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid299",
+      "frames": 35,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid300",
+      "frames": 69,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid301",
+      "frames": 151,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid302",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid303",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid304",
+      "frames": 69,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid305",
+      "frames": 61,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid306",
+      "frames": 15,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid307",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid308",
+      "frames": 64,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid309",
+      "frames": 104,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 1.7763568394002505e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid310",
+      "frames": 41,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid311",
+      "frames": 203,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid312",
+      "frames": 130,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid313",
+      "frames": 117,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid314",
+      "frames": 108,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid315",
+      "frames": 33,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid316",
+      "frames": 36,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid317",
+      "frames": 356,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid318",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid319",
+      "frames": 211,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid320",
+      "frames": 45,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid321",
+      "frames": 555,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid322",
+      "frames": 749,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid323",
+      "frames": 43,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid324",
+      "frames": 35,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid325",
+      "frames": 610,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid326",
+      "frames": 99,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid327",
+      "frames": 255,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid328",
+      "frames": 51,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid329",
+      "frames": 16,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid330",
+      "frames": 212,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid331",
+      "frames": 297,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid332",
+      "frames": 22,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid333",
+      "frames": 26,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid334",
+      "frames": 857,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid335",
+      "frames": 1067,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid336",
+      "frames": 142,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid337",
+      "frames": 10,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid338",
+      "frames": 509,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid339",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid340",
+      "frames": 63,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid341",
+      "frames": 6,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid342",
+      "frames": 33,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid343",
+      "frames": 253,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid344",
+      "frames": 38,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid345",
+      "frames": 114,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid346",
+      "frames": 21,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid347",
+      "frames": 273,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 4.440892098500626e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid348",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid349",
+      "frames": 193,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid350",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid351",
+      "frames": 96,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid352",
+      "frames": 81,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid353",
+      "frames": 107,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid354",
+      "frames": 603,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid355",
+      "frames": 103,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid356",
+      "frames": 50,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid357",
+      "frames": 33,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid358",
+      "frames": 73,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid359",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid360",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid361",
+      "frames": 145,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid362",
+      "frames": 99,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid363",
+      "frames": 68,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid364",
+      "frames": 187,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid365",
+      "frames": 134,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid366",
+      "frames": 33,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid367",
+      "frames": 175,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid368",
+      "frames": 392,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid369",
+      "frames": 92,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid370",
+      "frames": 149,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid371",
+      "frames": 144,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid372",
+      "frames": 178,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid373",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid374",
+      "frames": 148,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid375",
+      "frames": 61,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid376",
+      "frames": 153,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid377",
+      "frames": 74,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid378",
+      "frames": 98,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid379",
+      "frames": 44,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid380",
+      "frames": 80,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid381",
+      "frames": 101,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid382",
+      "frames": 107,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid383",
+      "frames": 262,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid384",
+      "frames": 49,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid385",
+      "frames": 201,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid386",
+      "frames": 54,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid387",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid388",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid389",
+      "frames": 115,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid390",
+      "frames": 111,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid391",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid392",
+      "frames": 127,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid393",
+      "frames": 142,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid394",
+      "frames": 290,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid395",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid396",
+      "frames": 34,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid397",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid398",
+      "frames": 45,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid399",
+      "frames": 31,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid400",
+      "frames": 139,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid401",
+      "frames": 90,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid402",
+      "frames": 77,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid403",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid404",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid405",
+      "frames": 29,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid406",
+      "frames": 50,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid407",
+      "frames": 121,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid408",
+      "frames": 104,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid409",
+      "frames": 55,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid410",
+      "frames": 46,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid411",
+      "frames": 43,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid412",
+      "frames": 643,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid413",
+      "frames": 168,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid414",
+      "frames": 322,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid415",
+      "frames": 60,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid416",
+      "frames": 159,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid417",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid418",
+      "frames": 290,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid419",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid420",
+      "frames": 52,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid421",
+      "frames": 41,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid422",
+      "frames": 85,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid423",
+      "frames": 118,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid424",
+      "frames": 23,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid425",
+      "frames": 38,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid426",
+      "frames": 92,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid427",
+      "frames": 74,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid428",
+      "frames": 83,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid429",
+      "frames": 51,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid430",
+      "frames": 176,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid431",
+      "frames": 331,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid432",
+      "frames": 119,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid433",
+      "frames": 40,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid434",
+      "frames": 86,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid435",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid436",
+      "frames": 93,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid437",
+      "frames": 188,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid438",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid439",
+      "frames": 39,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid440",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid441",
+      "frames": 166,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid442",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid443",
+      "frames": 184,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid444",
+      "frames": 117,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid445",
+      "frames": 123,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid446",
+      "frames": 112,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid447",
+      "frames": 78,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid448",
+      "frames": 88,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid449",
+      "frames": 116,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid450",
+      "frames": 70,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid451",
+      "frames": 76,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid452",
+      "frames": 138,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid453",
+      "frames": 48,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid454",
+      "frames": 58,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid455",
+      "frames": 37,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid456",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid457",
+      "frames": 80,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid458",
+      "frames": 74,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid459",
+      "frames": 42,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid460",
+      "frames": 88,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid461",
+      "frames": 77,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid462",
+      "frames": 67,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid463",
+      "frames": 222,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid464",
+      "frames": 175,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid465",
+      "frames": 88,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid466",
+      "frames": 51,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid467",
+      "frames": 66,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid468",
+      "frames": 56,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid469",
+      "frames": 92,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid470",
+      "frames": 192,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid471",
+      "frames": 60,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid472",
+      "frames": 149,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid473",
+      "frames": 104,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid474",
+      "frames": 24,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid475",
+      "frames": 29,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid476",
+      "frames": 72,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid477",
+      "frames": 103,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid478",
+      "frames": 123,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid479",
+      "frames": 98,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid480",
+      "frames": 134,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid481",
+      "frames": 216,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid482",
+      "frames": 109,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid483",
+      "frames": 68,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid484",
+      "frames": 126,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid485",
+      "frames": 73,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid486",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid487",
+      "frames": 321,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid488",
+      "frames": 53,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 1.1102230246251565e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid489",
+      "frames": 274,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid490",
+      "frames": 138,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid491",
+      "frames": 71,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid492",
+      "frames": 79,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 2.220446049250313e-16,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    },
+    {
+      "clip": "vid493",
+      "frames": 722,
+      "camera_max_absolute_error": 0.0,
+      "map_max_absolute_error": 3.552713678800501e-15,
+      "yaw_max_absolute_error_radians": 0.0,
+      "frame_indices_contiguous_from_one": true,
+      "within_1e_12": true
+    }
+  ],
+  "original_python2_runtime_executed": false,
+  "author_source_redistributed": false,
+  "limits": [
+    "Dynamic AST extraction converts syntax, not a full Python 2 ROS environment",
+    "This checks preprocessing, not original graphword IDs or the source scoring table"
+  ],
+  "baseline_verified": false,
+  "goal_complete": false
+}

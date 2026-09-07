@@ -1,0 +1,16 @@
+{
+  "name": "graphlet_manifold_confirmation_v7",
+  "primary_profile": "local_word_graph",
+  "batches": [[120, 121, 122, 123, 124, 125, 126, 127, 128, 129], [130, 131, 132, 133, 134, 135, 136, 137, 138, 139], [140, 141, 142, 143, 144, 145, 146, 147, 148, 149], [150, 151, 152, 153, 154, 155, 156, 157, 158, 159]],
+  "spectral_seeds": [20261018, 20261019, 20261020, 20261021],
+  "shuffle_seeds": [20261022, 20261023, 20261024, 20261025],
+  "minimum_mean_absolute_gain": 0.01,
+  "gate_against": ["source_consensus", "shuffled_word_graph"],
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261026,
+  "graph_parameters_unchanged_from_v6_word_only_ablation": true,
+  "selected_after_disclosed_v6_ablation_results": true,
+  "new_seeds_and_shuffles_not_unseen_data": true,
+  "original_source_method_is_lda_graphlet_representation_unchanged": true,
+  "global_bandwidth_ablation_is_not_a_success_gate": true
+}

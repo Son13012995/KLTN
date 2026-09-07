@@ -1,0 +1,27 @@
+{
+  "clips": 493,
+  "paired_frames": 67486,
+  "source_graphword_counts_exactly_preserved_all_clips": true,
+  "original_raw_words": 20647,
+  "fixed_filtered_words": 2875,
+  "graphlet_scale_group_weights": {
+    "camera:1": 1.4380901703379956,
+    "camera:2": 0.8849152843818936,
+    "camera:3": 1.1760773719337572,
+    "camera:4": 1.739353556680079,
+    "map:1": 0.6217379973197306,
+    "map:2": 0.6024936768628801,
+    "map:3": 0.8523513538693928,
+    "map:4": 1.2762998359634568
+  },
+  "mean_joint_frame_reliability": 0.9364016631332635,
+  "joint_frames_below_half_reliability": 63582,
+  "joint_frames": 1012290,
+  "weighted_occurrence_fraction": 0.8086899403224751,
+  "exact_source_document_mass_preserved_all_profiles": true,
+  "feature_seconds_wall": 121.375,
+  "feature_seconds_sum": 884.2510000010952,
+  "labels_used_in_features": false,
+  "improvement_verified": false,
+  "goal_complete": false
+}

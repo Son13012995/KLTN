@@ -1,0 +1,2246 @@
+{
+  "source_extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "labels_used": false,
+  "background_top_12_from_average_of_all_10_registered_runs": [
+    {
+      "word": "-5245805651878307175",
+      "probability": 0.09439184293150901,
+      "document_frequency": 289,
+      "corpus_occurrences": 4337,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_3"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-2881415666194787990",
+      "probability": 0.08097601266927086,
+      "document_frequency": 213,
+      "corpus_occurrences": 3182,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_11"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-4070151977094267649",
+      "probability": 0.0756274439394474,
+      "document_frequency": 328,
+      "corpus_occurrences": 5589,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_17"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-1733986877037696228",
+      "probability": 0.06669746525585651,
+      "document_frequency": 299,
+      "corpus_occurrences": 4753,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_16"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-8291350375000761042",
+      "probability": 0.06420796550810337,
+      "document_frequency": 237,
+      "corpus_occurrences": 2950,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_12"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "6665454996661471203",
+      "probability": 0.049764082208275794,
+      "document_frequency": 299,
+      "corpus_occurrences": 4504,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_18"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "9079797497156112368",
+      "probability": 0.048482519760727885,
+      "document_frequency": 299,
+      "corpus_occurrences": 4664,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_4"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-7891768185080646928",
+      "probability": 0.013830841332674027,
+      "document_frequency": 101,
+      "corpus_occurrences": 705,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_3"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 3,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 4,
+            "type": "temporal_relation",
+            "name": "<"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "-5424089476376257449",
+      "probability": 0.013758569712069856,
+      "document_frequency": 99,
+      "corpus_occurrences": 690,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_17"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 3,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 4,
+            "type": "temporal_relation",
+            "name": "<"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "8390341420683099242",
+      "probability": 0.013296736031770706,
+      "document_frequency": 104,
+      "corpus_occurrences": 623,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_12"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 3,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 4,
+            "type": "temporal_relation",
+            "name": "<"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "6370747872325767645",
+      "probability": 0.00940072319393721,
+      "document_frequency": 44,
+      "corpus_occurrences": 419,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_11"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Near",
+              "qtcbs": "0,0"
+            }
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    },
+    {
+      "word": "5066843159629541071",
+      "probability": 0.008489960933354723,
+      "document_frequency": 116,
+      "corpus_occurrences": 1033,
+      "graph": {
+        "vertices": [
+          {
+            "index": 0,
+            "type": "object",
+            "name": "object_16"
+          },
+          {
+            "index": 1,
+            "type": "object",
+            "name": "hand"
+          },
+          {
+            "index": 2,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 3,
+            "type": "spatial_relation",
+            "name": {
+              "argd": "Away",
+              "qtcbs": "0,0"
+            }
+          },
+          {
+            "index": 4,
+            "type": "temporal_relation",
+            "name": "<"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "directed": true,
+        "hash_verified": true
+      }
+    }
+  ],
+  "foreground_seed_50_fixed_not_best_run": [
+    [
+      {
+        "word": "5434421933323458260",
+        "probability": 0.07769396901130676,
+        "document_frequency": 49,
+        "corpus_occurrences": 567,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_13"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "2906265302291079779",
+        "probability": 0.06769157201051712,
+        "document_frequency": 76,
+        "corpus_occurrences": 749,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_19"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "1102189186646552983",
+        "probability": 0.05563388392329216,
+        "document_frequency": 40,
+        "corpus_occurrences": 406,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_13"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "6665454996661471203",
+        "probability": 0.04186413064599037,
+        "document_frequency": 299,
+        "corpus_occurrences": 4504,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_18"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-4070151977094267649",
+        "probability": 0.038801006972789764,
+        "document_frequency": 328,
+        "corpus_occurrences": 5589,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_17"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-7148846957800995861",
+        "probability": 0.03179958462715149,
+        "document_frequency": 80,
+        "corpus_occurrences": 654,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_18"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-1733986877037696228",
+        "probability": 0.10362812131643295,
+        "document_frequency": 299,
+        "corpus_occurrences": 4753,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_16"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "539771826419011597",
+        "probability": 0.0910205990076065,
+        "document_frequency": 195,
+        "corpus_occurrences": 2361,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_15"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "9079797497156112368",
+        "probability": 0.07393944263458252,
+        "document_frequency": 299,
+        "corpus_occurrences": 4664,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_4"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "1999633164907350686",
+        "probability": 0.03250053524971008,
+        "document_frequency": 367,
+        "corpus_occurrences": 834,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "cfr"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-7379729462127340588",
+        "probability": 0.025503313168883324,
+        "document_frequency": 148,
+        "corpus_occurrences": 398,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "cfr"
+              }
+            },
+            {
+              "index": 3,
+              "type": "object",
+              "name": "knee"
+            },
+            {
+              "index": 4,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crb"
+              }
+            },
+            {
+              "index": 5,
+              "type": "temporal_relation",
+              "name": "d"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-5508086573748545493",
+        "probability": 0.025425566360354424,
+        "document_frequency": 418,
+        "corpus_occurrences": 1162,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crf"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "539771826419011597",
+        "probability": 0.11505763977766037,
+        "document_frequency": 195,
+        "corpus_occurrences": 2361,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_15"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "9079797497156112368",
+        "probability": 0.09162917733192444,
+        "document_frequency": 299,
+        "corpus_occurrences": 4664,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_4"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-4070151977094267649",
+        "probability": 0.08760008215904236,
+        "document_frequency": 328,
+        "corpus_occurrences": 5589,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_17"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-1733986877037696228",
+        "probability": 0.07740207761526108,
+        "document_frequency": 299,
+        "corpus_occurrences": 4753,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_16"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-5245805651878307175",
+        "probability": 0.06677979975938797,
+        "document_frequency": 289,
+        "corpus_occurrences": 4337,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_3"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "6665454996661471203",
+        "probability": 0.06269928812980652,
+        "document_frequency": 299,
+        "corpus_occurrences": 4504,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_18"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-3285062478186472599",
+        "probability": 0.020371319726109505,
+        "document_frequency": 35,
+        "corpus_occurrences": 336,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_4"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 3,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 4,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 5,
+              "type": "temporal_relation",
+              "name": "m"
+            },
+            {
+              "index": 6,
+              "type": "temporal_relation",
+              "name": "<"
+            },
+            {
+              "index": 7,
+              "type": "temporal_relation",
+              "name": "m"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "3163293258280644738",
+        "probability": 0.019886331632733345,
+        "document_frequency": 33,
+        "corpus_occurrences": 328,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_17"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 3,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 4,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 5,
+              "type": "temporal_relation",
+              "name": "m"
+            },
+            {
+              "index": 6,
+              "type": "temporal_relation",
+              "name": "<"
+            },
+            {
+              "index": 7,
+              "type": "temporal_relation",
+              "name": "m"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "5524969844797638574",
+        "probability": 0.019219473004341125,
+        "document_frequency": 63,
+        "corpus_occurrences": 568,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_4"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 3,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 4,
+              "type": "temporal_relation",
+              "name": "m"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "8012149901953810548",
+        "probability": 0.07063537836074829,
+        "document_frequency": 64,
+        "corpus_occurrences": 772,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_21"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-884353449170464198",
+        "probability": 0.06938526034355164,
+        "document_frequency": 61,
+        "corpus_occurrences": 658,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_22"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "796094182602290904",
+        "probability": 0.04713317006826401,
+        "document_frequency": 62,
+        "corpus_occurrences": 506,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_23"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-5508086573748545493",
+        "probability": 0.02815239690244198,
+        "document_frequency": 418,
+        "corpus_occurrences": 1162,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crf"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "7290521967119969770",
+        "probability": 0.02506386674940586,
+        "document_frequency": 153,
+        "corpus_occurrences": 366,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crf"
+              }
+            },
+            {
+              "index": 3,
+              "type": "object",
+              "name": "shoulder"
+            },
+            {
+              "index": 4,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crf"
+              }
+            },
+            {
+              "index": 5,
+              "type": "temporal_relation",
+              "name": "d"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "2846538812310724742",
+        "probability": 0.024534404277801514,
+        "document_frequency": 182,
+        "corpus_occurrences": 308,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "crf"
+              }
+            },
+            {
+              "index": 3,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "clf"
+              }
+            },
+            {
+              "index": 4,
+              "type": "temporal_relation",
+              "name": "m"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-2927423840497494699",
+        "probability": 0.029231678694486618,
+        "document_frequency": 44,
+        "corpus_occurrences": 574,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_22"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "8753059117341142872",
+        "probability": 0.01915784180164337,
+        "document_frequency": 30,
+        "corpus_occurrences": 289,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_24"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Away",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 3,
+              "type": "object",
+              "name": "object_22"
+            },
+            {
+              "index": 4,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Near",
+                "qtcbs": "0,0"
+              }
+            },
+            {
+              "index": 5,
+              "type": "temporal_relation",
+              "name": "d"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-8666800704786579409",
+        "probability": 0.01740255206823349,
+        "document_frequency": 25,
+        "corpus_occurrences": 228,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "object_22"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "argd": "Touch",
+                "qtcbs": "0,0"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ],
+    [
+      {
+        "word": "-7579020641026979997",
+        "probability": 0.034794021397829056,
+        "document_frequency": 243,
+        "corpus_occurrences": 443,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "cfl"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "2762276587978974452",
+        "probability": 0.03321262076497078,
+        "document_frequency": 356,
+        "corpus_occurrences": 834,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "hand"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "clf"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      },
+      {
+        "word": "-7353018569418107640",
+        "probability": 0.03068237565457821,
+        "document_frequency": 419,
+        "corpus_occurrences": 942,
+        "graph": {
+          "vertices": [
+            {
+              "index": 0,
+              "type": "object",
+              "name": "tpcc-plane"
+            },
+            {
+              "index": 1,
+              "type": "object",
+              "name": "knee"
+            },
+            {
+              "index": 2,
+              "type": "spatial_relation",
+              "name": {
+                "tpcc": "clb"
+              }
+            }
+          ],
+          "edges": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "directed": true,
+          "hash_verified": true
+        }
+      }
+    ]
+  ],
+  "source_clips_rebuilt": [
+    "vid57",
+    "vid6",
+    "vid3",
+    "vid39"
+  ],
+  "all_inspected_histograms_exact": true,
+  "all_graph_hashes_verified": true,
+  "object_ids_are_not_automatically_named_activity_labels": true,
+  "semantic_hypothesis_not_established_by_commonness_alone": true
+}

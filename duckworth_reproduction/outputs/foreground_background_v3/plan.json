@@ -1,0 +1,114 @@
+{
+  "config": {
+    "name": "foreground_background_v3",
+    "primary_profile": "background_ubiquity",
+    "profiles": [
+      "source_lda",
+      "engine_11",
+      "background_uniform",
+      "background_ubiquity"
+    ],
+    "seeds": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "background_strength": 10.0,
+    "prevalence_power": 2.0,
+    "background_alpha": "same 0.5 per topic as source; capacity/prior-mass control uses same 12 topics",
+    "minimum_mean_absolute_gain": 0.01,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 20261007,
+    "gate_against": [
+      "source_lda",
+      "engine_11",
+      "background_uniform"
+    ],
+    "rationale": "Infer a common background component from unlabeled graphword prevalence; keep all original tokens and 11 foreground outputs. Engine-only and uniform-background controls separate effects of sampler, added capacity and prior shape.",
+    "selection_uses_previous_failed_experiments": true,
+    "new_seeds_are_not_unseen_test_data": true
+  },
+  "source_lda_config": {
+    "name": "within_source_lda_control",
+    "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+    "n_topics": 11,
+    "n_iter": 1000,
+    "alpha": 0.5,
+    "eta": 0.03,
+    "class_threshold": 0.3,
+    "minimum_document_frequency": 6,
+    "source_primary_seed": 1,
+    "robustness_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_target": {
+      "classified": 487,
+      "v_measure": 0.63,
+      "homogeneity": 0.62,
+      "completeness": 0.63,
+      "mutual_information": 1.4
+    },
+    "diagnostic_acceptance": {
+      "v_measure": [
+        0.6,
+        0.66
+      ],
+      "homogeneity": [
+        0.59,
+        0.65
+      ],
+      "completeness": [
+        0.6,
+        0.66
+      ],
+      "classified": [
+        482,
+        492
+      ]
+    },
+    "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+  },
+  "environment": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "lda": "3.0.2",
+    "tomotopy": "0.13.0"
+  },
+  "features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+  "implementation_sha256": {
+    "run_background.py": "49ab5f5a31dc6c071ffe1ec8e1b78bad9daa320ad991953d4621f8572525e835",
+    "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+    "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+    "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+    "requirements-background.lock": "fd28f806082cc1c36e9905188a3d79d7fe99d3ca3941737455c6c07bf37e61b6",
+    "background/__init__.py": "2c78a770d576b7fa1ff07fb0105d90c9b768085221f91debcb8456a4a34d497a",
+    "background/model.py": "9629cf3c0d2b8284ccae8335b167d3583f6660395ded139065c6b70a1e787276"
+  },
+  "source_extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "original_token_count": 164069,
+  "retained_word_count": 2875,
+  "separate_environment_source_seed_1_exact": true,
+  "labels_used_for_training_or_prior_or_profile_selection": false,
+  "prior_parameters_declared_before_v3_scores": true,
+  "all_methods_same_data_tokens_and_1000_iterations": true,
+  "same_iteration_budget_is_not_equal_cpu_time": true,
+  "background_capacity_and_prior_mass_control": "background_uniform",
+  "created_utc": "2026-10-06T09:14:05.006548+00:00"
+}

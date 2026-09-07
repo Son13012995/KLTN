@@ -1,0 +1,20 @@
+{
+  "name": "reliability_consensus_confirmation_v2",
+  "hypothesis": "Relative pose/episode reliability improves an equal-budget topic consensus without global graphlet-family balancing",
+  "development_evidence": "The v1 combined primary candidate failed. Global scale balancing reduced quality; reliability consensus showed a positive exploratory difference. All v1 evidence is retained.",
+  "profiles": ["source", "reliability"],
+  "batches": [[10,11,12,13,14,15,16,17,18,19], [20,21,22,23,24,25,26,27,28,29], [30,31,32,33,34,35,36,37,38,39], [40,41,42,43,44,45,46,47,48,49]],
+  "unchanged_feature_config": "extension_v1.json: 0.02 m noise floor, 3 MAD cutoff, source event mass and word bank preserved",
+  "primary": "Mean paired all-493 V-measure difference between reliability and original-count consensus over four independent new seed batches, ten LDA fits per method in every batch",
+  "minimum_mean_absolute_gain": 0.01,
+  "confirmation_rule": "Mean V gain >=0.01, paired-batch 95% t interval lower bound >0, paired stratified conditional bootstrap lower bound >0; report H/C/MI tradeoffs",
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261006,
+  "labels_read_only_after_all_fits_and_consensuses": true,
+  "hypothesis_selected_after_v1_scoring": true,
+  "new_seed_batches_not_new_unseen_data": true,
+  "no_new_feature_hyperparameter_search": true,
+  "no_global_literature_novelty_claim": true,
+  "improvement_verified": false,
+  "goal_complete": false
+}

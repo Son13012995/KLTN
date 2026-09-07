@@ -1,0 +1,1343 @@
+{
+  "plan": {
+    "config": {
+      "name": "foreground_background_v3",
+      "primary_profile": "background_ubiquity",
+      "profiles": [
+        "source_lda",
+        "engine_11",
+        "background_uniform",
+        "background_ubiquity"
+      ],
+      "seeds": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "background_strength": 10.0,
+      "prevalence_power": 2.0,
+      "background_alpha": "same 0.5 per topic as source; capacity/prior-mass control uses same 12 topics",
+      "minimum_mean_absolute_gain": 0.01,
+      "bootstrap_repetitions": 1000,
+      "bootstrap_seed": 20261007,
+      "gate_against": [
+        "source_lda",
+        "engine_11",
+        "background_uniform"
+      ],
+      "rationale": "Infer a common background component from unlabeled graphword prevalence; keep all original tokens and 11 foreground outputs. Engine-only and uniform-background controls separate effects of sampler, added capacity and prior shape.",
+      "selection_uses_previous_failed_experiments": true,
+      "new_seeds_are_not_unseen_test_data": true
+    },
+    "source_lda_config": {
+      "name": "within_source_lda_control",
+      "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+      "n_topics": 11,
+      "n_iter": 1000,
+      "alpha": 0.5,
+      "eta": 0.03,
+      "class_threshold": 0.3,
+      "minimum_document_frequency": 6,
+      "source_primary_seed": 1,
+      "robustness_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_target": {
+        "classified": 487,
+        "v_measure": 0.63,
+        "homogeneity": 0.62,
+        "completeness": 0.63,
+        "mutual_information": 1.4
+      },
+      "diagnostic_acceptance": {
+        "v_measure": [
+          0.6,
+          0.66
+        ],
+        "homogeneity": [
+          0.59,
+          0.65
+        ],
+        "completeness": [
+          0.6,
+          0.66
+        ],
+        "classified": [
+          482,
+          492
+        ]
+      },
+      "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+    },
+    "environment": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.5.2",
+      "lda": "3.0.2",
+      "tomotopy": "0.13.0"
+    },
+    "features_sha256": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+    "implementation_sha256": {
+      "run_background.py": "49ab5f5a31dc6c071ffe1ec8e1b78bad9daa320ad991953d4621f8572525e835",
+      "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+      "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+      "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+      "requirements-background.lock": "fd28f806082cc1c36e9905188a3d79d7fe99d3ca3941737455c6c07bf37e61b6",
+      "background/__init__.py": "2c78a770d576b7fa1ff07fb0105d90c9b768085221f91debcb8456a4a34d497a",
+      "background/model.py": "9629cf3c0d2b8284ccae8335b167d3583f6660395ded139065c6b70a1e787276"
+    },
+    "source_extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+    "original_token_count": 164069,
+    "retained_word_count": 2875,
+    "separate_environment_source_seed_1_exact": true,
+    "labels_used_for_training_or_prior_or_profile_selection": false,
+    "prior_parameters_declared_before_v3_scores": true,
+    "all_methods_same_data_tokens_and_1000_iterations": true,
+    "same_iteration_budget_is_not_equal_cpu_time": true,
+    "background_capacity_and_prior_mass_control": "background_uniform"
+  },
+  "scores": {
+    "source_lda": {
+      "runs": [
+        {
+          "seed": 50,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6366687801054536,
+            "homogeneity": 0.6191487736260693,
+            "completeness": 0.6552091853549746,
+            "mutual_information": 1.3906868347848735,
+            "nmi_geometric": 0.6369238287119335,
+            "nmi_arithmetic": 0.6366687801054536
+          },
+          "threshold_diagnostic_only": {
+            "classified": 490,
+            "v_measure": 0.6391093412527954,
+            "homogeneity": 0.6212091498579083,
+            "completeness": 0.6580717308712589,
+            "mutual_information": 1.3954602470694122,
+            "nmi_geometric": 0.6393748356637576,
+            "nmi_arithmetic": 0.6391093412527954
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 51,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5981229104219341,
+            "homogeneity": 0.59658858742861,
+            "completeness": 0.5996651457929641,
+            "mutual_information": 1.3400137893529038,
+            "nmi_geometric": 0.5981248885130896,
+            "nmi_arithmetic": 0.598122910421934
+          },
+          "threshold_diagnostic_only": {
+            "classified": 487,
+            "v_measure": 0.5977447765572071,
+            "homogeneity": 0.5960325744596177,
+            "completeness": 0.5994668441622208,
+            "mutual_information": 1.3400198503972742,
+            "nmi_geometric": 0.5977472429289749,
+            "nmi_arithmetic": 0.597744776557207
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 52,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6069341527222408,
+            "homogeneity": 0.5987321633064283,
+            "completeness": 0.6153639802176347,
+            "mutual_information": 1.3448285332070922,
+            "nmi_geometric": 0.6069911095696202,
+            "nmi_arithmetic": 0.6069341527222407
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6133772981752843,
+            "homogeneity": 0.6053335276045407,
+            "completeness": 0.6216377215321598,
+            "mutual_information": 1.3594861116703996,
+            "nmi_geometric": 0.6134314589806358,
+            "nmi_arithmetic": 0.6133772981752842
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 53,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6402088141608521,
+            "homogeneity": 0.6217436302077656,
+            "completeness": 0.6598043650963431,
+            "mutual_information": 1.396515212454405,
+            "nmi_geometric": 0.6404913435651808,
+            "nmi_arithmetic": 0.6402088141608521
+          },
+          "threshold_diagnostic_only": {
+            "classified": 487,
+            "v_measure": 0.6483632684562826,
+            "homogeneity": 0.6286252793960964,
+            "completeness": 0.6693809301860202,
+            "mutual_information": 1.4132347021049485,
+            "nmi_geometric": 0.6486831077348985,
+            "nmi_arithmetic": 0.6483632684562826
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 54,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5863141723431903,
+            "homogeneity": 0.5741257005438208,
+            "completeness": 0.5990313823617232,
+            "mutual_information": 1.289559290543213,
+            "nmi_geometric": 0.5864463420008327,
+            "nmi_arithmetic": 0.5863141723431902
+          },
+          "threshold_diagnostic_only": {
+            "classified": 485,
+            "v_measure": 0.5913007680962623,
+            "homogeneity": 0.5767350722857731,
+            "completeness": 0.6066212524218213,
+            "mutual_information": 1.2966892514653376,
+            "nmi_geometric": 0.5914894351259247,
+            "nmi_arithmetic": 0.5913007680962625
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 55,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5901091431521915,
+            "homogeneity": 0.583970542003777,
+            "completeness": 0.5963781712340966,
+            "mutual_information": 1.3116720556686656,
+            "nmi_geometric": 0.5901417489847645,
+            "nmi_arithmetic": 0.5901091431521917
+          },
+          "threshold_diagnostic_only": {
+            "classified": 483,
+            "v_measure": 0.592877330902849,
+            "homogeneity": 0.5853075141369166,
+            "completeness": 0.6006455149421324,
+            "mutual_information": 1.3163511545715751,
+            "nmi_geometric": 0.5929269206472816,
+            "nmi_arithmetic": 0.592877330902849
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 56,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6060230435187806,
+            "homogeneity": 0.6013896205377136,
+            "completeness": 0.6107284175197427,
+            "mutual_information": 1.3507975198916793,
+            "nmi_geometric": 0.6060410310068094,
+            "nmi_arithmetic": 0.6060230435187806
+          },
+          "threshold_diagnostic_only": {
+            "classified": 481,
+            "v_measure": 0.6074942760528614,
+            "homogeneity": 0.6019308694261727,
+            "completeness": 0.6131614827532451,
+            "mutual_information": 1.3515492363577342,
+            "nmi_geometric": 0.6075202255170622,
+            "nmi_arithmetic": 0.6074942760528615
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 57,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.616108485322199,
+            "homogeneity": 0.6086119530913853,
+            "completeness": 0.6237919966040815,
+            "mutual_information": 1.3670197967121698,
+            "nmi_geometric": 0.616155228311815,
+            "nmi_arithmetic": 0.616108485322199
+          },
+          "threshold_diagnostic_only": {
+            "classified": 487,
+            "v_measure": 0.6292591578633017,
+            "homogeneity": 0.6213508469666669,
+            "completeness": 0.6373713717420758,
+            "mutual_information": 1.3976751600720074,
+            "nmi_geometric": 0.629310131544253,
+            "nmi_arithmetic": 0.6292591578633017
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 58,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6294029286155093,
+            "homogeneity": 0.6124045317225738,
+            "completeness": 0.6473719083762628,
+            "mutual_information": 1.3755384103264572,
+            "nmi_geometric": 0.6296455275784257,
+            "nmi_arithmetic": 0.6294029286155093
+          },
+          "threshold_diagnostic_only": {
+            "classified": 490,
+            "v_measure": 0.6362527725313952,
+            "homogeneity": 0.6189185049608069,
+            "completeness": 0.6545859919146583,
+            "mutual_information": 1.388223338810972,
+            "nmi_geometric": 0.6365024614910041,
+            "nmi_arithmetic": 0.6362527725313952
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 59,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6267450887538939,
+            "homogeneity": 0.6247764032272828,
+            "completeness": 0.6287262202492767,
+            "mutual_information": 1.403327206099216,
+            "nmi_geometric": 0.6267482002383633,
+            "nmi_arithmetic": 0.6267450887538938
+          },
+          "threshold_diagnostic_only": {
+            "classified": 489,
+            "v_measure": 0.6303103566790753,
+            "homogeneity": 0.6276077977496262,
+            "completeness": 0.6330362913919659,
+            "mutual_information": 1.4095496647787826,
+            "nmi_geometric": 0.6303162005978447,
+            "nmi_arithmetic": 0.6303103566790751
+          },
+          "background_mass_mean": 0.0
+        }
+      ],
+      "mean_v": 0.6136637519116246,
+      "std_v": 0.01818432349839285
+    },
+    "engine_11": {
+      "runs": [
+        {
+          "seed": 50,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6304476903492919,
+            "homogeneity": 0.6202234783107765,
+            "completeness": 0.6410146389043521,
+            "mutual_information": 1.393100758093727,
+            "nmi_geometric": 0.6305333686565554,
+            "nmi_arithmetic": 0.6304476903492919
+          },
+          "threshold_diagnostic_only": {
+            "classified": 483,
+            "v_measure": 0.6349834465684011,
+            "homogeneity": 0.6241340776509814,
+            "completeness": 0.6462166789809642,
+            "mutual_information": 1.4015511001291139,
+            "nmi_geometric": 0.635079405191559,
+            "nmi_arithmetic": 0.6349834465684011
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 51,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6244263139487551,
+            "homogeneity": 0.6165998418375814,
+            "completeness": 0.6324540224107718,
+            "mutual_information": 1.3849616100375892,
+            "nmi_geometric": 0.6244766210099655,
+            "nmi_arithmetic": 0.6244263139487551
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6309737876390632,
+            "homogeneity": 0.6228489752293684,
+            "completeness": 0.6393133714232552,
+            "mutual_information": 1.3975363801150673,
+            "nmi_geometric": 0.6310274781983801,
+            "nmi_arithmetic": 0.6309737876390631
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 52,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6250656960485476,
+            "homogeneity": 0.6110501948448801,
+            "completeness": 0.6397392302813911,
+            "mutual_information": 1.3724963975729767,
+            "nmi_geometric": 0.6252301826634394,
+            "nmi_arithmetic": 0.6250656960485476
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6306992119051499,
+            "homogeneity": 0.6166081653396424,
+            "completeness": 0.6454493520868364,
+            "mutual_information": 1.3809610450413756,
+            "nmi_geometric": 0.6308639637908675,
+            "nmi_arithmetic": 0.6306992119051499
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 53,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6308251570104686,
+            "homogeneity": 0.6251070230319881,
+            "completeness": 0.6366488694285166,
+            "mutual_information": 1.404069820199911,
+            "nmi_geometric": 0.6308515510681898,
+            "nmi_arithmetic": 0.6308251570104685
+          },
+          "threshold_diagnostic_only": {
+            "classified": 485,
+            "v_measure": 0.6338422515045187,
+            "homogeneity": 0.6284024605130042,
+            "completeness": 0.6393770444198374,
+            "mutual_information": 1.411079539665097,
+            "nmi_geometric": 0.6338660015405134,
+            "nmi_arithmetic": 0.6338422515045188
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 54,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6081182014375975,
+            "homogeneity": 0.598129405608749,
+            "completeness": 0.6184462904233928,
+            "mutual_information": 1.3434746628120682,
+            "nmi_geometric": 0.6082030188118764,
+            "nmi_arithmetic": 0.6081182014375975
+          },
+          "threshold_diagnostic_only": {
+            "classified": 479,
+            "v_measure": 0.617883369489713,
+            "homogeneity": 0.6067506397960749,
+            "completeness": 0.62943226420569,
+            "mutual_information": 1.3626074227119078,
+            "nmi_geometric": 0.6179874019873661,
+            "nmi_arithmetic": 0.6178833694897131
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 55,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6318147346591637,
+            "homogeneity": 0.6204173557198047,
+            "completeness": 0.6436387014006963,
+            "mutual_information": 1.393536231394786,
+            "nmi_geometric": 0.6319213726105084,
+            "nmi_arithmetic": 0.6318147346591636
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6366207076649979,
+            "homogeneity": 0.6242305871863095,
+            "completeness": 0.6495126422401041,
+            "mutual_information": 1.4031324357155162,
+            "nmi_geometric": 0.6367461488304986,
+            "nmi_arithmetic": 0.6366207076649979
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 56,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6155708395969491,
+            "homogeneity": 0.6036837058435863,
+            "completeness": 0.6279355156529692,
+            "mutual_information": 1.3559503270499107,
+            "nmi_geometric": 0.6156902135978676,
+            "nmi_arithmetic": 0.6155708395969491
+          },
+          "threshold_diagnostic_only": {
+            "classified": 484,
+            "v_measure": 0.6313606813632948,
+            "homogeneity": 0.6181333210672911,
+            "completeness": 0.645166521858691,
+            "mutual_information": 1.3881162612247382,
+            "nmi_geometric": 0.6315052848535361,
+            "nmi_arithmetic": 0.6313606813632948
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 57,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.634132500240845,
+            "homogeneity": 0.6149532734748668,
+            "completeness": 0.6545465667631798,
+            "mutual_information": 1.3812632082282958,
+            "nmi_geometric": 0.6344411350730286,
+            "nmi_arithmetic": 0.6341325002408451
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6411696100288219,
+            "homogeneity": 0.6214964361386867,
+            "completeness": 0.6621289880097244,
+            "mutual_information": 1.3985304985343308,
+            "nmi_geometric": 0.6414910804618867,
+            "nmi_arithmetic": 0.6411696100288219
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 58,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6054494384067225,
+            "homogeneity": 0.5988301960172849,
+            "completeness": 0.6122166495885024,
+            "mutual_information": 1.3450487271349072,
+            "nmi_geometric": 0.6054864294747887,
+            "nmi_arithmetic": 0.6054494384067225
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6125018641440745,
+            "homogeneity": 0.6056033610549234,
+            "completeness": 0.619559341539974,
+            "mutual_information": 1.362798248519696,
+            "nmi_geometric": 0.612541606431419,
+            "nmi_arithmetic": 0.6125018641440745
+          },
+          "background_mass_mean": 0.0
+        },
+        {
+          "seed": 59,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6177938312842362,
+            "homogeneity": 0.6099275735837915,
+            "completeness": 0.625865642833026,
+            "mutual_information": 1.3699748475437288,
+            "nmi_geometric": 0.6178452176092386,
+            "nmi_arithmetic": 0.6177938312842362
+          },
+          "threshold_diagnostic_only": {
+            "classified": 482,
+            "v_measure": 0.6278985966581597,
+            "homogeneity": 0.6193095134606502,
+            "completeness": 0.6367292710863475,
+            "mutual_information": 1.3925306452983353,
+            "nmi_geometric": 0.6279589915612644,
+            "nmi_arithmetic": 0.6278985966581597
+          },
+          "background_mass_mean": 0.0
+        }
+      ],
+      "mean_v": 0.6223644402982578,
+      "std_v": 0.009655993736972481
+    },
+    "background_uniform": {
+      "runs": [
+        {
+          "seed": 50,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6245100565930081,
+            "homogeneity": 0.6198657274865169,
+            "completeness": 0.6292245061241338,
+            "mutual_information": 1.3922972042749613,
+            "nmi_geometric": 0.6245275864531371,
+            "nmi_arithmetic": 0.624510056593008
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.6352740342636839,
+            "homogeneity": 0.6302983778172956,
+            "completeness": 0.6403288727267379,
+            "mutual_information": 1.4139484704953829,
+            "nmi_geometric": 0.6352938294594402,
+            "nmi_arithmetic": 0.635274034263684
+          },
+          "background_mass_mean": 0.07096517518153046
+        },
+        {
+          "seed": 51,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5773862609516994,
+            "homogeneity": 0.5696215954924053,
+            "completeness": 0.5853655363106745,
+            "mutual_information": 1.2794424981593608,
+            "nmi_geometric": 0.5774399109340762,
+            "nmi_arithmetic": 0.5773862609516993
+          },
+          "threshold_diagnostic_only": {
+            "classified": 485,
+            "v_measure": 0.5894950632203695,
+            "homogeneity": 0.5826701861207457,
+            "completeness": 0.5964817162229842,
+            "mutual_information": 1.307541325229641,
+            "nmi_geometric": 0.5895355058088257,
+            "nmi_arithmetic": 0.5894950632203695
+          },
+          "background_mass_mean": 0.09522319433089718
+        },
+        {
+          "seed": 52,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5627288400278512,
+            "homogeneity": 0.5612859637003802,
+            "completeness": 0.5641791537682092,
+            "mutual_information": 1.2607196097574458,
+            "nmi_geometric": 0.5627306993780011,
+            "nmi_arithmetic": 0.5627288400278512
+          },
+          "threshold_diagnostic_only": {
+            "classified": 486,
+            "v_measure": 0.5685737006843765,
+            "homogeneity": 0.566736994544894,
+            "completeness": 0.570422350487235,
+            "mutual_information": 1.2736522514703104,
+            "nmi_geometric": 0.5685766865923801,
+            "nmi_arithmetic": 0.5685737006843765
+          },
+          "background_mass_mean": 0.09397270716927496
+        },
+        {
+          "seed": 53,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5791393664847468,
+            "homogeneity": 0.5768242754636098,
+            "completeness": 0.5814731156808313,
+            "mutual_information": 1.2956206327819326,
+            "nmi_geometric": 0.579144031009699,
+            "nmi_arithmetic": 0.5791393664847467
+          },
+          "threshold_diagnostic_only": {
+            "classified": 482,
+            "v_measure": 0.5907295344831859,
+            "homogeneity": 0.5870059533048458,
+            "completeness": 0.5945006571524204,
+            "mutual_information": 1.3191326964011933,
+            "nmi_geometric": 0.5907414197363461,
+            "nmi_arithmetic": 0.5907295344831859
+          },
+          "background_mass_mean": 0.09051154409203457
+        },
+        {
+          "seed": 54,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.6161525453417399,
+            "homogeneity": 0.6103941734529025,
+            "completeness": 0.6220205992795872,
+            "mutual_information": 1.3710228901511377,
+            "nmi_geometric": 0.6161799652438747,
+            "nmi_arithmetic": 0.6161525453417398
+          },
+          "threshold_diagnostic_only": {
+            "classified": 483,
+            "v_measure": 0.6244412770539738,
+            "homogeneity": 0.6166376378453847,
+            "completeness": 0.6324449602319673,
+            "mutual_information": 1.388656442264987,
+            "nmi_geometric": 0.6244912860438155,
+            "nmi_arithmetic": 0.6244412770539738
+          },
+          "background_mass_mean": 0.02990539586391115
+        },
+        {
+          "seed": 55,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5786656333072802,
+            "homogeneity": 0.5709077144385234,
+            "completeness": 0.5866372974553489,
+            "mutual_information": 1.282331284768529,
+            "nmi_geometric": 0.5787190671600734,
+            "nmi_arithmetic": 0.5786656333072803
+          },
+          "threshold_diagnostic_only": {
+            "classified": 485,
+            "v_measure": 0.5853340362313219,
+            "homogeneity": 0.5769532075206637,
+            "completeness": 0.5939619338904378,
+            "mutual_information": 1.2945135573757152,
+            "nmi_geometric": 0.5853958002097935,
+            "nmi_arithmetic": 0.5853340362313219
+          },
+          "background_mass_mean": 0.09424618208232104
+        },
+        {
+          "seed": 56,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5969532176390666,
+            "homogeneity": 0.5916767028487889,
+            "completeness": 0.602324690135358,
+            "mutual_information": 1.3289810723224968,
+            "nmi_geometric": 0.5969769565935582,
+            "nmi_arithmetic": 0.5969532176390666
+          },
+          "threshold_diagnostic_only": {
+            "classified": 485,
+            "v_measure": 0.6005268911180501,
+            "homogeneity": 0.5958619415901505,
+            "completeness": 0.605265459945067,
+            "mutual_information": 1.335516245839639,
+            "nmi_geometric": 0.6005452956608045,
+            "nmi_arithmetic": 0.6005268911180502
+          },
+          "background_mass_mean": 0.08611442800593547
+        },
+        {
+          "seed": 57,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5951107367980956,
+            "homogeneity": 0.5895666185632731,
+            "completeness": 0.6007601155219725,
+            "mutual_information": 1.324241554841153,
+            "nmi_geometric": 0.5951370513385724,
+            "nmi_arithmetic": 0.5951107367980956
+          },
+          "threshold_diagnostic_only": {
+            "classified": 476,
+            "v_measure": 0.6183151898319378,
+            "homogeneity": 0.6135244742506876,
+            "completeness": 0.6231813109758122,
+            "mutual_information": 1.37600285031992,
+            "nmi_geometric": 0.6183340409352289,
+            "nmi_arithmetic": 0.6183151898319377
+          },
+          "background_mass_mean": 0.05576906652483722
+        },
+        {
+          "seed": 58,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5692855702115786,
+            "homogeneity": 0.5607819870737628,
+            "completeness": 0.5780510173863234,
+            "mutual_information": 1.2595876142023688,
+            "nmi_geometric": 0.5693510324570533,
+            "nmi_arithmetic": 0.5692855702115786
+          },
+          "threshold_diagnostic_only": {
+            "classified": 480,
+            "v_measure": 0.5779074563043975,
+            "homogeneity": 0.5696726622748722,
+            "completeness": 0.586383815203498,
+            "mutual_information": 1.2734312721422598,
+            "nmi_geometric": 0.5779678443666857,
+            "nmi_arithmetic": 0.5779074563043974
+          },
+          "background_mass_mean": 0.09749913641798752
+        },
+        {
+          "seed": 59,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5724456739747233,
+            "homogeneity": 0.5599874325234968,
+            "completeness": 0.585470854258026,
+            "mutual_information": 1.2578029437004763,
+            "nmi_geometric": 0.5725873911406802,
+            "nmi_arithmetic": 0.5724456739747233
+          },
+          "threshold_diagnostic_only": {
+            "classified": 488,
+            "v_measure": 0.5748080609219991,
+            "homogeneity": 0.561881407171255,
+            "completeness": 0.5883435021043135,
+            "mutual_information": 1.2631984028616774,
+            "nmi_geometric": 0.5749602376359917,
+            "nmi_arithmetic": 0.5748080609219991
+          },
+          "background_mass_mean": 0.08878040037358285
+        }
+      ],
+      "mean_v": 0.5872377901329789,
+      "std_v": 0.019389569974368467
+    },
+    "background_ubiquity": {
+      "runs": [
+        {
+          "seed": 50,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5631528446666393,
+            "homogeneity": 0.5601650909113303,
+            "completeness": 0.566172640904322,
+            "mutual_information": 1.2582019870186147,
+            "nmi_geometric": 0.5631608552302596,
+            "nmi_arithmetic": 0.5631528446666394
+          },
+          "threshold_diagnostic_only": {
+            "classified": 476,
+            "v_measure": 0.5852567131196942,
+            "homogeneity": 0.5814765990135642,
+            "completeness": 0.5890862970184528,
+            "mutual_information": 1.3094629628188994,
+            "nmi_geometric": 0.5852690804371817,
+            "nmi_arithmetic": 0.5852567131196941
+          },
+          "background_mass_mean": 0.2465863194084533
+        },
+        {
+          "seed": 51,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5622451564298907,
+            "homogeneity": 0.5641594935385428,
+            "completeness": 0.5603437670547926,
+            "mutual_information": 1.267173922978306,
+            "nmi_geometric": 0.5622483933539615,
+            "nmi_arithmetic": 0.5622451564298907
+          },
+          "threshold_diagnostic_only": {
+            "classified": 479,
+            "v_measure": 0.5718641820539414,
+            "homogeneity": 0.5733702187158722,
+            "completeness": 0.57036603629516,
+            "mutual_information": 1.2893235321442127,
+            "nmi_geometric": 0.5718661547763262,
+            "nmi_arithmetic": 0.5718641820539414
+          },
+          "background_mass_mean": 0.24226369801089634
+        },
+        {
+          "seed": 52,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.559225159642767,
+            "homogeneity": 0.5573637690007319,
+            "completeness": 0.5610990246692771,
+            "mutual_information": 1.251909861980156,
+            "nmi_geometric": 0.5592282782301902,
+            "nmi_arithmetic": 0.5592251596427669
+          },
+          "threshold_diagnostic_only": {
+            "classified": 481,
+            "v_measure": 0.5668491471409458,
+            "homogeneity": 0.5651029774574516,
+            "completeness": 0.5686061416108683,
+            "mutual_information": 1.2728763746866942,
+            "nmi_geometric": 0.5668518533310931,
+            "nmi_arithmetic": 0.5668491471409458
+          },
+          "background_mass_mean": 0.2488053229274945
+        },
+        {
+          "seed": 53,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5128532119377982,
+            "homogeneity": 0.5120607770294237,
+            "completeness": 0.5136481032982246,
+            "mutual_information": 1.1501535843380508,
+            "nmi_geometric": 0.5128538260504435,
+            "nmi_arithmetic": 0.5128532119377983
+          },
+          "threshold_diagnostic_only": {
+            "classified": 478,
+            "v_measure": 0.5262411307297722,
+            "homogeneity": 0.524325131695849,
+            "completeness": 0.5281711840826897,
+            "mutual_information": 1.1805585472843076,
+            "nmi_geometric": 0.5262446442977912,
+            "nmi_arithmetic": 0.5262411307297722
+          },
+          "background_mass_mean": 0.23500256186229157
+        },
+        {
+          "seed": 54,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5596967662825303,
+            "homogeneity": 0.5394252072092307,
+            "completeness": 0.5815514254986788,
+            "mutual_information": 1.2116175723381803,
+            "nmi_geometric": 0.5600924014860837,
+            "nmi_arithmetic": 0.5596967662825304
+          },
+          "threshold_diagnostic_only": {
+            "classified": 476,
+            "v_measure": 0.582176343810863,
+            "homogeneity": 0.5579047012308755,
+            "completeness": 0.6086559179422429,
+            "mutual_information": 1.2563825233882595,
+            "nmi_geometric": 0.5827280652688451,
+            "nmi_arithmetic": 0.5821763438108629
+          },
+          "background_mass_mean": 0.1308569756149844
+        },
+        {
+          "seed": 55,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5569468674375215,
+            "homogeneity": 0.5523385691994311,
+            "completeness": 0.5616327089985832,
+            "mutual_information": 1.2406226245607808,
+            "nmi_geometric": 0.5569662529308916,
+            "nmi_arithmetic": 0.5569468674375215
+          },
+          "threshold_diagnostic_only": {
+            "classified": 483,
+            "v_measure": 0.5680634182241874,
+            "homogeneity": 0.5634854699131719,
+            "completeness": 0.5727163614491315,
+            "mutual_information": 1.2642875256765953,
+            "nmi_geometric": 0.5680821666432823,
+            "nmi_arithmetic": 0.5680634182241874
+          },
+          "background_mass_mean": 0.2423852172634418
+        },
+        {
+          "seed": 56,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5607564421598726,
+            "homogeneity": 0.5581520768103911,
+            "completeness": 0.5633852256420677,
+            "mutual_information": 1.2536805015087313,
+            "nmi_geometric": 0.5607625466598238,
+            "nmi_arithmetic": 0.5607564421598726
+          },
+          "threshold_diagnostic_only": {
+            "classified": 475,
+            "v_measure": 0.5850729831858534,
+            "homogeneity": 0.582821378164188,
+            "completeness": 0.5873420528617539,
+            "mutual_information": 1.3070409943223702,
+            "nmi_geometric": 0.5850773493331209,
+            "nmi_arithmetic": 0.5850729831858534
+          },
+          "background_mass_mean": 0.24848629686037543
+        },
+        {
+          "seed": 57,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5520545295027611,
+            "homogeneity": 0.5535953358550372,
+            "completeness": 0.5505222763108171,
+            "mutual_information": 1.243445482195,
+            "nmi_geometric": 0.552056667788703,
+            "nmi_arithmetic": 0.5520545295027611
+          },
+          "threshold_diagnostic_only": {
+            "classified": 483,
+            "v_measure": 0.5628656664885265,
+            "homogeneity": 0.5642460487720086,
+            "completeness": 0.5614920217093191,
+            "mutual_information": 1.2667082146275817,
+            "nmi_geometric": 0.562867350862075,
+            "nmi_arithmetic": 0.5628656664885265
+          },
+          "background_mass_mean": 0.24241939848322247
+        },
+        {
+          "seed": 58,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.564547681906438,
+            "homogeneity": 0.5479608486698034,
+            "completeness": 0.5821700307265573,
+            "mutual_information": 1.2307897078754,
+            "nmi_geometric": 0.564806501473779,
+            "nmi_arithmetic": 0.564547681906438
+          },
+          "threshold_diagnostic_only": {
+            "classified": 479,
+            "v_measure": 0.5704798327895624,
+            "homogeneity": 0.5525860624887018,
+            "completeness": 0.5895712527302552,
+            "mutual_information": 1.2408376015526381,
+            "nmi_geometric": 0.5707791666684612,
+            "nmi_arithmetic": 0.5704798327895623
+          },
+          "background_mass_mean": 0.1293185964907032
+        },
+        {
+          "seed": 59,
+          "all_493": {
+            "classified": 493,
+            "v_measure": 0.5760023367039849,
+            "homogeneity": 0.5706175656513499,
+            "completeness": 0.5814897053396559,
+            "mutual_information": 1.2816795737167768,
+            "nmi_geometric": 0.5760279855286853,
+            "nmi_arithmetic": 0.5760023367039849
+          },
+          "threshold_diagnostic_only": {
+            "classified": 475,
+            "v_measure": 0.5963688145257742,
+            "homogeneity": 0.5900433560286468,
+            "completeness": 0.6028313646740848,
+            "mutual_information": 1.3246709330529547,
+            "nmi_geometric": 0.596403086453806,
+            "nmi_arithmetic": 0.5963688145257742
+          },
+          "background_mass_mean": 0.24399362601025223
+        }
+      ],
+      "mean_v": 0.5567480996670204,
+      "std_v": 0.015756030805049618
+    }
+  },
+  "paired_seed_v_differences": {
+    "source_lda": {
+      "mean": -0.05691565224460414,
+      "std": 0.028934247164708642,
+      "lower": -0.077613965773452,
+      "upper": -0.03621733871575627,
+      "differences": [
+        -0.0735159354388143,
+        -0.035877753992043404,
+        -0.04770899307947385,
+        -0.12735560222305387,
+        -0.026617406060659987,
+        -0.03316227571467001,
+        -0.04526660135890792,
+        -0.06405395581943785,
+        -0.06485524670907128,
+        -0.05074275204990897
+      ]
+    },
+    "engine_11": {
+      "mean": -0.06561634063123736,
+      "std": 0.022859800139223847,
+      "lower": -0.08196925653034436,
+      "upper": -0.04926342473213037,
+      "differences": [
+        -0.06729484568265265,
+        -0.06218115751886444,
+        -0.06584053640578058,
+        -0.11797194507267039,
+        -0.04842143515506725,
+        -0.07486786722164218,
+        -0.0548143974370765,
+        -0.08207797073808387,
+        -0.04090175650028449,
+        -0.04179149458025122
+      ]
+    },
+    "background_uniform": {
+      "mean": -0.030489690465958598,
+      "std": 0.02573795095116281,
+      "lower": -0.04890151142486208,
+      "upper": -0.012077869507055118,
+      "differences": [
+        -0.06135721192636878,
+        -0.015141104521808724,
+        -0.0035036803850841958,
+        -0.06628615454694864,
+        -0.05645577905920962,
+        -0.021718765869758627,
+        -0.03619677547919398,
+        -0.04305620729533444,
+        -0.004737888305140547,
+        0.0035566627292615838
+      ]
+    }
+  },
+  "conditional_stratified_bootstrap_vs_engine_11": {
+    "lower": -0.07849758724744668,
+    "upper": -0.04355923440055944,
+    "repetitions": 1000,
+    "seed": 20261007,
+    "conditional_on_fitted_models_and_this_cohort": true,
+    "out_of_sample_generalization_interval": false
+  },
+  "candidate_gain_checks": {
+    "mean_gain_vs_source_lda": false,
+    "paired_interval_positive_vs_source_lda": false,
+    "mean_gain_vs_engine_11": false,
+    "paired_interval_positive_vs_engine_11": false,
+    "mean_gain_vs_background_uniform": false,
+    "paired_interval_positive_vs_background_uniform": false,
+    "conditional_bootstrap_positive_vs_engine_11": false,
+    "same_493_scored_clips": true
+  },
+  "development_gain_passed": false,
+  "model_timings": [
+    {
+      "profile": "source_lda",
+      "seed": 50,
+      "seconds": 36.39000000001397,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 51,
+      "seconds": 35.92200000002049,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 52,
+      "seconds": 36.34399999992456,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 53,
+      "seconds": 36.06200000003446,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 54,
+      "seconds": 38.56299999996554,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 55,
+      "seconds": 38.78099999995902,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 56,
+      "seconds": 38.03100000007544,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 57,
+      "seconds": 38.186999999918044,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 58,
+      "seconds": 37.85899999993853,
+      "cached": false
+    },
+    {
+      "profile": "source_lda",
+      "seed": 59,
+      "seconds": 38.15600000007544,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 50,
+      "seconds": 9.313000000081956,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 51,
+      "seconds": 9.562999999965541,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 52,
+      "seconds": 9.59299999999348,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 53,
+      "seconds": 9.141000000061467,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 54,
+      "seconds": 9.577999999979511,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 55,
+      "seconds": 9.39000000001397,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 56,
+      "seconds": 9.25,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 57,
+      "seconds": 9.579000000027008,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 58,
+      "seconds": 9.233999999938533,
+      "cached": false
+    },
+    {
+      "profile": "engine_11",
+      "seed": 59,
+      "seconds": 9.358999999938533,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 50,
+      "seconds": 9.921999999904074,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 51,
+      "seconds": 9.655999999959022,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 52,
+      "seconds": 9.5,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 53,
+      "seconds": 9.594000000040978,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 54,
+      "seconds": 9.703000000095926,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 55,
+      "seconds": 9.48499999998603,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 56,
+      "seconds": 9.75,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 57,
+      "seconds": 10.047000000020489,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 58,
+      "seconds": 9.859000000054948,
+      "cached": false
+    },
+    {
+      "profile": "background_uniform",
+      "seed": 59,
+      "seconds": 9.75,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 50,
+      "seconds": 9.655999999959022,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 51,
+      "seconds": 9.89000000001397,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 52,
+      "seconds": 9.954000000027008,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 53,
+      "seconds": 9.920999999972992,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 54,
+      "seconds": 9.577999999979511,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 55,
+      "seconds": 9.578000000095926,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 56,
+      "seconds": 9.577999999979511,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 57,
+      "seconds": 9.672000000020489,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 58,
+      "seconds": 9.608999999938533,
+      "cached": false
+    },
+    {
+      "profile": "background_ubiquity",
+      "seed": 59,
+      "seconds": 9.655999999959022,
+      "cached": false
+    }
+  ],
+  "model_wall_seconds": 196.5779999999795,
+  "new_seed_confirmation_still_required_if_positive": true,
+  "scope": "Same original transductive cohort, not held-out recognition or global novelty proof",
+  "improvement_verified": false,
+  "goal_complete": false
+}

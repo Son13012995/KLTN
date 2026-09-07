@@ -1,0 +1,16 @@
+{
+  "name": "foreground_background_v3",
+  "primary_profile": "background_ubiquity",
+  "profiles": ["source_lda", "engine_11", "background_uniform", "background_ubiquity"],
+  "seeds": [50, 51, 52, 53, 54, 55, 56, 57, 58, 59],
+  "background_strength": 10.0,
+  "prevalence_power": 2.0,
+  "background_alpha": "same 0.5 per topic as source; capacity/prior-mass control uses same 12 topics",
+  "minimum_mean_absolute_gain": 0.01,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261007,
+  "gate_against": ["source_lda", "engine_11", "background_uniform"],
+  "rationale": "Infer a common background component from unlabeled graphword prevalence; keep all original tokens and 11 foreground outputs. Engine-only and uniform-background controls separate effects of sampler, added capacity and prior shape.",
+  "selection_uses_previous_failed_experiments": true,
+  "new_seeds_are_not_unseen_test_data": true
+}

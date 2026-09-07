@@ -1,0 +1,133 @@
+{
+  "config": {
+    "name": "reliability_consensus_confirmation_v2",
+    "hypothesis": "Relative pose/episode reliability improves an equal-budget topic consensus without global graphlet-family balancing",
+    "development_evidence": "The v1 combined primary candidate failed. Global scale balancing reduced quality; reliability consensus showed a positive exploratory difference. All v1 evidence is retained.",
+    "profiles": [
+      "source",
+      "reliability"
+    ],
+    "batches": [
+      [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    ],
+    "unchanged_feature_config": "extension_v1.json: 0.02 m noise floor, 3 MAD cutoff, source event mass and word bank preserved",
+    "primary": "Mean paired all-493 V-measure difference between reliability and original-count consensus over four independent new seed batches, ten LDA fits per method in every batch",
+    "minimum_mean_absolute_gain": 0.01,
+    "confirmation_rule": "Mean V gain >=0.01, paired-batch 95% t interval lower bound >0, paired stratified conditional bootstrap lower bound >0; report H/C/MI tradeoffs",
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 20261006,
+    "labels_read_only_after_all_fits_and_consensuses": true,
+    "hypothesis_selected_after_v1_scoring": true,
+    "new_seed_batches_not_new_unseen_data": true,
+    "no_new_feature_hyperparameter_search": true,
+    "no_global_literature_novelty_claim": true,
+    "improvement_verified": false,
+    "goal_complete": false
+  },
+  "source_lda_config": {
+    "name": "within_source_lda_control",
+    "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+    "n_topics": 11,
+    "n_iter": 1000,
+    "alpha": 0.5,
+    "eta": 0.03,
+    "class_threshold": 0.3,
+    "minimum_document_frequency": 6,
+    "source_primary_seed": 1,
+    "robustness_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_target": {
+      "classified": 487,
+      "v_measure": 0.63,
+      "homogeneity": 0.62,
+      "completeness": 0.63,
+      "mutual_information": 1.4
+    },
+    "diagnostic_acceptance": {
+      "v_measure": [
+        0.6,
+        0.66
+      ],
+      "homogeneity": [
+        0.59,
+        0.65
+      ],
+      "completeness": [
+        0.6,
+        0.66
+      ],
+      "classified": [
+        482,
+        492
+      ]
+    },
+    "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+  },
+  "features_sha256": "a6a6a52417410762c0ce1adda197d1ac8e238224573a5126d9aa3f04df66c644",
+  "implementation_sha256": {
+    "run_consensus_confirmation.py": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+    "extension/learning.py": "b248ae44216dce05e9fbf17843d067e506dbbde78d0754ef0527a65bd9135f5d",
+    "run_lda_control.py": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2"
+  },
+  "development_results_sha256": "1f30f0d5babe11ff3e46ea6f4af03b5c5d6ad807a3b166e5716627235ce05bd3",
+  "labels_used_in_training": false,
+  "v1_primary_failure_preserved": true,
+  "created_utc": "2026-10-06T08:27:04.821329+00:00"
+}

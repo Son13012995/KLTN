@@ -1,0 +1,22 @@
+{
+  "source_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/0.17.1/sklearn/utils/extmath.py",
+  "tag": "0.17.1",
+  "license": "BSD-3-Clause",
+  "source_sha256": "1cb8e1567c3df117e6df27e25585dfd247e249a8e75b9203e4447918a64f91a0",
+  "port_sha256": "1549883a69d773abe5fe40202b415dc0fc280b1f46e1f0a84f1c651ac9cc827f",
+  "functions": [
+    "safe_sparse_dot",
+    "randomized_range_finder",
+    "randomized_svd",
+    "svd_flip"
+  ],
+  "mechanical_changes": [
+    "Extract only named functions",
+    "xrange to range",
+    "Use numpy.dot for source fast_dot on numpy >= 1.7.2",
+    "Import unchanged RandomState helper from installed sklearn"
+  ],
+  "author_actual_sklearn_version_confirmed": false,
+  "a_fourth_baseline_paper": false,
+  "a_research_improvement": false
+}

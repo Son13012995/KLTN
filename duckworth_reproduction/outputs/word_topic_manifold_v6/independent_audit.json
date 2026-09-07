@@ -1,0 +1,128 @@
+{
+  "frozen_code_plan_configuration_and_source_features_match": true,
+  "all_10_source_posteriors_and_integer_margins_audited": true,
+  "maximum_integer_count_residual": 2.2100721253082156e-10,
+  "source_consensus_independently_reconstructed": true,
+  "word_and_topic_graphs_independently_reconstructed": true,
+  "maximum_affinity_errors": {
+    "word": 8.326672684688674e-17,
+    "topic": 7.355227538141662e-16
+  },
+  "shuffle_preserves_edge_weight_and_degree_multisets": true,
+  "all_partitions_freshly_refit_and_exact": true,
+  "original_labels_reparsed_and_all_493_metrics_and_bootstraps_recomputed": true,
+  "development_checks": {
+    "absolute_gain_vs_source_consensus": false,
+    "conditional_bootstrap_positive_vs_source_consensus": false,
+    "absolute_gain_vs_word_graph": false,
+    "conditional_bootstrap_positive_vs_word_graph": false,
+    "absolute_gain_vs_shuffled_fusion": true,
+    "conditional_bootstrap_positive_vs_shuffled_fusion": true,
+    "same_493_scored_clips_all_profiles": true
+  },
+  "development_gain_passed": false,
+  "spectra": {
+    "word_graph": {
+      "components": 1,
+      "first_12_normalized_laplacian_eigenvalues": [
+        -8.557234327786499e-17,
+        0.02501366790871354,
+        0.05246445501690991,
+        0.057448905704421245,
+        0.07361081879254075,
+        0.12260120442748826,
+        0.20488599958835632,
+        0.25388754843392425,
+        0.3688439245323659,
+        0.39554270758937904,
+        0.4188565974362455,
+        0.4934498691894701
+      ],
+      "gap_after_known_11_clusters": 0.07459327175322461
+    },
+    "topic_graph": {
+      "components": 1,
+      "first_12_normalized_laplacian_eigenvalues": [
+        5.799247221239017e-17,
+        0.007050176058071653,
+        0.017619742334368072,
+        0.021496915108912426,
+        0.032975882170454995,
+        0.06084285953811178,
+        0.08113741910390684,
+        0.15549392093920048,
+        0.19075992590835714,
+        0.2357753980108721,
+        0.271243663463584,
+        0.30090985939641435
+      ],
+      "gap_after_known_11_clusters": 0.029666195932830375
+    },
+    "fused": {
+      "components": 1,
+      "first_12_normalized_laplacian_eigenvalues": [
+        -1.0104585964523328e-16,
+        0.0186693286521036,
+        0.03909314639684491,
+        0.04374804467114814,
+        0.058826653119480626,
+        0.10382200144095594,
+        0.25032643119247566,
+        0.26442168536598276,
+        0.3706548438046974,
+        0.3748042772113589,
+        0.44319220463170583,
+        0.4684092025157057
+      ],
+      "gap_after_known_11_clusters": 0.025216997883999892
+    },
+    "shuffled_fusion": {
+      "components": 1,
+      "first_12_normalized_laplacian_eigenvalues": [
+        1.6392610860148268e-16,
+        0.4262879091188828,
+        0.428735372988581,
+        0.4549887139694052,
+        0.46249293748391773,
+        0.4681130987570066,
+        0.5021446907224044,
+        0.5063261932705393,
+        0.5229780593025303,
+        0.5381640649759788,
+        0.5425889931871132,
+        0.5633053297973835
+      ],
+      "gap_after_known_11_clusters": 0.02071633661027028
+    }
+  },
+  "independent_graph_reconstruction_seconds": 0.5779999999795109,
+  "fresh_partition_and_spectrum_seconds": {
+    "word_graph": 0.062000000034458935,
+    "topic_graph": 0.03200000000651926,
+    "fused": 0.015000000013969839,
+    "shuffled_fusion": 0.015000000013969839
+  },
+  "artifact_sha256": {
+    "outputs/word_topic_manifold_v6/source/seed_110.npz": "bb13ffcb9fa37449f0ab3b9b3752748fbbfa51d97feaf15c13c2d3ba2672fb4d",
+    "outputs/word_topic_manifold_v6/source/seed_111.npz": "64dd531094bcb8e17d496c735986e9028d8f7448e8cbdc9f40051e9d9459e2f1",
+    "outputs/word_topic_manifold_v6/source/seed_112.npz": "85c0a1ec5ae958a621bfd2ca0ac48317fb32cf0ab506d6a5c4cdde868e1e79b1",
+    "outputs/word_topic_manifold_v6/source/seed_113.npz": "d3c34fb4a4cc3691af9faa703c20eff25d86174bf7d548122a1fbfd9df7f91e0",
+    "outputs/word_topic_manifold_v6/source/seed_114.npz": "818422bce713b8ccebc908277b108c58e2fec91fd7130f747a6d2326249da137",
+    "outputs/word_topic_manifold_v6/source/seed_115.npz": "e8eb8a8b8260fed5761cf1890e8b31f81ab93c11cec6c6bedfaa53ca97a823d4",
+    "outputs/word_topic_manifold_v6/source/seed_116.npz": "5ad40344678637642ade1cffb6174acdefa80b3b1a385e9ed4435cc29aad608e",
+    "outputs/word_topic_manifold_v6/source/seed_117.npz": "dc7bfc50f9effc1e67b4df7e721809805dc90e7785c2feaaa97dd114b4354503",
+    "outputs/word_topic_manifold_v6/source/seed_118.npz": "ac3f1648c6a2161ec05dd72f7cab30c6eebd41a7a95a8b49a60f7363d574572d",
+    "outputs/word_topic_manifold_v6/source/seed_119.npz": "fbc340bd1feef2327208ff0c2ab9df872065ca67b168ad8007f62a27b75600b6",
+    "outputs/word_topic_manifold_v6/source_consensus.npz": "47b8c3937af420306a7825d7255323588f3ebe68b447a0cdae9d20dd77a670a9",
+    "outputs/word_topic_manifold_v6/word_geometry.npz": "a1b774fc11519648c8f449bca457c47d73709ff8fa74f8a8b0306191fedf18ea",
+    "outputs/word_topic_manifold_v6/topic_geometry.npz": "f6f26a1882bd5254ac415270525293d94c200f4ccada2689ebad49733feb7c15",
+    "outputs/word_topic_manifold_v6/partition_source_consensus.npz": "65bb73e4e3e4704ec7492025c701b202c937fcdc9bbf7c437c02262af50f56ed",
+    "outputs/word_topic_manifold_v6/partition_word_graph.npz": "35033709b5bdf61f002474c9ebcd6c91902e34ec7d4a23b17f4228c5b14b290b",
+    "outputs/word_topic_manifold_v6/partition_topic_graph.npz": "f0cc8c100d762810e771500f8c736a0c542a627cfcccf25529881eadd6302c25",
+    "outputs/word_topic_manifold_v6/partition_fused.npz": "21f5a86d749726ecc7b2dfa0aa7f7320b83a18d4245474bb068e5428b193a41b",
+    "outputs/word_topic_manifold_v6/partition_shuffled_fusion.npz": "75faf226f2d8e84b2c80bfcf54b31720f9e51dc2758fb5b377cef393eb770997"
+  },
+  "seconds": 8.829000000027008,
+  "improvement_verified": false,
+  "goal_complete": false
+}

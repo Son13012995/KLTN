@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/ros/geometry",
+  "commit": "30a726c28a61fcb52f2ba35914d5f13940c75531",
+  "source_url": "https://raw.githubusercontent.com/ros/geometry/30a726c28a61fcb52f2ba35914d5f13940c75531/tf/src/tf/transformations.py",
+  "source_sha256": "6b3c87db8b2714ddb0a227193093e68111ad8297031ef05fe74a8f2def48ee0e",
+  "helper_sha256": "e78e35df82a40bc1fecbda7ff839511f2bf43b1dcc83856a7675b5248c999733",
+  "license": "BSD-3-Clause",
+  "functions": [
+    "euler_from_matrix",
+    "euler_from_quaternion",
+    "quaternion_matrix"
+  ],
+  "mechanical_changes": [
+    "Extract named functions and required constants only",
+    "Add math/numpy imports"
+  ],
+  "author_actual_ros_version_confirmed": false,
+  "role": "Dependency compatibility audit, not a new research source or improvement"
+}
