@@ -1,0 +1,109 @@
+{
+  "split": "full",
+  "method": "graphlet_dtw",
+  "window": 16,
+  "seed": 505,
+  "train_n": 493,
+  "test_n": 493,
+  "fit_seconds_excluding_shared_distances": 0.39279029999670456,
+  "assignment_seconds_using_cached_distances": 1.0700001439545304e-05,
+  "process_peak_rss_bytes_sampled": 391331840,
+  "rss_includes_data_libraries_and_reused_worker_memory": true,
+  "model_bytes": 167062,
+  "representatives": [
+    {
+      "cluster": 0,
+      "clip_id": "vid5"
+    },
+    {
+      "cluster": 1,
+      "clip_id": "vid21"
+    },
+    {
+      "cluster": 2,
+      "clip_id": "vid50"
+    },
+    {
+      "cluster": 3,
+      "clip_id": "vid52"
+    },
+    {
+      "cluster": 4,
+      "clip_id": "vid154"
+    },
+    {
+      "cluster": 5,
+      "clip_id": "vid230"
+    },
+    {
+      "cluster": 6,
+      "clip_id": "vid262"
+    },
+    {
+      "cluster": 7,
+      "clip_id": "vid307"
+    },
+    {
+      "cluster": 8,
+      "clip_id": "vid327"
+    },
+    {
+      "cluster": 9,
+      "clip_id": "vid374"
+    },
+    {
+      "cluster": 10,
+      "clip_id": "vid412"
+    }
+  ],
+  "actual_clusters": 11,
+  "objective": 186.29089037119638,
+  "restarts": [
+    {
+      "objective": 186.29089037119638,
+      "iterations": 19
+    },
+    {
+      "objective": 187.30413766687772,
+      "iterations": 15
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 14
+    },
+    {
+      "objective": 187.31161814004344,
+      "iterations": 11
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 15
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 18
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 15
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 13
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 17
+    },
+    {
+      "objective": 186.29089037119638,
+      "iterations": 14
+    }
+  ],
+  "files": {
+    "model.joblib": "8180967a7dbf33e8ed4384d151d7ea02e1b38ab233f8ea94462fddf67e1e706f",
+    "assignments.npz": "e5b3547becc18c9a4f31c6227d381c9a479797693ffcdd8aeff70b5e0839ef78"
+  },
+  "completed_utc": "2026-10-14T09:49:49.002743+00:00",
+  "activity_labels_parsed": false
+}

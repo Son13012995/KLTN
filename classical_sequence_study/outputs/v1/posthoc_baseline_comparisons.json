@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-10-14T10:16:21.530373+00:00",
+  "purpose": "User-requested additional direct baseline comparisons after inspecting main study results. Exploratory; does not change registered primary gates.",
+  "bootstrap_repetitions": 5000,
+  "conditional_on_saved_models": true,
+  "stratified_by_day_recording_block_bootstrap": true,
+  "intervals_unadjusted_for_multiple_comparisons": true,
+  "comparisons": [
+    {
+      "cohort": "full",
+      "method": "v7_2017",
+      "reference": "lda",
+      "delta_v": 0.0662163042170767,
+      "lower_95": 0.03726615747314413,
+      "upper_95": 0.08956592795540429
+    },
+    {
+      "cohort": "full",
+      "method": "histogram_medoids",
+      "reference": "lda",
+      "delta_v": 0.030015613020415444,
+      "lower_95": 0.003785009889508298,
+      "upper_95": 0.057960662631697066
+    },
+    {
+      "cohort": "full",
+      "method": "histogram_medoids",
+      "reference": "v7_2017",
+      "delta_v": -0.03620069119666125,
+      "lower_95": -0.05843741032102813,
+      "upper_95": -0.006081540717747311
+    },
+    {
+      "cohort": "heldout_day_macro",
+      "method": "v7_2017",
+      "reference": "lda",
+      "delta_v": 0.020960575654564995,
+      "lower_95": -0.0015911701306232761,
+      "upper_95": 0.04430125341393242
+    },
+    {
+      "cohort": "heldout_day_macro",
+      "method": "histogram_medoids",
+      "reference": "lda",
+      "delta_v": 0.09221845191837474,
+      "lower_95": 0.0476473992242598,
+      "upper_95": 0.15787110212880007
+    },
+    {
+      "cohort": "heldout_day_macro",
+      "method": "histogram_medoids",
+      "reference": "v7_2017",
+      "delta_v": 0.07125787626380975,
+      "lower_95": 0.02953107722696396,
+      "upper_95": 0.13599195797086436
+    }
+  ]
+}

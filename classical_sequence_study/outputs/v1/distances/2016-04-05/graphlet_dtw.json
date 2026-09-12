@@ -1,0 +1,23 @@
+{
+  "split": "2016-04-05",
+  "method": "graphlet_dtw",
+  "window": 8,
+  "wall_seconds": 17.874331999999413,
+  "distance_files": {
+    "distances/2016-04-05/graphlet_dtw.npy": "2e5ea4e052a8a51d7ef9604eaef6b882debd85897b7f3a03fc037bbc105cf827",
+    "distances/2016-04-05/graphlet_shuffled_501.npy": "9f9302cfacc100d4721af3c01b497e7c5b7683cd1734cb41716d813454a6dcf4",
+    "distances/2016-04-05/graphlet_shuffled_502.npy": "ec3d50879b096d3c342aeb282d7dc3430cf11aa828f1009d339521dee8d14b7a",
+    "distances/2016-04-05/graphlet_shuffled_503.npy": "0ee5c73331772d3c524c93c268a188f0956154e108c19f034dd43f33b1830dfe",
+    "distances/2016-04-05/graphlet_shuffled_504.npy": "d8d9cc9616b72d0df014093c9f6ecc369db20ee53ec34e577b5b0eebdc6cd8a5",
+    "distances/2016-04-05/graphlet_shuffled_505.npy": "3fb3a62c93fe218874f749e87251bbdbd851153c75f2df2c10fd135daf1a0684"
+  },
+  "process_peak_rss_bytes_sampled": 410050560,
+  "process_start_rss_bytes": 177328128,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 347,
+  "total_windows": 8643,
+  "empty_windows": 0,
+  "graphlet_features": 2122,
+  "shuffle_count": 5,
+  "no_test_test_information_used_for_fitting": true
+}

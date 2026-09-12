@@ -1,0 +1,19 @@
+Fresh raw QSR verified: vid1
+Fresh raw QSR verified: vid17
+D:\KLTN\duckworth_reproduction\src\duckworth\observations.py:75: UserWarning: kernel_size exceeds volume extent: the volume will be zero-padded.
+  result = np.column_stack([medfilt(array[:, axis], window) for axis in range(3)])
+Fresh raw QSR verified: vid70
+D:\KLTN\duckworth_reproduction\src\duckworth\observations.py:75: UserWarning: kernel_size exceeds volume extent: the volume will be zero-padded.
+  result = np.column_stack([medfilt(array[:, axis], window) for axis in range(3)])
+Fresh raw QSR verified: vid243
+D:\KLTN\duckworth_reproduction\src\duckworth\observations.py:75: UserWarning: kernel_size exceeds volume extent: the volume will be zero-padded.
+  result = np.column_stack([medfilt(array[:, axis], window) for axis in range(3)])
+Fresh raw QSR verified: vid341
+Fresh raw QSR verified: vid424
+Verified saved models and metrics: full
+Verified saved models and metrics: 2016-04-05
+Verified saved models and metrics: 2016-04-06
+Verified saved models and metrics: 2016-04-07
+Verified saved models and metrics: 2016-04-08
+Verified saved models and metrics: 2016-04-11
+Independent verification PASSED

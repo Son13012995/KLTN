@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-11",
+  "method": "graphlet_dtw",
+  "window": 4,
+  "wall_seconds": 32.98678049999944,
+  "distance_files": {
+    "distances/2016-04-11/graphlet_dtw_w4.npy": "134407a5b260529b6df21f91238113a090375c56a0469735ed7fc6ee34dc1986"
+  },
+  "process_peak_rss_bytes_sampled": 602632192,
+  "process_start_rss_bytes": 179789824,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 388,
+  "total_windows": 17044,
+  "empty_windows": 0,
+  "graphlet_features": 2369,
+  "shuffle_count": 0,
+  "no_test_test_information_used_for_fitting": true
+}

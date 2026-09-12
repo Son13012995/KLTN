@@ -1,0 +1,27 @@
+[
+  {
+    "method": "histogram_medoids",
+    "clips_checked": 493,
+    "mismatches": []
+  },
+  {
+    "method": "graphlet_dtw",
+    "clips_checked": 493,
+    "mismatches": []
+  },
+  {
+    "method": "graphlet_shuffled",
+    "clips_checked": 493,
+    "mismatches": []
+  },
+  {
+    "method": "skeleton_dtw",
+    "clips_checked": 493,
+    "mismatches": []
+  },
+  {
+    "method": "skeleton_object_dtw",
+    "clips_checked": 493,
+    "mismatches": []
+  }
+]

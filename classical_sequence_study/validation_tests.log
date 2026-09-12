@@ -1,0 +1,20 @@
+test_batched_distances_match_public_api_with_empty_windows (test_study.AlgorithmTests.test_batched_distances_match_public_api_with_empty_windows) ... ok
+test_dtw_against_full_dynamic_program (test_study.AlgorithmTests.test_dtw_against_full_dynamic_program) ... ok
+test_dtw_identity_repeated_speed_and_order (test_study.AlgorithmTests.test_dtw_identity_repeated_speed_and_order) ... ok
+test_independent_v_matches_sklearn (test_study.AlgorithmTests.test_independent_v_matches_sklearn) ... ok
+test_pam_duplicates_all_zero (test_study.AlgorithmTests.test_pam_duplicates_all_zero) ... ok
+test_pam_matches_exhaustive_small_problem (test_study.AlgorithmTests.test_pam_matches_exhaustive_small_problem) ... ok
+test_public_unlabeled_api_and_no_mutation_by_test (test_study.AlgorithmTests.test_public_unlabeled_api_and_no_mutation_by_test) ... ok
+test_recording_split_disjoint (test_study.AlgorithmTests.test_recording_split_disjoint) ... ok
+test_empty_window_cost (test_study.EncodingTests.test_empty_window_cost) ... ok
+test_invalid_intervals (test_study.EncodingTests.test_invalid_intervals) ... ok
+test_mass_boundary_overlap_short_final (test_study.EncodingTests.test_mass_boundary_overlap_short_final) ... ok
+test_permutation_invariance (test_study.EncodingTests.test_permutation_invariance) ... ok
+test_shuffle_preserves_all_windows (test_study.EncodingTests.test_shuffle_preserves_all_windows) ... ok
+test_skeleton_train_median_missing_and_constants (test_study.EncodingTests.test_skeleton_train_median_missing_and_constants) ... ok
+test_train_only_vocabulary_unknown_empty (test_study.EncodingTests.test_train_only_vocabulary_unknown_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.484s
+
+OK

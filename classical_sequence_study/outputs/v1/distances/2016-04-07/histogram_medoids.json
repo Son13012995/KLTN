@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-07",
+  "method": "histogram_medoids",
+  "window": 8,
+  "wall_seconds": 1.311312599998928,
+  "distance_files": {
+    "distances/2016-04-07/histogram_medoids.npy": "6e97ac8b82f45901bafb5e08cba48786b4ccb10f91018688112200f2c1c1117c"
+  },
+  "process_peak_rss_bytes_sampled": 375353344,
+  "process_start_rss_bytes": 179433472,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 457,
+  "total_windows": 493,
+  "empty_windows": 0,
+  "graphlet_features": 2750,
+  "shuffle_count": 0,
+  "no_test_test_information_used_for_fitting": true
+}

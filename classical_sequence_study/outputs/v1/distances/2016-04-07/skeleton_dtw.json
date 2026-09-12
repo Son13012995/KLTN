@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-07",
+  "method": "skeleton_dtw",
+  "window": 8,
+  "wall_seconds": 6.810023900001397,
+  "distance_files": {
+    "distances/2016-04-07/skeleton_dtw.npy": "1d7749936dc4da572b8d4a0ef0e71b6772393fcf36ebbcd6bfd6e39574a7fe79"
+  },
+  "process_peak_rss_bytes_sampled": 365637632,
+  "process_start_rss_bytes": 179634176,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 457,
+  "total_windows": 8643,
+  "empty_windows": 0,
+  "graphlet_features": null,
+  "shuffle_count": 0,
+  "no_test_test_information_used_for_fitting": true
+}

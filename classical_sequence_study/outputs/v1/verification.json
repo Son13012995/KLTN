@@ -1,0 +1,1716 @@
+{
+  "passed": true,
+  "models_verified": 270,
+  "raw_qsr_reextractions": [
+    {
+      "clip_id": "vid1",
+      "frames": 316,
+      "histogram_and_interval_identity": true
+    },
+    {
+      "clip_id": "vid17",
+      "frames": 15,
+      "histogram_and_interval_identity": true
+    },
+    {
+      "clip_id": "vid70",
+      "frames": 6,
+      "histogram_and_interval_identity": true
+    },
+    {
+      "clip_id": "vid243",
+      "frames": 8,
+      "histogram_and_interval_identity": true
+    },
+    {
+      "clip_id": "vid341",
+      "frames": 6,
+      "histogram_and_interval_identity": true
+    },
+    {
+      "clip_id": "vid424",
+      "frames": 23,
+      "histogram_and_interval_identity": true
+    }
+  ],
+  "all_source_interval_cache_hashes_verified": 493,
+  "all_label_file_hashes_verified": 493,
+  "maximum_histogram_mass_error": 1.0373923942097463e-12,
+  "maximum_independent_metric_error": 7.216449660063518e-16,
+  "maximum_distance_error": 2.220446049250313e-16,
+  "activity_classes": 11,
+  "no_neural_framework_or_scorer_import_in_training": true,
+  "historical_manifest_unchanged": true,
+  "public_api_checks": [
+    {
+      "split": "full",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "full",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-05",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-06",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-07",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-08",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "lda",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "lda",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "lda",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "lda",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "lda",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "v7_2017",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "v7_2017",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "v7_2017",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "v7_2017",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "v7_2017",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "histogram_medoids",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "histogram_medoids",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "histogram_medoids",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "histogram_medoids",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "histogram_medoids",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_shuffled",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_shuffled",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_shuffled",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_shuffled",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_shuffled",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_object_dtw",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_object_dtw",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_object_dtw",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_object_dtw",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "skeleton_object_dtw",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w4",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w4",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w4",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w4",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w4",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w16",
+      "seed": 501,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w16",
+      "seed": 502,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w16",
+      "seed": 503,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w16",
+      "seed": 504,
+      "persisted_predictions_match_api": true
+    },
+    {
+      "split": "2016-04-11",
+      "method": "graphlet_dtw_w16",
+      "seed": 505,
+      "persisted_predictions_match_api": true
+    }
+  ],
+  "prediction_latency_ms": {
+    "histogram_medoids": {
+      "median": 4.0805999997246545,
+      "p95": 5.708574999152915,
+      "calls": 150
+    },
+    "graphlet_dtw": {
+      "median": 4.283300000679446,
+      "p95": 7.610454999121427,
+      "calls": 150
+    },
+    "graphlet_shuffled": {
+      "median": 5.140350000147009,
+      "p95": 8.227815000464023,
+      "calls": 150
+    },
+    "skeleton_dtw": {
+      "median": 0.3544999999576248,
+      "p95": 1.390040001388115,
+      "calls": 150
+    },
+    "skeleton_object_dtw": {
+      "median": 0.3969000008510193,
+      "p95": 1.9171700019796833,
+      "calls": 150
+    },
+    "graphlet_dtw_w4": {
+      "median": 5.088400001113769,
+      "p95": 11.694714999430277,
+      "calls": 150
+    },
+    "graphlet_dtw_w16": {
+      "median": 4.179399998974986,
+      "p95": 7.516310001119551,
+      "calls": 150
+    },
+    "lda": {
+      "median": 10.936300001048949,
+      "p95": 15.663440000935225,
+      "calls": 125
+    },
+    "v7_2017": {
+      "median": 10.11830000061309,
+      "p95": 15.307700002449565,
+      "calls": 125
+    }
+  },
+  "latency_scope": "Fresh public predict calls on five deterministic spread-out clips per saved model; model/data already loaded; includes representation transform and DTW to medoids, excludes raw acquisition/QSR extraction. No robot FPS claim.",
+  "wall_seconds": 27.604515499999252,
+  "completed_utc": "2026-10-14T09:55:35.863426+00:00"
+}

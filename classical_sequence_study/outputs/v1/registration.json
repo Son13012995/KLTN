@@ -1,0 +1,116 @@
+{
+  "protocol": {
+    "name": "classical_graphlet_sequence_v1",
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "shuffle_seed_offset": 902600,
+    "n_clusters": 11,
+    "minimum_document_frequency": 6,
+    "primary_window": 8,
+    "sensitivity_windows": [
+      4,
+      16
+    ],
+    "kmedoids": {
+      "n_init": 10,
+      "max_iter": 100,
+      "tolerance": 1e-10
+    },
+    "baseline": {
+      "n_clusters": 11,
+      "minimum_document_frequency": 6,
+      "kmeans_n_init": 20,
+      "transfer_neighbors": 5,
+      "lda": {
+        "n_iter": 1000,
+        "alpha": 0.5,
+        "eta": 0.03
+      }
+    },
+    "primary_methods": [
+      "lda",
+      "v7_2017",
+      "histogram_medoids",
+      "graphlet_dtw",
+      "graphlet_shuffled",
+      "skeleton_dtw",
+      "skeleton_object_dtw"
+    ],
+    "skeleton_joints": [
+      "left_hand",
+      "right_hand",
+      "left_shoulder",
+      "right_shoulder",
+      "left_knee",
+      "right_knee"
+    ],
+    "skeleton": "torso-relative coordinates divided by shoulder width (minimum 0.1 metre), consecutive observation differences; optional distances of both hands to 14 source object centres; no learned pose extractor",
+    "missing_values": "nonpositive joint depth invalid; train-frame median imputation, all-missing columns use zero; training standard deviation with constant columns scaled by one; append missing indicators; average frames in each window",
+    "graphlet_window_mass": "inclusive [start,end] becomes [start,end+1); occurrence mass equals overlap / (end-start+1), accumulated in nonoverlapping windows including final short window",
+    "weighting": "log1p(count)*log(n_train_clips/train_document_frequency), train df>=6, row L2 normalization; vocabulary and IDF are clip-based, not window-based",
+    "dtw": "unconstrained symmetric DTW; steps (1,1),(1,0),(0,1); minimize sum local costs then divide by n+m; cosine for graphlet, Euclidean divided by sqrt(feature_count) for skeleton; no duration or band tuning",
+    "empty_graphlet_windows": "cosine cost 0 for two zero vectors, 1 for exactly one zero vector; keep every window and clip",
+    "splits": "full-cohort transductive plus leave-one-day-out on five original April 2016 days; split by recording; no test adaptation",
+    "transfer": "k-medoids: nearest training medoid; LDA/V7: fixed source 5NN adapter on train-weighted histogram, not exact posterior/Nystrom inference",
+    "selection": "all configurations fixed before fitting/scoring; no label-based selection; sensitivity never replaces primary; seeds are repeated initializations, not independent datasets",
+    "bootstrap": {
+      "repetitions": 5000,
+      "seed": 20261014,
+      "unit": "recording, stratified within day; recompute V-measure for each seed then average seeds; held-out days scored separately and macro averaged"
+    },
+    "success": {
+      "minimum_delta_vs_lda_and_histogram": 0.01,
+      "positive_lower_95pct_vs": [
+        "lda",
+        "histogram_medoids",
+        "graphlet_shuffled"
+      ],
+      "primary_cohort": "full",
+      "v7_claim_requires_separate_positive_lower_bound": true
+    },
+    "limitations": [
+      "Retrospective reused Leeds data",
+      "Known K=11 and manually segmented clips",
+      "Fixed source map/object centres shared between days",
+      "Unknown cross-day participant identity",
+      "Not continuous or causal online recognition",
+      "No physical robot evaluation",
+      "Standard classical components, no algorithmic novelty claim",
+      "Uniform mass over graphlet interval hull is an approximation; it can smooth temporal detail"
+    ]
+  },
+  "files": {
+    "classical_sequence_study/protocol.json": "f5c77c3099e937af0562f8072fa6e9acccb052df70c5bc9b3d20afc8de2e46e9",
+    "classical_sequence_study/common.py": "7fe523817ca11ca7d4e848bcb25990467846df32721f287b9fcdc03934736792",
+    "classical_sequence_study/core.py": "73ae9ab796ee1e9735a3b5151aa979e57f2b529c595ddffb4b9d855df38e2b80",
+    "classical_sequence_study/study.py": "9d8835d7f5df5058402988a815a7fbdd84417991ae68fcd6fd750f96991359c1",
+    "classical_sequence_study/evaluate.py": "62c0134dbc2abb94e86d837c64a3c546ce44aac5dadc78bd647089e1b970e957",
+    "duckworth_reproduction/outputs/author_2017/features.npz": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+    "duckworth_reproduction/raw/objects.json": "745e8758dd55fa308e00103d08108057cecd1fe417ff48135732477aa8455f5f",
+    "duckworth_reproduction/configs/author_2017.json": "c32414936a4c7e5660592068e26ae63ab0978afa47e5c5bd38e17da1f56e3fd2",
+    "duckworth_reproduction/src/duckworth/observations.py": "40ed489de2431584afe8d33e2a2a671678516e53d3bef66ffa2990bca424eb3f",
+    "duckworth_reproduction/src/duckworth/features.py": "e44d4853f077cb6601a7c69f10f1ebb7a5cb71f0e03f503e440e22aa6fec7152",
+    "duckworth_reproduction/src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+    "duckworth_reproduction/temporal/encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3",
+    "v7_pre2018_validation/pipeline.py": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lda": "3.0.2",
+    "joblib": "1.6.0",
+    "numba": "0.68.0",
+    "llvmlite": "0.50.0",
+    "psutil": "7.2.2"
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "labels_used_to_select_configuration": false,
+  "created_utc": "2026-10-14T09:42:18.023513+00:00"
+}

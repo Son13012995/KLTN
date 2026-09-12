@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "method": "histogram_medoids",
+  "window": 8,
+  "wall_seconds": 2.0126943999966898,
+  "distance_files": {
+    "distances/full/histogram_medoids.npy": "f89c21a51ab421e4377b5067a87394b6637ef0f385abd7a2aae620a4a79654bb"
+  },
+  "process_peak_rss_bytes_sampled": 326733824,
+  "process_start_rss_bytes": 131276800,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 493,
+  "total_windows": 493,
+  "empty_windows": 0,
+  "graphlet_features": 2875,
+  "shuffle_count": 0,
+  "no_test_test_information_used_for_fitting": true
+}

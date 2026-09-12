@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "method": "graphlet_dtw",
+  "window": 16,
+  "wall_seconds": 7.583655499998713,
+  "distance_files": {
+    "distances/full/graphlet_dtw_w16.npy": "0ebd2a61a3eac9d38be6a89f706881c3c9c99ab832d81f40cd58cb94b1ac768c"
+  },
+  "process_peak_rss_bytes_sampled": 358535168,
+  "process_start_rss_bytes": 172404736,
+  "rss_includes_data_and_libraries": true,
+  "train_n": 493,
+  "total_windows": 4444,
+  "empty_windows": 0,
+  "graphlet_features": 2875,
+  "shuffle_count": 0,
+  "no_test_test_information_used_for_fitting": true
+}

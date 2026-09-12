@@ -1,0 +1,68 @@
+{
+  "split": "2016-04-11",
+  "method": "lda",
+  "window": 8,
+  "seed": 504,
+  "train_n": 388,
+  "test_n": 105,
+  "fit_seconds_excluding_shared_distances": 23.652392500000133,
+  "assignment_seconds_using_cached_distances": 0.0385059000000183,
+  "process_peak_rss_bytes_sampled": 403050496,
+  "rss_includes_data_libraries_and_reused_worker_memory": true,
+  "model_bytes": 546373,
+  "representatives": [
+    {
+      "cluster": 0,
+      "clip_id": "vid256"
+    },
+    {
+      "cluster": 1,
+      "clip_id": "vid371"
+    },
+    {
+      "cluster": 2,
+      "clip_id": "vid272"
+    },
+    {
+      "cluster": 3,
+      "clip_id": "vid297"
+    },
+    {
+      "cluster": 4,
+      "clip_id": "vid211"
+    },
+    {
+      "cluster": 5,
+      "clip_id": "vid368"
+    },
+    {
+      "cluster": 6,
+      "clip_id": "vid463"
+    },
+    {
+      "cluster": 7,
+      "clip_id": "vid30"
+    },
+    {
+      "cluster": 8,
+      "clip_id": "vid325"
+    },
+    {
+      "cluster": 9,
+      "clip_id": "vid419"
+    },
+    {
+      "cluster": 10,
+      "clip_id": "vid171"
+    }
+  ],
+  "actual_clusters": 11,
+  "objective": null,
+  "restarts": [],
+  "files": {
+    "model.joblib": "02b008611d794ea90e279ed2fdfd6adcaa8d9e21a499d7aa074fa309cf275ffb",
+    "assignments.npz": "54f3514fd79f1556a5a47e28cca6fb7dd7d1c5d07f519afee5a271092deb6c6e"
+  },
+  "completed_utc": "2026-10-14T09:54:28.023933+00:00",
+  "activity_labels_parsed": false
+}
