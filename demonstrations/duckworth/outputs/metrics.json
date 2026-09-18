@@ -1,0 +1,21 @@
+{
+  "input_kind": "Constructed teaching example, not thesis experiment",
+  "truth": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "clusters": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "accuracy_without_label_mapping": 0.0,
+  "homogeneity": 1.0,
+  "completeness": 1.0,
+  "v_measure": 1.0,
+  "cosine_same_direction": 0.9999999999999998,
+  "note": "Cluster IDs may be permuted: V=1 despite raw accuracy=0. Cosine is directional similarity, not classification accuracy."
+}

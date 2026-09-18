@@ -1,0 +1,136 @@
+{
+  "input_kind": "Illustrative distances in metres, not experimental data",
+  "distances": [
+    4.5,
+    3.0,
+    1.5,
+    0.8,
+    0.8,
+    1.5
+  ],
+  "qdc": [
+    "far",
+    "medium",
+    "near",
+    "touch",
+    "touch",
+    "near"
+  ],
+  "qtc": [
+    [
+      "−",
+      "0"
+    ],
+    [
+      "−",
+      "0"
+    ],
+    [
+      "−",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "+",
+      "0"
+    ]
+  ],
+  "aligned_qdc_qtc": [
+    [
+      "medium",
+      [
+        "−",
+        "0"
+      ]
+    ],
+    [
+      "near",
+      [
+        "−",
+        "0"
+      ]
+    ],
+    [
+      "touch",
+      [
+        "−",
+        "0"
+      ]
+    ],
+    [
+      "touch",
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      "near",
+      [
+        "+",
+        "0"
+      ]
+    ]
+  ],
+  "intervals": [
+    {
+      "start": 0,
+      "end": 0,
+      "label": [
+        "medium",
+        [
+          "−",
+          "0"
+        ]
+      ]
+    },
+    {
+      "start": 1,
+      "end": 1,
+      "label": [
+        "near",
+        [
+          "−",
+          "0"
+        ]
+      ]
+    },
+    {
+      "start": 2,
+      "end": 2,
+      "label": [
+        "touch",
+        [
+          "−",
+          "0"
+        ]
+      ]
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "label": [
+        "touch",
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "label": [
+        "near",
+        [
+          "+",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "note": "Drop first QDC to align QTC requiring two frames. No median filter in this demo."
+}

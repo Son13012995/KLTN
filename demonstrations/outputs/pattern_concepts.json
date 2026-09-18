@@ -1,0 +1,67 @@
+{
+  "scope": "Synthetic concept examples only. No complete source algorithm or original benchmark is executed.",
+  "rashidi_period": {
+    "start_times_hours": [
+      8.0,
+      32.1,
+      55.9,
+      80.0
+    ],
+    "recurrence_gaps_hours": [
+      24.1,
+      23.8,
+      24.1
+    ],
+    "candidate_period_hours": 24,
+    "tolerance_hours": 1,
+    "within_tolerance": true,
+    "not_implemented": [
+      "FPAM window expansion",
+      "frequency selection",
+      "period consolidation",
+      "HAM",
+      "AAM"
+    ]
+  },
+  "lp_support": {
+    "days": [
+      [
+        "Home",
+        "Work",
+        "Shop"
+      ],
+      [
+        "Home",
+        "Work"
+      ],
+      [
+        "Home",
+        "Park",
+        "Work",
+        "Shop"
+      ],
+      [
+        "Home",
+        "Work"
+      ]
+    ],
+    "home_work": 1.0,
+    "work_shop": 0.5,
+    "support_unit": "A day contributes once, regardless of repeated embeddings."
+  },
+  "source_pages": {
+    "rashidi_pdf": [
+      29,
+      30,
+      35,
+      36,
+      37,
+      38
+    ],
+    "lp_mine_pdf": [
+      4,
+      6
+    ]
+  },
+  "migration": "The Rashidi start times and tolerance reproduce the earlier part2/outputs/paper_examples.json concept. Unrelated MG/GMM examples were removed during cleanup."
+}
