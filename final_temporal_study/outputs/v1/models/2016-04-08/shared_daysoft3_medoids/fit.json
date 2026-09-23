@@ -1,0 +1,33 @@
+{
+  "split": "2016-04-08",
+  "method": {
+    "name": "shared_daysoft3_medoids",
+    "raw": "soft3",
+    "bins": 3,
+    "backend": "medoids",
+    "shared": true,
+    "mode": "soft",
+    "day_balanced": true
+  },
+  "seconds": 0.7707522999990033,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 7665,
+      "mean_discarded_mass": 0.27615194053407033,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:41.649246+00:00",
+  "files": {
+    "assignments.npz": "1c587c4a490375360a174718eedc7a43c49055af78243b9c04cdc9c1213990e8",
+    "model.joblib": "5b8312633bfa2d6e9b8b1d8c6fdf64cfd917e00b7ee43d91b7b1e0b8636440d6"
+  }
+}

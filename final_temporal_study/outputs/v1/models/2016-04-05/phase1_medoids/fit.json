@@ -1,0 +1,30 @@
+{
+  "split": "2016-04-05",
+  "method": {
+    "name": "phase1_medoids",
+    "raw": "hard1",
+    "bins": 1,
+    "backend": "medoids"
+  },
+  "seconds": 0.5351478000011411,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 2122,
+      "mean_discarded_mass": 0.17745979541845744,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:06.455746+00:00",
+  "files": {
+    "assignments.npz": "cc7b0ec9fd6f4838bc5458d6efe7407ae52a6f978b66dc34cf6b9770596f4c72",
+    "model.joblib": "681b637fa257132619080e3796e1b18ddb8ae723e340d18e735223beda2bb8fc"
+  }
+}

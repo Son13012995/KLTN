@@ -1,0 +1,32 @@
+{
+  "split": "inner_2016-04-05_2016-04-11",
+  "method": {
+    "name": "shared_soft3_medoids",
+    "raw": "soft3",
+    "bins": 3,
+    "backend": "medoids",
+    "shared": true,
+    "mode": "soft"
+  },
+  "seconds": 0.46014669999931357,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 4674,
+      "mean_discarded_mass": 0.2078649179031996,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:46:09.119320+00:00",
+  "files": {
+    "assignments.npz": "80a14d83aa48147dbcf7050ba5307629a24c64be8b45c3d97f761a1127351d1b",
+    "model.joblib": "23b73afdd8433d8ded3e438b8cff61283068f0046fe7303aad52aeb30f72f185"
+  }
+}

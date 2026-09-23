@@ -1,0 +1,31 @@
+{
+  "split": "inner_2016-04-06_2016-04-11",
+  "method": {
+    "name": "phase8_spectral",
+    "raw": "hard8",
+    "bins": 8,
+    "backend": "spectral",
+    "weighting": "legacy32"
+  },
+  "seconds": 0.570424900000944,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 1302,
+      "mean_discarded_mass": 0.3734484208447595,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:46:21.694291+00:00",
+  "files": {
+    "assignments.npz": "7b4a9059ab64c2c3250346c5cb3d7730431a6e941b97f57fb7940fa95b5a4788",
+    "model.joblib": "beb7ee455f10c6c0b3599930d161463e42cf67a59c1c155a19afbb6f00695b03"
+  }
+}

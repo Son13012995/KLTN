@@ -1,0 +1,32 @@
+{
+  "split": "2016-04-11",
+  "method": {
+    "name": "shared_overlap3_spectral",
+    "raw": "overlap3",
+    "bins": 3,
+    "backend": "spectral",
+    "shared": true,
+    "mode": "overlap"
+  },
+  "seconds": 0.8624182000021392,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 7107,
+      "mean_discarded_mass": 0.14988097827505242,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:50.471859+00:00",
+  "files": {
+    "assignments.npz": "aff49c4076f8a2e69cbc7785ab49ff69427bb96f8688c6a0f049710033e5e53b",
+    "model.joblib": "aae30ee19442db298ca129c4f1030e6c53b72d1acb085e76d7fea2e05705aea7"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "split": "inner_2016-04-06_2016-04-08",
+  "method": {
+    "name": "mix75_medoids",
+    "raw": "soft3",
+    "bins": 3,
+    "backend": "medoids",
+    "shared": true,
+    "mode": "soft",
+    "global_fraction": 0.25
+  },
+  "seconds": 0.5672030000023369,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 4860,
+      "mean_discarded_mass": 0.24219143886429026,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:46:19.525213+00:00",
+  "files": {
+    "assignments.npz": "aa3bc741f18adb14305fdbeccb9699eee6f1192f8b907331fa1cbbd7ea06f207",
+    "model.joblib": "3751804ec7e594777b998fb5eafba54888099dcfc8b1d286e20f14a94a586019"
+  }
+}

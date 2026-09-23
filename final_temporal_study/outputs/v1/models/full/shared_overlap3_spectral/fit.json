@@ -1,0 +1,32 @@
+{
+  "split": "full",
+  "method": {
+    "name": "shared_overlap3_spectral",
+    "raw": "overlap3",
+    "bins": 3,
+    "backend": "spectral",
+    "shared": true,
+    "mode": "overlap"
+  },
+  "seconds": 0.802033299998584,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 8625,
+      "mean_discarded_mass": 0.127317732111479,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:02.169251+00:00",
+  "files": {
+    "assignments.npz": "2c82c95d9b85c6b8ae6bfa1d56e904fa39f331d57c36f6bb90101551903835cc",
+    "model.joblib": "88f24e8864c5dc2a34ce43381bac1a6c0567fa54a6a6b459febd3188f1e2d33d"
+  }
+}

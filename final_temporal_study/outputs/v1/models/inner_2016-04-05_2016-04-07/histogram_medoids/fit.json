@@ -1,0 +1,30 @@
+{
+  "split": "inner_2016-04-05_2016-04-07",
+  "method": {
+    "name": "histogram_medoids",
+    "raw": "counts",
+    "bins": 1,
+    "backend": "medoids"
+  },
+  "seconds": 0.48330559999885736,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 1997,
+      "mean_discarded_mass": 0.19048502539558151,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:59.323000+00:00",
+  "files": {
+    "assignments.npz": "2e2651c3c22a5813da658a035656fed310208d64a0d15e93b867768f7151d520",
+    "model.joblib": "b3034948e962b488445ba6ffe2df249d9fd6cccbe947665ff810e26561a95730"
+  }
+}

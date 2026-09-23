@@ -1,0 +1,32 @@
+{
+  "split": "full",
+  "method": {
+    "name": "shared_overlap3_medoids",
+    "raw": "overlap3",
+    "bins": 3,
+    "backend": "medoids",
+    "shared": true,
+    "mode": "overlap"
+  },
+  "seconds": 0.8693497999993269,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 8625,
+      "mean_discarded_mass": 0.127317732111479,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:02.358949+00:00",
+  "files": {
+    "assignments.npz": "1d1539773c04dd381f9ad244db05d0ea7189e173accc6eb74ad21407358e1ce1",
+    "model.joblib": "0d97e52226938fe75ffd4c87eba9117fb7ca98fcf624acb69f5243e599947d0a"
+  }
+}

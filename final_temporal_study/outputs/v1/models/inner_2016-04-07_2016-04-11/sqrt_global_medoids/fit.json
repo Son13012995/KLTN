@@ -1,0 +1,31 @@
+{
+  "split": "inner_2016-04-07_2016-04-11",
+  "method": {
+    "name": "sqrt_global_medoids",
+    "raw": "counts",
+    "bins": 1,
+    "backend": "medoids",
+    "weighting": "sqrt"
+  },
+  "seconds": 0.5616989999980433,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 2241,
+      "mean_discarded_mass": 0.17009446153297472,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:46:34.214466+00:00",
+  "files": {
+    "assignments.npz": "16bc82a946f7536cc842eaa2410c77d1eb18233877ede15c943b04f8de9f4aa5",
+    "model.joblib": "b45500a17c978af1456a2ca4fcac098dc6cfc08d24f06108b6d8693ff76af096"
+  }
+}

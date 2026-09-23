@@ -1,0 +1,31 @@
+{
+  "split": "2016-04-07",
+  "method": {
+    "name": "sqrt_global_spectral",
+    "raw": "counts",
+    "bins": 1,
+    "backend": "spectral",
+    "weighting": "sqrt"
+  },
+  "seconds": 0.6592115999992529,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 2750,
+      "mean_discarded_mass": 0.21342494082879668,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:32.898549+00:00",
+  "files": {
+    "assignments.npz": "f9a2904dde72863ab5123a04e38e4eca053fec2b55396c05fafadd502457745d",
+    "model.joblib": "fc20baa5aebe83d677dfc74b8769d8a704ed8666beb78695955a935094f297a6"
+  }
+}

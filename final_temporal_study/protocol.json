@@ -1,0 +1,336 @@
+{
+  "name": "final_temporal_study_v1",
+  "as_of_local_date": "2026-10-18",
+  "status": "Retrospective final exploratory study on repeatedly inspected Leeds data. No independent unseen dataset claim.",
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "clusters": 11,
+  "methods": [
+    {
+      "name": "phase1_spectral",
+      "raw": "hard1",
+      "bins": 1,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase1_medoids",
+      "raw": "hard1",
+      "bins": 1,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase2_spectral",
+      "raw": "hard2",
+      "bins": 2,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase2_medoids",
+      "raw": "hard2",
+      "bins": 2,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase3_spectral",
+      "raw": "hard3",
+      "bins": 3,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase3_medoids",
+      "raw": "hard3",
+      "bins": 3,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase4_spectral",
+      "raw": "hard4",
+      "bins": 4,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase4_medoids",
+      "raw": "hard4",
+      "bins": 4,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase5_spectral",
+      "raw": "hard5",
+      "bins": 5,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase5_medoids",
+      "raw": "hard5",
+      "bins": 5,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase6_spectral",
+      "raw": "hard6",
+      "bins": 6,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase6_medoids",
+      "raw": "hard6",
+      "bins": 6,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase7_spectral",
+      "raw": "hard7",
+      "bins": 7,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase7_medoids",
+      "raw": "hard7",
+      "bins": 7,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase8_spectral",
+      "raw": "hard8",
+      "bins": 8,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase8_medoids",
+      "raw": "hard8",
+      "bins": 8,
+      "backend": "medoids"
+    },
+    {
+      "name": "histogram_medoids",
+      "raw": "counts",
+      "bins": 1,
+      "backend": "medoids"
+    },
+    {
+      "name": "phase3_shuffle",
+      "raw": "shuffle3",
+      "bins": 3,
+      "backend": "spectral",
+      "weighting": "legacy32"
+    },
+    {
+      "name": "phase3_df3",
+      "raw": "hard3",
+      "bins": 3,
+      "backend": "spectral",
+      "weighting": "legacy32",
+      "min_df": 3
+    },
+    {
+      "name": "shared_hard3_spectral",
+      "raw": "hard3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "hard"
+    },
+    {
+      "name": "shared_hard3_medoids",
+      "raw": "hard3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "hard"
+    },
+    {
+      "name": "shared_soft3_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft"
+    },
+    {
+      "name": "shared_soft3_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft"
+    },
+    {
+      "name": "shared_overlap3_spectral",
+      "raw": "overlap3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "overlap"
+    },
+    {
+      "name": "shared_overlap3_medoids",
+      "raw": "overlap3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "overlap"
+    },
+    {
+      "name": "shared_daysoft3_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft",
+      "day_balanced": true
+    },
+    {
+      "name": "shared_daysoft3_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft",
+      "day_balanced": true
+    },
+    {
+      "name": "mix25_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.75
+    },
+    {
+      "name": "mix25_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.75
+    },
+    {
+      "name": "mix50_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.5
+    },
+    {
+      "name": "mix50_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.5
+    },
+    {
+      "name": "mix75_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.25
+    },
+    {
+      "name": "mix75_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.25
+    },
+    {
+      "name": "sqrt_global_spectral",
+      "raw": "counts",
+      "bins": 1,
+      "backend": "spectral",
+      "weighting": "sqrt"
+    },
+    {
+      "name": "sqrt_mix25_spectral",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "spectral",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.75,
+      "weighting": "sqrt"
+    },
+    {
+      "name": "sqrt_global_medoids",
+      "raw": "counts",
+      "bins": 1,
+      "backend": "medoids",
+      "weighting": "sqrt"
+    },
+    {
+      "name": "sqrt_mix25_medoids",
+      "raw": "soft3",
+      "bins": 3,
+      "backend": "medoids",
+      "shared": true,
+      "mode": "soft",
+      "global_fraction": 0.75,
+      "weighting": "sqrt"
+    }
+  ],
+  "nested_candidates": [
+    "phase1_spectral",
+    "phase2_spectral",
+    "phase3_spectral",
+    "phase4_spectral",
+    "phase5_spectral",
+    "phase6_spectral",
+    "phase7_spectral",
+    "phase8_spectral",
+    "histogram_medoids",
+    "shared_hard3_spectral",
+    "shared_soft3_spectral",
+    "shared_soft3_medoids",
+    "mix25_spectral",
+    "mix25_medoids",
+    "mix50_spectral",
+    "mix50_medoids",
+    "mix75_spectral",
+    "mix75_medoids",
+    "sqrt_global_medoids",
+    "sqrt_mix25_medoids"
+  ],
+  "primary": "mix25_medoids",
+  "primary_hypothesis": "Shared train-clip vocabulary avoids phase-specific rare-word loss; soft temporal assignment reduces boundary sensitivity; 75% global + 25% temporal similarity retains day robustness; PAM tests existing stronger cross-day backend.",
+  "bin_hypothesis": "m=3 is an empirical coarse-position parameter, not a universal semantic stage count. Compare every integer m=1..8 at fixed K=11 and identical fitting budgets.",
+  "selection": "For each outer heldout day, choose config by mean V over the other four inner heldout days, averaging all 5 seeds. Inner models train on 3 days. Never use outer test day in vocabulary/IDF/clusters or selection. Tie <=1e-10: first protocol candidate. Inner validation uses activity labels for hyperparameter selection, explicitly distinct from label-free model fitting. Also report bin-only nested selection.",
+  "evaluation": "Primary endpoint macro mean across 5 heldout days of mean across 5 seeds. Full cohort secondary. Save ALL predictions before label-based evaluation; retain every result, no best-seed reporting.",
+  "success": "Fixed primary vs histogram_medoids and phase3_spectral: macro V gain >=0.01, paired recording bootstrap 97.5% two-sided CI lower bound >0 (Bonferroni two primary contrasts), positive gain on >=4/5 days. Report day exact sign randomization with only 5 days and corrected exploratory contrasts. Never redefine primary after scores.",
+  "bootstrap": {
+    "repetitions": 5000,
+    "seed": 20261018
+  },
+  "controls": "Shuffle occurrence timing within each clip (seed paired); preserves graphword marginals and each temporal bin's total mass. Global reversal and repeated-vector invariance tested separately.",
+  "limits": [
+    "Only 5 recording days and 210 recordings; folds share training data.",
+    "Labels used in inner selection, never fit; fixed primary remains label-free.",
+    "Repeated historical exploration is not undone by nested CV.",
+    "K=11 assumed; manual clip boundaries and object map known.",
+    "No semantic phase annotations, cross-person, different-kitchen or robot deployment claims.",
+    "Bootstrap is conditional on saved models; seed repetitions are not independent datasets."
+  ],
+  "frozen_utc": "2026-10-17T18:43:37.909Z"
+}

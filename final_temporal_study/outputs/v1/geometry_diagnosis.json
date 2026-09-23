@@ -1,0 +1,83 @@
+{
+  "description": "Pure descriptive audit of graphlet interval hull midpoints, NOT semantic stage annotation or causal proof; one-observation shift is a perturbation of the positional assignment only.",
+  "overall_occurrences": 198230,
+  "midpoint_quantiles": [
+    0.0011714174150722373,
+    0.18088097469540768,
+    0.37192118226600984,
+    0.5,
+    0.6178861788617886,
+    0.8129032258064516,
+    0.9980476376415462
+  ],
+  "span_fraction_quantiles": [
+    0.0018484288354898336,
+    0.08196721311475409,
+    0.20512820512820512,
+    0.5242718446601942,
+    0.9148936170212766,
+    0.996551724137931,
+    1.0
+  ],
+  "clip_macro_central_10_percent": 0.4515594372653035,
+  "clip_macro_span_over_half": 0.6704159640493653,
+  "clip_macro_whole_clip_interval": 0.15035839260065084,
+  "by_bins": [
+    {
+      "bins": 1,
+      "fraction_within_one_observation_boundary": 0.0,
+      "fraction_changed_shift_plus_one": 0.0,
+      "fraction_changed_shift_minus_one": 0.0,
+      "nonempty_bins": 1.0
+    },
+    {
+      "bins": 2,
+      "fraction_within_one_observation_boundary": 0.3553772262161189,
+      "fraction_changed_shift_plus_one": 0.15804642317828174,
+      "fraction_changed_shift_minus_one": 0.19814902069884868,
+      "nonempty_bins": 1.9939148073022313
+    },
+    {
+      "bins": 3,
+      "fraction_within_one_observation_boundary": 0.046356355545823034,
+      "fraction_changed_shift_plus_one": 0.02369831373833461,
+      "fraction_changed_shift_minus_one": 0.02190798144865711,
+      "nonempty_bins": 2.9371196754563895
+    },
+    {
+      "bins": 4,
+      "fraction_within_one_observation_boundary": 0.3867189034856413,
+      "fraction_changed_shift_plus_one": 0.17395204002857018,
+      "fraction_changed_shift_minus_one": 0.2141746247297204,
+      "nonempty_bins": 3.876267748478702
+    },
+    {
+      "bins": 5,
+      "fraction_within_one_observation_boundary": 0.10221684014143471,
+      "fraction_changed_shift_plus_one": 0.04467049966136366,
+      "fraction_changed_shift_minus_one": 0.05608911632555899,
+      "nonempty_bins": 4.726166328600406
+    },
+    {
+      "bins": 6,
+      "fraction_within_one_observation_boundary": 0.4258836290780314,
+      "fraction_changed_shift_plus_one": 0.1970369113852436,
+      "fraction_changed_shift_minus_one": 0.23328549294404344,
+      "nonempty_bins": 5.598377281947261
+    },
+    {
+      "bins": 7,
+      "fraction_within_one_observation_boundary": 0.14872361008476692,
+      "fraction_changed_shift_plus_one": 0.072042377298523,
+      "fraction_changed_shift_minus_one": 0.08115725859804261,
+      "nonempty_bins": 6.371196754563894
+    },
+    {
+      "bins": 8,
+      "fraction_within_one_observation_boundary": 0.46771453307024113,
+      "fraction_changed_shift_plus_one": 0.21627271964983535,
+      "fraction_changed_shift_minus_one": 0.2599459377241632,
+      "nonempty_bins": 7.198782961460446
+    }
+  ]
+}

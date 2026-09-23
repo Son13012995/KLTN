@@ -1,0 +1,32 @@
+{
+  "split": "inner_2016-04-06_2016-04-11",
+  "method": {
+    "name": "shared_soft3_spectral",
+    "raw": "soft3",
+    "bins": 3,
+    "backend": "spectral",
+    "shared": true,
+    "mode": "soft"
+  },
+  "seconds": 0.6568675999988045,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 4080,
+      "mean_discarded_mass": 0.20032436883179863,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:46:22.421318+00:00",
+  "files": {
+    "assignments.npz": "9e1ea9946311f0fefec8d434a78d3ae2393d791c52dbe014162a9959fcfb4a95",
+    "model.joblib": "1c959ed1d603c0c752f7cf3b10783a54c4a611a07289ebeff1ac7e5fbd0bc72e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "split": "full",
+  "method": {
+    "name": "phase3_df3",
+    "raw": "hard3",
+    "bins": 3,
+    "backend": "spectral",
+    "weighting": "legacy32",
+    "min_df": 3
+  },
+  "seconds": 1.1517572999982804,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 7303,
+      "mean_discarded_mass": 0.1092815637783296,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:00.660598+00:00",
+  "files": {
+    "assignments.npz": "6f3be7a253ff625955244acfe60b88b31f5db9340734cf294e9e5f6ec6dbce94",
+    "model.joblib": "4c90b89c973709680750df2388c7b115a06b0a788309d142e765ef3671679b6c"
+  }
+}

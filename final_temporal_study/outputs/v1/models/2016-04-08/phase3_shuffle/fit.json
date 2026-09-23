@@ -1,0 +1,51 @@
+{
+  "split": "2016-04-08",
+  "method": {
+    "name": "phase3_shuffle",
+    "raw": "shuffle3",
+    "bins": 3,
+    "backend": "spectral",
+    "weighting": "legacy32"
+  },
+  "seconds": 1.382529299997259,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 3251,
+      "mean_discarded_mass": 0.3810381692906318,
+      "zero_vectors": 0
+    },
+    {
+      "dimensions": 3252,
+      "mean_discarded_mass": 0.3790091147290332,
+      "zero_vectors": 0
+    },
+    {
+      "dimensions": 3271,
+      "mean_discarded_mass": 0.37566901702841,
+      "zero_vectors": 0
+    },
+    {
+      "dimensions": 3243,
+      "mean_discarded_mass": 0.38183066857209663,
+      "zero_vectors": 0
+    },
+    {
+      "dimensions": 3257,
+      "mean_discarded_mass": 0.3848567672762626,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:45:39.177253+00:00",
+  "files": {
+    "assignments.npz": "55c5c61458dd0d02da39ec8c5c1345402ee77888ffab08d8159bf639aa028bee",
+    "model.joblib": "8389033a179ef66c7532761f538b4dcd3f042bb22d25e918b697afaf26a11661"
+  }
+}

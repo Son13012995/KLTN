@@ -1,0 +1,31 @@
+{
+  "split": "full",
+  "method": {
+    "name": "phase2_spectral",
+    "raw": "hard2",
+    "bins": 2,
+    "backend": "spectral",
+    "weighting": "legacy32"
+  },
+  "seconds": 1.1048015999986092,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "diagnostics": [
+    {
+      "dimensions": 3302,
+      "mean_discarded_mass": 0.1657123142175079,
+      "zero_vectors": 0
+    }
+  ],
+  "labels_read": false,
+  "completed_utc": "2026-10-17T18:44:54.974272+00:00",
+  "files": {
+    "assignments.npz": "b2dcd1afad0e134ff0f0014c9ea712163efacf4f9c0da1db7e8ea58e2a2dee49",
+    "model.joblib": "8d1678ee13db838c603748388fe063c21e9c20c9e579a1f2925dd27b137cee3a"
+  }
+}
