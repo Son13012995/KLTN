@@ -1,0 +1,9 @@
+{
+  "seed": 101,
+  "rule": "earliest numeric clip of each outcome; prefer changed-region examples; no best-seed selection",
+  "examples": {
+    "success": "vid14",
+    "failure": "vid13"
+  },
+  "all_test_clips_available": 172
+}

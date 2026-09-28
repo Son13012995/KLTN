@@ -1,0 +1,1212 @@
+{
+  "summary": {
+    "full_cohort": {
+      "v7_2017": {
+        "v_measure": {
+          "mean": 0.68145763366157,
+          "sd": 5.551115123125783e-17,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.5013938025720797,
+          "sd": 0.0,
+          "n": 5
+        },
+        "homogeneity": {
+          "mean": 0.6996696700229134,
+          "sd": 5.551115123125783e-17,
+          "n": 5
+        },
+        "completeness": {
+          "mean": 0.6641696444391277,
+          "sd": 1.2412670766236366e-16,
+          "n": 5
+        },
+        "fit_seconds": {
+          "mean": 0.32497682000066563,
+          "sd": 0.054634531562998155,
+          "n": 5
+        },
+        "coverage": {
+          "mean": 1.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global": {
+        "v_measure": {
+          "mean": 0.6797642626271314,
+          "sd": 0.00043323657487675214,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.5004183311309827,
+          "sd": 0.0011290480141571014,
+          "n": 5
+        },
+        "homogeneity": {
+          "mean": 0.6978625799024434,
+          "sd": 0.0005632655354311869,
+          "n": 5
+        },
+        "completeness": {
+          "mean": 0.6625809724621121,
+          "sd": 0.0003247602190124707,
+          "n": 5
+        },
+        "fit_seconds": {
+          "mean": 0.23132210000003398,
+          "sd": 0.034693222839912496,
+          "n": 5
+        },
+        "coverage": {
+          "mean": 1.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda": {
+        "v_measure": {
+          "mean": 0.6192145383553731,
+          "sd": 0.01915733392230776,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.45325840952669266,
+          "sd": 0.036722014946741426,
+          "n": 5
+        },
+        "homogeneity": {
+          "mean": 0.6087482127344307,
+          "sd": 0.013427019522007033,
+          "n": 5
+        },
+        "completeness": {
+          "mean": 0.6301586208355636,
+          "sd": 0.025742300851015382,
+          "n": 5
+        },
+        "fit_seconds": {
+          "mean": 36.453371160000096,
+          "sd": 0.9182595700157274,
+          "n": 5
+        },
+        "coverage": {
+          "mean": 1.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans": {
+        "v_measure": {
+          "mean": 0.6804303711536919,
+          "sd": 0.010595172317771524,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.4758922977346908,
+          "sd": 0.017813320895746408,
+          "n": 5
+        },
+        "homogeneity": {
+          "mean": 0.6920806687896861,
+          "sd": 0.008496019035073568,
+          "n": 5
+        },
+        "completeness": {
+          "mean": 0.6692067715952978,
+          "sd": 0.013489421558489813,
+          "n": 5
+        },
+        "fit_seconds": {
+          "mean": 1.5913585199989029,
+          "sd": 0.10408726368878984,
+          "n": 5
+        },
+        "coverage": {
+          "mean": 1.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans": {
+        "v_measure": {
+          "mean": 0.6881683049440543,
+          "sd": 0.013635156364374486,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.49725761862188167,
+          "sd": 0.02615677584829225,
+          "n": 5
+        },
+        "homogeneity": {
+          "mean": 0.7065319245993658,
+          "sd": 0.012707943020028055,
+          "n": 5
+        },
+        "completeness": {
+          "mean": 0.6707525177560119,
+          "sd": 0.014874632295321431,
+          "n": 5
+        },
+        "fit_seconds": {
+          "mean": 0.2876195599990751,
+          "sd": 0.04596676809412485,
+          "n": 5
+        },
+        "coverage": {
+          "mean": 1.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "temporal_weighted": {
+      "v7_2017/frozen": {
+        "v_measure": {
+          "mean": 0.5921482071476998,
+          "sd": 7.850462293418876e-17,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.4032509253925892,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "v7_2017/updated": {
+        "v_measure": {
+          "mean": 0.5868042540721992,
+          "sd": 0.0006927954967640668,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.39680995063229074,
+          "sd": 0.002465262975081982,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/frozen": {
+        "v_measure": {
+          "mean": 0.5919090222275873,
+          "sd": 0.00032751744040172945,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.4017393649119062,
+          "sd": 0.0020697894307586608,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/updated": {
+        "v_measure": {
+          "mean": 0.5869755288830812,
+          "sd": 0.0004417587125623664,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.396772078923514,
+          "sd": 0.002498622595628559,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/frozen": {
+        "v_measure": {
+          "mean": 0.5431059168772475,
+          "sd": 0.026533126885602002,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.3789082283547611,
+          "sd": 0.036071336948899774,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/updated": {
+        "v_measure": {
+          "mean": 0.5561116800764621,
+          "sd": 0.031120876495900424,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.37362994007032624,
+          "sd": 0.02818950713524698,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/frozen": {
+        "v_measure": {
+          "mean": 0.5648974255870625,
+          "sd": 0.015206846979422994,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.3532865266888984,
+          "sd": 0.013286533639545208,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/updated": {
+        "v_measure": {
+          "mean": 0.6092991558590859,
+          "sd": 0.04110654063444576,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.4380409264494167,
+          "sd": 0.05977641134022515,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/frozen": {
+        "v_measure": {
+          "mean": 0.5854930638673393,
+          "sd": 0.016926152401961044,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.3861826396374836,
+          "sd": 0.01782013664390487,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/updated": {
+        "v_measure": {
+          "mean": 0.591867820228731,
+          "sd": 0.018081114863195587,
+          "n": 5
+        },
+        "ari": {
+          "mean": 0.4202335326814213,
+          "sd": 0.0334953046096589,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "robot": {
+      "v7_2017/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5523255813953488,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5436636463974942,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "v7_2017/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5523255813953488,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5436636463974942,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5523255813953488,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5436636463974942,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5523255813953488,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5436636463974942,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5534883720930233,
+          "sd": 0.00955330042160175,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5416642607930258,
+          "sd": 0.012099213742456268,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5511627906976745,
+          "sd": 0.016133066192455338,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5408381665912778,
+          "sd": 0.016256895793584414,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5581395348837209,
+          "sd": 0.004111085937131097,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5502168920520665,
+          "sd": 0.0036940929416031188,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5534883720930233,
+          "sd": 0.0026000790436044112,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5452470638259371,
+          "sd": 0.0035406290067562865,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5546511627906977,
+          "sd": 0.0031844334738672505,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.54683048125438,
+          "sd": 0.004336367217525058,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5523255813953488,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5436636463974942,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.01744186046511628,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "train_prior/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5406976744186046,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5222233813504192,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "train_prior/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5406976744186046,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5222233813504192,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "current_region/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.7558139534883721,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.6992551548433046,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "current_region/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.7558139534883721,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.6992551548433046,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "robot_changed": {
+      "v7_2017/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.46991984329647163,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "v7_2017/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.46991984329647163,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.46991984329647163,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "spectral_global/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.46991984329647163,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.5238095238095238,
+          "sd": 0.053239713749995,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.482485000381576,
+          "sd": 0.028096545390256335,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "lda/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5095238095238095,
+          "sd": 0.02129588549999802,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.474340043174418,
+          "sd": 0.00988386740122434,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.44761904761904764,
+          "sd": 0.03104382097715548,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.44327380026387403,
+          "sd": 0.015138350897751913,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "tfidf_kmeans/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.48571428571428577,
+          "sd": 0.031943828249997,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.4629465411551023,
+          "sd": 0.015592777615746697,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.4714285714285714,
+          "sd": 0.039123039821797594,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.4559732390137329,
+          "sd": 0.019097174415635337,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "pca32_kmeans/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.5,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.46991984329647163,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "train_prior/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.6190476190476191,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5327456287219932,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "train_prior/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.6190476190476191,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.5327456287219932,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "current_region/frozen": {
+        "modal_region_accuracy": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.24352751916042328,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      },
+      "current_region/updated": {
+        "modal_region_accuracy": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        },
+        "suffix_frame_coverage": {
+          "mean": 0.24352751916042328,
+          "sd": 0.0,
+          "n": 5
+        },
+        "fallback_rate": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "robot_paired_recording_bootstrap": {
+      "vs_v7_2017/frozen": {
+        "correct": {
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        },
+        "frame_coverage": {
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        }
+      },
+      "vs_train_prior/updated": {
+        "correct": {
+          "difference": 0.011627906976744186,
+          "lower": -0.03682707055214724,
+          "upper": 0.06098183175709305,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        },
+        "frame_coverage": {
+          "difference": 0.021440265047074993,
+          "lower": -0.01749150420501334,
+          "upper": 0.06475699133669668,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        }
+      },
+      "vs_current_region/updated": {
+        "correct": {
+          "difference": -0.20348837209302326,
+          "lower": -0.3136094674556213,
+          "upper": -0.1,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        },
+        "frame_coverage": {
+          "difference": -0.15559150844581032,
+          "lower": -0.22724187329017878,
+          "upper": -0.08887505695117474,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        }
+      },
+      "vs_pca32_kmeans/updated": {
+        "correct": {
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        },
+        "frame_coverage": {
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "recordings": 91,
+          "repetitions": 2000,
+          "interpretation": "Conditional on these trained models, selected days and previously examined dataset; shared environment/persons may induce further dependence"
+        }
+      }
+    },
+    "latency": {
+      "v7_2017": {
+        "median_ms": 6.279550000726886,
+        "p95_ms": 10.96321999957581
+      },
+      "spectral_global": {
+        "median_ms": 6.751099999746657,
+        "p95_ms": 9.648910000032629
+      },
+      "lda": {
+        "median_ms": 6.67535000047792,
+        "p95_ms": 9.337400000913473
+      },
+      "tfidf_kmeans": {
+        "median_ms": 7.148799999413313,
+        "p95_ms": 8.758190000662577
+      },
+      "pca32_kmeans": {
+        "median_ms": 6.718700000419631,
+        "p95_ms": 11.26576499937073
+      }
+    },
+    "dataset": {
+      "clips": 493,
+      "test_clips": 172,
+      "test_recordings": 91,
+      "changed_test_clips": 42,
+      "none_modal_test_clips": 93,
+      "test_mean_region_distribution": {
+        "object_11_11": 0.04393493232614546,
+        "object_12_12": 0.0047034477304381825,
+        "object_13_13": 0.06971282731664871,
+        "object_15_15": 0.04351461193219601,
+        "object_16_16": 0.03398212161867708,
+        "object_17_17": 0.0287627519821278,
+        "object_18_18": 0.0012445317137042395,
+        "object_19_19": 0.02007336454371391,
+        "object_21_21": 0.047707347338233654,
+        "object_22_22": 0.09136049548189909,
+        "object_23_23": 0.024071148957325303,
+        "object_24_24": 0.00025462570022067563,
+        "object_3_3": 0.015352128755372577,
+        "object_4_4": 0.05310228325287802,
+        "none": 0.5222233813504192
+      },
+      "prefix_shorter_than_pose_filter": 19
+    },
+    "execution": {
+      "models": 175,
+      "fit_seconds_sum": 801.1999205999964,
+      "training": {
+        "model_count": 175,
+        "wall_seconds_this_invocation": 219.13184009999895,
+        "workers": 4
+      },
+      "preparation": {
+        "clips": 493,
+        "prefix_words": 9940,
+        "frames": 67486,
+        "prefix_frames": 33629,
+        "new_extractions": 493,
+        "wall_seconds_this_invocation": 249.13935820000006,
+        "prefix_extraction_seconds_sum": 286.0700000000088,
+        "zero_raw_histograms": [],
+        "changed_region_count_all": 112
+      }
+    },
+    "scope": [
+      "Known K=11",
+      "Manually segmented clips and known midpoint",
+      "Fixed known object map",
+      "Retrospective previously examined data",
+      "No physical camera/FOV/occlusion model",
+      "Batch refit, not online incremental optimization",
+      "No cross-person or new-environment claim"
+    ],
+    "historical_v7_qr_v_measure": 0.69794,
+    "notes": [
+      "No activity names used for robot decision",
+      "Robot models fit PREFIX features; full-cohort V uses full-clip features",
+      "5NN transfers learned cluster IDs, not true activity labels",
+      "Temporal weighted V is mean of per-day V, not pooled cluster IDs",
+      "Seed SD is computational variability, not population uncertainty"
+    ]
+  },
+  "status_rows": [
+    [
+      "Tiêu chí",
+      "Bằng chứng đạt được",
+      "Giới hạn"
+    ],
+    [
+      "Không giám sát",
+      "Nhãn hành vi bị chặn khi fit/predict/update",
+      "K = 11 đã biết; dữ liệu từng được xem"
+    ],
+    [
+      "Tự học",
+      "Học lại từ 321 lên 357 và 388 clip",
+      "Học lại theo lô; không tối ưu online"
+    ],
+    [
+      "Phục vụ robot",
+      "Dự báo vùng từ phần đầu, đo trên 172 clip",
+      "Chưa có lợi ích so với đối chứng vùng hiện tại."
+    ],
+    [
+      "Đóng góp",
+      "So sánh 5 phương pháp × 5 seed",
+      "Kế thừa thuật toán; chưa chứng minh tính mới toàn cầu"
+    ]
+  ],
+  "full_rows": [
+    [
+      "Phương pháp",
+      "V-measure ± SD",
+      "ARI ± SD",
+      "Fit (giây)"
+    ],
+    [
+      "V7-2017",
+      "0,68146 ± 0,00000",
+      "0,50139 ± 0,00000",
+      "0,32"
+    ],
+    [
+      "Spectral toàn cục",
+      "0,67976 ± 0,00043",
+      "0,50042 ± 0,00113",
+      "0,23"
+    ],
+    [
+      "LDA (Gibbs)",
+      "0,61921 ± 0,01916",
+      "0,45326 ± 0,03672",
+      "36,45"
+    ],
+    [
+      "TF-IDF + k-means",
+      "0,68043 ± 0,01060",
+      "0,47589 ± 0,01781",
+      "1,59"
+    ],
+    [
+      "PCA32 + k-means",
+      "0,68817 ± 0,01364",
+      "0,49726 ± 0,02616",
+      "0,29"
+    ]
+  ],
+  "temporal_day_rows": [
+    [
+      "Ngày test",
+      "V7 cố định",
+      "V7 cập nhật",
+      "PCA cập nhật"
+    ],
+    [
+      "07/04",
+      "0,75578",
+      "0,75578",
+      "0,75578"
+    ],
+    [
+      "08/04",
+      "0,27186",
+      "0,26001",
+      "0,26001"
+    ],
+    [
+      "11/04",
+      "0,63061",
+      "0,62535",
+      "0,63365"
+    ]
+  ],
+  "robot_keys": [
+    [
+      "v7_2017/updated",
+      "V7-2017 cập nhật"
+    ],
+    [
+      "v7_2017/frozen",
+      "V7-2017 cố định"
+    ],
+    [
+      "pca32_kmeans/updated",
+      "PCA cập nhật"
+    ],
+    [
+      "train_prior/updated",
+      "Vùng phổ biến train"
+    ],
+    [
+      "current_region/updated",
+      "Vùng hiện tại"
+    ]
+  ],
+  "robot_conclusion": "Chưa có lợi ích so với đối chứng vùng hiện tại.",
+  "update_conclusion": "Cập nhật chưa tăng độ phủ trung bình trong phép đo này.",
+  "decision": "Đề nghị chốt phạm vi hệ thống và kết quả thực nghiệm; giới hạn tuyên bố cải tiến theo từng phép đo.",
+  "coverage_statement": "Đã có chuỗi học không nhãn, học lại theo lô và quyết định quan sát có thể chạy lại.",
+  "sources": [
+    {
+      "id": "S1",
+      "component": "Dữ liệu Leeds Kitchen và bản đồ vật thể",
+      "reference": "Duckworth (2017), Mobile robot observing kitchen activities",
+      "year": 2017,
+      "url": "https://archive.researchdata.leeds.ac.uk/235/",
+      "use": "Pose/robot thật, clip phân đoạn, bản đồ và nhãn chỉ để chấm; DOI 10.5518/86"
+    },
+    {
+      "id": "S2",
+      "component": "QSR graphlets; LDA; cập nhật theo thời gian",
+      "reference": "Duckworth (2017), Unsupervised Human Activity Analysis for Intelligent Mobile Robots, luận án University of Leeds",
+      "year": 2017,
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/18850/",
+      "use": "Chương 4–6: biểu diễn và thực nghiệm; chương 7 đã có học tăng dần. Không coi cập nhật là khoảng trống mới."
+    },
+    {
+      "id": "S3",
+      "component": "Phân cụm phổ với k-means",
+      "reference": "Ng, Jordan & Weiss, On Spectral Clustering: Analysis and an algorithm, NIPS 2001",
+      "year": 2001,
+      "url": "https://papers.neurips.cc/paper_files/paper/2001/hash/801272ee79cfde7fa5960571fee36b9b-Abstract.html",
+      "use": "Họ phương pháp phổ + k-means; không tuyên bố cài đặt giống từng bước của bài gốc"
+    },
+    {
+      "id": "S4",
+      "component": "Bandwidth cục bộ",
+      "reference": "Zelnik-Manor & Perona, Self-Tuning Spectral Clustering, NIPS 2004",
+      "year": 2004,
+      "url": "https://papers.nips.cc/paper_files/paper/2004/hash/40173ea48d9567f1f393b20c855bb40b-Abstract.html",
+      "use": "Kế thừa exp(-d²/(sigma_i sigma_j)); không triển khai toàn bộ cơ chế tự chọn K của bài"
+    },
+    {
+      "id": "S5",
+      "component": "Đồ thị kNN và Laplacian chuẩn hóa",
+      "reference": "von Luxburg, A Tutorial on Spectral Clustering, Statistics and Computing 17, 395–416 (2007)",
+      "year": 2007,
+      "url": "https://doi.org/10.1007/s11222-007-9033-z",
+      "use": "Đồ thị kNN hợp hai hướng và phân cụm phổ chuẩn hóa"
+    },
+    {
+      "id": "S6",
+      "component": "LDA đối chứng",
+      "reference": "Blei, Ng & Jordan, Latent Dirichlet Allocation, JMLR 3, 993–1022 (2003)",
+      "year": 2003,
+      "url": "https://www.jmlr.org/papers/v3/blei03a.html",
+      "use": "Mô hình LDA; Gibbs và tham số cụ thể kế thừa code Duckworth 2017, không nhận là suy luận nguyên bản của Blei 2003"
+    },
+    {
+      "id": "S7",
+      "component": "Chuyển giao 5 láng giềng",
+      "reference": "Cover & Hart, Nearest Neighbor Pattern Classification, IEEE TIT 13(1), 21–27 (1967)",
+      "year": 1967,
+      "url": "https://doi.org/10.1109/TIT.1967.1053964",
+      "use": "Quy tắc láng giềng đã có; ở đây đích bỏ phiếu là mã cụm không nhãn, không phải tên hành vi"
+    },
+    {
+      "id": "S8",
+      "component": "PCA bằng randomized SVD",
+      "reference": "Halko, Martinsson & Tropp, Finding Structure with Randomness, SIAM Review 53(2), 217–288 (2011)",
+      "year": 2011,
+      "url": "https://doi.org/10.1137/090771806",
+      "use": "Đối chứng giảm chiều PCA32, không phải đóng góp mới"
+    },
+    {
+      "id": "S9",
+      "component": "Tiền lệ gần về quan hệ định tính và phân cụm phổ",
+      "reference": "Sridhar, Cohn & Hogg, Unsupervised Learning of Event Classes from Video, AAAI 2010",
+      "year": 2010,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/75461/12/hoggdc8.pdf",
+      "use": "Đã có biểu diễn quan hệ định tính và self-tuning spectral clustering; khác BoG kernel, MCMC và dữ liệu"
+    },
+    {
+      "id": "S10",
+      "component": "Khởi tạo k-means++",
+      "reference": "Arthur & Vassilvitskii, k-means++: The Advantages of Careful Seeding, SODA 2007",
+      "year": 2007,
+      "url": "https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf",
+      "use": "Khởi tạo k-means của thư viện; n_init=20 được khóa trước chấm"
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "checks": {
+      "complete_unique_predictions": 17200,
+      "first_day_frozen_updated_identical": true,
+      "chronology_recording_disjoint": true,
+      "clustering_metrics_recomputed": {
+        "full": 25,
+        "temporal": 150
+      },
+      "robot_predictions_recomputed": 12040,
+      "metadata_independent_of_label_line": true,
+      "real_data_label_blocked_fit_predict_update": [
+        {
+          "domain": "full",
+          "initial_n": 321,
+          "updated_n": 357,
+          "model_id_changed": true,
+          "exact_saved_refit_partition": true
+        },
+        {
+          "domain": "prefix",
+          "initial_n": 321,
+          "updated_n": 357,
+          "model_id_changed": true,
+          "exact_saved_refit_partition": true
+        }
+      ],
+      "suffix_changes_do_not_change_prefix_features": [
+        "vid1",
+        "vid36",
+        "vid37"
+      ],
+      "train_only_df_idf_verified": true,
+      "robot_cluster_profiles_recomputed_from_train_only": 75
+    }
+  }
+}
