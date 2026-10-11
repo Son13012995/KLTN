@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-06",
+  "spec": {
+    "name": "joint_phase",
+    "fusion": "coassociation",
+    "global_fraction": 0.5,
+    "transfer": "ridge_labels",
+    "weights": "clip",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T02:02:48.929367+00:00",
+  "files": {
+    "model.joblib": "99901998ba125e61b1d7a07e1f4f9d77c29354aff6570b54341f45c19d6c29e9",
+    "assignments.npz": "e2d995938b4d0c6b4b65fbca2fe2c8343722d8ca20947111c014722b86848609"
+  }
+}

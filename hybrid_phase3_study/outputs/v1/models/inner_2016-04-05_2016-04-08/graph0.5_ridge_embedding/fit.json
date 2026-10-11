@@ -1,0 +1,21 @@
+{
+  "split": "inner_2016-04-05_2016-04-08",
+  "spec": {
+    "name": "graph0.5_ridge_embedding",
+    "fusion": "graph",
+    "global_fraction": 0.5,
+    "transfer": "ridge_embedding",
+    "weights": "clip",
+    "ridge": 1,
+    "transfer_global_fraction": 0.5
+  },
+  "seconds": 0.5574986999999965,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:50:55.178740+00:00",
+  "nystrom_train_operator_reconstruction_error": 4.0245584642661925e-16,
+  "minimum_retained_eigenvalue": 0.461738973290749,
+  "files": {
+    "model.joblib": "077f53bb56fcb0a8fe46bc77cbe73f1b4bf1be9b9aa7e9a27b05d36174e232d3",
+    "assignments.npz": "946d568741690ecef475029011e585e431381e214f990e01d26b63ef3a0dd1f0"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "files": {
+    "spectral_soft_transfer_study\\st_common.py": "0da2a175a06f00433bff66668fe5d0c2845701f373f0bb812cc5996123b1799d",
+    "spectral_soft_transfer_study\\st_core.py": "12bb495675e733f39c3f78c740c143677db2a78340372135c28b793a1afb28d7",
+    "spectral_soft_transfer_study\\st_run.py": "67b712d0bee08bd5ae45bc218e0528c34e9e3b95951c13e068642daa6b787282",
+    "soft_gaussian_centroid_study\\sg_common.py": "9a81f727d310578ee2a68f6b93549bc30c6552b0fb27d5e1586dbfa2da19cfde",
+    "soft_gaussian_centroid_study\\sg_core.py": "96a8230d35bfa74d20bf7b5ec4b90479566bb51bb94e4ae1fc4e52e2e2f88f55",
+    "soft_gaussian_centroid_study\\outputs\\v1\\prepared.joblib": "7d83bbf7633b64d139ed117b0a9e2fde960c094772c2b121eba01c52a990461a",
+    "final_temporal_study\\core.py": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+    "final_temporal_study\\common.py": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+    "final_temporal_study\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "cross_day_generalization\\cd_core.py": "735373dd7e42c716f4ee9d617073af010fecf8c758b2cbf622d64784256bf203",
+    "v7_pre2018_validation\\pipeline.py": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93"
+  },
+  "protocol": {
+    "profiles": [
+      {
+        "name": "preserve",
+        "alpha": 0.0,
+        "min_df": 6,
+        "raw": "soft3",
+        "reuse": true
+      },
+      {
+        "name": "hard_df5",
+        "alpha": 0.0,
+        "min_df": 5,
+        "raw": "soft3"
+      },
+      {
+        "name": "blend25_df6",
+        "alpha": 0.25,
+        "min_df": 6,
+        "raw": "soft3"
+      },
+      {
+        "name": "blend50_df6",
+        "alpha": 0.5,
+        "min_df": 6,
+        "raw": "soft3"
+      },
+      {
+        "name": "blend25_df5",
+        "alpha": 0.25,
+        "min_df": 5,
+        "raw": "soft3"
+      },
+      {
+        "name": "blend50_df5",
+        "alpha": 0.5,
+        "min_df": 5,
+        "raw": "soft3"
+      },
+      {
+        "name": "gauss_medium_hardidf",
+        "alpha": 1.0,
+        "min_df": 6,
+        "raw": "gauss_medium"
+      }
+    ],
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "extra_starts": [
+      601,
+      701,
+      801,
+      901,
+      1001
+    ],
+    "primary": "preserve__mix25_g100",
+    "secondary": "preserve__mix25_g50",
+    "robust_profiles": [
+      "preserve",
+      "blend25_df6",
+      "blend50_df6"
+    ],
+    "decision": "Primary fixed lambda=.25 gamma=1 versus preserved global mean. Require day delta>=.01, conditional 97.5% interval lower>0, >=4/5 day wins, identical full partition. Secondary gamma=.5. Other configurations exploratory.",
+    "training": "Phase-specific df and IDF fit ONLY on hard3 train. TF=(1-alpha)*hard3+alpha*soft before float32 log1p, IDF and L2. K=11 and exact historical spectral graph.",
+    "transfer": "Separate train-only shared-global-IDF Hellinger encoder, z=[sqrt(1-lambda)*global,sqrt(lambda)*linear_soft3], L2. Day-balanced centers of SPECTRAL labels; divide center by norm**gamma. No PAM labels.",
+    "sensitivity": "Preserved partition lambda in {0,.25,.5,1}, gamma in {0,.5,1}; softened fits only global_mean, mix25 gamma 0/.5/1, native. df5 hard control isolates threshold from smoothing.",
+    "nested": "Select by four inner validation-day V means, without outer day labels. Compare preserve-only, all candidates, and candidates with inner train V >= preserve-.005.",
+    "bootstrap": {
+      "repetitions": 5000,
+      "seed": 20261021
+    },
+    "limits": [
+      "Retrospective experiments on the same five previously explored days.",
+      "New seeds do not provide new independent days.",
+      "Recording bootstrap is conditional on fitted models; no refitting or selection uncertainty.",
+      "Full V scores fit labels, not predict(train). V is not accuracy."
+    ]
+  },
+  "created_utc": "2026-10-20T09:36:10.392088+00:00"
+}

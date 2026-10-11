@@ -1,0 +1,32 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "preserve",
+    "alpha": 0.0,
+    "min_df": 6,
+    "raw": "soft3",
+    "reuse": true
+  },
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+  ],
+  "seconds": 1.1133038999996643,
+  "labels_read": false,
+  "source": {
+    "path": "soft_gaussian_centroid_study\\outputs\\robustness\\models\\full\\hard_legacy_spectral\\901",
+    "files": {
+      "model.joblib": "5dd5b7739df1c87be267190a6084243907e3ad74714041b1241771177bb0101f",
+      "assignments.npz": "f10ecb19c1e54dbc779c3abe1d20cc5ff5baefcb6273ec9064168d06cc6e8b76"
+    },
+    "fit_sha256": "8a39b8eeeb420e285a04945346030b4ec47e215a7894e594ae2f9cf3a07e9a6b"
+  },
+  "completed_utc": "2026-10-20T09:36:54.878679+00:00",
+  "files": {
+    "model.joblib": "a2d6e1183ec33d47f40b459dbb3c4d3833918daca9e28bf9d71f2b3f320f6a00",
+    "assignments.npz": "a43e46edc72fc3226365538ad4eb3237fae1180218e53394cc020aaecc798a33"
+  }
+}

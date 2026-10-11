@@ -1,0 +1,78 @@
+bootstrap full
+bootstrap 2016-04-05
+bootstrap 2016-04-06
+bootstrap 2016-04-07
+bootstrap 2016-04-08
+bootstrap 2016-04-11
+gauss_narrow_mix_medoids__feature_l2 0.66207 0.69555
+gauss_narrow_mix_medoids__global_l2 0.66207 0.69303
+linear_mix_medoids__feature_l2 0.66903 0.68942
+linear_mix_medoids__global_l2 0.66903 0.68658
+gauss_narrow_mix_medoids__feature_mean 0.66207 0.67697
+linear_mix_medoids__native 0.66903 0.67326
+gauss_narrow_mix_medoids__global_mean 0.66207 0.67233
+gauss_medium_mix_medoids__feature_mean 0.66963 0.6717
+gauss_wide_mix_medoids__native 0.66487 0.67012
+linear_mix_medoids__feature_mean 0.66903 0.66967
+gauss_medium_mix_medoids__feature_l2 0.66963 0.66927
+gauss_wide_mix_medoids__global_mean 0.66487 0.6687
+gauss_wide_mix_medoids__feature_mean 0.66487 0.6687
+gauss_medium_mix_medoids__global_mean 0.66963 0.66848
+gauss_medium_mix_medoids__global_l2 0.66963 0.6664
+gauss_wide_mix_medoids__global_l2 0.66487 0.66551
+gauss_wide_mix_medoids__feature_l2 0.66487 0.66551
+gauss_medium_mix_medoids__native 0.66963 0.65094
+linear_mix_medoids__global_mean 0.66903 0.64713
+gauss_narrow_mix_medoids__native 0.66207 0.63432
+gauss_medium_log_spectral__feature_l2 0.68933 0.62114
+linear_log_spectral__feature_l2 0.69531 0.61535
+gauss_narrow_log_spectral__feature_l2 0.68923 0.61361
+gauss_wide_log_spectral__feature_l2 0.68405 0.61244
+gauss_medium_root_spectral__feature_l2 0.69121 0.61122
+gauss_wide_root_spectral__feature_mean 0.67567 0.60991
+hard_shared_spectral__feature_l2 0.68997 0.60941
+linear_log_spectral__global_l2 0.69531 0.60887
+gauss_wide_root_spectral__global_mean 0.67567 0.60877
+hard_shared_spectral__global_mean 0.68997 0.60848
+linear_log_spectral__feature_mean 0.69531 0.60835
+gauss_narrow_root_spectral__feature_mean 0.68329 0.60833
+hard_shared_spectral__feature_mean 0.68997 0.60806
+gauss_medium_root_spectral__feature_mean 0.69121 0.60793
+gauss_wide_log_spectral__global_mean 0.68405 0.60744
+gauss_narrow_log_spectral__global_mean 0.68923 0.60735
+gauss_narrow_root_spectral__global_mean 0.68329 0.6072
+linear_root_spectral__global_mean 0.68175 0.6071
+gauss_medium_log_spectral__feature_mean 0.68933 0.60635
+hard_legacy_spectral__global_mean 0.71271 0.60634
+gauss_wide_log_spectral__feature_mean 0.68405 0.60623
+linear_log_spectral__native 0.69531 0.60609
+gauss_medium_log_spectral__native 0.68933 0.60593
+gauss_narrow_log_spectral__native 0.68923 0.60592
+linear_root_spectral__feature_mean 0.68175 0.60582
+hard_legacy_spectral__feature_l2 0.71271 0.60566
+gauss_narrow_root_spectral__feature_l2 0.68329 0.60539
+linear_log_spectral__global_mean 0.69531 0.60526
+gauss_medium_root_spectral__global_mean 0.69121 0.60464
+gauss_medium_log_spectral__global_l2 0.68933 0.60462
+hard_legacy_spectral__global_l2 0.71271 0.60426
+gauss_medium_log_spectral__global_mean 0.68933 0.60419
+gauss_narrow_log_spectral__feature_mean 0.68923 0.60398
+gauss_narrow_log_spectral__global_l2 0.68923 0.60395
+hard_shared_spectral__global_l2 0.68997 0.60382
+hard_legacy_spectral__feature_mean 0.71271 0.60329
+linear_root_spectral__feature_l2 0.68175 0.60272
+hard_shared_spectral__native 0.68997 0.60087
+gauss_wide_log_spectral__global_l2 0.68405 0.6008
+gauss_narrow_root_spectral__global_l2 0.68329 0.59899
+gauss_wide_root_spectral__feature_l2 0.67567 0.59819
+linear_root_spectral__global_l2 0.68175 0.59746
+gauss_medium_root_spectral__global_l2 0.69121 0.59719
+gauss_narrow_root_spectral__native 0.68329 0.59614
+gauss_medium_root_spectral__native 0.69121 0.59426
+gauss_wide_root_spectral__global_l2 0.67567 0.5934
+linear_root_spectral__native 0.68175 0.59311
+gauss_wide_log_spectral__native 0.68405 0.59097
+hard_legacy_spectral__native 0.71271 0.5903
+gauss_wide_root_spectral__native 0.67567 0.58308
+PRIMARY [{'method': 'gauss_medium_log_spectral__global_l2', 'reference': 'hard_legacy_spectral__global_mean', 'day_wins': 2, 'comparison': {'candidate': 'gauss_medium_log_spectral__global_l2', 'reference': 'hard_legacy_spectral__global_mean', 'family': 'benchmark', 'cohort': 'day', 'delta_v': -0.0017286426872166194, 'lower95': -0.017175934817910802, 'upper95': 0.01573937475462022, 'lower97_5': -0.019739176105597497, 'upper97_5': 0.01782664168896595, 'family_lower': -0.03121403474768653, 'family_upper': 0.028720940047480423}, 'full_point_loss': 0.023385361764435064, 'cross_day_success': False, 'acceptable_observed_full_tradeoff': False}, {'method': 'gauss_medium_mix_medoids__feature_l2', 'reference': 'linear_mix_medoids__native', 'day_wins': 3, 'comparison': {'candidate': 'gauss_medium_mix_medoids__feature_l2', 'reference': 'linear_mix_medoids__native', 'family': 'benchmark', 'cohort': 'day', 'delta_v': -0.003990497811839133, 'lower95': -0.03210423837559446, 'upper95': 0.021828309597863093, 'lower97_5': -0.03602691071687857, 'upper97_5': 0.023927254598940753, 'family_lower': -0.05062607230732182, 'family_upper': 0.03258956596980342}, 'full_point_loss': 0.04307736085850378, 'cross_day_success': False, 'acceptable_observed_full_tradeoff': False}]
+ROBUSTNESS ['gauss_medium_log_spectral__global_l2', 'gauss_medium_mix_medoids__feature_l2', 'hard_legacy_spectral__global_l2', 'gauss_narrow_mix_medoids__feature_l2', 'linear_mix_medoids__native']

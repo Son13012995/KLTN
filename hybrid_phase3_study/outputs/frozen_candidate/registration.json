@@ -1,0 +1,55 @@
+{
+  "source_hashes": {
+    "selected_model.py": "bac85a8cbdedbdab8ee678823334ac61295880e6c1a5cf23e365bd9323d3dcbc",
+    "finalize_candidate.py": "af9efd9de7640ba2e50d3fe3f88e9a7018806d7b042644f4b11fbb67d332cfd0"
+  },
+  "fixed_method": "coassociation0.5_ridge_labels",
+  "seed_blocks": [
+    [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    [
+      601,
+      602,
+      603,
+      604,
+      605
+    ],
+    [
+      701,
+      702,
+      703,
+      704,
+      705
+    ],
+    [
+      801,
+      802,
+      803,
+      804,
+      805
+    ],
+    [
+      901,
+      902,
+      903,
+      904,
+      905
+    ],
+    [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ]
+  ],
+  "reason": "Check reproducibility and sensitivity to independent random initializations. No hyperparameters change.",
+  "retrospective": true,
+  "original_result_sha256": "5212500ebea11b8d04e83faa1ef4df0bef63c2b5cb7059971a73d4640261f531",
+  "created_utc": "2026-10-18T02:01:22.410078+00:00"
+}

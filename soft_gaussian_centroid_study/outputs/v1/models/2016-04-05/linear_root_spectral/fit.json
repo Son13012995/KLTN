@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-05",
+  "profile": {
+    "name": "linear_root_spectral",
+    "raw": "soft3",
+    "bins": 3,
+    "shared": true,
+    "weighting": "sqrt",
+    "backend": "spectral"
+  },
+  "seconds": 1.0874610000000757,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:07:05.037997+00:00",
+  "files": {
+    "model.joblib": "a83ea43c21849b646ffcb91f15c2bc093992a8f0cb7b1d61df441817c79f693c",
+    "assignments.npz": "27e73141c7ff30594032a9e3346a67b9d97f88a30b0e76dca96a487a69cc9589"
+  }
+}

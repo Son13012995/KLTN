@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "spec": {
+    "name": "coassociation0_ridge_labels",
+    "fusion": "coassociation",
+    "global_fraction": 0,
+    "transfer": "ridge_labels",
+    "weights": "clip",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0.5
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:57:11.299964+00:00",
+  "files": {
+    "model.joblib": "da207c2973c3d343b466266cde1caf2eab5027f1c27c5add700a23eea79382f0",
+    "assignments.npz": "5933bc9a22df2532e56f05a1dc3717e666e9f72b3df91de2d1487e1e08e150ce"
+  }
+}

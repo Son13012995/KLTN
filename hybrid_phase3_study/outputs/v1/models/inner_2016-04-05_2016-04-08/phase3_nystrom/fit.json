@@ -1,0 +1,18 @@
+{
+  "split": "inner_2016-04-05_2016-04-08",
+  "spec": {
+    "name": "phase3_nystrom",
+    "fusion": "graph",
+    "global_fraction": 0,
+    "transfer": "nystrom"
+  },
+  "seconds": 0.454588499997044,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:50:52.563139+00:00",
+  "nystrom_train_operator_reconstruction_error": 3.452099717193846e-16,
+  "minimum_retained_eigenvalue": 0.48720535550758415,
+  "files": {
+    "model.joblib": "ce5c1689a39598528111036012a86d324e33214b73f109f73dab063272086f36",
+    "assignments.npz": "3085d9d8e7c7cc41aedcb0b8074c097ba3e7308fa7a81e7337c7e2bf7af31f52"
+  }
+}

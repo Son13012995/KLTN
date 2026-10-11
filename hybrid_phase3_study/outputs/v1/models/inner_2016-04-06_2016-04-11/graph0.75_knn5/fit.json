@@ -1,0 +1,21 @@
+{
+  "split": "inner_2016-04-06_2016-04-11",
+  "spec": {
+    "name": "graph0.75_knn5",
+    "fusion": "graph",
+    "global_fraction": 0.75,
+    "transfer": "knn5",
+    "weights": "clip",
+    "ridge": 1,
+    "transfer_global_fraction": 0.5
+  },
+  "seconds": 0.36380170000484213,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:51:24.092826+00:00",
+  "nystrom_train_operator_reconstruction_error": 3.608224830031759e-16,
+  "minimum_retained_eigenvalue": 0.46754562740878547,
+  "files": {
+    "model.joblib": "7e84fa308aab274b4b22a5d5bbb21b77fd562e269d121e3868bf762c1863f43e",
+    "assignments.npz": "eaca19e8849c9a5736e1a356cbc0d3af125b64f46dab741e56b509a3499886ed"
+  }
+}

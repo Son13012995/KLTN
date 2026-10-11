@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-05",
+  "spec": {
+    "name": "joint_global",
+    "fusion": "coassociation",
+    "global_fraction": 0.5,
+    "transfer": "ridge_labels",
+    "weights": "clip",
+    "ridge": 1.0,
+    "transfer_global_fraction": 1
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T02:02:48.680622+00:00",
+  "files": {
+    "model.joblib": "cd881d81308052652def2548ddda1bc21f291d29111bb5cf673ae0a7f3805c02",
+    "assignments.npz": "dfff0a3752ff84c4cc3ea7ea9ead162863b4f8e1574b17d4870bdeb25f6484e0"
+  }
+}

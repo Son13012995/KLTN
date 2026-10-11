@@ -1,0 +1,20 @@
+{
+  "split": "inner_2016-04-06_2016-04-08",
+  "spec": {
+    "name": "distance0.25_knn5",
+    "fusion": "distance",
+    "global_fraction": 0.25,
+    "transfer": "knn5",
+    "ridge": 1,
+    "transfer_global_fraction": 0.5
+  },
+  "seconds": 0.4236321999997017,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:51:18.922011+00:00",
+  "nystrom_train_operator_reconstruction_error": 4.579669976578771e-16,
+  "minimum_retained_eigenvalue": 0.5042066410256884,
+  "files": {
+    "model.joblib": "c03eb8ffd8236d769d53cbdf4cbeee2772835e408356c73dc78798f0b0a2c91c",
+    "assignments.npz": "bac6b01833968e71e9f5fa6cb02e28d68295b5a704274e7a3dde52175f88655f"
+  }
+}

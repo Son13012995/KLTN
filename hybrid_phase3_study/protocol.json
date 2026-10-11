@@ -1,0 +1,448 @@
+{
+  "name": "hybrid_phase3_v1",
+  "date_local": "2026-10-18",
+  "objective": "Keep the midpoint-three-phase representation central, combine it with global Hellinger graphlet structure, and improve BOTH full-cohort and heldout-day V in one coherent fit/predict model.",
+  "status": "Retrospective exploration; all previous source data and scores have already been inspected.",
+  "methods": [
+    {
+      "name": "phase3_baseline",
+      "fusion": "graph",
+      "global_fraction": 0,
+      "transfer": "knn5"
+    },
+    {
+      "name": "phase3_nystrom",
+      "fusion": "graph",
+      "global_fraction": 0,
+      "transfer": "nystrom"
+    },
+    {
+      "name": "phase3_global_average",
+      "fusion": "graph",
+      "global_fraction": 0,
+      "transfer": "global_average",
+      "weights": "day"
+    },
+    {
+      "name": "graph0.1_knn5",
+      "fusion": "graph",
+      "global_fraction": 0.1,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.1_nystrom",
+      "fusion": "graph",
+      "global_fraction": 0.1,
+      "transfer": "nystrom",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.1_ridge_labels",
+      "fusion": "graph",
+      "global_fraction": 0.1,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.1_ridge_embedding",
+      "fusion": "graph",
+      "global_fraction": 0.1,
+      "transfer": "ridge_embedding",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.1_global_average",
+      "fusion": "graph",
+      "global_fraction": 0.1,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_knn5",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_nystrom",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "nystrom",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_ridge_labels",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_ridge_embedding",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "ridge_embedding",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_global_average",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.5_knn5",
+      "fusion": "graph",
+      "global_fraction": 0.5,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.5_nystrom",
+      "fusion": "graph",
+      "global_fraction": 0.5,
+      "transfer": "nystrom",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.5_ridge_labels",
+      "fusion": "graph",
+      "global_fraction": 0.5,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.5_ridge_embedding",
+      "fusion": "graph",
+      "global_fraction": 0.5,
+      "transfer": "ridge_embedding",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.5_global_average",
+      "fusion": "graph",
+      "global_fraction": 0.5,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.75_knn5",
+      "fusion": "graph",
+      "global_fraction": 0.75,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.75_nystrom",
+      "fusion": "graph",
+      "global_fraction": 0.75,
+      "transfer": "nystrom",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.75_ridge_labels",
+      "fusion": "graph",
+      "global_fraction": 0.75,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.75_ridge_embedding",
+      "fusion": "graph",
+      "global_fraction": 0.75,
+      "transfer": "ridge_embedding",
+      "weights": "clip",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.75_global_average",
+      "fusion": "graph",
+      "global_fraction": 0.75,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.1_nystrom",
+      "fusion": "distance",
+      "global_fraction": 0.1,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.1_ridge_labels",
+      "fusion": "distance",
+      "global_fraction": 0.1,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.1_knn5",
+      "fusion": "distance",
+      "global_fraction": 0.1,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.25_nystrom",
+      "fusion": "distance",
+      "global_fraction": 0.25,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.25_ridge_labels",
+      "fusion": "distance",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.25_knn5",
+      "fusion": "distance",
+      "global_fraction": 0.25,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.5_nystrom",
+      "fusion": "distance",
+      "global_fraction": 0.5,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.5_ridge_labels",
+      "fusion": "distance",
+      "global_fraction": 0.5,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "distance0.5_knn5",
+      "fusion": "distance",
+      "global_fraction": 0.5,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.1_nystrom",
+      "fusion": "consensus",
+      "global_fraction": 0.1,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.1_ridge_labels",
+      "fusion": "consensus",
+      "global_fraction": 0.1,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.1_knn5",
+      "fusion": "consensus",
+      "global_fraction": 0.1,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.25_nystrom",
+      "fusion": "consensus",
+      "global_fraction": 0.25,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.25_ridge_labels",
+      "fusion": "consensus",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.25_knn5",
+      "fusion": "consensus",
+      "global_fraction": 0.25,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.5_nystrom",
+      "fusion": "consensus",
+      "global_fraction": 0.5,
+      "transfer": "nystrom",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.5_ridge_labels",
+      "fusion": "consensus",
+      "global_fraction": 0.5,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "consensus0.5_knn5",
+      "fusion": "consensus",
+      "global_fraction": 0.5,
+      "transfer": "knn5",
+      "ridge": 1,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "graph0.25_rootridge0.1",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "ridge": 0.1,
+      "transfer_global_fraction": 1
+    },
+    {
+      "name": "graph0.25_rootridge1",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "ridge": 1,
+      "transfer_global_fraction": 1
+    },
+    {
+      "name": "graph0.25_rootridge10",
+      "fusion": "graph",
+      "global_fraction": 0.25,
+      "transfer": "ridge_labels",
+      "ridge": 10,
+      "transfer_global_fraction": 1
+    }
+  ],
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "clusters": 11,
+  "primary": "graph0.25_nystrom",
+  "nested_candidates": [
+    "phase3_baseline",
+    "phase3_nystrom",
+    "phase3_global_average",
+    "graph0.1_knn5",
+    "graph0.1_nystrom",
+    "graph0.1_ridge_labels",
+    "graph0.1_ridge_embedding",
+    "graph0.1_global_average",
+    "graph0.25_knn5",
+    "graph0.25_nystrom",
+    "graph0.25_ridge_labels",
+    "graph0.25_ridge_embedding",
+    "graph0.25_global_average",
+    "graph0.5_knn5",
+    "graph0.5_nystrom",
+    "graph0.5_ridge_labels",
+    "graph0.5_ridge_embedding",
+    "graph0.5_global_average",
+    "graph0.75_knn5",
+    "graph0.75_nystrom",
+    "graph0.75_ridge_labels",
+    "graph0.75_ridge_embedding",
+    "graph0.75_global_average",
+    "distance0.1_nystrom",
+    "distance0.1_ridge_labels",
+    "distance0.1_knn5",
+    "distance0.25_nystrom",
+    "distance0.25_ridge_labels",
+    "distance0.25_knn5",
+    "distance0.5_nystrom",
+    "distance0.5_ridge_labels",
+    "distance0.5_knn5",
+    "consensus0.1_nystrom",
+    "consensus0.1_ridge_labels",
+    "consensus0.1_knn5",
+    "consensus0.25_nystrom",
+    "consensus0.25_ridge_labels",
+    "consensus0.25_knn5",
+    "consensus0.5_nystrom",
+    "consensus0.5_ridge_labels",
+    "consensus0.5_knn5",
+    "graph0.25_rootridge0.1",
+    "graph0.25_rootridge1",
+    "graph0.25_rootridge10"
+  ],
+  "nested_selection": "For each heldout outer day, use four inner validation days. Two policies: highest mean day V; constrained highest mean day V among candidates whose mean train-cohort V is >= phase3_baseline minus 0.005. All activity labels enter only scoring and this explicitly labeled hyperparameter-selection step.",
+  "representations": "Temporal: exact legacy midpoint-three-phase TF-IDF. Global: train-IDF L1 histogram square-root embedding. No new raw data, test-day vocabulary fitting or target-day adaptation.",
+  "fusion": "graph: weighted normalized kNN self-tuning affinities. distance: local graph on weighted squared Euclidean distances of both views. consensus: temporal affinity plus co-assignment affinity of five global Hellinger PAM models, all train-only.",
+  "extensions": "5NN control; normalized-adjacency Nystrom extension into the same learned graph coordinates; ridge regression to training cluster assignments or graph coordinates (pseudo-targets, never activity labels); weighted mean global similarity to learned clusters.",
+  "success": "Primary must gain >=0.005 full V and >=0.01 day V over exact phase3_baseline, with positive 97.5% two-sided conditional paired-bootstrap lower bounds for both endpoints. Also report day V versus prior strongest root mixture 0.6732568190677227, and all candidates' joint/Pareto results; never claim simultaneous improvement by taking full/day numbers from different models.",
+  "bootstrap": {
+    "repetitions": 5000,
+    "seed": 20261020
+  },
+  "limits": [
+    "Five previously explored days; no external confirmation.",
+    "Known 11 clusters, presegmented clips, known object map.",
+    "Unsupervised fitting, supervised inner model selection.",
+    "Bootstrap conditional on fixed models; repeated exploratory selection remains a limitation.",
+    "Nystrom uses train graph and individual query only; does not reconstruct the whole graph including test batch.",
+    "Consensus fusion and ridge transfer are composed classical techniques, not claimed as a new published algorithm."
+  ],
+  "frozen_utc": "2026-10-18T01:49:10.002Z"
+}

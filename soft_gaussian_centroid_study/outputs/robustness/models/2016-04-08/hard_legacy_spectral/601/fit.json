@@ -1,0 +1,24 @@
+{
+  "split": "2016-04-08",
+  "profile": {
+    "name": "hard_legacy_spectral",
+    "raw": "hard3",
+    "bins": 3,
+    "weighting": "legacy32",
+    "backend": "spectral"
+  },
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "seconds": 0.9269556999997803,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:12:39.077391+00:00",
+  "files": {
+    "model.joblib": "7099bf4cea84817b90496efafd0d45d0bad748624d4530071b31716196a72517",
+    "assignments.npz": "aba8da6f7632640b0ce8a31e75c8bff51e08d1369633c72c6265f887548763e5"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-07",
+  "spec": {
+    "name": "phase3_baseline",
+    "fusion": "graph",
+    "global_fraction": 0,
+    "transfer": "knn5"
+  },
+  "seconds": 0.6178502000038861,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:50:05.945910+00:00",
+  "nystrom_train_operator_reconstruction_error": 4.345482307321902e-16,
+  "minimum_retained_eigenvalue": 0.5465431181481745,
+  "files": {
+    "model.joblib": "d3133583d3b2d6f2ebc2837583b53038d53fcb957f5c1456a17e88a248673fc1",
+    "assignments.npz": "9f7fe8abd04c356d0bde9ce4be01fe89895aabd9c27e3bfd6a6583abda5ec9a9"
+  }
+}

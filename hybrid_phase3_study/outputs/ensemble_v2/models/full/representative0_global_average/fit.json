@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "spec": {
+    "name": "representative0_global_average",
+    "fusion": "representative",
+    "global_fraction": 0,
+    "transfer": "global_average",
+    "weights": "day",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0.5
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:57:11.079473+00:00",
+  "files": {
+    "model.joblib": "e9db7c57dbc8bcb761594f80331cd53565fa1889ad022fdcdb430a9244813bb5",
+    "assignments.npz": "74952d20067b8d48b55baf95b09c1cf9c1c1251c857d2268e7bae411d62cc705"
+  }
+}

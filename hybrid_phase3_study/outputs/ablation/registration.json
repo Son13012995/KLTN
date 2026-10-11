@@ -1,0 +1,44 @@
+{
+  "source_sha256": "6c873e2cb1130d3014b376ecd1733c42c173c2979b61f4c696bb34573e4c9395",
+  "methods": [
+    [
+      "phase_phase",
+      0,
+      0
+    ],
+    [
+      "phase_joint",
+      0,
+      0.5
+    ],
+    [
+      "joint_phase",
+      0.5,
+      0
+    ],
+    [
+      "joint_global",
+      0.5,
+      1
+    ],
+    [
+      "global_global",
+      1,
+      1
+    ],
+    [
+      "global_joint",
+      1,
+      0.5
+    ],
+    [
+      "joint_joint",
+      0.5,
+      0.5
+    ]
+  ],
+  "purpose": "Fixed ablation of the selected 0.5/0.5 consensus and 0.5/0.5 transfer; no tuning.",
+  "registered_after_selection": true,
+  "candidate_sha256": "5212500ebea11b8d04e83faa1ef4df0bef63c2b5cb7059971a73d4640261f531",
+  "created_utc": "2026-10-18T02:02:48.114305+00:00"
+}

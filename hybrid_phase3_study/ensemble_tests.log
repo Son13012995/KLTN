@@ -1,0 +1,9 @@
+test_cluster_name_permutation_has_no_effect (__main__.EnsembleTests.test_cluster_name_permutation_has_no_effect) ... ok
+test_identical_members_preserve_partition (__main__.EnsembleTests.test_identical_members_preserve_partition) ... ok
+test_transfer_queries_are_independent (__main__.EnsembleTests.test_transfer_queries_are_independent) ... ok
+test_zero_global_weight_does_not_depend_on_global_partition (__main__.EnsembleTests.test_zero_global_weight_does_not_depend_on_global_partition) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.349s
+
+OK

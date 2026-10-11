@@ -1,0 +1,20 @@
+{
+  "candidates": [
+    "gauss_medium_log_spectral__global_l2",
+    "gauss_medium_mix_medoids__feature_l2",
+    "hard_legacy_spectral__global_l2",
+    "gauss_narrow_mix_medoids__feature_l2",
+    "linear_mix_medoids__native"
+  ],
+  "seed_starts": [
+    601,
+    701,
+    801,
+    901,
+    1001
+  ],
+  "selected_after_exploration": "gauss_narrow_mix_medoids__feature_l2",
+  "acceptable_full_point_loss": false,
+  "no_hyperparameter_changes": true,
+  "created_utc": "2026-10-20T09:09:57.259750+00:00"
+}

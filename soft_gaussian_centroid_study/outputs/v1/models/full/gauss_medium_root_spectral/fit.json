@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "gauss_medium_root_spectral",
+    "raw": "gauss_medium",
+    "bins": 3,
+    "shared": true,
+    "weighting": "sqrt",
+    "backend": "spectral"
+  },
+  "seconds": 1.1379951000001256,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:07:00.943610+00:00",
+  "files": {
+    "model.joblib": "ff91405b6fdf53dc147381236f2c73795963998ba42dd1bc97084ff8c7cf7203",
+    "assignments.npz": "b05078bb7518c92b3d2333d3f83f66860153d726503c6d7de44c3f3c7a217422"
+  }
+}

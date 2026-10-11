@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-06",
+  "profile": {
+    "name": "gauss_medium_log_spectral",
+    "raw": "gauss_medium",
+    "bins": 3,
+    "shared": true,
+    "weighting": "log",
+    "backend": "spectral"
+  },
+  "seconds": 1.0616084000000683,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:07:09.332289+00:00",
+  "files": {
+    "model.joblib": "bd2abf80e0380b63401ceb8a6eb463ad2b8206a3839c4d2a7f1033b81fe4a1e5",
+    "assignments.npz": "831fc3238489197829ba1b98ac643b81d7d871b5e3a55ed6dd68582c53e9b7db"
+  }
+}

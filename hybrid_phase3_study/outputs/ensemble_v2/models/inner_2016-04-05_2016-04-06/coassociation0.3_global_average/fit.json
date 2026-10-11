@@ -1,0 +1,18 @@
+{
+  "split": "inner_2016-04-05_2016-04-06",
+  "spec": {
+    "name": "coassociation0.3_global_average",
+    "fusion": "coassociation",
+    "global_fraction": 0.3,
+    "transfer": "global_average",
+    "weights": "day",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0.5
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:57:12.935159+00:00",
+  "files": {
+    "model.joblib": "d731275a38aa6c93d8238c48b2dcf7013238dfc21dbc49b81026c1193584984e",
+    "assignments.npz": "d70e90990bb15e17afa81165fb185fdd6623ce6c23dd53ce4632dd271569faa6"
+  }
+}

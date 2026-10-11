@@ -1,0 +1,20 @@
+{
+  "split": "2016-04-11",
+  "spec": {
+    "name": "consensus0.25_nystrom",
+    "fusion": "consensus",
+    "global_fraction": 0.25,
+    "transfer": "nystrom",
+    "ridge": 1,
+    "transfer_global_fraction": 0.5
+  },
+  "seconds": 0.7330395000026328,
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:50:36.615796+00:00",
+  "nystrom_train_operator_reconstruction_error": 4.996003610813204e-16,
+  "minimum_retained_eigenvalue": 0.49508874533376146,
+  "files": {
+    "model.joblib": "f4383ff22b69141ebd4924056376f78c3a6b72c407d4c6069231f07bad960e39",
+    "assignments.npz": "0b12d9e85bd6ce9edfb6c2d087bfee21a895990a56b4fe5a33396d8c1f739a6b"
+  }
+}

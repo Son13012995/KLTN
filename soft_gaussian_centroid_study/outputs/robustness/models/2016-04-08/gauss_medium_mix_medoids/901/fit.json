@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-08",
+  "profile": {
+    "name": "gauss_medium_mix_medoids",
+    "raw": "gauss_medium",
+    "bins": 3,
+    "shared": true,
+    "weighting": "sqrt",
+    "backend": "medoids",
+    "global_fraction": 0.75
+  },
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+  ],
+  "seconds": 1.331688700000086,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:12:48.716475+00:00",
+  "files": {
+    "model.joblib": "59dc3477cecd1b5c7bf6f955f74b7b49c9865dcccfad7f1729377acdbd5677c6",
+    "assignments.npz": "45b4c13828106bddcff5bd874bc01fa7e3d5072597df2339a054c3855ca2282a"
+  }
+}

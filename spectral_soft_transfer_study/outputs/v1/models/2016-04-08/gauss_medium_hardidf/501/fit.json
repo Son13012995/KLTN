@@ -1,0 +1,24 @@
+{
+  "split": "2016-04-08",
+  "profile": {
+    "name": "gauss_medium_hardidf",
+    "alpha": 1.0,
+    "min_df": 6,
+    "raw": "gauss_medium"
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 1.2129126999998334,
+  "labels_read": false,
+  "source": null,
+  "completed_utc": "2026-10-20T09:36:28.275641+00:00",
+  "files": {
+    "model.joblib": "71ebbf15fcd5cd17bfe8f95a68bc47af1995f41b25777a03baccf6a3dc8e64f1",
+    "assignments.npz": "ad29b08737fb8269422d318aa0474efe514e8737594678594b9c07dd4ebe0dfd"
+  }
+}

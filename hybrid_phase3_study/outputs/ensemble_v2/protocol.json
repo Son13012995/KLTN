@@ -1,0 +1,161 @@
+{
+  "name": "phase3_consensus_v2",
+  "status": "Retrospective extension after viewing all v1 results; not a new external validation.",
+  "reason": "Direct graph fusion reduced full-cohort V. Consolidate the three-phase partitions before fusing global evidence.",
+  "methods": [
+    {
+      "name": "representative0_knn5",
+      "fusion": "representative",
+      "global_fraction": 0,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "representative0_global_average",
+      "fusion": "representative",
+      "global_fraction": 0,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "representative0_ridge_labels",
+      "fusion": "representative",
+      "global_fraction": 0,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0_knn5",
+      "fusion": "coassociation",
+      "global_fraction": 0,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0_global_average",
+      "fusion": "coassociation",
+      "global_fraction": 0,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0_ridge_labels",
+      "fusion": "coassociation",
+      "global_fraction": 0,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.15_knn5",
+      "fusion": "coassociation",
+      "global_fraction": 0.15,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.15_global_average",
+      "fusion": "coassociation",
+      "global_fraction": 0.15,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.15_ridge_labels",
+      "fusion": "coassociation",
+      "global_fraction": 0.15,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.3_knn5",
+      "fusion": "coassociation",
+      "global_fraction": 0.3,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.3_global_average",
+      "fusion": "coassociation",
+      "global_fraction": 0.3,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.3_ridge_labels",
+      "fusion": "coassociation",
+      "global_fraction": 0.3,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.5_knn5",
+      "fusion": "coassociation",
+      "global_fraction": 0.5,
+      "transfer": "knn5",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.5_global_average",
+      "fusion": "coassociation",
+      "global_fraction": 0.5,
+      "transfer": "global_average",
+      "weights": "day",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    },
+    {
+      "name": "coassociation0.5_ridge_labels",
+      "fusion": "coassociation",
+      "global_fraction": 0.5,
+      "transfer": "ridge_labels",
+      "weights": "clip",
+      "ridge": 1.0,
+      "transfer_global_fraction": 0.5
+    }
+  ],
+  "ensemble_seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "primary": "coassociation0.15_global_average",
+  "no_final_random_seed": true,
+  "fixed_design": "Five existing phase-three fits and five existing global Hellinger fits. Representative maximizes mean ARI to the other phase-three fits without ground truth. Average-linkage agglomeration of 1-coassociation yields exactly 11 clusters. Three existing heldout transfer rules.",
+  "success": "Same-model full V > phase3 baseline and macro-day V > phase3 baseline, with conditional paired CI and selection caveats reported.",
+  "limits": [
+    "Five previously explored days; no external confirmation.",
+    "Known 11 clusters, presegmented clips, known object map.",
+    "Unsupervised fitting, supervised inner model selection.",
+    "Bootstrap conditional on fixed models; repeated exploratory selection remains a limitation.",
+    "Nystrom uses train graph and individual query only; does not reconstruct the whole graph including test batch.",
+    "Consensus fusion and ridge transfer are composed classical techniques, not claimed as a new published algorithm."
+  ]
+}

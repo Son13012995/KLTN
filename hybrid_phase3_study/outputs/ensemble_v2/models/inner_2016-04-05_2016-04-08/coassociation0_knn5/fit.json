@@ -1,0 +1,18 @@
+{
+  "split": "inner_2016-04-05_2016-04-08",
+  "spec": {
+    "name": "coassociation0_knn5",
+    "fusion": "coassociation",
+    "global_fraction": 0,
+    "transfer": "knn5",
+    "weights": "clip",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0.5
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:57:12.907841+00:00",
+  "files": {
+    "model.joblib": "52a35dd41eae4829c4a7c51ce186174cdfd384cc71961f532e6a8efe57edc735",
+    "assignments.npz": "c835e485a5d9e21d25e98dfadb48ed73fbdaec98126b078ae03a0a0e1982c1c4"
+  }
+}

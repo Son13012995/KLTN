@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-08",
+  "profile": {
+    "name": "linear_mix_medoids",
+    "raw": "soft3",
+    "bins": 3,
+    "shared": true,
+    "weighting": "sqrt",
+    "backend": "medoids",
+    "global_fraction": 0.75
+  },
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+  ],
+  "seconds": 1.1253370000003997,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:12:43.814477+00:00",
+  "files": {
+    "model.joblib": "79f867e7879713543bfba500b20ce5d51202d1e7f04743e01ff43a3bd1ecc611",
+    "assignments.npz": "ed06d83c15a6ce648c6a5ff78c22e443332d7f653d8a4e204aed557f05ca1170"
+  }
+}

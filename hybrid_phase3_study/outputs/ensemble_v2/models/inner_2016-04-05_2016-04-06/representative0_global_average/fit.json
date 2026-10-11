@@ -1,0 +1,18 @@
+{
+  "split": "inner_2016-04-05_2016-04-06",
+  "spec": {
+    "name": "representative0_global_average",
+    "fusion": "representative",
+    "global_fraction": 0,
+    "transfer": "global_average",
+    "weights": "day",
+    "ridge": 1.0,
+    "transfer_global_fraction": 0.5
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-18T01:57:12.662093+00:00",
+  "files": {
+    "model.joblib": "5ee202598be9655bd2ba3b455ca5b3d3ff1e458075da14494eec6b2b32a27de7",
+    "assignments.npz": "c4f8c0c449822f851ffbd77679bc0088b08995a12847e6057c71f2c3e9330114"
+  }
+}

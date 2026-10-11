@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-07",
+  "profile": {
+    "name": "hard_shared_spectral",
+    "raw": "hard3",
+    "bins": 3,
+    "shared": true,
+    "weighting": "log",
+    "backend": "spectral"
+  },
+  "seconds": 1.1333279000000402,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:07:13.342069+00:00",
+  "files": {
+    "model.joblib": "054e14bdac8c27c6f955ee5f78cecff944dfb2d8044685ed106d3012fb93f0b0",
+    "assignments.npz": "97d28b3dc30edf5c3b61d97ead957f2d14651089625c2c8c6b2da6347085f3cb"
+  }
+}

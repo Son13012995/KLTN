@@ -1,0 +1,18 @@
+{
+  "primary": "preserve__mix25_g100",
+  "secondary": "preserve__mix25_g50",
+  "exploratory_best_preserve": "preserve__mix25_g50",
+  "exploratory_best_smooth": "blend25_df6__mix25_g50",
+  "needed": [
+    "preserve__mix25_g100",
+    "preserve__mix25_g50",
+    "preserve__mix25_g0",
+    "preserve__mix0_g0",
+    "preserve__native",
+    "blend25_df6__mix25_g50",
+    "pam_l2",
+    "pam_native"
+  ],
+  "posthoc_selection_disclosed": true,
+  "created_utc": "2026-10-20T09:38:34.561731+00:00"
+}

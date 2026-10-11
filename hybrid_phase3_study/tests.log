@@ -1,0 +1,12 @@
+test_all_transfer_modes_batch_independent (__main__.HybridTests.test_all_transfer_modes_batch_independent) ... ok
+test_consensus_permutation_invariant (__main__.HybridTests.test_consensus_permutation_invariant) ... ok
+test_distance_fusion_preserves_units (__main__.HybridTests.test_distance_fusion_preserves_units) ... ok
+test_graph_matches_legacy (__main__.HybridTests.test_graph_matches_legacy) ... ok
+test_nystrom_reproduces_train_operator (__main__.HybridTests.test_nystrom_reproduces_train_operator) ... ok
+test_ridge_solves_training_pseudo_targets (__main__.HybridTests.test_ridge_solves_training_pseudo_targets) ... ok
+test_zero_global_fraction_is_legacy (__main__.HybridTests.test_zero_global_fraction_is_legacy) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.127s
+
+OK

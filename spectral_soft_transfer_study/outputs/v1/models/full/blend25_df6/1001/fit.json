@@ -1,0 +1,24 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "blend25_df6",
+    "alpha": 0.25,
+    "min_df": 6,
+    "raw": "soft3"
+  },
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "seconds": 1.0722725999999057,
+  "labels_read": false,
+  "source": null,
+  "completed_utc": "2026-10-20T09:36:57.115685+00:00",
+  "files": {
+    "model.joblib": "7b56ade7a9ae01f6c8f89bb285f4e53260b8d2fbdebd9793d599b301afd127ad",
+    "assignments.npz": "b3c39394545d9465f153218df09765206aef230152c192e2f0522227b645fd8b"
+  }
+}

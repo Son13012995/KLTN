@@ -1,0 +1,174 @@
+{
+  "files": {
+    "soft_gaussian_centroid_study\\sg_common.py": "9a81f727d310578ee2a68f6b93549bc30c6552b0fb27d5e1586dbfa2da19cfde",
+    "soft_gaussian_centroid_study\\sg_core.py": "96a8230d35bfa74d20bf7b5ec4b90479566bb51bb94e4ae1fc4e52e2e2f88f55",
+    "soft_gaussian_centroid_study\\run.py": "8742fe942cfefc4b565cd4ccfc07c957bbfa4e08f8cff231a74e210f10608350",
+    "final_temporal_study\\core.py": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+    "final_temporal_study\\common.py": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+    "final_temporal_study\\outputs\\v1\\prepared.joblib": "80654eebef582fc7335db4289cf9a2ae6a52b139da7f4b2ebc5deff9ec3a2afc",
+    "final_temporal_study\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "cross_day_generalization\\cd_common.py": "d6c679dffd5a98cb05285d1ef0a660586662b41c916171c4c78e8cf492d50b79",
+    "cross_day_generalization\\cd_core.py": "735373dd7e42c716f4ee9d617073af010fecf8c758b2cbf622d64784256bf203",
+    "hybrid_phase3_study\\hybrid_common.py": "b81a4aa65c9033d0859821e107ca1b433fce0feb86fae25dbdf46317decdf1b0",
+    "classical_sequence_study\\core.py": "73ae9ab796ee1e9735a3b5151aa979e57f2b529c595ddffb4b9d855df38e2b80"
+  },
+  "protocol": {
+    "name": "soft_gaussian_centroid_v1",
+    "date_local": "2026-10-20",
+    "profiles": [
+      {
+        "name": "hard_legacy_spectral",
+        "raw": "hard3",
+        "bins": 3,
+        "weighting": "legacy32",
+        "backend": "spectral"
+      },
+      {
+        "name": "hard_shared_spectral",
+        "raw": "hard3",
+        "bins": 3,
+        "shared": true,
+        "weighting": "log",
+        "backend": "spectral"
+      },
+      {
+        "name": "linear_log_spectral",
+        "raw": "soft3",
+        "bins": 3,
+        "shared": true,
+        "weighting": "log",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_narrow_log_spectral",
+        "raw": "gauss_narrow",
+        "bins": 3,
+        "shared": true,
+        "weighting": "log",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_medium_log_spectral",
+        "raw": "gauss_medium",
+        "bins": 3,
+        "shared": true,
+        "weighting": "log",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_wide_log_spectral",
+        "raw": "gauss_wide",
+        "bins": 3,
+        "shared": true,
+        "weighting": "log",
+        "backend": "spectral"
+      },
+      {
+        "name": "linear_root_spectral",
+        "raw": "soft3",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "spectral"
+      },
+      {
+        "name": "linear_mix_medoids",
+        "raw": "soft3",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "medoids",
+        "global_fraction": 0.75
+      },
+      {
+        "name": "gauss_narrow_root_spectral",
+        "raw": "gauss_narrow",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_narrow_mix_medoids",
+        "raw": "gauss_narrow",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "medoids",
+        "global_fraction": 0.75
+      },
+      {
+        "name": "gauss_medium_root_spectral",
+        "raw": "gauss_medium",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_medium_mix_medoids",
+        "raw": "gauss_medium",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "medoids",
+        "global_fraction": 0.75
+      },
+      {
+        "name": "gauss_wide_root_spectral",
+        "raw": "gauss_wide",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "spectral"
+      },
+      {
+        "name": "gauss_wide_mix_medoids",
+        "raw": "gauss_wide",
+        "bins": 3,
+        "shared": true,
+        "weighting": "sqrt",
+        "backend": "medoids",
+        "global_fraction": 0.75
+      }
+    ],
+    "transfers": [
+      "native",
+      "global_mean",
+      "global_l2",
+      "feature_mean",
+      "feature_l2"
+    ],
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "sigma": {
+      "narrow": 0.08333333333333333,
+      "medium": 0.16666666666666666,
+      "wide": 0.3333333333333333
+    },
+    "primary": "gauss_medium_log_spectral__global_l2",
+    "secondary": "gauss_medium_mix_medoids__feature_l2",
+    "decision": "Compare fixed primary and secondary against hard_legacy_spectral__global_mean, hard_legacy_spectral__native, linear_mix_medoids__native. Claim cross-day superiority only with a positive conditional 97.5% paired interval, +0.01 V and >=4/5 day wins; full-cohort point loss must not exceed .005 to call the observed tradeoff acceptable. Do not call this a noninferiority proof.",
+    "gaussian": "t=(start+end)/(2*frames); centers=(1/6,1/2,5/6); weights=softmax(-(t-center)^2/(2*sigma^2)). Preserve unit occurrence mass. No truncation or activity labels.",
+    "vocabulary": "Gaussian tails are positive in every bin. Use global train-only df>=6 and shared IDF for Gaussian and matched hard/linear controls, rather than counting arbitrarily small Gaussian tails as independent phase observations.",
+    "weights": "Centroids use equal total weights for training days, normalized within each cluster. L2 changes only the stored mean direction; it does not reassign train clusters.",
+    "nested": "Choose among all 70 candidates by mean four-inner-day V; second policy also requires mean inner train V >= hard legacy baseline minus .005. Inner human labels used explicitly for selection, outer labels excluded.",
+    "robustness": "After scoring, freeze the primary, secondary, normalization-only control and best joint Gaussian candidate with full V loss <=.005 (if none, best Gaussian day candidate); run five further fixed 5-seed blocks 601..605 through 1001..1005. No parameter changes.",
+    "bootstrap": {
+      "repetitions": 5000,
+      "seed": 20261020
+    },
+    "limits": [
+      "Retrospective study on the same previously explored five days.",
+      "Fixed K=11 and provided clip boundaries.",
+      "Conditional recording bootstrap does not include refitting or model-selection uncertainty.",
+      "Normalized mean argmax is cosine assignment, not a fitted general von Mises-Fisher mixture."
+    ]
+  },
+  "created_utc": "2026-10-20T09:06:45.886116+00:00"
+}

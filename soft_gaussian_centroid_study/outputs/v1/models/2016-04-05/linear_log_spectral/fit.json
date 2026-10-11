@@ -1,0 +1,18 @@
+{
+  "split": "2016-04-05",
+  "profile": {
+    "name": "linear_log_spectral",
+    "raw": "soft3",
+    "bins": 3,
+    "shared": true,
+    "weighting": "log",
+    "backend": "spectral"
+  },
+  "seconds": 1.027936800000134,
+  "labels_read": false,
+  "completed_utc": "2026-10-20T09:07:03.766099+00:00",
+  "files": {
+    "model.joblib": "67d9a74bc1fe648a9fe08b7e0e904093e05cd84770cd72c4d0f06f2f83e5a2c0",
+    "assignments.npz": "fbe05ed28e4ec431ea5648ec53134e9f0ca158d81b533aaed2b0b50b14186918"
+  }
+}
