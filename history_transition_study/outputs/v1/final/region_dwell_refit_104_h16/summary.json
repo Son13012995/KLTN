@@ -1,0 +1,17 @@
+{
+  "method": "region_dwell_refit",
+  "seed": 104,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.3357425293997357,
+  "event_brier": 0.13372594326955525,
+  "forgetting": 0.06507790628034171,
+  "initial_seconds_including_data_load": 2.240503799999715,
+  "update_seconds": 2.82176310000159,
+  "prediction_seconds": 0.13805410000077245,
+  "wall_seconds": 5.675103999999919,
+  "model_bytes": 15562,
+  "updates": 16
+}

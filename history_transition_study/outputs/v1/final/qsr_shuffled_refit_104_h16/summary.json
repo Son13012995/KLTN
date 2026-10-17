@@ -1,0 +1,17 @@
+{
+  "method": "qsr_shuffled_refit",
+  "seed": 104,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.3117592751268494,
+  "event_brier": 0.13107845285141873,
+  "forgetting": 0.0642619167543278,
+  "initial_seconds_including_data_load": 3.3225514000005205,
+  "update_seconds": 32.527257500001724,
+  "prediction_seconds": 0.5927123000010397,
+  "wall_seconds": 37.17795780000051,
+  "model_bytes": 178773,
+  "updates": 16
+}

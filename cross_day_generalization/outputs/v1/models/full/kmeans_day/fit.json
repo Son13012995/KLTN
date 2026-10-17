@@ -1,0 +1,27 @@
+{
+  "split": "full",
+  "spec": {
+    "name": "kmeans_day",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "kmeans",
+    "weights": "day",
+    "transfer": "centroid"
+  },
+  "seconds": 2.5060899000018253,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:08.699544+00:00",
+  "features_kept": 2875,
+  "test_discarded_mass": 0.127317732111479,
+  "day_weight_sums": {
+    "2016-04-05": 98.60000000000001,
+    "2016-04-06": 98.60000000000002,
+    "2016-04-07": 98.60000000000004,
+    "2016-04-08": 98.60000000000005,
+    "2016-04-11": 98.6
+  },
+  "files": {
+    "model.joblib": "b25f7dc538fa793bbe43e1112db309b8416c1635ac84d189d9f2a2bac51811de",
+    "assignments.npz": "a8e70c007263e110de0dcbeaac28410ebe005fff2e31937d21216afe366ff64e"
+  }
+}

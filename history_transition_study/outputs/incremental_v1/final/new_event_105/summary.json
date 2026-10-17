@@ -1,0 +1,23 @@
+{
+  "seed": 105,
+  "target": "new_event",
+  "brier": 0.308658319450867,
+  "forgetting": 0.004238350171570426,
+  "windows": 2397,
+  "recordings": 81,
+  "incremental_update_cpu_seconds": 0.15625,
+  "replay_reference_update_cpu_seconds": 6.25,
+  "incremental_update_wall_seconds": 0.11036130000866251,
+  "replay_reference_update_wall_seconds": 6.365948499995284,
+  "cpu_saving_fraction": 0.975,
+  "initial_model_bytes": 2465502,
+  "final_model_bytes": 2468796,
+  "max_pending_new_windows": 75,
+  "old_replay_windows_in_deployed_model": 0,
+  "forecast_probability_checks": 2397,
+  "max_probability_difference": 0.0,
+  "updates": 16,
+  "decoder_global_keys": 2,
+  "decoder_markov_keys": 78,
+  "decoder_state_keys": 229
+}

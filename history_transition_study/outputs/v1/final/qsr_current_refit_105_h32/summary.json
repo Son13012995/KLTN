@@ -1,0 +1,17 @@
+{
+  "method": "qsr_current_refit",
+  "seed": 105,
+  "horizon": 32,
+  "phase": "final",
+  "windows": 2127,
+  "recordings": 71,
+  "brier": 0.36240400962581193,
+  "event_brier": 0.149333564567351,
+  "forgetting": 0.010985598973689892,
+  "initial_seconds_including_data_load": 2.607479599999351,
+  "update_seconds": 6.235267300002306,
+  "prediction_seconds": 0.11536829999931797,
+  "wall_seconds": 9.47059949999948,
+  "model_bytes": 45043,
+  "updates": 16
+}

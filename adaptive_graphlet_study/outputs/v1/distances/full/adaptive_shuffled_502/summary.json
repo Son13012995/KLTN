@@ -1,0 +1,18 @@
+{
+  "method": "adaptive_shuffled",
+  "split": "full",
+  "noise_scale_train": 0.028823394853161908,
+  "seconds": 10.564329400000133,
+  "mean_segments": 8.338742393509127,
+  "segments_quantiles": [
+    1.0,
+    4.0,
+    6.0,
+    10.0,
+    56.0
+  ],
+  "distance_sha256": "f9245243da1d0dab4d1e672bb389297102ce1a5785bd8ffb8fa136ccd85233cd",
+  "encoded_sha256": "6a2e15b67638d98f9e66559fbf4e78720a8afc948364e2c86b82aed7f11a2cac",
+  "peak_process_rss_bytes_sampled": 505024512,
+  "labels_read": false
+}

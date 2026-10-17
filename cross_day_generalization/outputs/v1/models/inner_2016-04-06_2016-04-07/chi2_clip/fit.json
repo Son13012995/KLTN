@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-06_2016-04-07",
+  "spec": {
+    "name": "chi2_clip",
+    "encoding": "root",
+    "metric": "chi2",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "medoid"
+  },
+  "seconds": 0.6875150999985635,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:50.485804+00:00",
+  "features_kept": 1811,
+  "test_discarded_mass": 0.21763132431834403,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "300f1447d241cde92b77d1382596d0f06aa890ff56f1451f3610074272e50b40",
+    "assignments.npz": "ec3bdbdbe1b65a6ae3563370ec363c678467f794a14436e31245f86463675dd6"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-07",
+  "spec": {
+    "name": "average_centroid",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "average",
+    "weights": "clip",
+    "transfer": "centroid"
+  },
+  "seconds": 0.3516564999954426,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:52.932551+00:00",
+  "features_kept": 2750,
+  "test_discarded_mass": 0.21342494082879668,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-06": 175.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "39891c15234b9e3fc51ab7834e61e17309ce2d4fa9d5f023da0052c8bd240cc6",
+    "assignments.npz": "a35887bd886fb0277115375bc7c882765837b6e9169756578ced74b9412d09dd"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "method": "v7_refit",
+  "seed": 102,
+  "phase": "final",
+  "windows": 4524,
+  "brier": {
+    "16": 0.30624626232813545,
+    "32": 0.3382535536198786
+  },
+  "forgetting": {
+    "16": 0.0084187148203555,
+    "32": -0.0067897075345448865
+  },
+  "initial_seconds_including_data_load": 4.074023299999681,
+  "update_seconds": 15.524277699999402,
+  "prediction_seconds": 4.4264026000028025,
+  "wall_seconds": 26.357611599999473,
+  "model_bytes": 8247930,
+  "updates": 16
+}

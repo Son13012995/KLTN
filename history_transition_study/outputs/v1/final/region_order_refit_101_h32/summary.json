@@ -1,0 +1,17 @@
+{
+  "method": "region_order_refit",
+  "seed": 101,
+  "horizon": 32,
+  "phase": "final",
+  "windows": 2127,
+  "recordings": 71,
+  "brier": 0.35072131318528965,
+  "event_brier": 0.1387870486997891,
+  "forgetting": 0.020380681804434142,
+  "initial_seconds_including_data_load": 2.1762864000002082,
+  "update_seconds": 4.313032599999133,
+  "prediction_seconds": 0.14878200000111974,
+  "wall_seconds": 7.123750599999767,
+  "model_bytes": 41460,
+  "updates": 16
+}

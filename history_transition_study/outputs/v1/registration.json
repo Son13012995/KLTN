@@ -1,0 +1,122 @@
+{
+  "registered_utc": "2026-10-13T06:25:04.030841+00:00",
+  "code": {
+    "protocol.json": "f74c2f48fe9e6382a2053dd7e274b4279180b6e5547d2f51c467d0b1e83b9f3c",
+    "study.py": "4feacddc0addcb8339d6eff94529ccedac482dd45ec22273fb3b26174a64365e",
+    "test_study.py": "28d4c260e2441f8d26578cf90a9bfc27051d3bf973a2b3efaddc3277b09f1fd4"
+  },
+  "v8_code": {
+    "common.py": "99fe5f6e245bb1fe2f610702320c2d18ea3925c010b5fb2c761810c7ab9a5fed",
+    "data.py": "0375a8b10cbeab796799b6c97cf99771a82908597a8800d8b2314c643143f744",
+    "graphlets.py": "90b5c83dff2d77a906bc977d945f309f6f4497a86198400d169519c5b6b10222",
+    "models.py": "6c3ede29f7f03a5dcbd2f56b9258a584a6a6a8c744efe739393219da9b92ce9e",
+    "runner.py": "3660c209b8e74beb938e01bc39f849ccde2430136efda8c84c7c147b11f8ef22",
+    "protocol.json": "615dcf30ea4ae32c2be75b461b3ef07bde0b84f2b3e263d4d3fcf1f1b116e20e"
+  },
+  "v8_evaluation_sha256": "049d023a858b54b32db2e99103cfebbc746774ea3d6f7176210fab3228bf8333",
+  "source_manifest_sha256": "9f8e60f7f89b1867c34be0f95763169176eea39bf5ff1cdf2b5217e962138b21",
+  "split_sha256": "f8bd070b46dea59a2b36f486ec7170b2f1a79e1820ac09717e5ba54dcb9acc41",
+  "protocol": {
+    "study": "Leeds history diagnostic, first new geometric interaction, v1",
+    "status": "retrospective diagnostic; not a new-method success claim",
+    "source": "Original Leeds Kitchen skeleton, robot poses and 14 automatic object centres; frozen V8 causal caches",
+    "split_source": "../v8_predictive_structure/outputs/v2/final_splits.json",
+    "development_train_day": "2016-04-05",
+    "development_select_day": "2016-04-06",
+    "final_days": [
+      "2016-04-07",
+      "2016-04-08",
+      "2016-04-11"
+    ],
+    "reserve_original_audit_and_anchor": true,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "history_steps": 16,
+    "stride": 8,
+    "horizons": [
+      16,
+      32
+    ],
+    "primary_horizon": 16,
+    "target": "First object different from current raw region that occupies at least three consecutive FUTURE observations, with confirmation complete within the horizon; if currently none, first object. Otherwise no_new_object_within_horizon (index 14).",
+    "persistence_steps": 3,
+    "unknown_policy": "Exclude a sample/horizon if any past-window or full future observation is unknown, any frame gap occurs, or the full horizon is unavailable. Never call a censored window no-event.",
+    "target_limitations": "Geometric proximity proxy, not verified contact or semantic action. Clip boundaries known. No linking discontinuous clips. A new event is relative to current region, not all previously visited objects.",
+    "memory_windows": 2048,
+    "per_recording_windows": 16,
+    "update_recordings": 5,
+    "logit_C_grid": [
+      0.03,
+      0.3,
+      3.0,
+      30.0
+    ],
+    "logit_max_iter": 2000,
+    "logit_tol": 1e-05,
+    "logit_features": [
+      "region_dwell",
+      "region_bag",
+      "region_order",
+      "region_shuffled",
+      "qsr_current",
+      "qsr_bag",
+      "qsr_order",
+      "qsr_shuffled"
+    ],
+    "logit_modes": [
+      "fixed",
+      "refit"
+    ],
+    "feature_notes": "Shared base is current region crossed with dwell bins 1,2,4,8,16,32,+ plus current-specific log dwell. Region bag is 16-frame histogram; order is 16 one-hot regions. Shuffled control deterministically permutes the first 15 past observations in BOTH training and inference and preserves current. QSR current includes existing causal median and one-step motion; QSR bag adds past mean; QSR order adds four ordered four-step means. QSR shuffle permutes cached causal features, not a raw-video ablation.",
+    "logit_selection": "For each feature family, select C using mean across five seeds of April06 recording-macro Brier with frozen April05 model. Same C for fixed/refit and H32. Primary history candidate selected from region_order,qsr_order on development score. Best reference selected from all development fixed controls except shuffled controls and ordered candidates; V7 refit and decoder-only also run in development with their prescribed update schedules.",
+    "baseline_methods": [
+      "no_transition",
+      "global_prior",
+      "markov_duration",
+      "v7_frozen",
+      "v7_refit",
+      "decoder_only"
+    ],
+    "baseline_adaptation": "Reuse frozen V8 unsupervised encoders, but retrain every decoder on the new ONE-HOT event target. V7 refit retains its growing all-past protocol; markov/global/decoder-only use bounded memory. Initial V7 full-clip representations are fit only on completed training clips; inference uses causal prefix graphlets.",
+    "primary_metric": "Multiclass Brier sum_k(p_k-onehot_k)^2, average windows per recording then recordings, average seeds within each recording. Class14 is no-new-event, not the old occupancy none class.",
+    "secondary_metrics": [
+      "binary event Brier without factor 2",
+      "multiclass log loss",
+      "conditional destination accuracy and log loss on real events",
+      "joint argmax event-object recall",
+      "event-alert precision/recall at event probability >=0.5",
+      "each day",
+      "current-object versus current-none",
+      "H32",
+      "audit forgetting",
+      "wall time and model size"
+    ],
+    "uncertainty": "5000 paired recording bootstrap replicates with seed 8102, seeds averaged within recording; CI is conditional on chosen configurations and historical dataset, not a multiplicity-corrected discovery guarantee",
+    "decision": "Evidence to investigate temporal structure requires selected ordered model to reduce H16 Brier >=5% relative to region_dwell and improve on its corresponding unordered control with paired 95% CI lower gain >0; inspect richer current-QSR control too. Must report event metrics and all methods; better Brier alone is not sufficient robot utility or novelty. Failure does not prove no historical information exists.",
+    "prohibited": [
+      "semantic action labels in training or configuration selection",
+      "future observations in inference",
+      "configuration choice on final days",
+      "comparison of new Brier numbers directly with old occupancy Brier",
+      "synthetic benchmark data",
+      "claiming an existing context/history predictor is novel"
+    ],
+    "required_checks": [
+      "future mutation invariance",
+      "semantic labels ignored",
+      "recording separation",
+      "full-horizon censoring",
+      "persistence target examples",
+      "probability normalization and impossible current object masked",
+      "bounded memory",
+      "snapshot equivalence",
+      "recompute saved scores",
+      "unchanged V8 hashes"
+    ]
+  }
+}

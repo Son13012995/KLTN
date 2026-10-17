@@ -1,0 +1,18 @@
+{
+  "method": "adaptive_shuffled",
+  "split": "2016-04-06",
+  "noise_scale_train": 0.029237954723071075,
+  "seconds": 9.004530700000032,
+  "mean_segments": 8.267748478701826,
+  "segments_quantiles": [
+    1.0,
+    4.0,
+    6.0,
+    10.0,
+    56.0
+  ],
+  "distance_sha256": "32673e99e7e6b5b884b00021b1f1e89d35f722b0f64ed301c0187d03c522ccdc",
+  "encoded_sha256": "96998fbfd3bdc5d3f8a40a18f74cf5d2ae82e1b4cb1857c69ad603067cddda9f",
+  "peak_process_rss_bytes_sampled": 487350272,
+  "labels_read": false
+}

@@ -1,0 +1,17 @@
+{
+  "method": "region_bag_refit",
+  "seed": 101,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.3207299388549445,
+  "event_brier": 0.13307678611102305,
+  "forgetting": 0.061588090299205034,
+  "initial_seconds_including_data_load": 2.1095322999999553,
+  "update_seconds": 3.1807126999983666,
+  "prediction_seconds": 0.1782954000036625,
+  "wall_seconds": 5.97755909999978,
+  "model_bytes": 16256,
+  "updates": 16
+}

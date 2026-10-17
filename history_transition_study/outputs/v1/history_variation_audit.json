@@ -1,0 +1,23 @@
+{
+  "development_train": {
+    "windows": 793,
+    "recordings": 23,
+    "constant_region_history_fraction": 0.5586380832282472,
+    "events_h16": 129,
+    "events_with_constant_history": 42
+  },
+  "development_validation": {
+    "windows": 2514,
+    "recordings": 63,
+    "constant_region_history_fraction": 0.48727128082736676,
+    "events_h16": 500,
+    "events_with_constant_history": 126
+  },
+  "final": {
+    "windows": 2397,
+    "recordings": 81,
+    "constant_region_history_fraction": 0.4572382144347101,
+    "events_h16": 486,
+    "events_with_constant_history": 65
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "method": "v7_refit_bounded",
+  "target": "new_event",
+  "seed": 105,
+  "phase": "final",
+  "brier": 0.3089935348670963,
+  "forgetting": 0.0019063504909508922,
+  "windows": 2397,
+  "recordings": 81,
+  "initial_fit_cpu_seconds": 0.5625,
+  "initial_fit_wall_seconds": 0.569723000000522,
+  "update_cpu_seconds": 4.484375,
+  "update_wall_seconds": 4.562576900003478,
+  "predict_wall_seconds": 1.4546167999578756,
+  "wall_seconds_excluding_initial": 6.737918899998476,
+  "model_bytes": 7784395,
+  "update_count": 16,
+  "max_memory_windows": 2048,
+  "max_fit_windows": 3307
+}

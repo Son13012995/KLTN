@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-05",
+  "spec": {
+    "name": "transfer_knn5_clip",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "knn5"
+  },
+  "seconds": 0.6009675999957835,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:24.333648+00:00",
+  "features_kept": 2122,
+  "test_discarded_mass": 0.17745979541845744,
+  "day_weight_sums": {
+    "2016-04-06": 175.0,
+    "2016-04-07": 36.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "c5c6f95ec1a2d5f5c0651b3abd0bcbfc548ecc7cdeb9e64d85a60f67891b84ae",
+    "assignments.npz": "a14b3e6657cb0c6d848726ebdaa2284d071cf18fc42a052183cd429d2214eac2"
+  }
+}

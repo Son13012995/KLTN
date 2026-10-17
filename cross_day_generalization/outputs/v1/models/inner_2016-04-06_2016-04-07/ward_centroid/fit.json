@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-06_2016-04-07",
+  "spec": {
+    "name": "ward_centroid",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "ward",
+    "weights": "clip",
+    "transfer": "centroid"
+  },
+  "seconds": 0.5065340000001015,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:52.749847+00:00",
+  "features_kept": 1811,
+  "test_discarded_mass": 0.21763132431834403,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "848b049aec3cea608ffadca86791f3028b9fd230fe9620c015bea5c5a98b5f60",
+    "assignments.npz": "bada8512b7e183aa40f07ce61fbb410d3bb57e87d87b54fa501845690745730a"
+  }
+}

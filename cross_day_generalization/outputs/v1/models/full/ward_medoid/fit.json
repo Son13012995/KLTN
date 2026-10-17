@@ -1,0 +1,27 @@
+{
+  "split": "full",
+  "spec": {
+    "name": "ward_medoid",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "ward",
+    "weights": "clip",
+    "transfer": "medoid"
+  },
+  "seconds": 1.4035541000048397,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:09.961348+00:00",
+  "features_kept": 2875,
+  "test_discarded_mass": 0.127317732111479,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-06": 175.0,
+    "2016-04-07": 36.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "09bc58dcdacfe2dee707898f54749673b62646d849d5289ce093bcddbb324a87",
+    "assignments.npz": "1aa9a7a4df9f7b6eda59d281b70f47c69c2433e27dbafd68f6f4aa84b9fd3975"
+  }
+}

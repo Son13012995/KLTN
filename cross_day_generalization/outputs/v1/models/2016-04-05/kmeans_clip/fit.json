@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-05",
+  "spec": {
+    "name": "kmeans_clip",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "kmeans",
+    "weights": "clip",
+    "transfer": "centroid"
+  },
+  "seconds": 1.7477762999988045,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:26.704634+00:00",
+  "features_kept": 2122,
+  "test_discarded_mass": 0.17745979541845744,
+  "day_weight_sums": {
+    "2016-04-06": 175.0,
+    "2016-04-07": 36.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "ba19e8d6a886012c5b84a36239236cc5d6c24ca7360f22bfda011fc4dee1ac4d",
+    "assignments.npz": "da76b93bed44e84dffeaaa82ec6ee00ca7e11d4d5766d881c0c993230d4367a8"
+  }
+}

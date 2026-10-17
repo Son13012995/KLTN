@@ -1,0 +1,17 @@
+{
+  "method": "qsr_bag_fixed",
+  "seed": 105,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.33593992113578053,
+  "event_brier": 0.1444465321231471,
+  "forgetting": 0.0,
+  "initial_seconds_including_data_load": 3.097182999999859,
+  "update_seconds": 0,
+  "prediction_seconds": 0.19407390000105806,
+  "wall_seconds": 3.8698247000002084,
+  "model_bytes": 75512,
+  "updates": 0
+}

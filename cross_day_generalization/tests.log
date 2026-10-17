@@ -1,0 +1,12 @@
+test_all_transfers_are_batch_independent (__main__.CrossDayTests.test_all_transfers_are_batch_independent) ... ok
+test_day_and_recording_weights (__main__.CrossDayTests.test_day_and_recording_weights) ... ok
+test_histogram_metrics_against_definitions (__main__.CrossDayTests.test_histogram_metrics_against_definitions) ... ok
+test_projection_uses_no_target_day (__main__.CrossDayTests.test_projection_uses_no_target_day) ... ok
+test_train_only_idf (__main__.CrossDayTests.test_train_only_idf) ... ok
+test_uniform_pam_reproduces_old (__main__.CrossDayTests.test_uniform_pam_reproduces_old) ... ok
+test_weighted_pam_swap_is_local_optimum (__main__.CrossDayTests.test_weighted_pam_swap_is_local_optimum) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.552s
+
+OK

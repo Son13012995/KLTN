@@ -1,0 +1,17 @@
+{
+  "method": "markov_duration",
+  "seed": 101,
+  "phase": "development",
+  "windows": 4754,
+  "brier": {
+    "16": 0.3223545540647768,
+    "32": 0.49862622155096026
+  },
+  "forgetting": {},
+  "initial_seconds_including_data_load": 2.0440481999994518,
+  "update_seconds": 0.18311330000142334,
+  "prediction_seconds": 0.1210759999930815,
+  "wall_seconds": 2.829881099999511,
+  "model_bytes": 23103,
+  "updates": 12
+}

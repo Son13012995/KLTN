@@ -1,0 +1,27 @@
+{
+  "split": "full",
+  "spec": {
+    "name": "transfer_knn5_day",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "day",
+    "transfer": "knn5"
+  },
+  "seconds": 0.8648203999982798,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:05.333110+00:00",
+  "features_kept": 2875,
+  "test_discarded_mass": 0.127317732111479,
+  "day_weight_sums": {
+    "2016-04-05": 98.60000000000001,
+    "2016-04-06": 98.60000000000002,
+    "2016-04-07": 98.60000000000004,
+    "2016-04-08": 98.60000000000005,
+    "2016-04-11": 98.6
+  },
+  "files": {
+    "model.joblib": "b7745ac23ecbbbc6ad26cc38cf0cc33fb12fa7bdceccf16b5c37d8af25e7031e",
+    "assignments.npz": "872a2279f87c0e266d2b9aa3be91acdad08fa74069e1e22ff28b2edddde49bf8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-06_2016-04-08",
+  "spec": {
+    "name": "transfer_centroid_clip",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "centroid"
+  },
+  "seconds": 0.5328316000013729,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:56.603523+00:00",
+  "features_kept": 1620,
+  "test_discarded_mass": 0.24219143886429026,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-07": 36.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "dee0028b3760dca8b14c66353f7d083edcfda11714e959847423fcd6ea99e72a",
+    "assignments.npz": "3016fd168ff3f7a8cc545d04377f527149c18c271a634a90740f0594f055d011"
+  }
+}

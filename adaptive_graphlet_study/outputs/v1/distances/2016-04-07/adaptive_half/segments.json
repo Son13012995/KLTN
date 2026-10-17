@@ -1,0 +1,8566 @@
+[
+  {
+    "clip_id": "vid1",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      12,
+      18,
+      20,
+      31,
+      33,
+      44,
+      46,
+      50,
+      56,
+      60,
+      63,
+      66,
+      74,
+      76,
+      79
+    ],
+    "penalty": 0.0599132677088253,
+    "adaptive_objective_before_control": 1.8237914839790674
+  },
+  {
+    "clip_id": "vid2",
+    "segments": 18,
+    "ends_atomic": [
+      2,
+      8,
+      11,
+      13,
+      17,
+      21,
+      24,
+      28,
+      35,
+      39,
+      43,
+      46,
+      49,
+      54,
+      57,
+      59,
+      61,
+      63
+    ],
+    "penalty": 0.056810093265187926,
+    "adaptive_objective_before_control": 2.093514974520077
+  },
+  {
+    "clip_id": "vid3",
+    "segments": 11,
+    "ends_atomic": [
+      13,
+      16,
+      21,
+      29,
+      43,
+      46,
+      56,
+      60,
+      74,
+      77,
+      80
+    ],
+    "penalty": 0.06008574623958179,
+    "adaptive_objective_before_control": 1.286925735388921
+  },
+  {
+    "clip_id": "vid4",
+    "segments": 28,
+    "ends_atomic": [
+      4,
+      6,
+      11,
+      13,
+      16,
+      19,
+      27,
+      30,
+      37,
+      47,
+      52,
+      57,
+      60,
+      72,
+      74,
+      76,
+      83,
+      89,
+      92,
+      96,
+      101,
+      103,
+      106,
+      108,
+      111,
+      118,
+      121,
+      124
+    ],
+    "penalty": 0.06609503754781106,
+    "adaptive_objective_before_control": 3.2950193749268415
+  },
+  {
+    "clip_id": "vid5",
+    "segments": 15,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      15,
+      18,
+      21,
+      25,
+      28,
+      30,
+      32,
+      34,
+      37
+    ],
+    "penalty": 0.04951240954911452,
+    "adaptive_objective_before_control": 1.5646220193482903
+  },
+  {
+    "clip_id": "vid6",
+    "segments": 15,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      22,
+      27,
+      30,
+      33,
+      37,
+      39,
+      44,
+      50,
+      53,
+      60,
+      68
+    ],
+    "penalty": 0.057857309041217185,
+    "adaptive_objective_before_control": 1.710705876795951
+  },
+  {
+    "clip_id": "vid7",
+    "segments": 5,
+    "ends_atomic": [
+      6,
+      11,
+      17,
+      20,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 0.4852437307578612
+  },
+  {
+    "clip_id": "vid8",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      14,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.5071939081277402
+  },
+  {
+    "clip_id": "vid9",
+    "segments": 4,
+    "ends_atomic": [
+      6,
+      21,
+      25,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.266968487800474
+  },
+  {
+    "clip_id": "vid10",
+    "segments": 13,
+    "ends_atomic": [
+      3,
+      10,
+      12,
+      14,
+      17,
+      19,
+      23,
+      25,
+      27,
+      29,
+      32,
+      59,
+      63
+    ],
+    "penalty": 0.056810093265187926,
+    "adaptive_objective_before_control": 1.276128327337559
+  },
+  {
+    "clip_id": "vid11",
+    "segments": 4,
+    "ends_atomic": [
+      6,
+      9,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.27551704673000876
+  },
+  {
+    "clip_id": "vid12",
+    "segments": 15,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      14,
+      18,
+      21,
+      25,
+      27,
+      35,
+      38,
+      40,
+      43,
+      45
+    ],
+    "penalty": 0.052196432255847365,
+    "adaptive_objective_before_control": 1.2211335033929744
+  },
+  {
+    "clip_id": "vid13",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.5502813662327537
+  },
+  {
+    "clip_id": "vid14",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.1355388748705871
+  },
+  {
+    "clip_id": "vid15",
+    "segments": 12,
+    "ends_atomic": [
+      3,
+      5,
+      10,
+      16,
+      25,
+      27,
+      31,
+      33,
+      35,
+      38,
+      40,
+      43
+    ],
+    "penalty": 0.05157305843821463,
+    "adaptive_objective_before_control": 0.9845883984481063
+  },
+  {
+    "clip_id": "vid16",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      20,
+      22,
+      27,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 0.3829663747971498
+  },
+  {
+    "clip_id": "vid17",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.0763525590722556
+  },
+  {
+    "clip_id": "vid18",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.09580742355461044
+  },
+  {
+    "clip_id": "vid19",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.343588592291455
+  },
+  {
+    "clip_id": "vid20",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.3042401356725823
+  },
+  {
+    "clip_id": "vid21",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.3009837848530787
+  },
+  {
+    "clip_id": "vid22",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      23,
+      25,
+      27,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.8083969827640289
+  },
+  {
+    "clip_id": "vid23",
+    "segments": 21,
+    "ends_atomic": [
+      2,
+      18,
+      21,
+      23,
+      25,
+      28,
+      30,
+      32,
+      38,
+      42,
+      47,
+      53,
+      55,
+      57,
+      61,
+      63,
+      65,
+      68,
+      70,
+      72,
+      74
+    ],
+    "penalty": 0.059016748310603134,
+    "adaptive_objective_before_control": 1.8707600126532942
+  },
+  {
+    "clip_id": "vid24",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.17007113094837512
+  },
+  {
+    "clip_id": "vid25",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      12,
+      14,
+      18,
+      27,
+      29,
+      32
+    ],
+    "penalty": 0.04752169380744305,
+    "adaptive_objective_before_control": 1.0901485748644615
+  },
+  {
+    "clip_id": "vid26",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      15,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.46322279637252206
+  },
+  {
+    "clip_id": "vid27",
+    "segments": 35,
+    "ends_atomic": [
+      2,
+      7,
+      10,
+      12,
+      23,
+      26,
+      28,
+      32,
+      37,
+      39,
+      41,
+      43,
+      45,
+      47,
+      52,
+      54,
+      61,
+      69,
+      72,
+      79,
+      83,
+      95,
+      97,
+      99,
+      101,
+      109,
+      113,
+      115,
+      118,
+      121,
+      126,
+      128,
+      130,
+      132,
+      135
+    ],
+    "penalty": 0.06726045278695737,
+    "adaptive_objective_before_control": 3.562005147824773
+  },
+  {
+    "clip_id": "vid28",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.6017026478482863
+  },
+  {
+    "clip_id": "vid29",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.22208678479262442
+  },
+  {
+    "clip_id": "vid30",
+    "segments": 10,
+    "ends_atomic": [
+      3,
+      10,
+      12,
+      14,
+      22,
+      25,
+      28,
+      30,
+      32,
+      37
+    ],
+    "penalty": 0.04951240954911452,
+    "adaptive_objective_before_control": 0.990559965494309
+  },
+  {
+    "clip_id": "vid31",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      12,
+      15,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.5463977507886053
+  },
+  {
+    "clip_id": "vid32",
+    "segments": 5,
+    "ends_atomic": [
+      4,
+      9,
+      11,
+      15,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.4377775306897207
+  },
+  {
+    "clip_id": "vid33",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      5,
+      11,
+      13,
+      15,
+      18,
+      20,
+      22,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.9683640360289081
+  },
+  {
+    "clip_id": "vid34",
+    "segments": 12,
+    "ends_atomic": [
+      3,
+      6,
+      12,
+      14,
+      16,
+      27,
+      29,
+      34,
+      38,
+      41,
+      43,
+      45
+    ],
+    "penalty": 0.052196432255847365,
+    "adaptive_objective_before_control": 0.8123445632619727
+  },
+  {
+    "clip_id": "vid35",
+    "segments": 12,
+    "ends_atomic": [
+      4,
+      8,
+      13,
+      25,
+      28,
+      30,
+      32,
+      42,
+      44,
+      48,
+      50,
+      60
+    ],
+    "penalty": 0.056141089247714576,
+    "adaptive_objective_before_control": 1.1408152799757927
+  },
+  {
+    "clip_id": "vid36",
+    "segments": 2,
+    "ends_atomic": [
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.09097740659105845
+  },
+  {
+    "clip_id": "vid37",
+    "segments": 12,
+    "ends_atomic": [
+      3,
+      6,
+      10,
+      13,
+      17,
+      20,
+      22,
+      24,
+      27,
+      32,
+      34,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 1.2019230624756985
+  },
+  {
+    "clip_id": "vid38",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.302210218864126
+  },
+  {
+    "clip_id": "vid39",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.2238546907653942
+  },
+  {
+    "clip_id": "vid40",
+    "segments": 13,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      15,
+      23,
+      26,
+      28,
+      30,
+      33,
+      39,
+      41
+    ],
+    "penalty": 0.050919989184182654,
+    "adaptive_objective_before_control": 1.0199509267885163
+  },
+  {
+    "clip_id": "vid41",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      9,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.3622724891692191
+  },
+  {
+    "clip_id": "vid42",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.4412655685554905
+  },
+  {
+    "clip_id": "vid43",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3556641789746503
+  },
+  {
+    "clip_id": "vid44",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      5,
+      36,
+      38,
+      40,
+      42,
+      44,
+      67,
+      69
+    ],
+    "penalty": 0.058057485770057905,
+    "adaptive_objective_before_control": 1.1388103152339437
+  },
+  {
+    "clip_id": "vid45",
+    "segments": 2,
+    "ends_atomic": [
+      4,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.12673201189154984
+  },
+  {
+    "clip_id": "vid46",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 0.06115827700234722
+  },
+  {
+    "clip_id": "vid47",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      17,
+      19,
+      21,
+      24,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.7715163168524939
+  },
+  {
+    "clip_id": "vid48",
+    "segments": 19,
+    "ends_atomic": [
+      4,
+      8,
+      12,
+      14,
+      16,
+      19,
+      22,
+      25,
+      27,
+      30,
+      33,
+      35,
+      37,
+      39,
+      42,
+      45,
+      47,
+      50,
+      55
+    ],
+    "penalty": 0.05494800121936111,
+    "adaptive_objective_before_control": 1.661546777963965
+  },
+  {
+    "clip_id": "vid49",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      10,
+      13,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.7191512864789265
+  },
+  {
+    "clip_id": "vid50",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      16,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.7377116058433355
+  },
+  {
+    "clip_id": "vid51",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.22455290041983322
+  },
+  {
+    "clip_id": "vid52",
+    "segments": 2,
+    "ends_atomic": [
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.04675463788281467
+  },
+  {
+    "clip_id": "vid53",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.42599069238339426
+  },
+  {
+    "clip_id": "vid54",
+    "segments": 24,
+    "ends_atomic": [
+      4,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      22,
+      25,
+      27,
+      30,
+      34,
+      36,
+      39,
+      41,
+      46,
+      48,
+      52,
+      54,
+      56,
+      58,
+      61,
+      65,
+      67
+    ],
+    "penalty": 0.05765416662351486,
+    "adaptive_objective_before_control": 2.5618971680860083
+  },
+  {
+    "clip_id": "vid55",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.4023105888605969
+  },
+  {
+    "clip_id": "vid56",
+    "segments": 10,
+    "ends_atomic": [
+      4,
+      6,
+      12,
+      14,
+      17,
+      22,
+      28,
+      30,
+      36,
+      40
+    ],
+    "penalty": 0.050581407478093185,
+    "adaptive_objective_before_control": 0.7729122924461055
+  },
+  {
+    "clip_id": "vid57",
+    "segments": 60,
+    "ends_atomic": [
+      3,
+      11,
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      36,
+      45,
+      48,
+      56,
+      58,
+      60,
+      63,
+      66,
+      69,
+      77,
+      80,
+      84,
+      86,
+      89,
+      94,
+      97,
+      99,
+      101,
+      104,
+      106,
+      109,
+      112,
+      114,
+      116,
+      122,
+      126,
+      131,
+      138,
+      141,
+      149,
+      151,
+      155,
+      160,
+      165,
+      167,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      187,
+      189,
+      193,
+      198,
+      202,
+      204,
+      207,
+      214,
+      218,
+      220,
+      222
+    ],
+    "penalty": 0.07408076884171313,
+    "adaptive_objective_before_control": 6.846631369361692
+  },
+  {
+    "clip_id": "vid58",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      10,
+      12,
+      14,
+      22,
+      24,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.6256820763110169
+  },
+  {
+    "clip_id": "vid59",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      6,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.08975975880994623
+  },
+  {
+    "clip_id": "vid60",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.058704702070060746
+  },
+  {
+    "clip_id": "vid61",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 0.1515108627138756
+  },
+  {
+    "clip_id": "vid62",
+    "segments": 7,
+    "ends_atomic": [
+      8,
+      10,
+      14,
+      16,
+      18,
+      20,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.4801008171366551
+  },
+  {
+    "clip_id": "vid63",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      14,
+      16,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.48946121048902025
+  },
+  {
+    "clip_id": "vid64",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.1737391214598107
+  },
+  {
+    "clip_id": "vid65",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.07419328039543882
+  },
+  {
+    "clip_id": "vid66",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.1663036895477244
+  },
+  {
+    "clip_id": "vid67",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.023529486319268794
+  },
+  {
+    "clip_id": "vid68",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.7834815284192829
+  },
+  {
+    "clip_id": "vid69",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.2800548323365684
+  },
+  {
+    "clip_id": "vid70",
+    "segments": 1,
+    "ends_atomic": [
+      2
+    ],
+    "penalty": 0.00950433876148861,
+    "adaptive_objective_before_control": 0.002324757878185091
+  },
+  {
+    "clip_id": "vid71",
+    "segments": 5,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      12,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.345748573453442
+  },
+  {
+    "clip_id": "vid72",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.47687010671743435
+  },
+  {
+    "clip_id": "vid73",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.0874580523478066
+  },
+  {
+    "clip_id": "vid74",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.15278860880239598
+  },
+  {
+    "clip_id": "vid75",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      10,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.3096701088146291
+  },
+  {
+    "clip_id": "vid76",
+    "segments": 2,
+    "ends_atomic": [
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.11532207364642098
+  },
+  {
+    "clip_id": "vid77",
+    "segments": 25,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      24,
+      27,
+      29,
+      31,
+      33,
+      39,
+      41,
+      45,
+      47,
+      49,
+      52,
+      55,
+      57,
+      59,
+      62,
+      64,
+      69,
+      72,
+      75,
+      77,
+      80,
+      85
+    ],
+    "penalty": 0.06091702271186732,
+    "adaptive_objective_before_control": 2.4807425038342887
+  },
+  {
+    "clip_id": "vid78",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.14829390446334295
+  },
+  {
+    "clip_id": "vid79",
+    "segments": 4,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.20986691381186803
+  },
+  {
+    "clip_id": "vid80",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      13,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.5931458901354967
+  },
+  {
+    "clip_id": "vid81",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      14,
+      22,
+      27,
+      30,
+      35,
+      37,
+      39,
+      43,
+      46,
+      48,
+      50,
+      55,
+      58,
+      61,
+      64,
+      68
+    ],
+    "penalty": 0.057857309041217185,
+    "adaptive_objective_before_control": 1.8666967030504888
+  },
+  {
+    "clip_id": "vid82",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.7944649053012458
+  },
+  {
+    "clip_id": "vid83",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      14,
+      18,
+      20,
+      22,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 0.6109141740282056
+  },
+  {
+    "clip_id": "vid84",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      5,
+      11,
+      13,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      30,
+      34,
+      36,
+      38,
+      45,
+      47,
+      50,
+      52,
+      54
+    ],
+    "penalty": 0.05469640035481862,
+    "adaptive_objective_before_control": 1.8114451496462074
+  },
+  {
+    "clip_id": "vid85",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      14,
+      18,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.550182491749123
+  },
+  {
+    "clip_id": "vid86",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      10,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.4024732874247719
+  },
+  {
+    "clip_id": "vid87",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10,
+      12,
+      14,
+      27,
+      30,
+      34,
+      36,
+      40,
+      42
+    ],
+    "penalty": 0.051250411495566535,
+    "adaptive_objective_before_control": 1.3722248119849676
+  },
+  {
+    "clip_id": "vid88",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      8,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.21661459302001573
+  },
+  {
+    "clip_id": "vid89",
+    "segments": 4,
+    "ends_atomic": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.2638813208291711
+  },
+  {
+    "clip_id": "vid90",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.3143933268943033
+  },
+  {
+    "clip_id": "vid91",
+    "segments": 10,
+    "ends_atomic": [
+      6,
+      8,
+      12,
+      14,
+      17,
+      23,
+      25,
+      27,
+      31,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 0.82083065722044
+  },
+  {
+    "clip_id": "vid92",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      6,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 0.18232949277044425
+  },
+  {
+    "clip_id": "vid93",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.4553262321414912
+  },
+  {
+    "clip_id": "vid94",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.3243044017261888
+  },
+  {
+    "clip_id": "vid95",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.18418785159248793
+  },
+  {
+    "clip_id": "vid96",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      15,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.3054966547505191
+  },
+  {
+    "clip_id": "vid97",
+    "segments": 18,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      15,
+      17,
+      20,
+      23,
+      27,
+      32,
+      35,
+      38,
+      40,
+      42,
+      45,
+      48,
+      51
+    ],
+    "penalty": 0.05391265204934997,
+    "adaptive_objective_before_control": 1.9293317308632456
+  },
+  {
+    "clip_id": "vid98",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.3393154093888828
+  },
+  {
+    "clip_id": "vid99",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.289105460198295
+  },
+  {
+    "clip_id": "vid100",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      7,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.2023655817197375
+  },
+  {
+    "clip_id": "vid101",
+    "segments": 57,
+    "ends_atomic": [
+      3,
+      6,
+      16,
+      20,
+      24,
+      26,
+      28,
+      38,
+      42,
+      45,
+      51,
+      54,
+      60,
+      70,
+      72,
+      75,
+      81,
+      83,
+      92,
+      94,
+      98,
+      100,
+      102,
+      106,
+      109,
+      111,
+      113,
+      116,
+      119,
+      123,
+      127,
+      130,
+      133,
+      147,
+      161,
+      164,
+      173,
+      175,
+      179,
+      192,
+      194,
+      197,
+      200,
+      203,
+      206,
+      208,
+      243,
+      272,
+      274,
+      280,
+      288,
+      293,
+      295,
+      297,
+      300,
+      306,
+      310
+    ],
+    "penalty": 0.0786590899799498,
+    "adaptive_objective_before_control": 6.775675826526733
+  },
+  {
+    "clip_id": "vid102",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      6,
+      10,
+      16,
+      18,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.6666106139379573
+  },
+  {
+    "clip_id": "vid103",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      13,
+      16,
+      25,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.48997013052481064
+  },
+  {
+    "clip_id": "vid104",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14,
+      16,
+      18,
+      27,
+      29,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 0.9242415029705584
+  },
+  {
+    "clip_id": "vid105",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      18,
+      21,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.7370016018347526
+  },
+  {
+    "clip_id": "vid106",
+    "segments": 38,
+    "ends_atomic": [
+      3,
+      7,
+      9,
+      11,
+      15,
+      17,
+      19,
+      22,
+      25,
+      27,
+      33,
+      35,
+      37,
+      40,
+      57,
+      61,
+      63,
+      65,
+      70,
+      77,
+      80,
+      82,
+      85,
+      88,
+      92,
+      96,
+      99,
+      121,
+      125,
+      127,
+      129,
+      131,
+      135,
+      138,
+      140,
+      146,
+      152,
+      156
+    ],
+    "penalty": 0.06924293070176758,
+    "adaptive_objective_before_control": 4.311776077280886
+  },
+  {
+    "clip_id": "vid107",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      14,
+      20,
+      22,
+      30,
+      32,
+      34
+    ],
+    "penalty": 0.048352970279728576,
+    "adaptive_objective_before_control": 0.667108301812162
+  },
+  {
+    "clip_id": "vid108",
+    "segments": 26,
+    "ends_atomic": [
+      4,
+      6,
+      9,
+      17,
+      27,
+      29,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      57,
+      59,
+      65,
+      67,
+      69,
+      71,
+      73,
+      75,
+      81,
+      92,
+      99,
+      101,
+      104
+    ],
+    "penalty": 0.06368324893214619,
+    "adaptive_objective_before_control": 2.736533492585357
+  },
+  {
+    "clip_id": "vid109",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      44,
+      46,
+      48
+    ],
+    "penalty": 0.053081375577064445,
+    "adaptive_objective_before_control": 0.6670957343807995
+  },
+  {
+    "clip_id": "vid110",
+    "segments": 11,
+    "ends_atomic": [
+      3,
+      5,
+      9,
+      12,
+      15,
+      17,
+      19,
+      24,
+      26,
+      28,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.7000898433184362
+  },
+  {
+    "clip_id": "vid111",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      12,
+      14,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.5110192076991772
+  },
+  {
+    "clip_id": "vid112",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.4813154342086853
+  },
+  {
+    "clip_id": "vid113",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.1879131246221124
+  },
+  {
+    "clip_id": "vid114",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      15,
+      17,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.4300085398370841
+  },
+  {
+    "clip_id": "vid115",
+    "segments": 8,
+    "ends_atomic": [
+      4,
+      7,
+      10,
+      13,
+      15,
+      18,
+      20,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.6631957112973699
+  },
+  {
+    "clip_id": "vid116",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.5607673333396488
+  },
+  {
+    "clip_id": "vid117",
+    "segments": 4,
+    "ends_atomic": [
+      5,
+      9,
+      19,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 0.22270273243465005
+  },
+  {
+    "clip_id": "vid118",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      6,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.06564564740589933
+  },
+  {
+    "clip_id": "vid119",
+    "segments": 8,
+    "ends_atomic": [
+      4,
+      6,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.503506621001315
+  },
+  {
+    "clip_id": "vid120",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.22573640427467784
+  },
+  {
+    "clip_id": "vid121",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.20992957063745998
+  },
+  {
+    "clip_id": "vid122",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      12,
+      14,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.5241422875805872
+  },
+  {
+    "clip_id": "vid123",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.509007946205662
+  },
+  {
+    "clip_id": "vid124",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      9,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3035041829799927
+  },
+  {
+    "clip_id": "vid125",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.14432583143913222
+  },
+  {
+    "clip_id": "vid126",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.1935977276826839
+  },
+  {
+    "clip_id": "vid127",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      12,
+      14,
+      16,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.7033357316220379
+  },
+  {
+    "clip_id": "vid128",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      31,
+      38,
+      41
+    ],
+    "penalty": 0.050919989184182654,
+    "adaptive_objective_before_control": 0.45544542546840633
+  },
+  {
+    "clip_id": "vid129",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      22,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 1.08122778204902
+  },
+  {
+    "clip_id": "vid130",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.24872507648390393
+  },
+  {
+    "clip_id": "vid131",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.45417001299342263
+  },
+  {
+    "clip_id": "vid132",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.11678828830398906
+  },
+  {
+    "clip_id": "vid133",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      14,
+      17,
+      22,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.35516717210326954
+  },
+  {
+    "clip_id": "vid134",
+    "segments": 1,
+    "ends_atomic": [
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.0012470287247450251
+  },
+  {
+    "clip_id": "vid135",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.06510044026708739
+  },
+  {
+    "clip_id": "vid136",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.34281362569432183
+  },
+  {
+    "clip_id": "vid137",
+    "segments": 1,
+    "ends_atomic": [
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.011005011706663126
+  },
+  {
+    "clip_id": "vid138",
+    "segments": 14,
+    "ends_atomic": [
+      3,
+      9,
+      12,
+      16,
+      18,
+      20,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37
+    ],
+    "penalty": 0.04951240954911452,
+    "adaptive_objective_before_control": 1.3230429592922008
+  },
+  {
+    "clip_id": "vid139",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      17,
+      22,
+      24,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.588050173954056
+  },
+  {
+    "clip_id": "vid140",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.10685960082854565
+  },
+  {
+    "clip_id": "vid141",
+    "segments": 7,
+    "ends_atomic": [
+      4,
+      9,
+      29,
+      31,
+      88,
+      92,
+      95
+    ],
+    "penalty": 0.062442133315643154,
+    "adaptive_objective_before_control": 0.6953083129288458
+  },
+  {
+    "clip_id": "vid142",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.5232480828559105
+  },
+  {
+    "clip_id": "vid143",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.15460978853155227
+  },
+  {
+    "clip_id": "vid144",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      17,
+      20,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.5794504477597077
+  },
+  {
+    "clip_id": "vid145",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.9180812209258619
+  },
+  {
+    "clip_id": "vid146",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      17,
+      19,
+      21,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.39779417532975064
+  },
+  {
+    "clip_id": "vid147",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      12,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.515859088189833
+  },
+  {
+    "clip_id": "vid148",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.1362435950927556
+  },
+  {
+    "clip_id": "vid149",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.6921764518394724
+  },
+  {
+    "clip_id": "vid150",
+    "segments": 14,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      21,
+      23,
+      26,
+      28,
+      31,
+      35,
+      37,
+      39,
+      45
+    ],
+    "penalty": 0.052196432255847365,
+    "adaptive_objective_before_control": 1.6294805326749668
+  },
+  {
+    "clip_id": "vid151",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      12,
+      14,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39,
+      41,
+      43
+    ],
+    "penalty": 0.05157305843821463,
+    "adaptive_objective_before_control": 1.317203192408518
+  },
+  {
+    "clip_id": "vid152",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      6,
+      9,
+      13,
+      16,
+      20,
+      22,
+      24,
+      26,
+      28,
+      31,
+      34,
+      39,
+      42,
+      45,
+      47
+    ],
+    "penalty": 0.05279269412713227,
+    "adaptive_objective_before_control": 1.5365810639766802
+  },
+  {
+    "clip_id": "vid153",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      10,
+      13,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.7564049253773454
+  },
+  {
+    "clip_id": "vid154",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      10,
+      13,
+      15,
+      17,
+      20,
+      22,
+      24,
+      26,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.933786515034012
+  },
+  {
+    "clip_id": "vid155",
+    "segments": 7,
+    "ends_atomic": [
+      4,
+      8,
+      10,
+      12,
+      17,
+      19,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.482021993784278
+  },
+  {
+    "clip_id": "vid156",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      6,
+      9,
+      11,
+      16,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.41396781894325757
+  },
+  {
+    "clip_id": "vid157",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.27826874010824876
+  },
+  {
+    "clip_id": "vid158",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.2757360182639508
+  },
+  {
+    "clip_id": "vid159",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.4245454242732903
+  },
+  {
+    "clip_id": "vid160",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 0.04462075099203544
+  },
+  {
+    "clip_id": "vid161",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.3429629886283252
+  },
+  {
+    "clip_id": "vid162",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      20,
+      24,
+      30,
+      32,
+      34,
+      36,
+      43,
+      48,
+      51,
+      56,
+      61,
+      63
+    ],
+    "penalty": 0.056810093265187926,
+    "adaptive_objective_before_control": 1.9434408974108088
+  },
+  {
+    "clip_id": "vid163",
+    "segments": 26,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      12,
+      16,
+      27,
+      30,
+      32,
+      34,
+      37,
+      40,
+      42,
+      45,
+      53,
+      55,
+      59,
+      64,
+      67,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86
+    ],
+    "penalty": 0.06107739719970323,
+    "adaptive_objective_before_control": 2.553422396026349
+  },
+  {
+    "clip_id": "vid164",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      10,
+      15,
+      21,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 0.2581260546083275
+  },
+  {
+    "clip_id": "vid165",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.5586401264394221
+  },
+  {
+    "clip_id": "vid166",
+    "segments": 3,
+    "ends_atomic": [
+      5,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.16274891152590942
+  },
+  {
+    "clip_id": "vid167",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.47221489541103334
+  },
+  {
+    "clip_id": "vid168",
+    "segments": 30,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11,
+      14,
+      19,
+      25,
+      27,
+      30,
+      33,
+      39,
+      42,
+      53,
+      66,
+      75,
+      80,
+      88,
+      92,
+      96,
+      99,
+      105,
+      107,
+      113,
+      116,
+      125,
+      128,
+      132,
+      136,
+      138
+    ],
+    "penalty": 0.06756182453154652,
+    "adaptive_objective_before_control": 3.077311257040657
+  },
+  {
+    "clip_id": "vid169",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.040470421517077276
+  },
+  {
+    "clip_id": "vid170",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      9,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.3332812190501506
+  },
+  {
+    "clip_id": "vid171",
+    "segments": 33,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      14,
+      17,
+      19,
+      22,
+      24,
+      26,
+      28,
+      34,
+      39,
+      54,
+      56,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      77,
+      82,
+      84,
+      99,
+      101,
+      108,
+      112,
+      115,
+      118,
+      120,
+      122,
+      125
+    ],
+    "penalty": 0.06620517358088208,
+    "adaptive_objective_before_control": 3.724557886597835
+  },
+  {
+    "clip_id": "vid172",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      28,
+      30,
+      45,
+      53,
+      58,
+      61,
+      64
+    ],
+    "penalty": 0.05702603256893165,
+    "adaptive_objective_before_control": 1.5615057862638566
+  },
+  {
+    "clip_id": "vid173",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      12,
+      14,
+      17,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 0.5412706202517482
+  },
+  {
+    "clip_id": "vid174",
+    "segments": 12,
+    "ends_atomic": [
+      3,
+      5,
+      34,
+      40,
+      56,
+      58,
+      60,
+      62,
+      64,
+      67,
+      69,
+      71
+    ],
+    "penalty": 0.058449279921261275,
+    "adaptive_objective_before_control": 1.1304762715850936
+  },
+  {
+    "clip_id": "vid175",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.4640421124167554
+  },
+  {
+    "clip_id": "vid176",
+    "segments": 3,
+    "ends_atomic": [
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.11311877409620807
+  },
+  {
+    "clip_id": "vid177",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      36,
+      39,
+      41,
+      43
+    ],
+    "penalty": 0.05157305843821463,
+    "adaptive_objective_before_control": 1.748784598303746
+  },
+  {
+    "clip_id": "vid178",
+    "segments": 17,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      12,
+      18,
+      32,
+      35,
+      37,
+      39,
+      42,
+      59,
+      62,
+      70,
+      77,
+      80,
+      82,
+      84
+    ],
+    "penalty": 0.06075475025705514,
+    "adaptive_objective_before_control": 1.288577665853191
+  },
+  {
+    "clip_id": "vid179",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      13,
+      15,
+      17,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.7311676164022116
+  },
+  {
+    "clip_id": "vid180",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.18407734536997583
+  },
+  {
+    "clip_id": "vid181",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      12,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.6936701710812125
+  },
+  {
+    "clip_id": "vid182",
+    "segments": 11,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 1.2333599945057332
+  },
+  {
+    "clip_id": "vid183",
+    "segments": 27,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      15,
+      25,
+      27,
+      29,
+      31,
+      34,
+      38,
+      49,
+      51,
+      53,
+      55,
+      58,
+      60,
+      62,
+      64,
+      66,
+      70,
+      72,
+      81,
+      85,
+      90,
+      92,
+      95
+    ],
+    "penalty": 0.062442133315643154,
+    "adaptive_objective_before_control": 2.6712848530246363
+  },
+  {
+    "clip_id": "vid184",
+    "segments": 14,
+    "ends_atomic": [
+      3,
+      5,
+      10,
+      12,
+      14,
+      16,
+      20,
+      25,
+      28,
+      31,
+      34,
+      36,
+      38,
+      41
+    ],
+    "penalty": 0.050919989184182654,
+    "adaptive_objective_before_control": 1.285491177073158
+  },
+  {
+    "clip_id": "vid185",
+    "segments": 16,
+    "ends_atomic": [
+      4,
+      6,
+      9,
+      15,
+      19,
+      21,
+      24,
+      27,
+      29,
+      33,
+      38,
+      40,
+      42,
+      53,
+      56,
+      59
+    ],
+    "penalty": 0.055910632354051304,
+    "adaptive_objective_before_control": 1.8158992031179755
+  },
+  {
+    "clip_id": "vid186",
+    "segments": 19,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      11,
+      13,
+      17,
+      19,
+      22,
+      28,
+      30,
+      32,
+      36,
+      39,
+      42,
+      44,
+      46,
+      48,
+      52,
+      54
+    ],
+    "penalty": 0.05469640035481862,
+    "adaptive_objective_before_control": 2.01004753716958
+  },
+  {
+    "clip_id": "vid187",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.5352034413897278
+  },
+  {
+    "clip_id": "vid188",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.2723756556394348
+  },
+  {
+    "clip_id": "vid189",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.12485552371872652
+  },
+  {
+    "clip_id": "vid190",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.2704029972815237
+  },
+  {
+    "clip_id": "vid191",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      18,
+      22,
+      29,
+      31,
+      34,
+      50
+    ],
+    "penalty": 0.05364112114874332,
+    "adaptive_objective_before_control": 0.8771081030191237
+  },
+  {
+    "clip_id": "vid192",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      12,
+      14,
+      20,
+      22,
+      25,
+      28,
+      31,
+      33
+    ],
+    "penalty": 0.047943630556843746,
+    "adaptive_objective_before_control": 0.9720717443871182
+  },
+  {
+    "clip_id": "vid193",
+    "segments": 31,
+    "ends_atomic": [
+      4,
+      6,
+      10,
+      17,
+      22,
+      24,
+      27,
+      29,
+      34,
+      36,
+      38,
+      53,
+      57,
+      79,
+      91,
+      94,
+      96,
+      98,
+      102,
+      105,
+      107,
+      114,
+      116,
+      121,
+      123,
+      127,
+      132,
+      134,
+      136,
+      139,
+      141
+    ],
+    "penalty": 0.06785671465824228,
+    "adaptive_objective_before_control": 3.3085361917156986
+  },
+  {
+    "clip_id": "vid194",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      13,
+      16,
+      18,
+      20,
+      22,
+      27,
+      29,
+      32,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 0.8486907677734215
+  },
+  {
+    "clip_id": "vid195",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      13,
+      16,
+      18,
+      20,
+      26,
+      29,
+      31,
+      33,
+      36,
+      38,
+      40
+    ],
+    "penalty": 0.050581407478093185,
+    "adaptive_objective_before_control": 1.7444986684373698
+  },
+  {
+    "clip_id": "vid196",
+    "segments": 41,
+    "ends_atomic": [
+      5,
+      10,
+      13,
+      18,
+      32,
+      35,
+      270,
+      273,
+      391,
+      458,
+      464,
+      482,
+      485,
+      488,
+      490,
+      496,
+      502,
+      511,
+      514,
+      532,
+      536,
+      555,
+      558,
+      570,
+      573,
+      575,
+      579,
+      582,
+      584,
+      586,
+      588,
+      591,
+      595,
+      597,
+      623,
+      626,
+      630,
+      633,
+      635,
+      638,
+      641
+    ],
+    "penalty": 0.08862017058834655,
+    "adaptive_objective_before_control": 5.372478557585216
+  },
+  {
+    "clip_id": "vid197",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.29164469740886767
+  },
+  {
+    "clip_id": "vid198",
+    "segments": 29,
+    "ends_atomic": [
+      6,
+      9,
+      14,
+      16,
+      19,
+      23,
+      27,
+      30,
+      38,
+      47,
+      55,
+      59,
+      62,
+      68,
+      70,
+      75,
+      77,
+      79,
+      88,
+      91,
+      95,
+      97,
+      106,
+      111,
+      118,
+      120,
+      124,
+      129,
+      132
+    ],
+    "penalty": 0.06695230807982096,
+    "adaptive_objective_before_control": 2.6900655084096345
+  },
+  {
+    "clip_id": "vid199",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.5561777395323881
+  },
+  {
+    "clip_id": "vid200",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      41,
+      43,
+      45,
+      47,
+      49
+    ],
+    "penalty": 0.053364104405935836,
+    "adaptive_objective_before_control": 0.8079185875887611
+  },
+  {
+    "clip_id": "vid201",
+    "segments": 10,
+    "ends_atomic": [
+      5,
+      10,
+      15,
+      27,
+      46,
+      54,
+      60,
+      65,
+      68,
+      70
+    ],
+    "penalty": 0.05825478215808389,
+    "adaptive_objective_before_control": 0.9560094525668368
+  },
+  {
+    "clip_id": "vid202",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      19,
+      35,
+      52,
+      55,
+      58
+    ],
+    "penalty": 0.0556762358360546,
+    "adaptive_objective_before_control": 1.018769100904429
+  },
+  {
+    "clip_id": "vid203",
+    "segments": 20,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      47,
+      51,
+      55,
+      59,
+      66,
+      69,
+      71,
+      73,
+      75,
+      80,
+      83
+    ],
+    "penalty": 0.060590534373368886,
+    "adaptive_objective_before_control": 2.4526243005082495
+  },
+  {
+    "clip_id": "vid204",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.21982027408189597
+  },
+  {
+    "clip_id": "vid205",
+    "segments": 1,
+    "ends_atomic": [
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 8.881784197001252e-16
+  },
+  {
+    "clip_id": "vid206",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 0.38816048502586165
+  },
+  {
+    "clip_id": "vid207",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.34388042384358913
+  },
+  {
+    "clip_id": "vid208",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      6,
+      12,
+      14,
+      16,
+      22,
+      24,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.4073646990422769
+  },
+  {
+    "clip_id": "vid209",
+    "segments": 21,
+    "ends_atomic": [
+      3,
+      6,
+      10,
+      13,
+      16,
+      18,
+      21,
+      27,
+      30,
+      32,
+      35,
+      38,
+      40,
+      42,
+      45,
+      51,
+      53,
+      56,
+      59,
+      61,
+      64
+    ],
+    "penalty": 0.05702603256893165,
+    "adaptive_objective_before_control": 1.7753710190603782
+  },
+  {
+    "clip_id": "vid210",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      5,
+      19,
+      21,
+      23,
+      26,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.5488446030650435
+  },
+  {
+    "clip_id": "vid211",
+    "segments": 59,
+    "ends_atomic": [
+      4,
+      8,
+      10,
+      22,
+      24,
+      26,
+      31,
+      33,
+      35,
+      37,
+      40,
+      42,
+      48,
+      62,
+      86,
+      90,
+      118,
+      127,
+      130,
+      136,
+      138,
+      140,
+      158,
+      169,
+      172,
+      177,
+      186,
+      190,
+      194,
+      197,
+      204,
+      209,
+      215,
+      218,
+      223,
+      226,
+      228,
+      230,
+      232,
+      241,
+      243,
+      246,
+      248,
+      251,
+      253,
+      261,
+      263,
+      265,
+      274,
+      278,
+      285,
+      293,
+      296,
+      299,
+      315,
+      318,
+      323,
+      327,
+      330
+    ],
+    "penalty": 0.0795163605119597,
+    "adaptive_objective_before_control": 7.319282190561312
+  },
+  {
+    "clip_id": "vid212",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.6213375258164267
+  },
+  {
+    "clip_id": "vid213",
+    "segments": 13,
+    "ends_atomic": [
+      2,
+      4,
+      18,
+      29,
+      31,
+      34,
+      36,
+      38,
+      42,
+      44,
+      46,
+      49,
+      51
+    ],
+    "penalty": 0.05391265204934997,
+    "adaptive_objective_before_control": 1.0106076836954503
+  },
+  {
+    "clip_id": "vid214",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.029675873839431627
+  },
+  {
+    "clip_id": "vid215",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10,
+      13,
+      20,
+      23,
+      25,
+      28,
+      30,
+      32
+    ],
+    "penalty": 0.04752169380744305,
+    "adaptive_objective_before_control": 1.0197260949819735
+  },
+  {
+    "clip_id": "vid216",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      12,
+      15,
+      28,
+      30,
+      33,
+      39
+    ],
+    "penalty": 0.050234253178790364,
+    "adaptive_objective_before_control": 1.0391665103059158
+  },
+  {
+    "clip_id": "vid217",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      19,
+      28,
+      30,
+      38
+    ],
+    "penalty": 0.0498780808835044,
+    "adaptive_objective_before_control": 0.3887881827848557
+  },
+  {
+    "clip_id": "vid218",
+    "segments": 17,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      14,
+      19,
+      22,
+      24,
+      27,
+      30,
+      32,
+      34,
+      46,
+      48,
+      51,
+      56,
+      58,
+      61
+    ],
+    "penalty": 0.056367736761606696,
+    "adaptive_objective_before_control": 1.5458761209502443
+  },
+  {
+    "clip_id": "vid219",
+    "segments": 17,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      26,
+      28,
+      30,
+      35,
+      37,
+      39,
+      41
+    ],
+    "penalty": 0.050919989184182654,
+    "adaptive_objective_before_control": 1.6446199731647564
+  },
+  {
+    "clip_id": "vid220",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      14,
+      16,
+      18,
+      24,
+      26,
+      31,
+      33,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 1.1747635541567947
+  },
+  {
+    "clip_id": "vid221",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      12,
+      15,
+      19,
+      24,
+      35,
+      48,
+      53
+    ],
+    "penalty": 0.05444009639902847,
+    "adaptive_objective_before_control": 0.7549994182279938
+  },
+  {
+    "clip_id": "vid222",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      16,
+      18,
+      24,
+      27,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 0.6547192520890462
+  },
+  {
+    "clip_id": "vid223",
+    "segments": 18,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      18,
+      23,
+      25,
+      29,
+      31,
+      42,
+      44,
+      46,
+      48,
+      55,
+      57
+    ],
+    "penalty": 0.0554377626531258,
+    "adaptive_objective_before_control": 1.2586733779213786
+  },
+  {
+    "clip_id": "vid224",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3052905283689933
+  },
+  {
+    "clip_id": "vid225",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.3971691694544504
+  },
+  {
+    "clip_id": "vid226",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.23089864333308197
+  },
+  {
+    "clip_id": "vid227",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      12,
+      15,
+      18,
+      21,
+      23,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.5211730466692965
+  },
+  {
+    "clip_id": "vid228",
+    "segments": 22,
+    "ends_atomic": [
+      2,
+      5,
+      12,
+      18,
+      22,
+      27,
+      29,
+      31,
+      34,
+      36,
+      40,
+      44,
+      52,
+      58,
+      61,
+      65,
+      70,
+      72,
+      77,
+      87,
+      90,
+      92
+    ],
+    "penalty": 0.06200214276192512,
+    "adaptive_objective_before_control": 2.250632638442312
+  },
+  {
+    "clip_id": "vid229",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.17091708436966033
+  },
+  {
+    "clip_id": "vid230",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.10136046209831859
+  },
+  {
+    "clip_id": "vid231",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3622330484713633
+  },
+  {
+    "clip_id": "vid232",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.0857265659723584
+  },
+  {
+    "clip_id": "vid233",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      10,
+      13,
+      15,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.5199594985042566
+  },
+  {
+    "clip_id": "vid234",
+    "segments": 15,
+    "ends_atomic": [
+      11,
+      23,
+      27,
+      29,
+      31,
+      40,
+      47,
+      50,
+      55,
+      58,
+      60,
+      63,
+      65,
+      68,
+      71
+    ],
+    "penalty": 0.058449279921261275,
+    "adaptive_objective_before_control": 1.421625166793071
+  },
+  {
+    "clip_id": "vid235",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      6,
+      11,
+      15,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.2692844192999895
+  },
+  {
+    "clip_id": "vid236",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.3401656266942921
+  },
+  {
+    "clip_id": "vid237",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      30,
+      33,
+      35,
+      37,
+      40
+    ],
+    "penalty": 0.050581407478093185,
+    "adaptive_objective_before_control": 0.609289860022022
+  },
+  {
+    "clip_id": "vid238",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.7527564210065523
+  },
+  {
+    "clip_id": "vid239",
+    "segments": 10,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      12,
+      14,
+      17,
+      19,
+      21,
+      24,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.9935353014953243
+  },
+  {
+    "clip_id": "vid240",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      17,
+      23,
+      25,
+      27,
+      29,
+      32,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 1.1169879305530468
+  },
+  {
+    "clip_id": "vid241",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      11,
+      13,
+      15,
+      17,
+      20,
+      23,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 0.8116582882248458
+  },
+  {
+    "clip_id": "vid242",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      10,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.23934081412101005
+  },
+  {
+    "clip_id": "vid243",
+    "segments": 1,
+    "ends_atomic": [
+      2
+    ],
+    "penalty": 0.00950433876148861,
+    "adaptive_objective_before_control": 0.0009985310443871853
+  },
+  {
+    "clip_id": "vid244",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      12,
+      15,
+      17,
+      21,
+      23,
+      25,
+      33,
+      35,
+      38,
+      40,
+      42,
+      45,
+      47,
+      49,
+      51,
+      53
+    ],
+    "penalty": 0.05444009639902847,
+    "adaptive_objective_before_control": 1.9308022069925368
+  },
+  {
+    "clip_id": "vid245",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.23358909257073823
+  },
+  {
+    "clip_id": "vid246",
+    "segments": 28,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      17,
+      34,
+      37,
+      39,
+      41,
+      45,
+      47,
+      52,
+      57,
+      62,
+      64,
+      70,
+      76,
+      81,
+      83,
+      85,
+      87,
+      90,
+      93,
+      97,
+      114,
+      120,
+      124,
+      136
+    ],
+    "penalty": 0.0673616478027058,
+    "adaptive_objective_before_control": 3.1277646206247707
+  },
+  {
+    "clip_id": "vid247",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      15,
+      18,
+      27,
+      31,
+      35,
+      38,
+      40,
+      42,
+      50,
+      52,
+      55
+    ],
+    "penalty": 0.05494800121936111,
+    "adaptive_objective_before_control": 1.2442890782973437
+  },
+  {
+    "clip_id": "vid248",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      13,
+      15,
+      17,
+      19,
+      22,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.5201380332753374
+  },
+  {
+    "clip_id": "vid249",
+    "segments": 10,
+    "ends_atomic": [
+      3,
+      7,
+      10,
+      12,
+      15,
+      17,
+      20,
+      22,
+      24,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 1.0234984316667162
+  },
+  {
+    "clip_id": "vid250",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.5851878060214462
+  },
+  {
+    "clip_id": "vid251",
+    "segments": 13,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      15,
+      18,
+      21,
+      25,
+      32,
+      34,
+      37,
+      39,
+      42
+    ],
+    "penalty": 0.051250411495566535,
+    "adaptive_objective_before_control": 1.149258743369419
+  },
+  {
+    "clip_id": "vid252",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11,
+      20,
+      42,
+      44,
+      47,
+      50
+    ],
+    "penalty": 0.05364112114874332,
+    "adaptive_objective_before_control": 0.6330576105860561
+  },
+  {
+    "clip_id": "vid253",
+    "segments": 31,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      12,
+      15,
+      20,
+      27,
+      30,
+      32,
+      34,
+      37,
+      40,
+      42,
+      49,
+      62,
+      70,
+      73,
+      76,
+      78,
+      80,
+      84,
+      87,
+      92,
+      95,
+      106,
+      113,
+      118,
+      120,
+      122,
+      124,
+      126
+    ],
+    "penalty": 0.06631443202667653,
+    "adaptive_objective_before_control": 3.094158498712522
+  },
+  {
+    "clip_id": "vid254",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      9,
+      15,
+      17,
+      22,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 0.522473090370313
+  },
+  {
+    "clip_id": "vid255",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      17,
+      19,
+      23,
+      27,
+      36,
+      50,
+      52,
+      57,
+      67
+    ],
+    "penalty": 0.05765416662351486,
+    "adaptive_objective_before_control": 1.432210604033047
+  },
+  {
+    "clip_id": "vid256",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      5
+    ],
+    "penalty": 0.022068391193627357,
+    "adaptive_objective_before_control": 0.2452993014174708
+  },
+  {
+    "clip_id": "vid257",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.09660112233179038
+  },
+  {
+    "clip_id": "vid258",
+    "segments": 20,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14,
+      16,
+      18,
+      21,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48
+    ],
+    "penalty": 0.053081375577064445,
+    "adaptive_objective_before_control": 2.1476019165385045
+  },
+  {
+    "clip_id": "vid259",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      5,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.07408345156017823
+  },
+  {
+    "clip_id": "vid260",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.30154945607678135
+  },
+  {
+    "clip_id": "vid261",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      10,
+      12,
+      15,
+      17,
+      22,
+      28,
+      30,
+      32,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 1.1940774508034093
+  },
+  {
+    "clip_id": "vid262",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.25916610810494967
+  },
+  {
+    "clip_id": "vid263",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      13,
+      15,
+      17,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.6246704180694094
+  },
+  {
+    "clip_id": "vid264",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.3009571299990667
+  },
+  {
+    "clip_id": "vid265",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      17,
+      19,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.32688150055937704
+  },
+  {
+    "clip_id": "vid266",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      14,
+      16,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.32797699701551547
+  },
+  {
+    "clip_id": "vid267",
+    "segments": 8,
+    "ends_atomic": [
+      4,
+      8,
+      10,
+      21,
+      24,
+      28,
+      30,
+      32
+    ],
+    "penalty": 0.04752169380744305,
+    "adaptive_objective_before_control": 0.6107305122547712
+  },
+  {
+    "clip_id": "vid268",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      16,
+      20,
+      22,
+      24,
+      29
+    ],
+    "penalty": 0.04617189707456599,
+    "adaptive_objective_before_control": 0.9943725904707431
+  },
+  {
+    "clip_id": "vid269",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      18,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.48574148439016795
+  },
+  {
+    "clip_id": "vid270",
+    "segments": 12,
+    "ends_atomic": [
+      6,
+      8,
+      10,
+      13,
+      16,
+      20,
+      29,
+      32,
+      35,
+      39,
+      42,
+      45
+    ],
+    "penalty": 0.052196432255847365,
+    "adaptive_objective_before_control": 0.911962533698227
+  },
+  {
+    "clip_id": "vid271",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      12,
+      16,
+      18,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.35481767658820584
+  },
+  {
+    "clip_id": "vid272",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.36379436188200787
+  },
+  {
+    "clip_id": "vid273",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.1588853099711339
+  },
+  {
+    "clip_id": "vid274",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      9,
+      11,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.3797867462193234
+  },
+  {
+    "clip_id": "vid275",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      14,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.4975549309556788
+  },
+  {
+    "clip_id": "vid276",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      13,
+      15,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.4677622890545997
+  },
+  {
+    "clip_id": "vid277",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.16321657457841532
+  },
+  {
+    "clip_id": "vid278",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.20670417873396751
+  },
+  {
+    "clip_id": "vid279",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      8,
+      11,
+      16,
+      25,
+      47,
+      49,
+      52,
+      54,
+      59,
+      61,
+      63,
+      69,
+      71,
+      73,
+      75
+    ],
+    "penalty": 0.059200802918364714,
+    "adaptive_objective_before_control": 1.7561079122537473
+  },
+  {
+    "clip_id": "vid280",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      8,
+      11,
+      13,
+      47,
+      50,
+      54,
+      56
+    ],
+    "penalty": 0.05519506848743375,
+    "adaptive_objective_before_control": 0.45368992397308133
+  },
+  {
+    "clip_id": "vid281",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      9,
+      11,
+      14,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.22230560512799286
+  },
+  {
+    "clip_id": "vid282",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      13,
+      15,
+      17,
+      21,
+      23,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.7969300853297947
+  },
+  {
+    "clip_id": "vid283",
+    "segments": 31,
+    "ends_atomic": [
+      2,
+      4,
+      12,
+      14,
+      26,
+      43,
+      46,
+      48,
+      63,
+      66,
+      69,
+      73,
+      80,
+      83,
+      85,
+      91,
+      100,
+      107,
+      110,
+      112,
+      115,
+      118,
+      123,
+      126,
+      129,
+      145,
+      149,
+      151,
+      153,
+      157,
+      160
+    ],
+    "penalty": 0.0695900850010704,
+    "adaptive_objective_before_control": 4.0117272023703645
+  },
+  {
+    "clip_id": "vid284",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.3843370961250974
+  },
+  {
+    "clip_id": "vid285",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      13,
+      17,
+      19,
+      24,
+      26,
+      28,
+      31,
+      36,
+      39
+    ],
+    "penalty": 0.050234253178790364,
+    "adaptive_objective_before_control": 0.8513005412234086
+  },
+  {
+    "clip_id": "vid286",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      13,
+      15,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.5928403316644462
+  },
+  {
+    "clip_id": "vid287",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      5,
+      9,
+      13,
+      15,
+      18,
+      20,
+      23,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.9155162687065115
+  },
+  {
+    "clip_id": "vid288",
+    "segments": 16,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      14,
+      16,
+      21,
+      29,
+      37,
+      39,
+      41,
+      44,
+      46,
+      49,
+      51
+    ],
+    "penalty": 0.05391265204934997,
+    "adaptive_objective_before_control": 1.5006591609597733
+  },
+  {
+    "clip_id": "vid289",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      10,
+      14,
+      17,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.4015081979358872
+  },
+  {
+    "clip_id": "vid290",
+    "segments": 28,
+    "ends_atomic": [
+      13,
+      19,
+      21,
+      28,
+      33,
+      35,
+      37,
+      42,
+      46,
+      51,
+      57,
+      67,
+      75,
+      78,
+      80,
+      84,
+      87,
+      91,
+      93,
+      95,
+      100,
+      102,
+      104,
+      114,
+      116,
+      118,
+      120,
+      122
+    ],
+    "penalty": 0.0658720755230953,
+    "adaptive_objective_before_control": 2.650370450895874
+  },
+  {
+    "clip_id": "vid291",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.47888855843541256
+  },
+  {
+    "clip_id": "vid292",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.18986291610132433
+  },
+  {
+    "clip_id": "vid293",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      15,
+      17,
+      20,
+      22,
+      26,
+      29,
+      33,
+      37,
+      39,
+      41,
+      47,
+      56,
+      59
+    ],
+    "penalty": 0.055910632354051304,
+    "adaptive_objective_before_control": 1.2980897823266686
+  },
+  {
+    "clip_id": "vid294",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      15,
+      21,
+      23,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 0.4695322262107784
+  },
+  {
+    "clip_id": "vid295",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.15823491913084686
+  },
+  {
+    "clip_id": "vid296",
+    "segments": 20,
+    "ends_atomic": [
+      2,
+      6,
+      9,
+      13,
+      18,
+      23,
+      27,
+      31,
+      35,
+      41,
+      43,
+      49,
+      51,
+      54,
+      58,
+      60,
+      63,
+      66,
+      70,
+      73
+    ],
+    "penalty": 0.05883018948177748,
+    "adaptive_objective_before_control": 2.215323298476087
+  },
+  {
+    "clip_id": "vid297",
+    "segments": 39,
+    "ends_atomic": [
+      4,
+      8,
+      12,
+      15,
+      17,
+      20,
+      23,
+      27,
+      35,
+      38,
+      41,
+      44,
+      47,
+      49,
+      52,
+      66,
+      70,
+      77,
+      89,
+      103,
+      109,
+      115,
+      122,
+      125,
+      127,
+      130,
+      139,
+      145,
+      152,
+      156,
+      159,
+      162,
+      165,
+      168,
+      170,
+      172,
+      174,
+      176,
+      179
+    ],
+    "penalty": 0.07112872037569268,
+    "adaptive_objective_before_control": 4.478879314150407
+  },
+  {
+    "clip_id": "vid298",
+    "segments": 10,
+    "ends_atomic": [
+      5,
+      8,
+      10,
+      12,
+      15,
+      18,
+      20,
+      22,
+      25,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.7556775980373575
+  },
+  {
+    "clip_id": "vid299",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.26190418366039014
+  },
+  {
+    "clip_id": "vid300",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      14,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.5673142219484961
+  },
+  {
+    "clip_id": "vid301",
+    "segments": 13,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      13,
+      19,
+      23,
+      25,
+      28,
+      30,
+      33,
+      35,
+      38
+    ],
+    "penalty": 0.0498780808835044,
+    "adaptive_objective_before_control": 1.2207275047137465
+  },
+  {
+    "clip_id": "vid302",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      11,
+      15,
+      18,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.5943355484100099
+  },
+  {
+    "clip_id": "vid303",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      6,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.21699259073206162
+  },
+  {
+    "clip_id": "vid304",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      11,
+      13,
+      15,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.630288234029297
+  },
+  {
+    "clip_id": "vid305",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      10,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.2605676893326933
+  },
+  {
+    "clip_id": "vid306",
+    "segments": 1,
+    "ends_atomic": [
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.00988112865752555
+  },
+  {
+    "clip_id": "vid307",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      13,
+      17,
+      19,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.498078855775572
+  },
+  {
+    "clip_id": "vid308",
+    "segments": 3,
+    "ends_atomic": [
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.10031644057582956
+  },
+  {
+    "clip_id": "vid309",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      15,
+      18,
+      20,
+      24,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.7443841808997833
+  },
+  {
+    "clip_id": "vid310",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.27331260651503597
+  },
+  {
+    "clip_id": "vid311",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      13,
+      21,
+      23,
+      25,
+      36,
+      39,
+      47,
+      49,
+      51
+    ],
+    "penalty": 0.05391265204934997,
+    "adaptive_objective_before_control": 2.3722892583463584
+  },
+  {
+    "clip_id": "vid312",
+    "segments": 4,
+    "ends_atomic": [
+      25,
+      27,
+      30,
+      33
+    ],
+    "penalty": 0.047943630556843746,
+    "adaptive_objective_before_control": 0.24445692798719526
+  },
+  {
+    "clip_id": "vid313",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      5,
+      10,
+      12,
+      14,
+      27,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.7179637800736565
+  },
+  {
+    "clip_id": "vid314",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      12,
+      14,
+      21,
+      25,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.5928221684456886
+  },
+  {
+    "clip_id": "vid315",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.1365539715279711
+  },
+  {
+    "clip_id": "vid316",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      5,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.1149933478523355
+  },
+  {
+    "clip_id": "vid317",
+    "segments": 20,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      19,
+      23,
+      50,
+      53,
+      57,
+      63,
+      65,
+      67,
+      69,
+      71,
+      74,
+      77,
+      80,
+      82,
+      85,
+      89
+    ],
+    "penalty": 0.06154756425700155,
+    "adaptive_objective_before_control": 1.6107675595771103
+  },
+  {
+    "clip_id": "vid318",
+    "segments": 6,
+    "ends_atomic": [
+      5,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.6860202285739836
+  },
+  {
+    "clip_id": "vid319",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      12,
+      14,
+      16,
+      18,
+      23,
+      28,
+      32,
+      36,
+      38,
+      40,
+      42,
+      49,
+      53
+    ],
+    "penalty": 0.05444009639902847,
+    "adaptive_objective_before_control": 1.7523615316781926
+  },
+  {
+    "clip_id": "vid320",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3700860052013125
+  },
+  {
+    "clip_id": "vid321",
+    "segments": 40,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      13,
+      17,
+      19,
+      21,
+      25,
+      27,
+      29,
+      31,
+      34,
+      36,
+      38,
+      44,
+      47,
+      49,
+      54,
+      57,
+      60,
+      63,
+      70,
+      73,
+      79,
+      83,
+      85,
+      87,
+      89,
+      91,
+      93,
+      96,
+      99,
+      102,
+      105,
+      107,
+      127,
+      131,
+      134,
+      139
+    ],
+    "penalty": 0.06766082757823932,
+    "adaptive_objective_before_control": 4.154405104691502
+  },
+  {
+    "clip_id": "vid322",
+    "segments": 47,
+    "ends_atomic": [
+      10,
+      13,
+      17,
+      19,
+      22,
+      24,
+      27,
+      43,
+      55,
+      57,
+      68,
+      76,
+      79,
+      82,
+      84,
+      86,
+      88,
+      93,
+      97,
+      101,
+      105,
+      107,
+      110,
+      112,
+      114,
+      122,
+      124,
+      126,
+      128,
+      131,
+      133,
+      140,
+      142,
+      144,
+      147,
+      152,
+      154,
+      157,
+      163,
+      168,
+      170,
+      172,
+      175,
+      178,
+      181,
+      183,
+      188
+    ],
+    "penalty": 0.0718013716501095,
+    "adaptive_objective_before_control": 5.8238581819407775
+  },
+  {
+    "clip_id": "vid323",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.26234543080910755
+  },
+  {
+    "clip_id": "vid324",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.18641199715565238
+  },
+  {
+    "clip_id": "vid325",
+    "segments": 38,
+    "ends_atomic": [
+      7,
+      12,
+      17,
+      19,
+      22,
+      24,
+      26,
+      29,
+      31,
+      33,
+      36,
+      46,
+      49,
+      52,
+      54,
+      59,
+      62,
+      76,
+      79,
+      81,
+      93,
+      95,
+      103,
+      105,
+      108,
+      113,
+      115,
+      118,
+      121,
+      125,
+      130,
+      134,
+      140,
+      142,
+      145,
+      148,
+      150,
+      153
+    ],
+    "penalty": 0.06897667258045996,
+    "adaptive_objective_before_control": 4.02903627966814
+  },
+  {
+    "clip_id": "vid326",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      14,
+      16,
+      20,
+      23,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 0.7855262078714864
+  },
+  {
+    "clip_id": "vid327",
+    "segments": 25,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      12,
+      14,
+      17,
+      20,
+      22,
+      24,
+      26,
+      28,
+      31,
+      34,
+      37,
+      40,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61,
+      64
+    ],
+    "penalty": 0.05702603256893165,
+    "adaptive_objective_before_control": 2.862642485792536
+  },
+  {
+    "clip_id": "vid328",
+    "segments": 5,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.21736389199110423
+  },
+  {
+    "clip_id": "vid329",
+    "segments": 1,
+    "ends_atomic": [
+      4
+    ],
+    "penalty": 0.01900867752297722,
+    "adaptive_objective_before_control": 0.014035950967198119
+  },
+  {
+    "clip_id": "vid330",
+    "segments": 13,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      10,
+      20,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      46,
+      53
+    ],
+    "penalty": 0.05444009639902847,
+    "adaptive_objective_before_control": 1.0942863411598354
+  },
+  {
+    "clip_id": "vid331",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      14,
+      18,
+      20,
+      22,
+      24,
+      30,
+      32,
+      34,
+      41,
+      46,
+      48,
+      61,
+      66,
+      69,
+      75
+    ],
+    "penalty": 0.059200802918364714,
+    "adaptive_objective_before_control": 1.6833404972187611
+  },
+  {
+    "clip_id": "vid332",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.18551399614109942
+  },
+  {
+    "clip_id": "vid333",
+    "segments": 2,
+    "ends_atomic": [
+      2,
+      7
+    ],
+    "penalty": 0.026682052202967918,
+    "adaptive_objective_before_control": 0.20598877654434544
+  },
+  {
+    "clip_id": "vid334",
+    "segments": 57,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11,
+      14,
+      16,
+      18,
+      21,
+      23,
+      25,
+      31,
+      33,
+      35,
+      39,
+      41,
+      43,
+      49,
+      57,
+      63,
+      65,
+      68,
+      70,
+      73,
+      75,
+      77,
+      80,
+      83,
+      87,
+      91,
+      103,
+      110,
+      117,
+      124,
+      126,
+      129,
+      131,
+      142,
+      145,
+      149,
+      155,
+      157,
+      161,
+      164,
+      167,
+      169,
+      172,
+      176,
+      179,
+      181,
+      183,
+      189,
+      192,
+      194,
+      198,
+      205,
+      211,
+      215
+    ],
+    "penalty": 0.07364144963184198,
+    "adaptive_objective_before_control": 6.809299847008642
+  },
+  {
+    "clip_id": "vid335",
+    "segments": 65,
+    "ends_atomic": [
+      2,
+      5,
+      10,
+      13,
+      16,
+      21,
+      26,
+      35,
+      39,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      63,
+      70,
+      72,
+      95,
+      99,
+      105,
+      107,
+      113,
+      117,
+      122,
+      129,
+      132,
+      135,
+      140,
+      142,
+      144,
+      152,
+      159,
+      162,
+      164,
+      166,
+      170,
+      173,
+      185,
+      187,
+      189,
+      191,
+      194,
+      197,
+      208,
+      213,
+      218,
+      222,
+      224,
+      226,
+      229,
+      231,
+      234,
+      237,
+      239,
+      244,
+      247,
+      249,
+      251,
+      253,
+      255,
+      257,
+      267
+    ],
+    "penalty": 0.07661158478811156,
+    "adaptive_objective_before_control": 7.919289067831519
+  },
+  {
+    "clip_id": "vid336",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      12,
+      15,
+      19,
+      22,
+      28,
+      31,
+      33,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 1.2205448785941313
+  },
+  {
+    "clip_id": "vid337",
+    "segments": 1,
+    "ends_atomic": [
+      3
+    ],
+    "penalty": 0.015064020531110004,
+    "adaptive_objective_before_control": 4.017545340850859e-06
+  },
+  {
+    "clip_id": "vid338",
+    "segments": 32,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      15,
+      19,
+      22,
+      27,
+      30,
+      36,
+      38,
+      40,
+      44,
+      47,
+      49,
+      61,
+      77,
+      79,
+      81,
+      92,
+      95,
+      100,
+      102,
+      105,
+      109,
+      111,
+      113,
+      115,
+      117,
+      119,
+      122,
+      124,
+      128
+    ],
+    "penalty": 0.06653037133042027,
+    "adaptive_objective_before_control": 3.7704087080399225
+  },
+  {
+    "clip_id": "vid339",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.35386695987582206
+  },
+  {
+    "clip_id": "vid340",
+    "segments": 5,
+    "ends_atomic": [
+      7,
+      9,
+      11,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.23380883420680276
+  },
+  {
+    "clip_id": "vid341",
+    "segments": 1,
+    "ends_atomic": [
+      2
+    ],
+    "penalty": 0.00950433876148861,
+    "adaptive_objective_before_control": 0.0
+  },
+  {
+    "clip_id": "vid342",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.21999073294941884
+  },
+  {
+    "clip_id": "vid343",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      27,
+      34,
+      40,
+      46,
+      48,
+      52,
+      60,
+      62,
+      64
+    ],
+    "penalty": 0.05702603256893165,
+    "adaptive_objective_before_control": 1.6571415312096067
+  },
+  {
+    "clip_id": "vid344",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.30326837593327055
+  },
+  {
+    "clip_id": "vid345",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      13,
+      19,
+      22,
+      24,
+      26,
+      29
+    ],
+    "penalty": 0.04617189707456599,
+    "adaptive_objective_before_control": 0.7114180114484331
+  },
+  {
+    "clip_id": "vid346",
+    "segments": 2,
+    "ends_atomic": [
+      3,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.08717438036121718
+  },
+  {
+    "clip_id": "vid347",
+    "segments": 20,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      11,
+      14,
+      16,
+      21,
+      32,
+      42,
+      45,
+      47,
+      49,
+      52,
+      54,
+      56,
+      58,
+      61,
+      64,
+      67,
+      69
+    ],
+    "penalty": 0.058057485770057905,
+    "adaptive_objective_before_control": 2.39259028669347
+  },
+  {
+    "clip_id": "vid348",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.46483619406062054
+  },
+  {
+    "clip_id": "vid349",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      11,
+      17,
+      29,
+      31,
+      37,
+      49
+    ],
+    "penalty": 0.053364104405935836,
+    "adaptive_objective_before_control": 0.4068463781173336
+  },
+  {
+    "clip_id": "vid350",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.14730977237478032
+  },
+  {
+    "clip_id": "vid351",
+    "segments": 3,
+    "ends_atomic": [
+      18,
+      20,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 0.1771163303058828
+  },
+  {
+    "clip_id": "vid352",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      14,
+      18,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.5420258978607193
+  },
+  {
+    "clip_id": "vid353",
+    "segments": 8,
+    "ends_atomic": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      24,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.6967638501171561
+  },
+  {
+    "clip_id": "vid354",
+    "segments": 39,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      13,
+      17,
+      19,
+      22,
+      26,
+      28,
+      32,
+      34,
+      39,
+      41,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      60,
+      62,
+      64,
+      68,
+      70,
+      74,
+      78,
+      83,
+      86,
+      88,
+      90,
+      92,
+      100,
+      108,
+      112,
+      119,
+      127,
+      149,
+      151
+    ],
+    "penalty": 0.0687962507353102,
+    "adaptive_objective_before_control": 4.4519692469312515
+  },
+  {
+    "clip_id": "vid355",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      13,
+      15,
+      17,
+      20,
+      23,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.6133781600180463
+  },
+  {
+    "clip_id": "vid356",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.3489046246546552
+  },
+  {
+    "clip_id": "vid357",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.2776080143997759
+  },
+  {
+    "clip_id": "vid358",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      9,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.3332186136683227
+  },
+  {
+    "clip_id": "vid359",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      10,
+      12,
+      14,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.31926921346631515
+  },
+  {
+    "clip_id": "vid360",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.3336793746355793
+  },
+  {
+    "clip_id": "vid361",
+    "segments": 11,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      14,
+      16,
+      18,
+      30,
+      32,
+      34,
+      37
+    ],
+    "penalty": 0.04951240954911452,
+    "adaptive_objective_before_control": 0.7824340659194198
+  },
+  {
+    "clip_id": "vid362",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 1.2663441348232367
+  },
+  {
+    "clip_id": "vid363",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.7809685591209441
+  },
+  {
+    "clip_id": "vid364",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      8,
+      24,
+      34,
+      38,
+      40,
+      43,
+      45,
+      47
+    ],
+    "penalty": 0.05279269412713227,
+    "adaptive_objective_before_control": 0.7589439079018012
+  },
+  {
+    "clip_id": "vid365",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      11,
+      14,
+      17,
+      19,
+      26,
+      29,
+      32,
+      34
+    ],
+    "penalty": 0.048352970279728576,
+    "adaptive_objective_before_control": 0.6963566657573955
+  },
+  {
+    "clip_id": "vid366",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.18267865984108034
+  },
+  {
+    "clip_id": "vid367",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      14,
+      33,
+      38,
+      40,
+      42,
+      44
+    ],
+    "penalty": 0.051888287548710964,
+    "adaptive_objective_before_control": 1.0491988976110143
+  },
+  {
+    "clip_id": "vid368",
+    "segments": 17,
+    "ends_atomic": [
+      3,
+      7,
+      18,
+      22,
+      26,
+      31,
+      38,
+      42,
+      46,
+      51,
+      54,
+      65,
+      74,
+      77,
+      89,
+      96,
+      98
+    ],
+    "penalty": 0.06286844316742446,
+    "adaptive_objective_before_control": 1.6178318927219406
+  },
+  {
+    "clip_id": "vid369",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.862166617432052
+  },
+  {
+    "clip_id": "vid370",
+    "segments": 9,
+    "ends_atomic": [
+      6,
+      12,
+      17,
+      19,
+      22,
+      24,
+      27,
+      29,
+      38
+    ],
+    "penalty": 0.0498780808835044,
+    "adaptive_objective_before_control": 0.7872927493262892
+  },
+  {
+    "clip_id": "vid371",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      16,
+      21,
+      23,
+      25,
+      28,
+      31,
+      34,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 1.015567054443748
+  },
+  {
+    "clip_id": "vid372",
+    "segments": 15,
+    "ends_atomic": [
+      3,
+      5,
+      8,
+      11,
+      14,
+      17,
+      19,
+      22,
+      29,
+      31,
+      33,
+      38,
+      40,
+      42,
+      45
+    ],
+    "penalty": 0.052196432255847365,
+    "adaptive_objective_before_control": 1.67459115131722
+  },
+  {
+    "clip_id": "vid373",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.3682687669760004
+  },
+  {
+    "clip_id": "vid374",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      8,
+      11,
+      24,
+      28,
+      30,
+      32,
+      37
+    ],
+    "penalty": 0.04951240954911452,
+    "adaptive_objective_before_control": 0.6028791761574978
+  },
+  {
+    "clip_id": "vid375",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      11,
+      13,
+      16
+    ],
+    "penalty": 0.03801735504595444,
+    "adaptive_objective_before_control": 0.43222936828287556
+  },
+  {
+    "clip_id": "vid376",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39
+    ],
+    "penalty": 0.050234253178790364,
+    "adaptive_objective_before_control": 0.7639007486249578
+  },
+  {
+    "clip_id": "vid377",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      13,
+      15,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.44009062602369076
+  },
+  {
+    "clip_id": "vid378",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      11,
+      13,
+      15,
+      18,
+      20,
+      22,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 1.0288271607667314
+  },
+  {
+    "clip_id": "vid379",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.18433946344608138
+  },
+  {
+    "clip_id": "vid380",
+    "segments": 4,
+    "ends_atomic": [
+      14,
+      16,
+      18,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.2743892132076726
+  },
+  {
+    "clip_id": "vid381",
+    "segments": 10,
+    "ends_atomic": [
+      2,
+      5,
+      10,
+      12,
+      14,
+      17,
+      20,
+      22,
+      24,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.6904529651357327
+  },
+  {
+    "clip_id": "vid382",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      6,
+      8,
+      15,
+      20,
+      23,
+      25,
+      27
+    ],
+    "penalty": 0.04519206159333001,
+    "adaptive_objective_before_control": 0.7279808245144382
+  },
+  {
+    "clip_id": "vid383",
+    "segments": 13,
+    "ends_atomic": [
+      6,
+      8,
+      12,
+      14,
+      16,
+      18,
+      21,
+      28,
+      37,
+      41,
+      45,
+      47,
+      66
+    ],
+    "penalty": 0.05744796931833235,
+    "adaptive_objective_before_control": 1.4386462184518731
+  },
+  {
+    "clip_id": "vid384",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.3768586897379578
+  },
+  {
+    "clip_id": "vid385",
+    "segments": 16,
+    "ends_atomic": [
+      3,
+      7,
+      12,
+      16,
+      18,
+      20,
+      24,
+      26,
+      28,
+      31,
+      34,
+      37,
+      40,
+      42,
+      47,
+      51
+    ],
+    "penalty": 0.05391265204934997,
+    "adaptive_objective_before_control": 1.4766090187618106
+  },
+  {
+    "clip_id": "vid386",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.2596589186165317
+  },
+  {
+    "clip_id": "vid387",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.2605055380637912
+  },
+  {
+    "clip_id": "vid388",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      6,
+      9,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.5702729159251323
+  },
+  {
+    "clip_id": "vid389",
+    "segments": 7,
+    "ends_atomic": [
+      4,
+      10,
+      19,
+      23,
+      25,
+      27,
+      29
+    ],
+    "penalty": 0.04617189707456599,
+    "adaptive_objective_before_control": 0.3843587575833832
+  },
+  {
+    "clip_id": "vid390",
+    "segments": 11,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      24,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 1.1849013593399045
+  },
+  {
+    "clip_id": "vid391",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.42300263032338226
+  },
+  {
+    "clip_id": "vid392",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      13,
+      18,
+      20,
+      23,
+      25,
+      27,
+      30,
+      32
+    ],
+    "penalty": 0.04752169380744305,
+    "adaptive_objective_before_control": 1.122427480111254
+  },
+  {
+    "clip_id": "vid393",
+    "segments": 8,
+    "ends_atomic": [
+      7,
+      16,
+      19,
+      23,
+      25,
+      30,
+      32,
+      36
+    ],
+    "penalty": 0.04913671858519722,
+    "adaptive_objective_before_control": 0.6108999656660704
+  },
+  {
+    "clip_id": "vid394",
+    "segments": 15,
+    "ends_atomic": [
+      2,
+      21,
+      24,
+      28,
+      31,
+      33,
+      38,
+      40,
+      42,
+      46,
+      48,
+      51,
+      54,
+      60,
+      73
+    ],
+    "penalty": 0.05883018948177748,
+    "adaptive_objective_before_control": 1.592442120301588
+  },
+  {
+    "clip_id": "vid395",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      9,
+      11,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.4730151921482466
+  },
+  {
+    "clip_id": "vid396",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      6,
+      9
+    ],
+    "penalty": 0.030128041062220008,
+    "adaptive_objective_before_control": 0.12850876660519228
+  },
+  {
+    "clip_id": "vid397",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.4033950949457389
+  },
+  {
+    "clip_id": "vid398",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.3384685403320683
+  },
+  {
+    "clip_id": "vid399",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      5,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.06392237331672454
+  },
+  {
+    "clip_id": "vid400",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      11,
+      17,
+      19,
+      21,
+      25,
+      31,
+      33,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 0.8142718463890336
+  },
+  {
+    "clip_id": "vid401",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      18,
+      20,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.22961962177274983
+  },
+  {
+    "clip_id": "vid402",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.368664043017474
+  },
+  {
+    "clip_id": "vid403",
+    "segments": 3,
+    "ends_atomic": [
+      3,
+      6,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.32380712436715986
+  },
+  {
+    "clip_id": "vid404",
+    "segments": 1,
+    "ends_atomic": [
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.053968772601482584
+  },
+  {
+    "clip_id": "vid405",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.17877374949503289
+  },
+  {
+    "clip_id": "vid406",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      7,
+      9,
+      11,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.593092943278422
+  },
+  {
+    "clip_id": "vid407",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11,
+      17,
+      19,
+      27,
+      29,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 0.6055067667136685
+  },
+  {
+    "clip_id": "vid408",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      11,
+      18,
+      21,
+      23,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.6688483468115218
+  },
+  {
+    "clip_id": "vid409",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      10,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.3398885363360128
+  },
+  {
+    "clip_id": "vid410",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.6030819496448632
+  },
+  {
+    "clip_id": "vid411",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.40349069377273694
+  },
+  {
+    "clip_id": "vid412",
+    "segments": 36,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      14,
+      16,
+      20,
+      26,
+      31,
+      40,
+      45,
+      50,
+      53,
+      55,
+      59,
+      62,
+      68,
+      78,
+      82,
+      85,
+      87,
+      92,
+      99,
+      103,
+      112,
+      117,
+      120,
+      122,
+      125,
+      130,
+      134,
+      136,
+      144,
+      147,
+      150,
+      158,
+      161
+    ],
+    "penalty": 0.06967551744191582,
+    "adaptive_objective_before_control": 4.3632475118705
+  },
+  {
+    "clip_id": "vid413",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      15,
+      20,
+      25,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      42
+    ],
+    "penalty": 0.051250411495566535,
+    "adaptive_objective_before_control": 1.3377184467440066
+  },
+  {
+    "clip_id": "vid414",
+    "segments": 17,
+    "ends_atomic": [
+      2,
+      14,
+      18,
+      20,
+      24,
+      31,
+      33,
+      37,
+      40,
+      42,
+      57,
+      63,
+      68,
+      70,
+      72,
+      77,
+      81
+    ],
+    "penalty": 0.060256082124440016,
+    "adaptive_objective_before_control": 1.6500780477494954
+  },
+  {
+    "clip_id": "vid415",
+    "segments": 4,
+    "ends_atomic": [
+      5,
+      7,
+      13,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.36733884060472577
+  },
+  {
+    "clip_id": "vid416",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      13,
+      17,
+      19,
+      21,
+      25,
+      27,
+      33,
+      35,
+      40
+    ],
+    "penalty": 0.050581407478093185,
+    "adaptive_objective_before_control": 1.080100660061038
+  },
+  {
+    "clip_id": "vid417",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.5978986920493085
+  },
+  {
+    "clip_id": "vid418",
+    "segments": 13,
+    "ends_atomic": [
+      2,
+      6,
+      11,
+      19,
+      21,
+      25,
+      48,
+      57,
+      59,
+      62,
+      64,
+      69,
+      73
+    ],
+    "penalty": 0.05883018948177748,
+    "adaptive_objective_before_control": 1.2825629549220774
+  },
+  {
+    "clip_id": "vid419",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.7610252834485686
+  },
+  {
+    "clip_id": "vid420",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.3042480674315178
+  },
+  {
+    "clip_id": "vid421",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.20520377539994628
+  },
+  {
+    "clip_id": "vid422",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      11,
+      14,
+      16,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.44696832371759954
+  },
+  {
+    "clip_id": "vid423",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      12,
+      14,
+      16,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.4571253818759607
+  },
+  {
+    "clip_id": "vid424",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.103312862442303
+  },
+  {
+    "clip_id": "vid425",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.42237561901811704
+  },
+  {
+    "clip_id": "vid426",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      11,
+      13,
+      15,
+      18,
+      20,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.8785977997453522
+  },
+  {
+    "clip_id": "vid427",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      15,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.6188678522066895
+  },
+  {
+    "clip_id": "vid428",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      11,
+      16,
+      21
+    ],
+    "penalty": 0.041746072734077926,
+    "adaptive_objective_before_control": 0.2858089079833155
+  },
+  {
+    "clip_id": "vid429",
+    "segments": 4,
+    "ends_atomic": [
+      3,
+      5,
+      10,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.19000324830503618
+  },
+  {
+    "clip_id": "vid430",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      7,
+      13,
+      16,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      33,
+      37,
+      39,
+      41,
+      44
+    ],
+    "penalty": 0.051888287548710964,
+    "adaptive_objective_before_control": 1.5422382744149588
+  },
+  {
+    "clip_id": "vid431",
+    "segments": 25,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      16,
+      19,
+      22,
+      24,
+      28,
+      32,
+      49,
+      51,
+      53,
+      59,
+      61,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      81,
+      83
+    ],
+    "penalty": 0.060590534373368886,
+    "adaptive_objective_before_control": 2.398565774853965
+  },
+  {
+    "clip_id": "vid432",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      11,
+      13,
+      18,
+      22,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.5246239101800484
+  },
+  {
+    "clip_id": "vid433",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.23885640374356407
+  },
+  {
+    "clip_id": "vid434",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      11,
+      13,
+      16,
+      18,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.761859336479203
+  },
+  {
+    "clip_id": "vid435",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      6,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.1483325766715993
+  },
+  {
+    "clip_id": "vid436",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      20,
+      24
+    ],
+    "penalty": 0.04357703681557583,
+    "adaptive_objective_before_control": 1.1073018868783813
+  },
+  {
+    "clip_id": "vid437",
+    "segments": 12,
+    "ends_atomic": [
+      5,
+      7,
+      12,
+      18,
+      20,
+      24,
+      27,
+      38,
+      41,
+      43,
+      45,
+      47
+    ],
+    "penalty": 0.05279269412713227,
+    "adaptive_objective_before_control": 1.0849638190345288
+  },
+  {
+    "clip_id": "vid438",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.5986713975181805
+  },
+  {
+    "clip_id": "vid439",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.16025936430893944
+  },
+  {
+    "clip_id": "vid440",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      14,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.6851460760764465
+  },
+  {
+    "clip_id": "vid441",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      5,
+      8,
+      10,
+      15,
+      20,
+      26,
+      33,
+      35,
+      37,
+      39,
+      42
+    ],
+    "penalty": 0.051250411495566535,
+    "adaptive_objective_before_control": 1.3151851525860274
+  },
+  {
+    "clip_id": "vid442",
+    "segments": 5,
+    "ends_atomic": [
+      3,
+      10,
+      12,
+      15,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.38230962923845446
+  },
+  {
+    "clip_id": "vid443",
+    "segments": 14,
+    "ends_atomic": [
+      6,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      25,
+      37,
+      39,
+      41,
+      44,
+      46
+    ],
+    "penalty": 0.05249780400043651,
+    "adaptive_objective_before_control": 1.5641178666036817
+  },
+  {
+    "clip_id": "vid444",
+    "segments": 10,
+    "ends_atomic": [
+      3,
+      7,
+      9,
+      11,
+      15,
+      17,
+      22,
+      26,
+      28,
+      30
+    ],
+    "penalty": 0.046636750486225974,
+    "adaptive_objective_before_control": 0.8629163484017394
+  },
+  {
+    "clip_id": "vid445",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      14,
+      18,
+      20,
+      25,
+      27,
+      29,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 1.0516168765175589
+  },
+  {
+    "clip_id": "vid446",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      11,
+      23,
+      25,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.9660958874501104
+  },
+  {
+    "clip_id": "vid447",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      6,
+      9,
+      11,
+      13,
+      16,
+      18,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.6586968273278159
+  },
+  {
+    "clip_id": "vid448",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.6474265430702727
+  },
+  {
+    "clip_id": "vid449",
+    "segments": 10,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      14,
+      17,
+      20,
+      23,
+      25,
+      27,
+      29
+    ],
+    "penalty": 0.04617189707456599,
+    "adaptive_objective_before_control": 0.8532471474100974
+  },
+  {
+    "clip_id": "vid450",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      13,
+      16,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.7557053976699644
+  },
+  {
+    "clip_id": "vid451",
+    "segments": 7,
+    "ends_atomic": [
+      3,
+      6,
+      9,
+      11,
+      13,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.4646671572331994
+  },
+  {
+    "clip_id": "vid452",
+    "segments": 12,
+    "ends_atomic": [
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      22,
+      24,
+      28,
+      30,
+      32,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 0.919011034843254
+  },
+  {
+    "clip_id": "vid453",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "penalty": 0.03407269805408722,
+    "adaptive_objective_before_control": 0.34491273241456777
+  },
+  {
+    "clip_id": "vid454",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10,
+      13,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.43916666062978993
+  },
+  {
+    "clip_id": "vid455",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      10
+    ],
+    "penalty": 0.03157272995511597,
+    "adaptive_objective_before_control": 0.4206580118025506
+  },
+  {
+    "clip_id": "vid456",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      7,
+      9,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.2853946541581879
+  },
+  {
+    "clip_id": "vid457",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      11,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.20883774872321667
+  },
+  {
+    "clip_id": "vid458",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      12,
+      15,
+      17,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 0.7833292899551354
+  },
+  {
+    "clip_id": "vid459",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11
+    ],
+    "penalty": 0.032879610025733745,
+    "adaptive_objective_before_control": 0.4623110463733793
+  },
+  {
+    "clip_id": "vid460",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      18,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.22021825236471881
+  },
+  {
+    "clip_id": "vid461",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.8377882988606231
+  },
+  {
+    "clip_id": "vid462",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.6477894205390236
+  },
+  {
+    "clip_id": "vid463",
+    "segments": 16,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      18,
+      22,
+      25,
+      27,
+      30,
+      37,
+      39,
+      41,
+      46,
+      48,
+      52,
+      56
+    ],
+    "penalty": 0.05519506848743375,
+    "adaptive_objective_before_control": 1.6095807161694928
+  },
+  {
+    "clip_id": "vid464",
+    "segments": 9,
+    "ends_atomic": [
+      3,
+      14,
+      21,
+      30,
+      32,
+      37,
+      39,
+      42,
+      44
+    ],
+    "penalty": 0.051888287548710964,
+    "adaptive_objective_before_control": 0.6355060500700567
+  },
+  {
+    "clip_id": "vid465",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      5,
+      22
+    ],
+    "penalty": 0.042383948787222354,
+    "adaptive_objective_before_control": 0.10393699548472703
+  },
+  {
+    "clip_id": "vid466",
+    "segments": 3,
+    "ends_atomic": [
+      7,
+      9,
+      13
+    ],
+    "penalty": 0.03517023264768036,
+    "adaptive_objective_before_control": 0.11061465905879195
+  },
+  {
+    "clip_id": "vid467",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.5172489137329045
+  },
+  {
+    "clip_id": "vid468",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.6938494456184351
+  },
+  {
+    "clip_id": "vid469",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      4,
+      11,
+      23
+    ],
+    "penalty": 0.0429934652389479,
+    "adaptive_objective_before_control": 0.4587776860481707
+  },
+  {
+    "clip_id": "vid470",
+    "segments": 18,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      22,
+      25,
+      30,
+      33,
+      35,
+      38,
+      41,
+      43,
+      46,
+      48
+    ],
+    "penalty": 0.053081375577064445,
+    "adaptive_objective_before_control": 1.8010417693379077
+  },
+  {
+    "clip_id": "vid471",
+    "segments": 6,
+    "ends_atomic": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15
+    ],
+    "penalty": 0.037132411724737364,
+    "adaptive_objective_before_control": 0.6433859846685881
+  },
+  {
+    "clip_id": "vid472",
+    "segments": 9,
+    "ends_atomic": [
+      2,
+      10,
+      13,
+      20,
+      30,
+      32,
+      34,
+      36,
+      38
+    ],
+    "penalty": 0.0498780808835044,
+    "adaptive_objective_before_control": 0.9152223151301064
+  },
+  {
+    "clip_id": "vid473",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      7,
+      10,
+      17,
+      19,
+      23,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.7033667593778161
+  },
+  {
+    "clip_id": "vid474",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      6
+    ],
+    "penalty": 0.02456835929259861,
+    "adaptive_objective_before_control": 0.3188257427008254
+  },
+  {
+    "clip_id": "vid475",
+    "segments": 3,
+    "ends_atomic": [
+      2,
+      4,
+      8
+    ],
+    "penalty": 0.028513016284465825,
+    "adaptive_objective_before_control": 0.364532783869176
+  },
+  {
+    "clip_id": "vid476",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      13,
+      15,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.45386285523374204
+  },
+  {
+    "clip_id": "vid477",
+    "segments": 4,
+    "ends_atomic": [
+      2,
+      6,
+      8,
+      26
+    ],
+    "penalty": 0.04467457140916898,
+    "adaptive_objective_before_control": 0.2761033451628685
+  },
+  {
+    "clip_id": "vid478",
+    "segments": 12,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      12,
+      14,
+      16,
+      18,
+      22,
+      25,
+      27,
+      29,
+      31
+    ],
+    "penalty": 0.04708636002483383,
+    "adaptive_objective_before_control": 1.15244066710799
+  },
+  {
+    "clip_id": "vid479",
+    "segments": 11,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      13,
+      16,
+      18,
+      20,
+      22,
+      25
+    ],
+    "penalty": 0.044136782387254714,
+    "adaptive_objective_before_control": 1.0813166218443566
+  },
+  {
+    "clip_id": "vid480",
+    "segments": 14,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      17,
+      21,
+      23,
+      27,
+      29,
+      31,
+      34
+    ],
+    "penalty": 0.048352970279728576,
+    "adaptive_objective_before_control": 1.6633475383973113
+  },
+  {
+    "clip_id": "vid481",
+    "segments": 15,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      23,
+      25,
+      28,
+      30,
+      33,
+      36,
+      41,
+      43,
+      45,
+      50,
+      52,
+      54
+    ],
+    "penalty": 0.05469640035481862,
+    "adaptive_objective_before_control": 1.4068935940526222
+  },
+  {
+    "clip_id": "vid482",
+    "segments": 8,
+    "ends_atomic": [
+      3,
+      5,
+      17,
+      19,
+      21,
+      23,
+      25,
+      28
+    ],
+    "penalty": 0.04569072972594514,
+    "adaptive_objective_before_control": 0.6031673490886015
+  },
+  {
+    "clip_id": "vid483",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      8,
+      10,
+      12,
+      14,
+      17
+    ],
+    "penalty": 0.038848631518239966,
+    "adaptive_objective_before_control": 0.5339659226232766
+  },
+  {
+    "clip_id": "vid484",
+    "segments": 5,
+    "ends_atomic": [
+      2,
+      25,
+      27,
+      30,
+      32
+    ],
+    "penalty": 0.04752169380744305,
+    "adaptive_objective_before_control": 0.5976408669106349
+  },
+  {
+    "clip_id": "vid485",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      14,
+      16,
+      19
+    ],
+    "penalty": 0.04037374212201579,
+    "adaptive_objective_before_control": 1.1023836768174795
+  },
+  {
+    "clip_id": "vid486",
+    "segments": 6,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      10,
+      12,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.622058267500205
+  },
+  {
+    "clip_id": "vid487",
+    "segments": 19,
+    "ends_atomic": [
+      2,
+      4,
+      22,
+      26,
+      28,
+      31,
+      37,
+      39,
+      43,
+      46,
+      52,
+      54,
+      65,
+      68,
+      70,
+      74,
+      76,
+      79,
+      81
+    ],
+    "penalty": 0.060256082124440016,
+    "adaptive_objective_before_control": 2.0392670060261198
+  },
+  {
+    "clip_id": "vid488",
+    "segments": 6,
+    "ends_atomic": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      14
+    ],
+    "penalty": 0.03618639096445653,
+    "adaptive_objective_before_control": 0.5367405693892356
+  },
+  {
+    "clip_id": "vid489",
+    "segments": 13,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      9,
+      11,
+      13,
+      22,
+      24,
+      56,
+      58,
+      64,
+      67,
+      69
+    ],
+    "penalty": 0.058057485770057905,
+    "adaptive_objective_before_control": 1.5918940208899894
+  },
+  {
+    "clip_id": "vid490",
+    "segments": 8,
+    "ends_atomic": [
+      2,
+      4,
+      7,
+      26,
+      28,
+      31,
+      33,
+      35
+    ],
+    "penalty": 0.048750443396595275,
+    "adaptive_objective_before_control": 0.7274195271404327
+  },
+  {
+    "clip_id": "vid491",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      14,
+      18
+    ],
+    "penalty": 0.03963237982370861,
+    "adaptive_objective_before_control": 0.7589329524249608
+  },
+  {
+    "clip_id": "vid492",
+    "segments": 7,
+    "ends_atomic": [
+      2,
+      5,
+      7,
+      10,
+      13,
+      16,
+      20
+    ],
+    "penalty": 0.041077068716604576,
+    "adaptive_objective_before_control": 0.4462092698258394
+  },
+  {
+    "clip_id": "vid493",
+    "segments": 32,
+    "ends_atomic": [
+      3,
+      8,
+      10,
+      13,
+      42,
+      48,
+      50,
+      52,
+      70,
+      75,
+      78,
+      85,
+      88,
+      92,
+      105,
+      131,
+      133,
+      135,
+      138,
+      141,
+      144,
+      149,
+      152,
+      157,
+      159,
+      166,
+      169,
+      171,
+      173,
+      176,
+      178,
+      181
+    ],
+    "penalty": 0.07128107596979584,
+    "adaptive_objective_before_control": 3.6440754191086273
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "method": "region_shuffled_fixed",
+  "seed": 102,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.32314560926425767,
+  "event_brier": 0.13575584363080181,
+  "forgetting": 0.0,
+  "initial_seconds_including_data_load": 2.3236243999999715,
+  "update_seconds": 0,
+  "prediction_seconds": 0.41623859999981505,
+  "wall_seconds": 3.378558599999451,
+  "model_bytes": 41463,
+  "updates": 0
+}

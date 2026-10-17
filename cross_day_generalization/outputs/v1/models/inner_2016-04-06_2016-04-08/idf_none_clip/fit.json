@@ -1,0 +1,26 @@
+{
+  "split": "inner_2016-04-06_2016-04-08",
+  "spec": {
+    "name": "idf_none_clip",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "medoid",
+    "idf": "none"
+  },
+  "seconds": 0.4341820999979973,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:55.620821+00:00",
+  "features_kept": 1620,
+  "test_discarded_mass": 0.24219143886429026,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-07": 36.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "bf82b745ee262f3615c1358858fba6d906bd55d32443cf2710aa006cd5862d0e",
+    "assignments.npz": "6868a87680809fa6918c22f583f254b5ec9ac1072f142814216a073297679ca5"
+  }
+}

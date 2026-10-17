@@ -1,0 +1,20 @@
+{
+  "method": "decoder_only",
+  "seed": 103,
+  "phase": "final",
+  "windows": 4524,
+  "brier": {
+    "16": 0.30313033553244023,
+    "32": 0.347748379234691
+  },
+  "forgetting": {
+    "16": 0.019582640223781145,
+    "32": 0.010234628723256645
+  },
+  "initial_seconds_including_data_load": 8.771409199999653,
+  "update_seconds": 3.512152600000263,
+  "prediction_seconds": 3.554986400004964,
+  "wall_seconds": 17.962816500000372,
+  "model_bytes": 196519,
+  "updates": 16
+}

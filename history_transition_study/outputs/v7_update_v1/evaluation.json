@@ -1,0 +1,228 @@
+{
+  "overall": [
+    {
+      "target": "occupancy",
+      "method": "v7_refit_growing",
+      "brier": 0.3398898762594921,
+      "forgetting": -0.0038763851555027665,
+      "forgetting_ci95": [
+        -0.006648128611757571,
+        -0.0011762545585695008
+      ],
+      "worst_seed_forgetting": -0.0031285419694963568,
+      "update_cpu_seconds": 14.359375,
+      "update_wall_seconds": 14.54699690000125,
+      "model_bytes": 8562157.0,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.2791100249893437,
+        "2016-04-08": 0.2883177086427255,
+        "2016-04-11": 0.40156758946185406
+      }
+    },
+    {
+      "target": "occupancy",
+      "method": "v7_decoder_growing",
+      "brier": 0.3408703576319572,
+      "forgetting": -0.002967267267156844,
+      "forgetting_ci95": [
+        -0.005386650506505279,
+        -0.0007422588479443937
+      ],
+      "worst_seed_forgetting": -0.002575660905022259,
+      "update_cpu_seconds": 9.940625,
+      "update_wall_seconds": 10.098774840001715,
+      "model_bytes": 3659689.0,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.2806310712254772,
+        "2016-04-08": 0.2918325081615737,
+        "2016-04-11": 0.40114797399335783
+      }
+    },
+    {
+      "target": "occupancy",
+      "method": "v7_refit_bounded",
+      "brier": 0.34158840432946935,
+      "forgetting": 0.00863417977861976,
+      "forgetting_ci95": [
+        -0.003173074545798316,
+        0.02341655004723487
+      ],
+      "worst_seed_forgetting": 0.011667676921315262,
+      "update_cpu_seconds": 6.3625,
+      "update_wall_seconds": 6.441957679999177,
+      "model_bytes": 7707230.2,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.2817056736536365,
+        "2016-04-08": 0.27928456491411136,
+        "2016-04-11": 0.4070707742837612
+      }
+    },
+    {
+      "target": "occupancy",
+      "method": "v7_decoder_bounded",
+      "brier": 0.3425488133858066,
+      "forgetting": 0.008236556583426835,
+      "forgetting_ci95": [
+        -0.0022223807452955734,
+        0.0217244414123536
+      ],
+      "worst_seed_forgetting": 0.010675909051842902,
+      "update_cpu_seconds": 3.859375,
+      "update_wall_seconds": 3.9069699799976663,
+      "model_bytes": 3654016.6,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.28065160655103194,
+        "2016-04-08": 0.28399314018356997,
+        "2016-04-11": 0.4078364582304201
+      }
+    },
+    {
+      "target": "new_event",
+      "method": "v7_refit_growing",
+      "brier": 0.3049458608456754,
+      "forgetting": 0.0087696436023554,
+      "forgetting_ci95": [
+        -0.007496564641005034,
+        0.033232776020504236
+      ],
+      "worst_seed_forgetting": 0.012742912195622347,
+      "update_cpu_seconds": 11.825,
+      "update_wall_seconds": 12.02238064000412,
+      "model_bytes": 8237063.2,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.23820609556636527,
+        "2016-04-08": 0.29352919537010735,
+        "2016-04-11": 0.3541227978936535
+      }
+    },
+    {
+      "target": "new_event",
+      "method": "v7_decoder_growing",
+      "brier": 0.3088464704734235,
+      "forgetting": 0.006589044130233812,
+      "forgetting_ci95": [
+        -0.0043956121385606605,
+        0.02240615027358817
+      ],
+      "worst_seed_forgetting": 0.009151586478610085,
+      "update_cpu_seconds": 8.259375,
+      "update_wall_seconds": 8.403483499999856,
+      "model_bytes": 3452517.4,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.24089232479045528,
+        "2016-04-08": 0.2960264126836106,
+        "2016-04-11": 0.3594087451501974
+      }
+    },
+    {
+      "target": "new_event",
+      "method": "v7_refit_bounded",
+      "brier": 0.30107645856200627,
+      "forgetting": 0.017271063193296497,
+      "forgetting_ci95": [
+        -0.004137762858265395,
+        0.04440262272185015
+      ],
+      "worst_seed_forgetting": 0.027397739580954095,
+      "update_cpu_seconds": 5.809375,
+      "update_wall_seconds": 5.884952600001998,
+      "model_bytes": 7707230.2,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.24092811126188482,
+        "2016-04-08": 0.2724078143773092,
+        "2016-04-11": 0.3529368518122193
+      }
+    },
+    {
+      "target": "new_event",
+      "method": "v7_decoder_bounded",
+      "brier": 0.30732021470012544,
+      "forgetting": 0.016249913960486712,
+      "forgetting_ci95": [
+        -0.0025486573580809036,
+        0.03822123284506241
+      ],
+      "worst_seed_forgetting": 0.030199678676361807,
+      "update_cpu_seconds": 3.490625,
+      "update_wall_seconds": 3.5364045000053013,
+      "model_bytes": 3447139.6,
+      "windows": 2397,
+      "recordings": 81,
+      "day_brier": {
+        "2016-04-07": 0.2411930196649553,
+        "2016-04-08": 0.27954720938557137,
+        "2016-04-11": 0.36279906485262
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "target": "occupancy",
+      "candidate": "v7_decoder_growing",
+      "reference": "v7_refit_growing",
+      "brier_candidate_minus_reference": 0.000980481372465244,
+      "ci95": [
+        -0.0015050767488903418,
+        0.0035003401115973488
+      ],
+      "update_cpu_saving_fraction": 0.30772578890097924,
+      "empirical_simplification_criterion": false
+    },
+    {
+      "target": "occupancy",
+      "candidate": "v7_decoder_bounded",
+      "reference": "v7_refit_bounded",
+      "brier_candidate_minus_reference": 0.0009604090563372376,
+      "ci95": [
+        -0.0011593650075768904,
+        0.0032463176477879317
+      ],
+      "update_cpu_saving_fraction": 0.3934184675834971,
+      "empirical_simplification_criterion": false
+    },
+    {
+      "target": "new_event",
+      "candidate": "v7_decoder_growing",
+      "reference": "v7_refit_growing",
+      "brier_candidate_minus_reference": 0.003900609627748148,
+      "ci95": [
+        -0.0005206569988859767,
+        0.009115934338012551
+      ],
+      "update_cpu_saving_fraction": 0.30153276955602526,
+      "empirical_simplification_criterion": false
+    },
+    {
+      "target": "new_event",
+      "candidate": "v7_decoder_bounded",
+      "reference": "v7_refit_bounded",
+      "brier_candidate_minus_reference": 0.006243756138119174,
+      "ci95": [
+        0.002430419520928782,
+        0.010613019758555213
+      ],
+      "update_cpu_saving_fraction": 0.39913932221624526,
+      "empirical_simplification_criterion": false
+    }
+  ],
+  "verification": {
+    "predictions": 95880,
+    "max_score_error": 0.0,
+    "same_cohort_within_target": true,
+    "frozen_sources_unchanged": true
+  }
+}

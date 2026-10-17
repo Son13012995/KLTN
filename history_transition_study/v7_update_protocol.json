@@ -1,0 +1,19 @@
+{
+  "study": "Factorial diagnostic of V7 representation refitting and forecast-decoder updating",
+  "status": "Exploratory follow-up after negative V8 and linear-history results; historical final days are known",
+  "question": "Is rebuilding the V7 graph necessary, or does updating future statistics explain most of the benefit?",
+  "targets": ["occupancy", "new_event"],
+  "horizon": 16,
+  "seeds": [101, 102, 103, 104, 105],
+  "methods": ["v7_refit_growing", "v7_decoder_growing", "v7_refit_bounded", "v7_decoder_bounded"],
+  "common_initialization": "For each target and seed, all four variants copy the same original V7 fitted on all permitted completed initial clips/windows. Initial fitting is not subject to a new bounded-memory claim.",
+  "growing": "Retain all initial eligible windows and add at most 16 deterministic-minhash windows per new recording; decoder fitted on this growing history. Refit variant also rebuilds graphlets vocabulary, IDF, graph and spectral clusters from completed clips represented in that history.",
+  "bounded": "After each five completed recordings, retain at most 16 windows per recording, at most 2048 total. Decoder fitted on that buffer. Refit variant also rebuilds representation from completed clips represented in the buffer. Encoder storage/full-clip histograms are additional bytes; this is NOT a guarantee of total-RAM <=2048 windows.",
+  "decoder_only": "Freeze initial vocabulary, IDF, graph exemplars and cluster labels. Only refit the original shared state/current/dwell decoder from the designated history. Distinct from Gamma decoder_only in the main benchmark.",
+  "unchanged_parameters": "Original V7 K=11, 5NN prefix assignment, vocabulary min_df=6, local-scaling graph, decoder smoothing=10; no new hyperparameter search",
+  "splits": "Same exact original recording partitions; 05/04 development fit, 06/04 development stream; refit initialization on permitted 05+06 then 07/08/11 final stream; original audit never used for learning/selection",
+  "comparison": "Each decoder-only variant against representation-refit with the SAME memory policy. Report growing versus bounded separately. Paired recording bootstrap 5000 draws seed8102, five seeds averaged within recording.",
+  "decision": "Cost-efficient simplification is supported only if upper95%CI of decoder-minus-refit Brier <=0.005 and update CPU time at least 50% lower, with mean old-audit deterioration <=0.01. This is an empirical non-inferiority margin, not a theorem or novel learning algorithm.",
+  "measurements": ["saved probabilities and scores", "daywise Brier", "old-audit forgetting", "CPU and wall time for updates", "serialized model bytes", "actual replay and accumulated-history window counts"],
+  "limitations": "No robot motion/physical manipulation benchmark. Do not compare event Brier numerically with occupancy Brier. Same prequential rule: predict entire recording before updating. Report all four variants. This diagnostic does not by itself constitute a new-method contribution."
+}

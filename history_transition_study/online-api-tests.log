@@ -1,0 +1,9 @@
+test_empty_batch_keeps_model_and_explains_reason (test_online_v7.RealDataAPI.test_empty_batch_keeps_model_and_explains_reason) ... ok
+test_future_and_semantic_fields_cannot_change_prediction (test_online_v7.RealDataAPI.test_future_and_semantic_fields_cannot_change_prediction) ... ok
+test_reject_mixed_duplicate_and_out_of_order (test_online_v7.RealDataAPI.test_reject_mixed_duplicate_and_out_of_order) ... ok
+test_resume_mid_batch_matches_replay_reference (test_online_v7.RealDataAPI.test_resume_mid_batch_matches_replay_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 16.179s
+
+OK

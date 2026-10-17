@@ -1,0 +1,17 @@
+{
+  "method": "decoder_only",
+  "seed": 101,
+  "phase": "development",
+  "windows": 4754,
+  "brier": {
+    "16": 0.32002867388558215,
+    "32": 0.4917632508363285
+  },
+  "forgetting": {},
+  "initial_seconds_including_data_load": 3.5998921999998856,
+  "update_seconds": 0.8745643999991444,
+  "prediction_seconds": 4.022366099997271,
+  "wall_seconds": 8.925293899999815,
+  "model_bytes": 144735,
+  "updates": 12
+}

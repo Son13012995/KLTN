@@ -1,0 +1,26 @@
+{
+  "split": "2016-04-05",
+  "spec": {
+    "name": "transfer_average_day",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "day",
+    "transfer": "average"
+  },
+  "seconds": 0.6012233000001288,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:25.058074+00:00",
+  "features_kept": 2122,
+  "test_discarded_mass": 0.17745979541845744,
+  "day_weight_sums": {
+    "2016-04-06": 86.74999999999999,
+    "2016-04-07": 86.75000000000003,
+    "2016-04-08": 86.74999999999999,
+    "2016-04-11": 86.74999999999999
+  },
+  "files": {
+    "model.joblib": "783e6ca5b7f1e4fb45384155465686bdf67892a5217f0e518c63a29d68f16eaa",
+    "assignments.npz": "a87cf33da58473c9771748c5847bc5beebcad46f022612d4ed0465e6b25e3752"
+  }
+}

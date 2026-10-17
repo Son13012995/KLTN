@@ -1,0 +1,498 @@
+{
+  "overall_h16": [
+    {
+      "method": "decoder_only",
+      "brier": 0.31052213772987663,
+      "event_brier": 0.13359518938244538,
+      "destination_accuracy": 0.6238221615961981,
+      "joint_event_object_recall": 0.0485485997493604,
+      "audit_forgetting": 0.013740154176678378
+    },
+    {
+      "method": "global_prior",
+      "brier": 0.3803162114608044,
+      "event_brier": 0.16938646091613052,
+      "destination_accuracy": 0.11828197145991264,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0004730132425757017
+    },
+    {
+      "method": "markov_duration",
+      "brier": 0.32938412396880073,
+      "event_brier": 0.13521843206260342,
+      "destination_accuracy": 0.3616790160613183,
+      "joint_event_object_recall": 0.01608333333333333,
+      "audit_forgetting": 0.008217005817025768
+    },
+    {
+      "method": "no_transition",
+      "brier": 0.429365303827369,
+      "event_brier": 0.2146826519136845,
+      "destination_accuracy": null,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "qsr_bag_fixed",
+      "brier": 0.3264336432171637,
+      "event_brier": 0.1390479784781162,
+      "destination_accuracy": 0.5720470407681868,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "qsr_bag_refit",
+      "brier": 0.3186793375180969,
+      "event_brier": 0.13493422432535235,
+      "destination_accuracy": 0.6049307115092105,
+      "joint_event_object_recall": 0.014532448107448108,
+      "audit_forgetting": 0.05773192068461533
+    },
+    {
+      "method": "qsr_current_fixed",
+      "brier": 0.3321561938795238,
+      "event_brier": 0.13957362803365178,
+      "destination_accuracy": 0.4793604910734221,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "qsr_current_refit",
+      "brier": 0.32586520649949535,
+      "event_brier": 0.1356765317847513,
+      "destination_accuracy": 0.5426931962767156,
+      "joint_event_object_recall": 0.00824078144078144,
+      "audit_forgetting": 0.06240279552431242
+    },
+    {
+      "method": "qsr_order_fixed",
+      "brier": 0.3265586712574932,
+      "event_brier": 0.13915302693011203,
+      "destination_accuracy": 0.57225537410152,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "qsr_order_refit",
+      "brier": 0.31869325004681176,
+      "event_brier": 0.13497384963112546,
+      "destination_accuracy": 0.6094004084789076,
+      "joint_event_object_recall": 0.014463003663003663,
+      "audit_forgetting": 0.05664253229777741
+    },
+    {
+      "method": "qsr_shuffled_fixed",
+      "brier": 0.3264384784113162,
+      "event_brier": 0.13904726978168086,
+      "destination_accuracy": 0.5703803741015201,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "qsr_shuffled_refit",
+      "brier": 0.31868592229267423,
+      "event_brier": 0.13493586456250004,
+      "destination_accuracy": 0.6049307115092105,
+      "joint_event_object_recall": 0.014532448107448108,
+      "audit_forgetting": 0.05737244434444472
+    },
+    {
+      "method": "region_bag_fixed",
+      "brier": 0.3269272864697469,
+      "event_brier": 0.13664259503693782,
+      "destination_accuracy": 0.4694063419320519,
+      "joint_event_object_recall": 0.0007457070707070707,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "region_bag_refit",
+      "brier": 0.31854716856656834,
+      "event_brier": 0.1325323140643205,
+      "destination_accuracy": 0.5254825752847558,
+      "joint_event_object_recall": 0.012113746384334621,
+      "audit_forgetting": 0.06693937827660927
+    },
+    {
+      "method": "region_dwell_fixed",
+      "brier": 0.34305312409844496,
+      "event_brier": 0.13989637023425255,
+      "destination_accuracy": 0.31756870653386876,
+      "joint_event_object_recall": 0.0,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "region_dwell_refit",
+      "brier": 0.3404670095528172,
+      "event_brier": 0.13709808892212744,
+      "destination_accuracy": 0.33405395418382233,
+      "joint_event_object_recall": 0.004357448107448108,
+      "audit_forgetting": 0.060407798984658874
+    },
+    {
+      "method": "region_order_fixed",
+      "brier": 0.32381558093790636,
+      "event_brier": 0.1351662370663951,
+      "destination_accuracy": 0.4698498782807606,
+      "joint_event_object_recall": 0.0013844622697563875,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "region_order_refit",
+      "brier": 0.31652956769734425,
+      "event_brier": 0.13157975252413642,
+      "destination_accuracy": 0.5359779250161604,
+      "joint_event_object_recall": 0.01530514567132214,
+      "audit_forgetting": 0.04956356144947896
+    },
+    {
+      "method": "region_shuffled_fixed",
+      "brier": 0.324864401954536,
+      "event_brier": 0.13581011721493527,
+      "destination_accuracy": 0.46936453652650406,
+      "joint_event_object_recall": 0.0011761289364230541,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "region_shuffled_refit",
+      "brier": 0.31585386943116245,
+      "event_brier": 0.13163834653932324,
+      "destination_accuracy": 0.5364363483747866,
+      "joint_event_object_recall": 0.013904388095564565,
+      "audit_forgetting": 0.05023354396966267
+    },
+    {
+      "method": "v7_frozen",
+      "brier": 0.31339891396032177,
+      "event_brier": 0.13871417487551366,
+      "destination_accuracy": 0.6397001525313392,
+      "joint_event_object_recall": 0.012967875036840555,
+      "audit_forgetting": 0.0
+    },
+    {
+      "method": "v7_refit",
+      "brier": 0.3049458608456754,
+      "event_brier": 0.13559821351910523,
+      "destination_accuracy": 0.6338129230941097,
+      "joint_event_object_recall": 0.04822581154477706,
+      "audit_forgetting": 0.0087696436023554
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "region_dwell_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.01649445284095176,
+      "relative_gain_percent": 4.808133691917172,
+      "ci95": [
+        0.007907003920866053,
+        0.026471991222860633
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "qsr_bag_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.0001250280403294682,
+      "relative_gain_percent": -0.03830121157159401,
+      "ci95": [
+        -0.00042965446561099677,
+        0.0001439561338731797
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "qsr_shuffled_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.00012019284617700751,
+      "relative_gain_percent": -0.036819448112229945,
+      "ci95": [
+        -0.00046340163483438325,
+        0.0001827925674289818
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "qsr_current_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.005597522622030535,
+      "relative_gain_percent": 1.6852079609452684,
+      "ci95": [
+        0.0027523025929116506,
+        0.008925976373863756
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "v7_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.021612810411817875,
+      "relative_gain_percent": -7.087425404588625,
+      "ci95": [
+        -0.037795711872790135,
+        -0.005687862061456686
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "decoder_only",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.01603653352761655,
+      "relative_gain_percent": -5.164376892692507,
+      "ci95": [
+        -0.02931956492463229,
+        -0.003416636046650218
+      ]
+    },
+    {
+      "candidate": "region_dwell_refit",
+      "reference": "region_dwell_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0025861145456277483,
+      "relative_gain_percent": 0.7538524980421454,
+      "ci95": [
+        -0.0012362420571350088,
+        0.00667487185111018
+      ]
+    },
+    {
+      "candidate": "region_bag_refit",
+      "reference": "region_bag_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.008380117903178533,
+      "relative_gain_percent": 2.5632971764667953,
+      "ci95": [
+        0.0018468232708655865,
+        0.015043478894132037
+      ]
+    },
+    {
+      "candidate": "region_order_refit",
+      "reference": "region_order_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0072860132405621345,
+      "relative_gain_percent": 2.250050235216839,
+      "ci95": [
+        0.0012719522013445817,
+        0.013240756768012025
+      ]
+    },
+    {
+      "candidate": "region_shuffled_refit",
+      "reference": "region_shuffled_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.009010532523373459,
+      "relative_gain_percent": 2.77362877223909,
+      "ci95": [
+        0.0022180466613825976,
+        0.016178688608075375
+      ]
+    },
+    {
+      "candidate": "qsr_current_refit",
+      "reference": "qsr_current_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0062909873800284,
+      "relative_gain_percent": 1.8939846662351272,
+      "ci95": [
+        0.0014609008792402342,
+        0.011428291701460784
+      ]
+    },
+    {
+      "candidate": "qsr_bag_refit",
+      "reference": "qsr_bag_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0077543056990668525,
+      "relative_gain_percent": 2.3754615555689558,
+      "ci95": [
+        0.00216530438796634,
+        0.013606730873263277
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "qsr_order_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.007865421210681445,
+      "relative_gain_percent": 2.408578274891228,
+      "ci95": [
+        0.002275234894839454,
+        0.01368807023684589
+      ]
+    },
+    {
+      "candidate": "qsr_shuffled_refit",
+      "reference": "qsr_shuffled_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.007752556118641957,
+      "relative_gain_percent": 2.374890410092418,
+      "ci95": [
+        0.002171213201443744,
+        0.013605687771087747
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "region_dwell_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.021773759506005456,
+      "relative_gain_percent": 6.395262652497218,
+      "ci95": [
+        0.011789601175812497,
+        0.032847035585367786
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "qsr_bag_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -1.3912528714875424e-05,
+      "relative_gain_percent": -0.0043656827026274875,
+      "ci95": [
+        -0.00038837410448248764,
+        0.00030059845940296804
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "qsr_shuffled_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -7.3277541375189436e-06,
+      "relative_gain_percent": -0.0022993654959095724,
+      "ci95": [
+        -0.0004253087988571505,
+        0.00035516975389725654
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "qsr_current_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.007171956452683582,
+      "relative_gain_percent": 2.200896662066525,
+      "ci95": [
+        0.0037882695680764218,
+        0.011081562942569735
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "v7_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.013747389201136431,
+      "relative_gain_percent": -4.508140941153355,
+      "ci95": [
+        -0.028284219967956825,
+        0.00022718520075694037
+      ]
+    },
+    {
+      "candidate": "qsr_order_refit",
+      "reference": "decoder_only",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.008171112316935104,
+      "relative_gain_percent": -2.631410557930385,
+      "ci95": [
+        -0.019091225965382545,
+        0.0019410863783237192
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "region_dwell_fixed",
+      "horizon": 32,
+      "metric": "brier",
+      "recordings": 71,
+      "gain_reference_minus_candidate": 0.02428113278554369,
+      "relative_gain_percent": 6.246111496096257,
+      "ci95": [
+        0.018102440900384546,
+        0.03069020510117106
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "qsr_bag_fixed",
+      "horizon": 32,
+      "metric": "brier",
+      "recordings": 71,
+      "gain_reference_minus_candidate": -6.859296035075515e-05,
+      "relative_gain_percent": -0.018824037946302306,
+      "ci95": [
+        -0.00020498924801250762,
+        5.6704877132343006e-05
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "v7_refit",
+      "horizon": 32,
+      "metric": "brier",
+      "recordings": 71,
+      "gain_reference_minus_candidate": -0.024497494712694773,
+      "relative_gain_percent": -7.205964529820497,
+      "ci95": [
+        -0.04512329176346829,
+        -0.004962961371213395
+      ]
+    },
+    {
+      "candidate": "qsr_order_fixed",
+      "reference": "decoder_only",
+      "horizon": 32,
+      "metric": "brier",
+      "recordings": 71,
+      "gain_reference_minus_candidate": -0.01387959543476916,
+      "relative_gain_percent": -3.9590464166015185,
+      "ci95": [
+        -0.029177637630699704,
+        3.538768378825267e-06
+      ]
+    }
+  ],
+  "verification": {
+    "rows": 497640,
+    "max_error": 6.661338147750939e-16
+  }
+}

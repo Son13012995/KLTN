@@ -1,0 +1,20 @@
+{
+  "method": "v7_refit_growing",
+  "target": "new_event",
+  "seed": 105,
+  "phase": "development",
+  "brier": 0.3182396080686182,
+  "forgetting": null,
+  "windows": 2514,
+  "recordings": 63,
+  "initial_fit_cpu_seconds": 0.125,
+  "initial_fit_wall_seconds": 0.12566769999830285,
+  "update_cpu_seconds": 1.671875,
+  "update_wall_seconds": 1.6630699000088498,
+  "predict_wall_seconds": 1.232071700040251,
+  "wall_seconds_excluding_initial": 3.040646300003573,
+  "model_bytes": 3097767,
+  "update_count": 12,
+  "max_memory_windows": 1134,
+  "max_fit_windows": 1620
+}

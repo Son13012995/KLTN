@@ -1,0 +1,17 @@
+{
+  "method": "v7_frozen",
+  "seed": 101,
+  "phase": "development",
+  "windows": 4754,
+  "brier": {
+    "16": 0.34167591106736955,
+    "32": 0.5183550573250261
+  },
+  "forgetting": {},
+  "initial_seconds_including_data_load": 7.910891900000024,
+  "update_seconds": 0,
+  "prediction_seconds": 4.522182399993653,
+  "wall_seconds": 12.854554600000483,
+  "model_bytes": 574828,
+  "updates": 0
+}

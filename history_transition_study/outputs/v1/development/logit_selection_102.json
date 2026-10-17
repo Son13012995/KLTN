@@ -1,0 +1,290 @@
+[
+  {
+    "kind": "region_dwell",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.34223301708872333,
+    "event_brier": 0.1531424087918391,
+    "log_loss": 1.402905237421158,
+    "iterations": 22
+  },
+  {
+    "kind": "region_dwell",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.3379927909757026,
+    "event_brier": 0.1494984039889767,
+    "log_loss": 1.3886834086006201,
+    "iterations": 18
+  },
+  {
+    "kind": "region_dwell",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.34526070079296384,
+    "event_brier": 0.15360823355831177,
+    "log_loss": 1.386905779419155,
+    "iterations": 32
+  },
+  {
+    "kind": "region_dwell",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.3612946242218693,
+    "event_brier": 0.1620181856470229,
+    "log_loss": 1.487467891222217,
+    "iterations": 76
+  },
+  {
+    "kind": "region_bag",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.3418791159930265,
+    "event_brier": 0.15292858866022932,
+    "log_loss": 1.4000517255675755,
+    "iterations": 24
+  },
+  {
+    "kind": "region_bag",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.3376437538694657,
+    "event_brier": 0.1508552921101332,
+    "log_loss": 1.369829000304636,
+    "iterations": 22
+  },
+  {
+    "kind": "region_bag",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.3361661909345104,
+    "event_brier": 0.15089920540508564,
+    "log_loss": 1.3416543094536417,
+    "iterations": 37
+  },
+  {
+    "kind": "region_bag",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.3525520681308477,
+    "event_brier": 0.16164233474306694,
+    "log_loss": 1.450721985784663,
+    "iterations": 90
+  },
+  {
+    "kind": "region_order",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.34172315133269254,
+    "event_brier": 0.15279886945950702,
+    "log_loss": 1.3994203640246223,
+    "iterations": 25
+  },
+  {
+    "kind": "region_order",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.3366554580353503,
+    "event_brier": 0.1502306741760629,
+    "log_loss": 1.366981807752517,
+    "iterations": 24
+  },
+  {
+    "kind": "region_order",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.33826631721228334,
+    "event_brier": 0.15314895245591847,
+    "log_loss": 1.3517244629993808,
+    "iterations": 34
+  },
+  {
+    "kind": "region_order",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.37401270722262847,
+    "event_brier": 0.17617571028350207,
+    "log_loss": 1.5117858146961638,
+    "iterations": 84
+  },
+  {
+    "kind": "region_shuffled",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.341749641983686,
+    "event_brier": 0.1528200139785125,
+    "log_loss": 1.3995471489718918,
+    "iterations": 25
+  },
+  {
+    "kind": "region_shuffled",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.33692624163639245,
+    "event_brier": 0.15039430719061786,
+    "log_loss": 1.3673275610670539,
+    "iterations": 24
+  },
+  {
+    "kind": "region_shuffled",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.34137486619773433,
+    "event_brier": 0.15491893179185492,
+    "log_loss": 1.34929191706118,
+    "iterations": 41
+  },
+  {
+    "kind": "region_shuffled",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.380328894738675,
+    "event_brier": 0.17909787710637937,
+    "log_loss": 1.5028498117209539,
+    "iterations": 87
+  },
+  {
+    "kind": "qsr_current",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.3419917442236366,
+    "event_brier": 0.15305916736888714,
+    "log_loss": 1.399759857349153,
+    "iterations": 33
+  },
+  {
+    "kind": "qsr_current",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.33606856941857943,
+    "event_brier": 0.14928362017732785,
+    "log_loss": 1.3621014785733032,
+    "iterations": 34
+  },
+  {
+    "kind": "qsr_current",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.3400680873103043,
+    "event_brier": 0.15471940979750726,
+    "log_loss": 1.293451724664903,
+    "iterations": 64
+  },
+  {
+    "kind": "qsr_current",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.37172561601578474,
+    "event_brier": 0.17482168755768224,
+    "log_loss": 1.3501443908710975,
+    "iterations": 133
+  },
+  {
+    "kind": "qsr_bag",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.3417876278313841,
+    "event_brier": 0.15300181507129237,
+    "log_loss": 1.3968657158853912,
+    "iterations": 38
+  },
+  {
+    "kind": "qsr_bag",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.33500169550725967,
+    "event_brier": 0.1494414166194616,
+    "log_loss": 1.3437810767241396,
+    "iterations": 47
+  },
+  {
+    "kind": "qsr_bag",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.3405709081494822,
+    "event_brier": 0.15714168778525045,
+    "log_loss": 1.2663223988768333,
+    "iterations": 83
+  },
+  {
+    "kind": "qsr_bag",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.37475923047526294,
+    "event_brier": 0.17837151263831702,
+    "log_loss": 1.3456696201141731,
+    "iterations": 190
+  },
+  {
+    "kind": "qsr_order",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.34178712430131114,
+    "event_brier": 0.15300105576055387,
+    "log_loss": 1.3968690467910814,
+    "iterations": 38
+  },
+  {
+    "kind": "qsr_order",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.3350074738219343,
+    "event_brier": 0.14944957017745764,
+    "log_loss": 1.3438071307381922,
+    "iterations": 49
+  },
+  {
+    "kind": "qsr_order",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.3407354421044537,
+    "event_brier": 0.1573923434032759,
+    "log_loss": 1.2665701175527218,
+    "iterations": 83
+  },
+  {
+    "kind": "qsr_order",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.37268777711758877,
+    "event_brier": 0.17796816931710432,
+    "log_loss": 1.34353743722152,
+    "iterations": 170
+  },
+  {
+    "kind": "qsr_shuffled",
+    "C": 0.03,
+    "seed": 102,
+    "brier": 0.3417841392146669,
+    "event_brier": 0.15299795962291754,
+    "log_loss": 1.3968722976124632,
+    "iterations": 38
+  },
+  {
+    "kind": "qsr_shuffled",
+    "C": 0.3,
+    "seed": 102,
+    "brier": 0.3349963965986842,
+    "event_brier": 0.14943703116884666,
+    "log_loss": 1.3437997976319667,
+    "iterations": 54
+  },
+  {
+    "kind": "qsr_shuffled",
+    "C": 3.0,
+    "seed": 102,
+    "brier": 0.3407504074804218,
+    "event_brier": 0.15731095227586717,
+    "log_loss": 1.266389243977234,
+    "iterations": 83
+  },
+  {
+    "kind": "qsr_shuffled",
+    "C": 30.0,
+    "seed": 102,
+    "brier": 0.37457780087111003,
+    "event_brier": 0.17841380842117485,
+    "log_loss": 1.3447700552741406,
+    "iterations": 194
+  }
+]

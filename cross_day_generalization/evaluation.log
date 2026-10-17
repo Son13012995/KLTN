@@ -1,0 +1,56 @@
+bootstrap full
+bootstrap 2016-04-05
+bootstrap 2016-04-06
+bootstrap 2016-04-07
+bootstrap 2016-04-08
+bootstrap 2016-04-11
+transfer_average_day 0.68413 0.55232
+kmeans_day 0.68261 0.52438
+transfer_centroid_day 0.68216 0.5163
+idf_none_clip 0.67342 0.50241
+root_mix25 0.67326 0.50206
+root_baseline 0.67012 0.49735
+hellinger_clip 0.67012 0.49735
+js_clip 0.66942 0.50048
+transfer_knn5_day 0.66748 0.48863
+chi2_clip 0.66714 0.51077
+transfer_centroid_clip 0.66619 0.50011
+transfer_average_clip 0.66012 0.49944
+df_3_clip 0.66011 0.46465
+log_baseline 0.65796 0.50065
+root_day_half 0.6514 0.48972
+idf_day_day 0.65045 0.47465
+nested_guarded 0.6473 0.47361
+remove_day0.5_clip 0.64662 0.48113
+df_relative_clip 0.64608 0.48026
+mix_day 0.64585 0.47435
+transfer_knn5_clip 0.64279 0.47071
+mix_day_half 0.64256 0.48271
+root_day 0.64089 0.46975
+nested_best 0.63965 0.46265
+df_3_day 0.63942 0.46267
+remove_day1_clip 0.63731 0.46765
+idf_day_clip 0.63317 0.45922
+remove_day0.5_day 0.63047 0.48159
+transfer_day_prototypes_clip 0.62764 0.46726
+df_relative_day 0.62584 0.45273
+idf_none_day 0.62148 0.45095
+intersection_clip 0.61169 0.44664
+complete_centroid 0.60941 0.42559
+chi2_day 0.60787 0.45054
+transfer_day_prototypes_day 0.60521 0.43945
+root_recording 0.60513 0.42988
+kmeans_clip 0.59775 0.40507
+hellinger_day 0.59541 0.41445
+intersection_day 0.59396 0.44076
+average_centroid 0.59355 0.39922
+ward_centroid 0.58678 0.38288
+root_day_recording 0.5845 0.40623
+ward_medoid 0.58344 0.37733
+complete_medoid 0.57954 0.38956
+df_1_clip 0.5744 0.3667
+js_day 0.57151 0.38638
+average_medoid 0.56521 0.34855
+remove_day1_day 0.56427 0.42023
+df_1_day 0.55953 0.3489
+PRIMARY_SUCCESS False

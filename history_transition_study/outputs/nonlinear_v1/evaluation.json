@@ -1,0 +1,314 @@
+{
+  "selection": {
+    "created_utc": "2026-10-13T15:19:59.993609+00:00",
+    "leaf": {
+      "region_dwell": 64,
+      "region_bag": 64,
+      "region_order": 64,
+      "region_shuffled": 64,
+      "qsr_current": 64,
+      "qsr_bag": 64,
+      "qsr_order": 64,
+      "qsr_shuffled": 64
+    },
+    "development_scores": {
+      "region_dwell": {
+        "4": 0.3823317749806908,
+        "16": 0.34417778747264155,
+        "64": 0.341378461847003
+      },
+      "region_bag": {
+        "4": 0.35755292468643257,
+        "16": 0.3402897114670492,
+        "64": 0.33894926174510726
+      },
+      "region_order": {
+        "4": 0.3961920939420165,
+        "16": 0.35866649940449546,
+        "64": 0.34293711794330506
+      },
+      "region_shuffled": {
+        "4": 0.3986183563582656,
+        "16": 0.3542717403027604,
+        "64": 0.341960173575267
+      },
+      "qsr_current": {
+        "4": 0.40455646804648415,
+        "16": 0.35444398906636965,
+        "64": 0.3398848090640566
+      },
+      "qsr_bag": {
+        "4": 0.3972993003899069,
+        "16": 0.3552905907001603,
+        "64": 0.34073022296411815
+      },
+      "qsr_order": {
+        "4": 0.39899487806523587,
+        "16": 0.3613533668182111,
+        "64": 0.34126566912458417
+      },
+      "qsr_shuffled": {
+        "4": 0.39491406458182887,
+        "16": 0.35467486258555664,
+        "64": 0.3424462236184523
+      }
+    },
+    "ordered_candidate": "qsr_order"
+  },
+  "overall": [
+    {
+      "method": "forest_region_dwell_fixed",
+      "brier": 0.34966487526900686,
+      "event_brier": 0.1449863729253033,
+      "log_loss": 0.932454055739611,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.26572652554792514,
+      "destination_log_loss": 2.3297095577188243,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_region_bag_fixed",
+      "brier": 0.33832095673207757,
+      "event_brier": 0.14713705136344776,
+      "log_loss": 0.7701405583695693,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.5246545497155538,
+      "destination_log_loss": 1.6246312383713655,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_region_order_fixed",
+      "brier": 0.3518528850492454,
+      "event_brier": 0.14937885046067295,
+      "log_loss": 0.9262316050510486,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.3288423946198794,
+      "destination_log_loss": 2.2052681347216376,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_region_shuffled_fixed",
+      "brier": 0.3484695401144556,
+      "event_brier": 0.1459061264435272,
+      "log_loss": 0.9935753333684354,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.310489325778271,
+      "destination_log_loss": 2.5895572280250523,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.053699185455067806,
+      "event_alert_precision": 0.6708333333333334,
+      "event_alert_rate": 0.015045321034745575,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.37530864197530867,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_qsr_current_fixed",
+      "brier": 0.35056336061216287,
+      "event_brier": 0.16456313657789995,
+      "log_loss": 0.6941358775113661,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.6662549940330873,
+      "destination_log_loss": 0.9862046122356715,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_qsr_bag_fixed",
+      "brier": 0.3507492279643906,
+      "event_brier": 0.16384398798175467,
+      "log_loss": 0.7029587991633202,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.6646438943390769,
+      "destination_log_loss": 0.9972039976443914,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_qsr_order_fixed",
+      "brier": 0.3500792517974829,
+      "event_brier": 0.16350226399090595,
+      "log_loss": 0.6975575247274045,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.6537917554198487,
+      "destination_log_loss": 1.0019610299486148,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    },
+    {
+      "method": "forest_qsr_shuffled_fixed",
+      "brier": 0.3506065157873879,
+      "event_brier": 0.16358481683486256,
+      "log_loss": 0.7002060770118158,
+      "event_rate": 0.2146826519136845,
+      "no_choice_rate": 1.0,
+      "destination_accuracy": 0.6504423867226605,
+      "destination_log_loss": 1.0373695329817723,
+      "joint_event_object_recall": 0.0,
+      "event_alert_recall": 0.0,
+      "event_alert_precision": null,
+      "event_alert_rate": 0.0,
+      "windows": 2397,
+      "events": 486,
+      "alerts": 0.0,
+      "recordings": 81,
+      "event_recordings": 60,
+      "destination_accuracy_definition": "Average within true-event windows in each recording, then eligible recordings; seeds first averaged inside recording",
+      "precision_definition": "Mean of recording precisions where at least one alert exists; not pooled precision"
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "forest_region_dwell_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.0004143765284759858,
+      "relative_gain_percent": -0.11850676398571475,
+      "ci95": [
+        -0.015856010272696962,
+        0.01584673706521666
+      ]
+    },
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "forest_qsr_bag_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0006699761669077306,
+      "relative_gain_percent": 0.19101287001998735,
+      "ci95": [
+        -0.004014227134005772,
+        0.007228569127968792
+      ]
+    },
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "forest_qsr_shuffled_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.0005272639899049771,
+      "relative_gain_percent": 0.15038624958833238,
+      "ci95": [
+        -0.002697658895544974,
+        0.00495442166912577
+      ]
+    },
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "forest_qsr_current_fixed",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": 0.00048410881467994446,
+      "relative_gain_percent": 0.1380945270020749,
+      "ci95": [
+        -0.0051214807087645395,
+        0.006809633194369262
+      ]
+    },
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "v7_refit",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.04513339095180755,
+      "relative_gain_percent": -14.800460260927531,
+      "ci95": [
+        -0.06908130948873613,
+        -0.023796231009720593
+      ]
+    },
+    {
+      "candidate": "forest_qsr_order_fixed",
+      "reference": "decoder_only",
+      "horizon": 16,
+      "metric": "brier",
+      "recordings": 81,
+      "gain_reference_minus_candidate": -0.039557114067606224,
+      "relative_gain_percent": -12.738903047877693,
+      "ci95": [
+        -0.06140327846171682,
+        -0.02001307356116213
+      ]
+    }
+  ],
+  "verification": {
+    "rows": 95880,
+    "max_score_error": 8.881784197001252e-16,
+    "same_cohort": true
+  },
+  "interpretation": "All forest models fixed after initial fit; no continual-learning success claim"
+}

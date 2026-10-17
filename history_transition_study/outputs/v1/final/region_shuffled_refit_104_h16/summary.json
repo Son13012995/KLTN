@@ -1,0 +1,17 @@
+{
+  "method": "region_shuffled_refit",
+  "seed": 104,
+  "horizon": 16,
+  "phase": "final",
+  "windows": 2397,
+  "recordings": 81,
+  "brier": 0.3057543064219624,
+  "event_brier": 0.12592517675992934,
+  "forgetting": 0.05514109720446958,
+  "initial_seconds_including_data_load": 2.7122401000005993,
+  "update_seconds": 8.924858100001074,
+  "prediction_seconds": 0.5114136999991388,
+  "wall_seconds": 12.847590800000035,
+  "model_bytes": 44367,
+  "updates": 16
+}

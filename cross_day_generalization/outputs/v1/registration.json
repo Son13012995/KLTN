@@ -1,0 +1,477 @@
+{
+  "files": {
+    "cross_day_generalization\\cd_common.py": "d6c679dffd5a98cb05285d1ef0a660586662b41c916171c4c78e8cf492d50b79",
+    "cross_day_generalization\\cd_core.py": "735373dd7e42c716f4ee9d617073af010fecf8c758b2cbf622d64784256bf203",
+    "cross_day_generalization\\run.py": "95a369384efd44b957ba01d9b239453d830cc812e87023bec9c6f62c72826e19",
+    "cross_day_generalization\\protocol.json": "ad17f421833f1cfc042479cfe7b985b8f05a0c5265a2703416ee55c7e833eeea",
+    "final_temporal_study\\core.py": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+    "final_temporal_study\\common.py": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+    "final_temporal_study\\outputs\\v1\\prepared.joblib": "80654eebef582fc7335db4289cf9a2ae6a52b139da7f4b2ebc5deff9ec3a2afc",
+    "final_temporal_study\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "classical_sequence_study\\core.py": "73ae9ab796ee1e9735a3b5151aa979e57f2b529c595ddffb4b9d855df38e2b80",
+    "classical_sequence_study\\common.py": "7fe523817ca11ca7d4e848bcb25990467846df32721f287b9fcdc03934736792"
+  },
+  "protocol": {
+    "name": "cross_day_generalization_v1",
+    "date_local": "2026-10-18",
+    "status": "Retrospective exploratory follow-up motivated by already known historical Leeds scores; no external confirmation.",
+    "methods": [
+      {
+        "name": "log_baseline",
+        "encoding": "log",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_baseline",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_mix25",
+        "encoding": "mix",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_day_half",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day_half",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_recording",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "recording",
+        "transfer": "medoid"
+      },
+      {
+        "name": "root_day_recording",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day_recording",
+        "transfer": "medoid"
+      },
+      {
+        "name": "mix_day_half",
+        "encoding": "mix",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day_half",
+        "transfer": "medoid"
+      },
+      {
+        "name": "mix_day",
+        "encoding": "mix",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "hellinger_clip",
+        "encoding": "root",
+        "metric": "hellinger",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "hellinger_day",
+        "encoding": "root",
+        "metric": "hellinger",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "chi2_clip",
+        "encoding": "root",
+        "metric": "chi2",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "chi2_day",
+        "encoding": "root",
+        "metric": "chi2",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "intersection_clip",
+        "encoding": "root",
+        "metric": "intersection",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "intersection_day",
+        "encoding": "root",
+        "metric": "intersection",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "js_clip",
+        "encoding": "root",
+        "metric": "js",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "js_day",
+        "encoding": "root",
+        "metric": "js",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid"
+      },
+      {
+        "name": "idf_none_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "idf": "none"
+      },
+      {
+        "name": "idf_none_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "idf": "none"
+      },
+      {
+        "name": "idf_day_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "idf": "day"
+      },
+      {
+        "name": "idf_day_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "idf": "day"
+      },
+      {
+        "name": "df_1_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "min_df": 1
+      },
+      {
+        "name": "df_1_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "min_df": 1
+      },
+      {
+        "name": "df_3_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "min_df": 3
+      },
+      {
+        "name": "df_3_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "min_df": 3
+      },
+      {
+        "name": "df_relative_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "min_df": "relative"
+      },
+      {
+        "name": "df_relative_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "min_df": "relative"
+      },
+      {
+        "name": "transfer_centroid_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "centroid"
+      },
+      {
+        "name": "transfer_centroid_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "centroid"
+      },
+      {
+        "name": "transfer_knn5_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "knn5"
+      },
+      {
+        "name": "transfer_knn5_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "knn5"
+      },
+      {
+        "name": "transfer_day_prototypes_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "day_prototypes"
+      },
+      {
+        "name": "transfer_day_prototypes_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "day_prototypes"
+      },
+      {
+        "name": "transfer_average_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "average"
+      },
+      {
+        "name": "transfer_average_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "average"
+      },
+      {
+        "name": "kmeans_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "kmeans",
+        "weights": "clip",
+        "transfer": "centroid"
+      },
+      {
+        "name": "kmeans_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "kmeans",
+        "weights": "day",
+        "transfer": "centroid"
+      },
+      {
+        "name": "average_medoid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "average",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "average_centroid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "average",
+        "weights": "clip",
+        "transfer": "centroid"
+      },
+      {
+        "name": "complete_medoid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "complete",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "complete_centroid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "complete",
+        "weights": "clip",
+        "transfer": "centroid"
+      },
+      {
+        "name": "ward_medoid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "ward",
+        "weights": "clip",
+        "transfer": "medoid"
+      },
+      {
+        "name": "ward_centroid",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "ward",
+        "weights": "clip",
+        "transfer": "centroid"
+      },
+      {
+        "name": "remove_day0.5_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "remove_day": 0.5
+      },
+      {
+        "name": "remove_day0.5_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "remove_day": 0.5
+      },
+      {
+        "name": "remove_day1_clip",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "clip",
+        "transfer": "medoid",
+        "remove_day": 1
+      },
+      {
+        "name": "remove_day1_day",
+        "encoding": "root",
+        "metric": "cosine",
+        "backend": "medoids",
+        "weights": "day",
+        "transfer": "medoid",
+        "remove_day": 1
+      }
+    ],
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "clusters": 11,
+    "primary": "root_day",
+    "primary_rationale": "The evaluation macro-averages days, but ordinary PAM weights each clip equally. Equal total training weight per day aligns the unlabeled clustering objective to the macro-day unit while retaining the previously strongest global Hellinger representation.",
+    "nested_candidates": [
+      "root_baseline",
+      "root_mix25",
+      "root_day_half",
+      "root_day",
+      "mix_day_half",
+      "mix_day",
+      "hellinger_clip",
+      "hellinger_day",
+      "chi2_clip",
+      "chi2_day",
+      "intersection_clip",
+      "js_clip",
+      "df_relative_clip",
+      "df_relative_day",
+      "idf_none_clip",
+      "transfer_centroid_clip",
+      "transfer_day_prototypes_clip",
+      "transfer_day_prototypes_day",
+      "average_medoid",
+      "ward_centroid",
+      "kmeans_clip",
+      "kmeans_day"
+    ],
+    "nested_policies": {
+      "best": "Choose highest mean inner heldout-day V across four days and all seeds; ties <=1e-10 choose first protocol candidate.",
+      "guarded": "Choose the best candidate only if mean inner improvement over root_baseline is >=0.02 and it improves on >=3 of 4 validation days, otherwise root_baseline."
+    },
+    "fit": "All models fit without activity labels. Exactly the same full plus five outer day splits and ten three-day inner train sets as previous study. No target-day mean, covariance, calibration, labels or pairwise test-test geometry are used in fitting or single-clip prediction.",
+    "weighted_pam": "Minimize sum_i w_i min_j d(x_i,medoid_j); 10 weighted D-squared initializations per seed and exact weighted PAM swaps; normalize weights to mean 1. Uniform case delegates to historical exact implementation.",
+    "representation": "Source graphlet counts; source vocabulary df >=6 unless prespecified sensitivity. L1 IDF histogram, then square root for Hellinger embeddings. Chi2, TV/intersection, JS act on L1 IDF histogram. Relative df is ceil(0.015 * n_train).",
+    "projection": "Diagnostic train-day subspace subtraction uses only the span of train day means, applies one shared linear map to new clips, strength 0.5 or 1; NOT a reproduction of DICA and may remove useful activity signal because day and class priors covary.",
+    "evaluation": "Primary: heldout-day macro V, average all 5 seeds. Secondary ARI, AMI, homogeneity, completeness, full-cohort V, per-day scores. Save all models and predictions before reading activity labels for new scoring. Labels used only for scoring and explicitly labeled inner hyperparameter selection.",
+    "success": "Fixed primary vs historical best root_mix25: day macro gain >=0.01, paired recording bootstrap 95% lower bound >0, positive V on >=4/5 days, nonnegative macro ARI gain. Also compare ordinary histogram baseline. Never substitute post-scoring winner for registered primary.",
+    "bootstrap": {
+      "repetitions": 5000,
+      "seed": 20261019
+    },
+    "limits": [
+      "Five days, repeatedly used dataset, no external confirmation.",
+      "Fold training sets overlap; seeds not independent days.",
+      "Unsupervised model fitting; labeled inner model selection reported separately.",
+      "Known K=11, presegmented clips, known object map.",
+      "Weighted objective changes training composition but cannot guarantee domain invariance.",
+      "Bootstrap conditions on fitted models and excludes historical search bias.",
+      "Domain means can contain true action differences; removing day signal is only a diagnostic."
+    ],
+    "frozen_utc": "2026-10-17T19:01:36.256Z"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.0",
+    "joblib": "1.6.0"
+  },
+  "created_utc": "2026-10-17T19:01:50.501213+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "protocol": {
+    "name": "adaptive_graphlet_segments_v1",
+    "status": "Exploratory follow-up on previously inspected Leeds data; settings fixed before adaptive fitting/scoring",
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "methods": [
+      "adaptive",
+      "uniform_matched",
+      "adaptive_shuffled",
+      "adaptive_half",
+      "adaptive_double",
+      "fixed3_dtw",
+      "phase3_medoids"
+    ],
+    "atomic_window": 4,
+    "minimum_atomic_windows_per_segment": 2,
+    "segmentation": "Exact penalized dynamic programming on squared Euclidean dispersion of L2 source-TFIDF atomic window vectors; no pruning or neural models",
+    "noise_scale": "Median positive squared difference between adjacent train atomic vectors, divided by 2; if no positive difference, 1e-6",
+    "penalty": "multiplier * train_noise_scale * log(max(number_of_atomic_windows,2)); one penalty per extra segment",
+    "primary_multiplier": 1.0,
+    "sensitivity_multipliers": [
+      0.5,
+      2.0
+    ],
+    "aggregation": "Sum raw atomic graphlet masses within segment then apply train clip-based log1p TF * log(N/df), L2; preserve total mass and all clips",
+    "uniform_matched": "Same segment count inferred for each clip by primary adaptive method, but equally spaced boundaries on atomic windows",
+    "fixed3_dtw": "Three equally spaced groups of atomic windows (or fewer for short clips); same aggregation, DTW and k-medoids",
+    "phase3_medoids": "Audited midpoint thirds concatenated; fit phase-specific vocabulary/IDF from train, cosine distance and same PAM budget",
+    "shuffle": "Independently permute each clip's adaptive segments with model seed + stable clip hash; keep segment contents",
+    "distance": "Reuse classical exact DTW with cosine local cost and sum/(n+m), preserving order but allowing time stretching; zero-zero=0, zero-nonzero=1",
+    "kmedoids": {
+      "k": 11,
+      "n_init": 10,
+      "max_iter": 100,
+      "tolerance": 1e-10
+    },
+    "split": "Reuse exact full and five leave-one-day-out splits of classical_sequence_study; vocabulary, IDF, noise scale and medoids use train only",
+    "primary_evaluation": "Heldout-day macro V-measure; full cohort secondary",
+    "success": "Primary adaptive mean gain >=0.01 vs histogram_medoids and fixed8 DTW; paired recording bootstrap lower bound >0 vs both, uniform_matched and adaptive_shuffled; compare phase3_spectral separately",
+    "bootstrap_repetitions": 5000,
+    "bootstrap_seed": 20261014,
+    "selection": "Never choose the best sensitivity or seed by activity scores; activity labels enter scoring after all predictions saved",
+    "limitations": [
+      "Repeatedly reused data, not independent confirmation",
+      "No semantic stage annotations or causal/robot claim",
+      "Offline segmented clips and interval hulls from source",
+      "Four-observation boundary resolution",
+      "Duration is not explicitly modeled in DTW",
+      "Conditional bootstrap on fixed models, no refit or multiple-comparison correction"
+    ]
+  },
+  "files": {
+    "adaptive_graphlet_study\\protocol.json": "be45935fde3cdb13d070ab1ec834d7eff0014aa4ca0e1a3aaa9886caeaf6af1b",
+    "adaptive_graphlet_study\\adaptive_common.py": "86574b05b29d21ac93d38bd048389798b0271c1516c88edf89e8ec4fc9458ebf",
+    "adaptive_graphlet_study\\adaptive_core.py": "ba053603c2e08704f2a34648f5c9e94e1452504ca5d63bcf18b284f9b6d3b907",
+    "adaptive_graphlet_study\\run.py": "70faaf4de51859df935a451c84f38c009c6eb6e69de7a48ef4c746c2c835a993",
+    "adaptive_graphlet_study\\evaluate.py": "8277c3ba1a83f207909f86349585eb6952b33b56b4de638065d37b3b9d4d9690",
+    "classical_sequence_study\\protocol.json": "f5c77c3099e937af0562f8072fa6e9acccb052df70c5bc9b3d20afc8de2e46e9",
+    "classical_sequence_study\\common.py": "7fe523817ca11ca7d4e848bcb25990467846df32721f287b9fcdc03934736792",
+    "classical_sequence_study\\core.py": "73ae9ab796ee1e9735a3b5151aa979e57f2b529c595ddffb4b9d855df38e2b80",
+    "classical_sequence_study\\study.py": "9d8835d7f5df5058402988a815a7fbdd84417991ae68fcd6fd750f96991359c1",
+    "classical_sequence_study\\evaluate.py": "62c0134dbc2abb94e86d837c64a3c546ce44aac5dadc78bd647089e1b970e957",
+    "duckworth_reproduction\\outputs\\author_2017\\features.npz": "14ffb5e3392bc785acb4c7f876a85bee94d8c596c1b7c654aa29d2b3828eee28",
+    "duckworth_reproduction\\raw\\objects.json": "745e8758dd55fa308e00103d08108057cecd1fe417ff48135732477aa8455f5f",
+    "duckworth_reproduction\\configs\\author_2017.json": "c32414936a4c7e5660592068e26ae63ab0978afa47e5c5bd38e17da1f56e3fd2",
+    "duckworth_reproduction\\src\\duckworth\\observations.py": "40ed489de2431584afe8d33e2a2a671678516e53d3bef66ffa2990bca424eb3f",
+    "duckworth_reproduction\\src\\duckworth\\features.py": "e44d4853f077cb6601a7c69f10f1ebb7a5cb71f0e03f503e440e22aa6fec7152",
+    "duckworth_reproduction\\src\\duckworth\\learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+    "duckworth_reproduction\\temporal\\encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3",
+    "v7_pre2018_validation\\pipeline.py": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93"
+  },
+  "prepared_sha256": "06d449ac6ea59f1f48fee8fd1e627345b47ee1ed16aef13e3843eba35fb39d79",
+  "created_utc": "2026-10-14T15:32:12.021906+00:00"
+}

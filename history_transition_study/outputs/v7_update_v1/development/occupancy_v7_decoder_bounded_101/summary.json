@@ -1,0 +1,20 @@
+{
+  "method": "v7_decoder_bounded",
+  "target": "occupancy",
+  "seed": 101,
+  "phase": "development",
+  "brier": 0.4494404487786049,
+  "forgetting": null,
+  "windows": 2514,
+  "recordings": 63,
+  "initial_fit_cpu_seconds": 0.15625,
+  "initial_fit_wall_seconds": 0.171439099998679,
+  "update_cpu_seconds": 0.734375,
+  "update_wall_seconds": 0.7492988999947556,
+  "predict_wall_seconds": 1.537557800023933,
+  "wall_seconds_excluding_initial": 2.4569429000039236,
+  "model_bytes": 615144,
+  "update_count": 13,
+  "max_memory_windows": 1182,
+  "max_fit_windows": 1182
+}

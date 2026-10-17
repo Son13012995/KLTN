@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-05_2016-04-06",
+  "spec": {
+    "name": "hellinger_clip",
+    "encoding": "root",
+    "metric": "hellinger",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "medoid"
+  },
+  "seconds": 0.3207683999935398,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:31.857885+00:00",
+  "features_kept": 1072,
+  "test_discarded_mass": 0.24190093536859475,
+  "day_weight_sums": {
+    "2016-04-07": 36.0,
+    "2016-04-08": 31.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "b2fde2b19ad3959bbcea5ac39e5ff7690f64a8792929fbb05c657368b0be59dc",
+    "assignments.npz": "988384135e78b374b3c1802045fec67a1890ed73d51924393e994f43df42c79c"
+  }
+}

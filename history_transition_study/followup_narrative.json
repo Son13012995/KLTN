@@ -1,0 +1,186 @@
+{
+  "sections": [
+    {
+      "id": "summary",
+      "kind": "text",
+      "text": "Thực nghiệm ngày 13/10/2026; báo cáo hoàn thiện ngày 14/10/2026. Dữ liệu ghi hình tháng 4/2016.\n\n## Kết luận gửi cô\n\n**Chưa có bằng chứng để tiếp tục coi tách trạng thái theo thứ tự quá khứ của V8 là hướng cải tiến đã thành công.** Lịch sử quan sát có thêm thông tin, nhưng trên các mô hình được thử, giữ thứ tự chưa cho lợi ích đáng tin cậy so với bỏ hoặc xáo thứ tự. Mô hình phi tuyến Extra-Trees cũng chưa đảo ngược kết luận này.\n\n**Đã triển khai một cải tiến cụ thể về chi phí cập nhật cho V7:** giữ bộ biểu diễn ban đầu, chỉ cộng dồn thống kê tương lai. So với bản giữ cùng bộ biểu diễn nhưng tính lại bộ giải mã từ toàn bộ lịch sử, xác suất dự báo trùng nhau trên mọi mẫu đã kiểm tra; CPU cập nhật giảm **98.43%** ở mục tiêu cũ và **98.21%** ở mục tiêu vật thể mới. Không cần phát lại cửa sổ cũ để cập nhật bộ giải mã.\n\n**Giới hạn quan trọng:** đây chưa phải cải tiến độ chính xác so với V7 xây lại cả cụm. Brier cũ là **0.34087**, so với **0,33989** của V7 học lại toàn bộ. Phép cộng dồn thống kê là nguyên lý đã biết; không được trình bày nó như một thuật toán thống kê mới. Giá trị hiện có là một hệ thống cập nhật rẻ hơn có kiểm chứng tương đương, cùng nghiên cứu đối chứng chỉ ra thành phần nào chưa có lợi ích.\n\nBáo cáo này ghi kết quả thực nghiệm và một hướng phát triển khả thi. **Chưa đủ để tự khẳng định đã hoàn tất đóng góp phương pháp mới hoặc kiểm chứng robot thực tế cho khóa luận.**"
+    },
+    {
+      "id": "question",
+      "kind": "text",
+      "text": "## Câu hỏi, dữ liệu và điều đã khóa\n\nCâu hỏi trước khi thêm cơ chế mới: biết quá khứ có giúp dự báo vật thể tiếp theo hơn chỉ biết vùng hiện tại và thời gian lưu lại không? Sau đó: lợi ích của V7 học lại đến từ xây lại cụm hay từ bổ sung thống kê tương lai?\n\nNguồn là [Leeds Kitchen gốc](https://archive.researchdata.leeds.ac.uk/235/): 493 clip, 210 lượt ghi hình, 67.486 frame và 14 tâm vật thể tự động. Dùng skeleton, vị trí robot và các tâm vật thể được cung cấp, không học trực tiếp toàn bộ từ video. Nhãn hành vi không đi vào huấn luyện hoặc chọn tham số. Gần một tâm trong 0,5 m chỉ là quy tắc hình học; không đồng nghĩa tiếp xúc thật hay biết affordance.\n\nPhần được phép của ngày 05/04 phát triển mô hình; 06/04 chọn tham số; khởi tạo lại bằng 05+06 rồi dự báo các ngày 07, 08 và 11/04 trước khi học từng lượt. Giữ nguyên 12 lượt audit và 16 lượt anchor ngoài huấn luyện/chọn tham số. Năm seed 101–105 đều được công bố. Đây là đánh giá **hồi cứu**, do Leeds đã được xem xét từ V7/V8. Kiểm tra phi tuyến và tách thành phần V7 là các nghiên cứu tiếp nối thăm dò, không phải một tập kiểm tra mới chưa từng được nhìn thấy.\n\nChỉ số chính có 2.397 cửa sổ từ 81 lượt, trong đó 486 cửa sổ có sự kiện vật thể mới, thuộc 60 lượt. Các cửa sổ có thể chồng lặp. Tính trung bình trong mỗi lượt rồi trung bình lượt; năm seed được trung bình trong lượt trước bootstrap 5.000 lần. Không coi 5 seed là 5 bộ dữ liệu độc lập. Tập audit nhỏ nên các khoảng bất định về quên còn rộng."
+    },
+    {
+      "id": "targets",
+      "kind": "text",
+      "text": "## Hai loại Brier đang trả lời hai câu hỏi khác nhau\n\n**Mục tiêu cũ — tỷ lệ vùng trong tương lai:** một phân phối xác suất được chấm trên từng frame của 16 bước kế tiếp rồi lấy trung bình. Với histogram tương lai q, điểm là `sum(p²) − 2 p·q + 1`. Thứ tự trong cửa sổ tương lai không ảnh hưởng điểm này.\n\n**Mục tiêu mới — vật thể khác đầu tiên:** lấy vật thể khác vùng hiện tại xuất hiện ít nhất ba quan sát tương lai liên tiếp, với cả ba nằm trong chân trời 16 bước. Nếu đang ở `none`, lấy vật thể đầu tiên đáp ứng điều kiện. Nếu không có, mục tiêu là `không có vật thể mới trong chân trời`. Brier là `sum((p − onehot(y))²)` với 15 khả năng. Ví dụ hiện tại A, tương lai `B B A C C C ...` thì đích là C, vì B chưa đủ ba bước liên tiếp. Nếu tương lai thiếu đủ 16 bước, loại mẫu, không gán “không có sự kiện”.\n\nKhông so con số Brier giữa hai mục tiêu để kết luận phương pháp tốt lên. `none` là một quan sát hình học; “không có vật thể mới” là một kết quả tương lai khác. `unknown` bị loại riêng. Cả hai giao thức dùng bước quan sát, chưa đổi sang giây. H32 được báo cáo riêng trong bảng dữ liệu đầy đủ."
+    },
+    {
+      "id": "methods",
+      "kind": "text",
+      "text": "## Các tên phương pháp có nghĩa gì?\n\n**V7 học lại:** QSR graphlet của các clip đã hoàn tất → log-count/TF-IDF → đồ thị lân cận và spectral clustering 11 cụm. Khi dự báo, graphlet chỉ lấy phần clip đã đến; dùng 5 lân cận để gán cụm. Bộ giải mã thống kê tương lai theo cụm, vùng hiện tại và thời gian lưu lại, làm trơn về Markov rồi phân phối chung. “Học lại” nghĩa là sau mỗi năm lượt ghi hình, xây lại từ vựng, trọng số, đồ thị, cụm và bộ giải mã. “Cố định” giữ tất cả thành phần như ban đầu.\n\n**Gamma-GWR chỉ cập nhật bộ giải mã:** dùng biểu diễn ngữ cảnh Gamma-GWR đã học ban đầu; giữ các nguyên mẫu và chỉ sửa thống kê dự báo. Đây là đối chứng `decoder_only` từ V8. Nó khác **V7 giữ cụm, chỉ cập nhật giải mã** trong phép tách thành phần mới: hai mô hình dùng bộ biểu diễn khác nhau.\n\n**Các phép thử lịch sử:** dùng cùng hồi quy logistic đa lớp với điều chuẩn L2, mục tiêu tự tạo từ hình học. Bản vùng/thời gian lưu là đối chứng đơn giản. Bản “bỏ thứ tự” thêm histogram 16 vùng đã qua hoặc trung bình QSR. Bản “giữ thứ tự” thêm chuỗi 16 vùng, hoặc bốn nhóm QSR theo thứ tự, mỗi nhóm bốn bước. Bản “xáo” xáo 15 quan sát quá khứ, giữ quan sát hiện tại, ở cả huấn luyện lẫn suy luận. QSR hiện tại đã chứa bộ lọc nhân quả ngắn và sai phân, nên không phải tín hiệu hoàn toàn không có lịch sử.\n\n“Cố định” ở các phép thử này nghĩa là không học thêm trong các ngày đánh giá; “học lại” nghĩa là học trên bộ nhớ tối đa 2.048 cửa sổ, tối đa 16 mỗi lượt, sau mỗi năm lượt đã dự báo xong. Cả tám cấu hình logistic chọn C=0,3 trên ngày phát triển. Extra-Trees là mô hình cây phi tuyến đã công bố năm 2006, dùng để kiểm tra giới hạn của phép thử tuyến tính; 128 cây, chọn kích thước lá trong 4/16/64 bằng ngày phát triển, kết quả chọn 64.\n\nPhần tạo cụm của V7/Gamma-GWR không dùng nhãn hành vi. Tuy vậy K=11 là cấu hình kế thừa từ V7, không phải số hành vi mới do hệ thống tự khám phá trong thực nghiệm này. Phần dự báo có đích học tự tạo từ dữ liệu tương lai đã hoàn tất, nên gọi chính xác là **tự giám sát bằng dự báo**."
+    },
+    {
+      "id": "history-results",
+      "kind": "table",
+      "title": "Dự báo vật thể mới: các phép thử lịch sử và đối chứng",
+      "headers": [
+        "Phương pháp",
+        "Brier ↓",
+        "Δ lỗi audit ↓"
+      ],
+      "queryId": "history-results",
+      "numericColumns": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "history-meaning",
+      "kind": "text",
+      "text": "Cấu hình có thứ tự được chọn trên tập phát triển là QSR theo bốn nhóm thời gian. Nó giảm Brier **4,81%** so với vùng hiện tại + thời gian lưu, nhưng không tốt hơn QSR lấy trung bình. Nghĩa là có bằng chứng cho **thêm thông tin quá khứ**, chưa có bằng chứng cho **giá trị riêng của thứ tự** đủ để biện minh việc tách thêm trạng thái như V8.\n\nCác mô hình logistic học lại giảm lỗi mới nhưng làm tăng lỗi audit khoảng 0,05–0,07. Không thể đánh giá tự học chỉ bằng điểm trên dữ liệu mới. Kiểm tra phi tuyến bên dưới cũng không chứng minh lợi ích riêng của thứ tự; đây không phải bằng chứng rằng mọi dạng lịch sử đều vô ích, vì chỉ thử một số biểu diễn và họ mô hình trong lịch sử 16 bước."
+    },
+    {
+      "id": "history-ci",
+      "kind": "table",
+      "title": "Kiểm tra phần đóng góp riêng của thứ tự",
+      "headers": [
+        "Ứng viên",
+        "Đối chứng",
+        "Brier đối chứng − ứng viên",
+        "Khoảng 95%"
+      ],
+      "queryId": "history-ci",
+      "numericColumns": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "forest-results",
+      "kind": "table",
+      "title": "Kiểm tra bằng mô hình phi tuyến đã có — Extra-Trees",
+      "headers": [
+        "Phương pháp",
+        "Brier vật thể mới ↓"
+      ],
+      "queryId": "forest-results",
+      "numericColumns": [
+        1
+      ]
+    },
+    {
+      "id": "v7-factorial",
+      "kind": "text",
+      "text": "## V7 cần xây lại cụm đến mức nào?\n\nĐể tách đúng nguyên nhân, bốn phiên bản bắt đầu từ cùng một V7. Hai bản dùng lịch sử tăng dần; hai bản cập nhật từ bộ nhớ giới hạn. Trong mỗi cặp, một bản xây lại cả biểu diễn và giải mã, bản còn lại giữ biểu diễn ban đầu và chỉ tính lại giải mã. Kết quả trên cùng chính sách lưu dữ liệu mới là phép so sánh thành phần thích hợp.\n\nVới mục tiêu cũ, giữ cụm làm Brier tăng trung bình 0,00098; khoảng 95% là [−0,00151; 0,00350]. Điều này ủng hộ việc nghiên cứu cách giảm chi phí cập nhật khi chấp nhận biên kém hơn không quá 0,005 đã đặt cho phép chẩn đoán. Với mục tiêu vật thể mới, khoảng tăng lỗi là [−0,00052; 0,00912], nên chưa chứng minh được biên tương đương 0,005.\n\nV7 xây lại từ bộ nhớ giới hạn đạt Brier vật thể mới tốt hơn về điểm trung bình, nhưng audit tăng 0,01727 và seed xấu nhất tăng 0,02740. Chưa thể nhận đây là phương pháp giữ kiến thức cũ thành công."
+    },
+    {
+      "id": "v7-factor-results",
+      "kind": "table",
+      "title": "Tách chi phí xây lại cụm khỏi cập nhật bộ giải mã",
+      "headers": [
+        "Mục tiêu",
+        "Phương pháp",
+        "Brier ↓",
+        "Δ audit ↓",
+        "CPU cập nhật (s)"
+      ],
+      "queryId": "v7-factor-results",
+      "numericColumns": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "v7-days",
+      "kind": "table",
+      "title": "V7 theo từng ngày dữ liệu — Brier H16",
+      "headers": [
+        "Mục tiêu",
+        "Phương pháp",
+        "07/04",
+        "08/04",
+        "11/04"
+      ],
+      "queryId": "v7-days",
+      "numericColumns": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "incremental-method",
+      "kind": "text",
+      "text": "## Cải tiến đã triển khai: cập nhật thống kê đủ, không tính lại lịch sử\n\nKhi bộ biểu diễn giữ nguyên, một cửa sổ cũ luôn thuộc cùng cụm. Bộ giải mã chỉ cần các tổng đếm cho ba cấp: toàn cục; vùng hiện tại + thời gian lưu; và cụm + vùng hiện tại + thời gian lưu. Vì vậy có thể giữ những tổng này và cộng phần dữ liệu mới sau khi lượt ghi hình kết thúc. Không cần phân cụm lại từng cửa sổ cũ rồi tính tổng từ đầu.\n\nVí dụ một trạng thái từng có tổng 7 lần hướng tới A, 3 lần hướng tới B. Sau lượt mới quan sát thêm 2 lần A và 1 lần B, chỉ cần cập nhật thành 9 và 4. Bộ làm trơn và công thức xác suất giữ nguyên. Với mục tiêu tỷ lệ vùng, mỗi cửa sổ đóng góp một vector tỷ lệ thay cho một lần đếm one-hot; phép cộng vẫn áp dụng.\n\nTrong triển khai, sau mỗi năm lượt đã hoàn tất, gán cụm tối đa 80 cửa sổ mới một lần rồi cộng thống kê. Lưu bộ mã hóa ban đầu và các bảng đếm hữu hạn; không giữ cửa sổ cũ để replay. Từ điển histogram toàn clip ban đầu được bỏ khỏi gói suy luận vì không được dùng sau khi encoder đã cố định. Số cụm và từ vựng không tăng: đây là giới hạn khi gặp hành vi hoặc quan hệ mới ngoài biểu diễn ban đầu.\n\nĐã cung cấp giao diện `predict`, `update_completed_recording`, `snapshot` và nạp lại snapshot. Lưu giữa một đợt cập nhật rồi chạy tiếp được kiểm tra trên dữ liệu thật; từ chối lượt bị trộn, lặp hoặc đến sai thứ tự. Dự báo chỉ nhận danh sách trường quan sát cho phép, không nhận mục tiêu tương lai hay nhãn hành vi."
+    },
+    {
+      "id": "incremental-results",
+      "kind": "table",
+      "title": "Cập nhật cộng dồn so với tính lại cùng bộ giải mã",
+      "headers": [
+        "Mục tiêu",
+        "Brier",
+        "CPU cộng dồn (s)",
+        "CPU tính lại (s)",
+        "Giảm CPU",
+        "Sai khác xác suất lớn nhất"
+      ],
+      "queryId": "incremental-results",
+      "numericColumns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "resource-limits",
+      "kind": "text",
+      "text": "Bản cộng dồn có Brier hoàn toàn trùng bản V7 giữ cụm và tính lại giải mã từ lịch sử trên 2.397 cửa sổ mỗi seed. Tính cả hai mục tiêu và năm seed, đã so **23.970 phân phối dự báo**, sai khác xác suất lớn nhất bằng 0 trong lần chạy này. Đây **không phải** so với V7 xây lại cả cụm.\n\nThời gian wall trung bình của cập nhật mục tiêu cũ là 0,16274 s so với 9,87191 s; mục tiêu mới là 0,14767 s so với 7,70821 s, tính toàn bộ luồng mỗi seed. Gói tham số cuối khoảng 2.54 MiB và 2.35 MiB. Đây là dung lượng tuần tự hóa của lõi mô hình, không phải RAM của toàn tiến trình. Bộ chờ thực đo tối đa 78/75 cửa sổ mới, trần 80; không có cửa sổ cũ dùng để replay. Trình benchmark vẫn giữ lịch sử cho đối chứng và nạp dữ liệu, nên không gán RAM tiến trình đó cho riêng bản triển khai.\n\nThời gian nêu trên chỉ đo bước cập nhật thống kê và gán cụm cần thiết, không gồm camera, tracking, trích QSR/graphlet hoặc chạy robot. CPU có độ phân giải hữu hạn và chịu ảnh hưởng phần cứng. Không suy ra rằng toàn bộ hệ thống robot nhanh hơn 98%."
+    },
+    {
+      "id": "robot",
+      "kind": "text",
+      "text": "## Giá trị cho robot: còn khoảng trống lớn\n\nTrong bài toán vật thể mới, V7 học lại chọn đúng đích **63,38% khi buộc chọn trong 14 vật thể và chỉ chấm các cửa sổ thật sự có sự kiện**. Nhưng nếu lấy argmax trên cả 15 khả năng, gồm “không có sự kiện”, tỷ lệ chọn đúng đích trên các cửa sổ có sự kiện chỉ **4,82%**. Hai mẫu số/cách ra quyết định khác nhau; không được nói robot dự báo đúng 63% toàn bộ tương tác.\n\nV7 học lại chọn khả năng không có sự kiện ở **98,31%** cửa sổ theo trung bình lượt. Điều này cho thấy cần nghiên cứu chính sách quan sát có chi phí, độ tin cậy và khả năng từ chối rõ ràng. Chưa đo robot vật lý, chuyển camera, va chạm hoặc thời gian phục vụ; không suy diễn các hiệu quả đó từ Brier. Bản cộng dồn giữ cùng xác suất với bộ giải mã tham chiếu, nên tự nó không giải quyết hạn chế ra quyết định này."
+    },
+    {
+      "id": "novelty",
+      "kind": "text",
+      "text": "## Phần kế thừa và phần có thể làm thành nghiên cứu\n\n[CSSR 2004](https://www.bactra.org/CSSR/) đã nghiên cứu trạng thái dự báo; [mô hình Markov có độ dài ngữ cảnh thay đổi](https://www.cs.cmu.edu/afs/cs.cmu.edu/project/jair/pub/volume22/begleiter04a.pdf) cũng có nền tảng trước 2018. [Koppula và Saxena 2013](https://proceedings.mlr.press/v28/koppula13.html) đã nghiên cứu quan hệ người–vật thể cho dự báo. Gamma-GWR, online LDA và cập nhật thống kê đủ đều là kiến thức kế thừa. Extra-Trees là [phương pháp năm 2006](https://doi.org/10.1007/s10994-006-6226-1), được dùng làm phép thử, không phải đóng góp mới.\n\nHướng có bằng chứng để phát triển tiếp là **học tăng dần hiệu quả về tài nguyên trên biểu diễn hành vi ổn định**, đánh đổi độ thích nghi cấu trúc và giữ kiến thức cũ. Có thể phát biểu câu hỏi khóa luận: khi nào cần học lại cấu trúc hành vi, và khi nào chỉ cập nhật tri thức dự báo là đủ? Bản cộng dồn là một mốc đối chứng mạnh, rẻ và có chứng minh tương đương về thống kê. Muốn nhận một cơ chế mới là đóng góp chính, phải phát triển và kiểm chứng chính sách thay đổi biểu diễn khi thật sự cần, vượt cập nhật giải mã đơn giản và giải quyết được quên; phần đó **chưa được chứng minh ở đây**.\n\nKhông tiếp tục thêm tách trạng thái V8 theo mặc định. Không gọi việc thay Brier cũ bằng mục tiêu mới là một cải tiến mô hình. Cần kiểm chứng ngoài Leeds và đánh giá chính sách quan sát phù hợp nhu cầu robot trước khi kết luận giá trị ứng dụng. CAD-120 vẫn chưa có benchmark đã xác minh nguồn gốc trong dự án; không thay bằng dữ liệu giả."
+    },
+    {
+      "id": "verification",
+      "kind": "text",
+      "text": "## Kiểm chứng, nguồn và các giới hạn còn lại\n\nĐã tính lại **497.640** dự báo của phép thử tuyến tính, **95.880** dự báo Extra-Trees, **95.880** dự báo tách thành phần V7 và **23.970** dự báo cộng dồn. Đây là số dòng của nhiều phương pháp/seed, không phải số mẫu dữ liệu độc lập. Sai khác khi tính lại điểm tuyến tính tối đa 6,66×10⁻¹⁶; các giao thức dùng cùng tập mẫu trong mỗi mục tiêu. Mã V8 và kết quả cũ giữ nguyên. Tái chạy V7 đầy đủ trong phép tách thành phần cho Brier cũ 0,3398898762594921, khớp kết quả lịch sử.\n\n185 mô hình đã được nạp trong tiến trình kiểm tra riêng và cho xác suất audit khớp tuyệt đối. Các kiểm tra nhân quả, không dùng nhãn, thiếu chân trời, giới hạn bộ nhớ, dữ liệu không trộn lượt và lưu giữa đợt rồi chạy tiếp đã được thực hiện. Các kiểm tra không chứng minh mọi lỗi đều vắng mặt.\n\nMột chẩn đoán hậu nghiệm đọc lại 67.486 chuỗi timestamp cho thấy diễn giải phần sau dấu chấm như số nanogiây nguyên loại bỏ cả 4.579 bước lùi của cách đọc float; vẫn có 717 cặp trùng thời gian. Chưa xác minh được mã xuất dữ liệu để khẳng định định dạng, nên đây là giả thuyết được dữ liệu ủng hộ, không phải căn cứ thay benchmark sang giây. Chỉ số frame của các clip được đánh lại từ 1; không tự nối các clip thành một chuỗi liên tục.\n\nCác tệp cấu hình khóa, nhật ký, xác suất, nguồn, kiểm tra và hướng dẫn chạy lại được lưu trong thư mục nghiên cứu `history_transition_study`. Báo cáo này giữ rõ kết quả âm, đánh đổi tài nguyên và phần công việc chưa xong; không chọn seed đẹp hoặc tuyên bố thắng nghiên cứu trước."
+    }
+  ],
+  "sourcePreviews": {
+    "https://www.bactra.org/CSSR/": {
+      "title": "CSSR — trạng thái dự báo từ chuỗi",
+      "summary": "Trang tác giả giới thiệu CSSR và công trình UAI 2004 về học kiến trúc trạng thái từ dữ liệu rời rạc. Đây là tiền lệ của đề tài.",
+      "source": "Trang tác giả",
+      "approvedForReport": true
+    },
+    "https://www.cs.cmu.edu/afs/cs.cmu.edu/project/jair/pub/volume22/begleiter04a.pdf": {
+      "title": "On Prediction Using Variable Order Markov Models",
+      "summary": "Bài JAIR 2004 so sánh các bộ dự báo có độ dài ngữ cảnh khác nhau, gồm CTW, PPM và PST.",
+      "source": "JAIR / bản lưu CMU",
+      "approvedForReport": true
+    },
+    "https://proceedings.mlr.press/v28/koppula13.html": {
+      "title": "Quan hệ người–vật thể cho dự báo hành vi",
+      "summary": "Koppula và Saxena, ICML 2013: suy luận nhiều cấu trúc CRF để phát hiện và dự báo hoạt động trên CAD-120.",
+      "source": "PMLR",
+      "approvedForReport": true
+    },
+    "https://doi.org/10.1007/s10994-006-6226-1": {
+      "title": "Extremely randomized trees",
+      "summary": "Geurts, Ernst và Wehenkel, 2006: phương pháp cây ngẫu nhiên hóa mạnh, được dùng ở đây làm phép thử phi tuyến.",
+      "source": "Machine Learning / Springer",
+      "approvedForReport": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "method": "region_dwell_fixed",
+  "seed": 104,
+  "horizon": 32,
+  "phase": "final",
+  "windows": 2127,
+  "recordings": 71,
+  "brier": 0.38623546145252413,
+  "event_brier": 0.154500554260164,
+  "forgetting": 0.0,
+  "initial_seconds_including_data_load": 2.450241399999868,
+  "update_seconds": 0,
+  "prediction_seconds": 0.09950310000022,
+  "wall_seconds": 2.984480999999505,
+  "model_bytes": 14578,
+  "updates": 0
+}

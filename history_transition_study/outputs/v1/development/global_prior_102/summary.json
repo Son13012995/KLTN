@@ -1,0 +1,17 @@
+{
+  "method": "global_prior",
+  "seed": 102,
+  "phase": "development",
+  "windows": 4754,
+  "brier": {
+    "16": 0.3438719015227158,
+    "32": 0.5307429522576078
+  },
+  "forgetting": {},
+  "initial_seconds_including_data_load": 2.0180959999997867,
+  "update_seconds": 0.1460176999999021,
+  "prediction_seconds": 0.0654884999994465,
+  "wall_seconds": 2.6009721999998874,
+  "model_bytes": 22791,
+  "updates": 12
+}

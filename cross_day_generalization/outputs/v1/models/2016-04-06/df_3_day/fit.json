@@ -1,0 +1,27 @@
+{
+  "split": "2016-04-06",
+  "spec": {
+    "name": "df_3_day",
+    "encoding": "root",
+    "metric": "cosine",
+    "backend": "medoids",
+    "weights": "day",
+    "transfer": "medoid",
+    "min_df": 3
+  },
+  "seconds": 0.5327862999984063,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:02:35.421495+00:00",
+  "features_kept": 4235,
+  "test_discarded_mass": 0.11789759229709366,
+  "day_weight_sums": {
+    "2016-04-05": 79.49999999999999,
+    "2016-04-07": 79.49999999999997,
+    "2016-04-08": 79.49999999999999,
+    "2016-04-11": 79.49999999999999
+  },
+  "files": {
+    "model.joblib": "fc42552a8a68b2961cec9a7813da9ea2c704c97f42f744747a6d2168d1b82742",
+    "assignments.npz": "981359793b61621e8d3f6d81c097c4709f9b8c4990adabcd8834dba9fb518f26"
+  }
+}

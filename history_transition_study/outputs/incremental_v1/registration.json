@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-10-13T15:31:32.490616+00:00",
+  "code": {
+    "incremental_decoder_protocol.json": "ba23dfe4ed21c100ab3c9271e1c855f84f4103f105e707df5229ef99593614ab",
+    "incremental_v7.py": "d84f9556010b80af60db6ec0e917f11dd259c6a5d72b61f4f7effc7cdfb1ab39",
+    "v7_update_ablation.py": "5ac9bfad1a1edd076426c032939b35f63617a2ee02813cfcff386c09203085c6",
+    "study.py": "4feacddc0addcb8339d6eff94529ccedac482dd45ec22273fb3b26174a64365e"
+  },
+  "protocol": {
+    "study": "Exact incremental forecast statistics for a stable V7 encoder",
+    "status": "Engineering and research follow-up after factorial diagnosis; not a novel statistical estimator",
+    "basis": "Categorical sufficient statistics with the SAME hierarchical smoothing as the existing decoder; preserve the frozen initial V7 encoder",
+    "targets": [
+      "occupancy",
+      "new_event"
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "initialization": "Same all-initial-training V7 encoder and decoder as v7_decoder_growing",
+    "update": "Every five completed recordings, classify at most 16 deterministically selected causal windows per recording ONCE and add their future target vectors to global, current/dwell, and state/current/dwell counts. No replay of old windows and no graph rebuild.",
+    "retained_state": "Initial words, IDF, graph exemplar coordinates, cluster IDs and finite count tables. Discard initial full-clip histogram dictionary because prediction does not reference it. Keep at most 80 new windows pending a five-recording update. State-count keys are bounded by K=11, 15 current regions, three dwell bins and two horizons; numerical count values accumulate.",
+    "equivalence": "For each seed, target, update and eligible forecast, compare against a fresh decoder fit on the same growing historical windows with the SAME frozen encoder. Require max probability difference <=1e-12. This reference is not the full graph-refitting V7.",
+    "performance": "Measure incremental and replay-reference update CPU and wall time in the same process, and serialized deployed model bytes. The benchmark process also holds reference history/data, so process RAM is not attributed to incremental deployment. CPU saving >=50% is the registered useful engineering target.",
+    "evaluation": "Same original recording splits, causal prefixes, target definitions, seed averaging and recording bootstrap as the prior factorial diagnosis. No new hyperparameters. Report separate comparison to full V7 graph refit; exact equivalence does not apply to that comparator.",
+    "claim_boundary": "This can establish cheaper online updating and bounded retained summaries, not a new clustering algorithm, improved semantic recognition, or superiority in forecasting over full V7 refit. Sufficient-statistics updates are established mathematics, not an invented method."
+  }
+}

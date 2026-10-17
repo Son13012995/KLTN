@@ -1,0 +1,23 @@
+{
+  "seed": 102,
+  "target": "occupancy",
+  "brier": 0.3415722827370259,
+  "forgetting": -0.002701701391442324,
+  "windows": 2397,
+  "recordings": 81,
+  "incremental_update_cpu_seconds": 0.203125,
+  "replay_reference_update_cpu_seconds": 10.28125,
+  "incremental_update_wall_seconds": 0.15161929999885615,
+  "replay_reference_update_wall_seconds": 10.405669700012368,
+  "cpu_saving_fraction": 0.9802431610942249,
+  "initial_model_bytes": 2659220,
+  "final_model_bytes": 2661365,
+  "max_pending_new_windows": 78,
+  "old_replay_windows_in_deployed_model": 0,
+  "forecast_probability_checks": 2397,
+  "max_probability_difference": 0.0,
+  "updates": 17,
+  "decoder_global_keys": 2,
+  "decoder_markov_keys": 78,
+  "decoder_state_keys": 224
+}

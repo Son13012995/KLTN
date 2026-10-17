@@ -1,0 +1,20 @@
+{
+  "method": "v7_refit_growing",
+  "target": "occupancy",
+  "seed": 102,
+  "phase": "final",
+  "brier": 0.3407712261368605,
+  "forgetting": -0.00440701292747292,
+  "windows": 2397,
+  "recordings": 81,
+  "initial_fit_cpu_seconds": 0.765625,
+  "initial_fit_wall_seconds": 0.7654873999999836,
+  "update_cpu_seconds": 14.28125,
+  "update_wall_seconds": 14.478362599998945,
+  "predict_wall_seconds": 1.8537836999967112,
+  "wall_seconds_excluding_initial": 17.31968429999688,
+  "model_bytes": 8573494,
+  "update_count": 17,
+  "max_memory_windows": 2048,
+  "max_fit_windows": 4782
+}

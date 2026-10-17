@@ -1,0 +1,19 @@
+{
+  "study": "Nonlinear robustness probe for the Leeds history diagnostic",
+  "status": "Exploratory follow-up registered after development and partial linear final runs; not an independent untouched test",
+  "reason": "A linear predictor failing to exploit history cannot establish that nonlinear historical dependencies are absent.",
+  "basis": "Extra-Trees, Geurts, Ernst, Wehenkel 2006; existing method used as a probe, no novelty claim",
+  "source": "https://doi.org/10.1007/s10994-006-6226-1",
+  "features": ["region_dwell", "region_bag", "region_order", "region_shuffled", "qsr_current", "qsr_bag", "qsr_order", "qsr_shuffled"],
+  "trees": 128,
+  "max_features": 1.0,
+  "min_samples_leaf_grid": [4, 16, 64],
+  "max_depth": null,
+  "bootstrap": false,
+  "seeds": [101, 102, 103, 104, 105],
+  "horizon": 16,
+  "selection": "Minimum April06 recording-macro Brier averaged over five seeds, frozen April05 fitting. Choose leaf size separately by feature; choose region_order versus qsr_order by development only. Then refit on permitted April05/06 and freeze for final April07/08/11 predictions.",
+  "memory_and_targets": "Identical to protocol.json; bounded 2048, 16 per recording, record-balanced sample weights, legal output mask; no class balancing or action labels",
+  "comparisons": "Chosen ordered candidate against its bag and shuffled controls, region_dwell, qsr_current; same 5000 paired recording bootstrap. Also disclose comparison to previous V7 refit and Gamma decoder-only, whose update schedules differ.",
+  "prohibited": ["adjusting configuration after inspecting final forest results", "claiming absence of history information from a negative result in this finite model family", "calling Extra-Trees a new contribution", "concealing that the target is self-generated supervision"]
+}

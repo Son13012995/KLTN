@@ -1,0 +1,20 @@
+{
+  "method": "no_transition",
+  "seed": 102,
+  "phase": "final",
+  "windows": 4524,
+  "brier": {
+    "16": 0.429365303827369,
+    "32": 0.48620032783479067
+  },
+  "forgetting": {
+    "16": 0.0,
+    "32": 0.0
+  },
+  "initial_seconds_including_data_load": 2.072781099999702,
+  "update_seconds": 0,
+  "prediction_seconds": 0.004703900007370976,
+  "wall_seconds": 2.4097320999999283,
+  "model_bytes": 4,
+  "updates": 0
+}

@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-05_2016-04-11",
+  "spec": {
+    "name": "hellinger_day",
+    "encoding": "root",
+    "metric": "hellinger",
+    "backend": "medoids",
+    "weights": "day",
+    "transfer": "medoid"
+  },
+  "seconds": 0.41704820000450127,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:03:46.011032+00:00",
+  "features_kept": 1558,
+  "test_discarded_mass": 0.2078649179031996,
+  "day_weight_sums": {
+    "2016-04-06": 80.66666666666663,
+    "2016-04-07": 80.66666666666661,
+    "2016-04-08": 80.66666666666659
+  },
+  "files": {
+    "model.joblib": "fe9f938fb57b0feda29aac6aa7d8b94137085ef8c6ae5ac0218677171099fc00",
+    "assignments.npz": "18e717f2a56775e03a1ff78b856eee8db1d478543702144496650bcbe68db67b"
+  }
+}

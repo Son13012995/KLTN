@@ -1,0 +1,70 @@
+{
+  "method": "uniform_matched",
+  "seed": 504,
+  "split": "2016-04-07",
+  "seconds_excluding_shared_distances": 0.156780000001163,
+  "model_bytes": 150111,
+  "peak_process_rss_bytes_sampled": 479477760,
+  "medoid_clips": [
+    "vid50",
+    "vid51",
+    "vid219",
+    "vid230",
+    "vid264",
+    "vid302",
+    "vid319",
+    "vid374",
+    "vid393",
+    "vid412",
+    "vid419"
+  ],
+  "objective": 174.0028069021584,
+  "restarts": [
+    {
+      "objective": 174.26895431717395,
+      "iterations": 12
+    },
+    {
+      "objective": 174.26895431717395,
+      "iterations": 13
+    },
+    {
+      "objective": 174.0028069021584,
+      "iterations": 14
+    },
+    {
+      "objective": 174.0028069021584,
+      "iterations": 15
+    },
+    {
+      "objective": 174.2563678075337,
+      "iterations": 14
+    },
+    {
+      "objective": 174.0028069021584,
+      "iterations": 14
+    },
+    {
+      "objective": 174.57381376784247,
+      "iterations": 11
+    },
+    {
+      "objective": 174.0028069021584,
+      "iterations": 13
+    },
+    {
+      "objective": 174.40161708355598,
+      "iterations": 11
+    },
+    {
+      "objective": 174.40161708355598,
+      "iterations": 15
+    }
+  ],
+  "files": {
+    "model.joblib": "c39752a9cf2efef738f492279225223bf3cc26a0debe915f4f8b190c3d33d470",
+    "assignments.npz": "9e62a77427faa5885ea8f5ff0d4a3e4fd576b6646ce6fbe773c6de8abb14a182"
+  },
+  "labels_read": false,
+  "completed_utc": "2026-10-14T15:35:18.710207+00:00"
+}

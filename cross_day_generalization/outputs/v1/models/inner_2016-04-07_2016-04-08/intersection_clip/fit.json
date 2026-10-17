@@ -1,0 +1,25 @@
+{
+  "split": "inner_2016-04-07_2016-04-08",
+  "spec": {
+    "name": "intersection_clip",
+    "encoding": "root",
+    "metric": "intersection",
+    "backend": "medoids",
+    "weights": "clip",
+    "transfer": "medoid"
+  },
+  "seconds": 1.0124978000021656,
+  "labels_read": false,
+  "completed_utc": "2026-10-17T19:04:05.137696+00:00",
+  "features_kept": 2432,
+  "test_discarded_mass": 0.2822876361683319,
+  "day_weight_sums": {
+    "2016-04-05": 146.0,
+    "2016-04-06": 175.0,
+    "2016-04-11": 105.0
+  },
+  "files": {
+    "model.joblib": "81505079dc043b19602905d897e87aff8dea8195a1574c3154acc4e4ff183fd7",
+    "assignments.npz": "f0d5ec496980f3002f43eaa56f1a3f6b6c09042774e368152bc76f164eb9ff88"
+  }
+}
