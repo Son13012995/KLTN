@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_overlap_shuffle_spectral_r1",
+    "engine": "map",
+    "view": "overlap_shuffle",
+    "init": "spectral",
+    "rho": 1.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 25.281531099997665,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 1,
+  "completed_utc": "2026-10-20T15:31:02.637637+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\full\\hard_legacy_spectral",
+  "spectral_sha256": "1405d6cc194ee26241976be08e855a088d25aafbd79cfbb9d34d9354e752c451",
+  "files": {
+    "model.joblib": "145b1779dc02cae525c67ed481aadbaf2addb1068275cc954f1d34763dd44980",
+    "assignments.npz": "68d7bae4cdbb556f043e02eee6e7aae5659e70a9cfaf61b27309dbe5a2c9b4e5"
+  }
+}

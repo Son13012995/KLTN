@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_global_random",
+    "engine": "map",
+    "view": "global",
+    "init": "random",
+    "rho": 0.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 21.998601899998903,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 5,
+  "completed_utc": "2026-10-20T15:29:34.722891+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\full\\hard_legacy_spectral",
+  "spectral_sha256": "1405d6cc194ee26241976be08e855a088d25aafbd79cfbb9d34d9354e752c451",
+  "files": {
+    "model.joblib": "1bd42ffff7866be50c12a58aab5097ced2ed5d973370d259091d673c43d7018c",
+    "assignments.npz": "b901bdbb6ba95139e1f66a0cc248d5368cb72b59af6602d3bfde40ae05be3dad"
+  }
+}

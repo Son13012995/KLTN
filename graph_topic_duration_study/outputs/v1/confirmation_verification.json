@@ -1,0 +1,23 @@
+{
+  "groups": 316,
+  "seed_models": 1580,
+  "actual_optimizations": 1064,
+  "replayed_assignments": 285940,
+  "max_independent_v_error": 6.661338147750939e-16,
+  "max_independent_objective_error": 5.168840289115906e-08,
+  "max_gibbs_phi_formula_error": 2.2842838731662596e-14,
+  "baseline_score_rows_checked": 210,
+  "gibbs_integer_margins_checked": true,
+  "maps_probabilistic_and_monotone_checked": true,
+  "train_only_and_query_independence_checked": true,
+  "nested_decisions": 5,
+  "evaluation_sha256": "69698ad3fd45a08b211e45c925501512f6ce93688ad02a933f21923a6a9ea99a",
+  "source_sha256": "cdccb01bb0087f5bb134ebbf7b1237ceaa8c9c3a81e8536c9a760e76ed1d677f",
+  "group_audit_sha256": "284e298b2611ac2d0764cdeb32eda8785e1c288de87b522460d4f387d50c13a6",
+  "workers": 4,
+  "training_complete_sha256": "431b3003de1ff8e3ea4233eca9c43f8c1a0bb1e74e70ab9b75067226149b5512",
+  "nested_selection_sha256": "674af5353305d3fb023d92654877d96d62c0fe7f93d9764ba3c70836bde4a71d",
+  "reused_verified_groups": 280,
+  "newly_audited_groups": 36,
+  "completed_utc": "2026-10-21T07:29:01.927095+00:00"
+}

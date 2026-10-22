@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_joint_spectral",
+    "engine": "map",
+    "view": "joint",
+    "init": "spectral",
+    "rho": 0.0
+  },
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "seconds": 0.8825830999999198,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 0,
+  "completed_utc": "2026-10-21T01:43:26.774852+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\robustness\\models\\full\\hard_legacy_spectral\\601",
+  "spectral_sha256": "7f4bff3b5f51b264af7dab9fa23433a818ee1f6f3f2051ee0ca8b1d1456e3e6a",
+  "files": {
+    "model.joblib": "b8c37fd3739d4262998eae0ea382ac4468afd01bf01cb09bf5f5f4ced1cde729",
+    "assignments.npz": "c0044580d571ea5e0af7d959d7b88b50cf3d7fb832727692fc0e7acc94930312"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "split": "2016-04-08",
+  "profile": {
+    "name": "gibbs_joint_random",
+    "engine": "gibbs",
+    "view": "joint",
+    "init": "random",
+    "rho": 0.0
+  },
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "seconds": 335.4801005999998,
+  "labels_read": false,
+  "inference": [
+    {
+      "iterations_limit": 500
+    },
+    {
+      "iterations_limit": 500
+    },
+    {
+      "iterations_limit": 500
+    },
+    {
+      "iterations_limit": 500
+    },
+    {
+      "iterations_limit": 500
+    }
+  ],
+  "actual_optimizations": 5,
+  "completed_utc": "2026-10-21T01:55:01.962600+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\robustness\\models\\2016-04-08\\hard_legacy_spectral\\601",
+  "spectral_sha256": "aba8da6f7632640b0ce8a31e75c8bff51e08d1369633c72c6265f887548763e5",
+  "files": {
+    "model.joblib": "7ae066b595c3312dfa3511c217b75dc5a254bda57cb4c80ddb7a10c825602a91",
+    "assignments.npz": "192b16b70f6ddaeb98ca175bd5451a22b4ad134521a2572220fc054d95b7422f"
+  }
+}

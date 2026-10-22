@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "gibbs_joint_random",
+    "engine": "gibbs",
+    "view": "joint",
+    "init": "random",
+    "rho": 0.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 367.3408500000005,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 5,
+  "completed_utc": "2026-10-20T15:37:23.793064+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\full\\hard_legacy_spectral",
+  "spectral_sha256": "1405d6cc194ee26241976be08e855a088d25aafbd79cfbb9d34d9354e752c451",
+  "files": {
+    "model.joblib": "7cb09d4d3f21c747378603f94143344f633022cdbf9566916a8ef91957e824f1",
+    "assignments.npz": "66721c0f19be086c29ffb54e4bf6a1ec5f7d14edef8d13756e0d67f53282bbb0"
+  }
+}

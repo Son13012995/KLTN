@@ -1,0 +1,580 @@
+{
+  "models": [
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\full\\model_501.joblib",
+      "sha256": "1bd1496a55777d2bec276dade64956256643f57207058718b124ce697001e369",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\2016-04-05\\model_501.joblib",
+      "sha256": "1224d5a1739b5fe2f7b765aae3e4c6633006692469a96178d766310f37e2137b",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\2016-04-06\\model_501.joblib",
+      "sha256": "39efb50f306a6e842b7d32b643e874c7f0dd4105620230ec0333eea55a1ee649",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\2016-04-07\\model_501.joblib",
+      "sha256": "78455265687870947da6b78321dc7aae56714295054ad0783db42a26ffc74a62",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\2016-04-08\\model_501.joblib",
+      "sha256": "36b093512dfc10fe27db66f5f48529625ad2fe790f7b59dd06a39e5c68a693db",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_spectral\\2016-04-11\\model_501.joblib",
+      "sha256": "88038dc5823936b8934f5012eb202e2df848764467d07202f497fd6b4b903e3c",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\full\\model_501.joblib",
+      "sha256": "ac6ae2d8f211b76289f49c953f9724a005965fa38d47bad4ad0acaeeabf3e477",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\2016-04-05\\model_501.joblib",
+      "sha256": "cd76260f40b0380e9f2b0f76afc6c9af8953f4166ae411b5d9933d01b27cc160",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\2016-04-06\\model_501.joblib",
+      "sha256": "088faaf11e8c9b4907709d4ba9f9d346d68cad79979eec545a500f617a2a4ac6",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\2016-04-07\\model_501.joblib",
+      "sha256": "91de34acb8971dbc2304d5d242b69b8e72af925434a8d6f4d9e4a6f5f9f81831",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\2016-04-08\\model_501.joblib",
+      "sha256": "5c74cbe8fd096f72bee0601199c16095e41ee8cc1a9789768e97aa5b3a18f27e",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral_r1\\2016-04-11\\model_501.joblib",
+      "sha256": "f100dae052ed41f3653bb8de7d92f3cc501fe9a1bb0adeee87aec72cce239a06",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\full\\model_501.joblib",
+      "sha256": "5703bbe21e98900d9792b791473280f8c6a9583b074cddc786ad0b6aa5c3f864",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\2016-04-05\\model_501.joblib",
+      "sha256": "2ad9df24f024dc8017ced50a53664099cdf38658119b64a86e0a7baff1debd54",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\2016-04-06\\model_501.joblib",
+      "sha256": "9fc869d0653ed6026c3a07b0505c6b60f9f47867f93aa280bd67cbc74a596870",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\2016-04-07\\model_501.joblib",
+      "sha256": "e03f6100849a1a2e26c742e38684cd59d2a7820418769c314efb0d9cd34d45cd",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\2016-04-08\\model_501.joblib",
+      "sha256": "5fe2a97b2931775b5c080cf45f8acbf5227ab48e77586df844b03ec8897835cf",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\map_duration_spectral_r1\\2016-04-11\\model_501.joblib",
+      "sha256": "a1d0ae1ee9e4d6aa912ccd50aa4fad529b8389022f31a5edd533305730d420ab",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\full\\model_501.joblib",
+      "sha256": "b7526ba783376e950e5662256c782e83655704a50bd93f66b01d5083f1520990",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\2016-04-05\\model_501.joblib",
+      "sha256": "1c40dadb3cc897d1e71ecf1d09e4c84a036dd4d815ab35300de7216dbbdcaf86",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\2016-04-06\\model_501.joblib",
+      "sha256": "8a79ac502604e4af04eadf8dd81ce5d5da6841ef31e880e9ac1c5b4ba744c071",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\2016-04-07\\model_501.joblib",
+      "sha256": "7f21d2556176921c10d63d5244176de691076af93b1db98425b6881021a60ad5",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\2016-04-08\\model_501.joblib",
+      "sha256": "ffa07b8b01f99b0a1238f6ea760b32019f1a74e9e74a6abfbb580aee11a5b3f4",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "map_joint_spectral",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\map_joint_spectral\\2016-04-11\\model_501.joblib",
+      "sha256": "82df360e70bbe0999a56665fd4ef12ce9b0c0e68d481ed443d44c4a79f29ba1c",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\full\\model_501.joblib",
+      "sha256": "cb080a16fa556228853a62f1b3d9531699c36b6d79c47dc767a17de729e9d1d4",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\2016-04-05\\model_501.joblib",
+      "sha256": "8b2c432b1622f0672f71f889086769f80e311c3c392247b70d3948ace4946ace",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\2016-04-06\\model_501.joblib",
+      "sha256": "e30bb814f4cec8c8d21d9daa46833529b40e1bc15eec57a162ff8ce0086870e3",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\2016-04-07\\model_501.joblib",
+      "sha256": "13609722ab6b1f73a64c538b09e79f7cba8247dee868f561500403d2172ec912",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\2016-04-08\\model_501.joblib",
+      "sha256": "6332b6ddd0df518f760888c70dc6110a3eb29e892231c5acc8af1ee2f7ff629a",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "gibbs_joint_random",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\gibbs_joint_random\\2016-04-11\\model_501.joblib",
+      "sha256": "1c749944ea3cc3b04c736156fdbf2e237268f27792a31c30f9c431643f55b9be",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "full",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\full\\model_501.joblib",
+      "sha256": "c8920e32926b0c91039bef75ad594ba7b0b384dd4e87964d4c0bff85ffa41d73",
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "2016-04-05",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\2016-04-05\\model_501.joblib",
+      "sha256": "3a6359787014349368a2783f907fc501ab35fafed47d5c0b34d7bb16ef1091ad",
+      "theta_shape": [
+        347,
+        11
+      ],
+      "phi_shape": [
+        11,
+        8488
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "2016-04-06",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\2016-04-06\\model_501.joblib",
+      "sha256": "79e07a6e5a1d7305279d0d81b6400807253cf1b25638808330a87fe32f3cc534",
+      "theta_shape": [
+        318,
+        11
+      ],
+      "phi_shape": [
+        11,
+        7812
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "2016-04-07",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\2016-04-07\\model_501.joblib",
+      "sha256": "04b83294fc4a22c43489193f6519c5a2f280ff4f8e40865eec495693ac0e99b7",
+      "theta_shape": [
+        457,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11000
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "2016-04-08",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\2016-04-08\\model_501.joblib",
+      "sha256": "faa393ccdf32203ee4491d176c247de27a3590d22bc545a6192c23fa5fab9e3c",
+      "theta_shape": [
+        462,
+        11
+      ],
+      "phi_shape": [
+        11,
+        10220
+      ]
+    },
+    {
+      "profile": "map_overlap_spectral_r1",
+      "split": "2016-04-11",
+      "seed": 501,
+      "path": "outputs\\export\\map_overlap_spectral_r1\\2016-04-11\\model_501.joblib",
+      "sha256": "f11c71c10d3860f4390093bb0994c9354ad79ee4de4abbd555071705f348dc79",
+      "theta_shape": [
+        388,
+        11
+      ],
+      "phi_shape": [
+        11,
+        9476
+      ]
+    }
+  ],
+  "public_refits": [
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "full",
+      "seed": 501
+    },
+    {
+      "profile": "gibbs_joint_spectral",
+      "split": "2016-04-05",
+      "seed": 501
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "full",
+      "seed": 501
+    },
+    {
+      "profile": "map_joint_spectral_r1",
+      "split": "2016-04-05",
+      "seed": 501
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "full",
+      "seed": 501
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "split": "2016-04-05",
+      "seed": 501
+    }
+  ],
+  "full_score_uses_learned_train_theta": true,
+  "seed_selection": "Fixed seed501; not best score.",
+  "source_sha256": "a62c1142ac93a36243cabea052c1724ac44b2643e9744bea4c0fd1e10be672e8",
+  "completed_utc": "2026-10-21T07:26:01.230688+00:00"
+}

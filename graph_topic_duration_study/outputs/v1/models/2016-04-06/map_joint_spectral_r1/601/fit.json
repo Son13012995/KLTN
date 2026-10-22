@@ -1,0 +1,54 @@
+{
+  "split": "2016-04-06",
+  "profile": {
+    "name": "map_joint_spectral_r1",
+    "engine": "map",
+    "view": "joint",
+    "init": "spectral",
+    "rho": 1.0
+  },
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "seconds": 11.607484800000293,
+  "labels_read": false,
+  "inference": [
+    {
+      "iterations": 146,
+      "converged": true,
+      "max_change": 7.975535637298747e-09
+    },
+    {
+      "iterations": 146,
+      "converged": true,
+      "max_change": 7.975535637298747e-09
+    },
+    {
+      "iterations": 140,
+      "converged": true,
+      "max_change": 8.007766290341056e-09
+    },
+    {
+      "iterations": 146,
+      "converged": true,
+      "max_change": 7.972559253402456e-09
+    },
+    {
+      "iterations": 146,
+      "converged": true,
+      "max_change": 7.9945373107973e-09
+    }
+  ],
+  "actual_optimizations": 1,
+  "completed_utc": "2026-10-21T01:43:47.023287+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\robustness\\models\\2016-04-06\\hard_legacy_spectral\\601",
+  "spectral_sha256": "96cad9e997ef93e834962feeb23860a6621c064a83f5fbb76efab05741a7c7e1",
+  "files": {
+    "model.joblib": "2259bead83735a0e4aceb651cbf502c5854ca0848710c7e13786c534b0dd33fc",
+    "assignments.npz": "a8557bc2bed3144834460fe5a91d66c39611894521d37c8b500a527175dfe1ba"
+  }
+}

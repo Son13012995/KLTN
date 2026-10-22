@@ -1,0 +1,218 @@
+{
+  "protocol": {
+    "profiles": [
+      {
+        "name": "map_global_random",
+        "engine": "map",
+        "view": "global",
+        "init": "random",
+        "rho": 0.0
+      },
+      {
+        "name": "map_hard_random",
+        "engine": "map",
+        "view": "hard",
+        "init": "random",
+        "rho": 0.0
+      },
+      {
+        "name": "map_hard_spectral",
+        "engine": "map",
+        "view": "hard",
+        "init": "spectral",
+        "rho": 0.0
+      },
+      {
+        "name": "map_joint_random",
+        "engine": "map",
+        "view": "joint",
+        "init": "random",
+        "rho": 0.0
+      },
+      {
+        "name": "map_joint_spectral",
+        "engine": "map",
+        "view": "joint",
+        "init": "spectral",
+        "rho": 0.0
+      },
+      {
+        "name": "map_joint_spectral_r0.1",
+        "engine": "map",
+        "view": "joint",
+        "init": "spectral",
+        "rho": 0.1
+      },
+      {
+        "name": "map_joint_spectral_r1",
+        "engine": "map",
+        "view": "joint",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "map_joint_spectral_r10",
+        "engine": "map",
+        "view": "joint",
+        "init": "spectral",
+        "rho": 10.0
+      },
+      {
+        "name": "map_joint_random_r1",
+        "engine": "map",
+        "view": "joint",
+        "init": "random",
+        "rho": 1.0
+      },
+      {
+        "name": "map_overlap_spectral_r0",
+        "engine": "map",
+        "view": "overlap",
+        "init": "spectral",
+        "rho": 0.0
+      },
+      {
+        "name": "map_overlap_spectral_r1",
+        "engine": "map",
+        "view": "overlap",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "map_duration_spectral_r0",
+        "engine": "map",
+        "view": "duration",
+        "init": "spectral",
+        "rho": 0.0
+      },
+      {
+        "name": "map_duration_spectral_r1",
+        "engine": "map",
+        "view": "duration",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "map_sqrt_duration_spectral_r1",
+        "engine": "map",
+        "view": "sqrt_duration",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "map_overlap_shuffle_spectral_r1",
+        "engine": "map",
+        "view": "overlap_shuffle",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "map_duration_shuffle_spectral_r1",
+        "engine": "map",
+        "view": "duration_shuffle",
+        "init": "spectral",
+        "rho": 1.0
+      },
+      {
+        "name": "gibbs_hard_random",
+        "engine": "gibbs",
+        "view": "hard",
+        "init": "random",
+        "rho": 0.0
+      },
+      {
+        "name": "gibbs_hard_spectral",
+        "engine": "gibbs",
+        "view": "hard",
+        "init": "spectral",
+        "rho": 0.0
+      },
+      {
+        "name": "gibbs_joint_random",
+        "engine": "gibbs",
+        "view": "joint",
+        "init": "random",
+        "rho": 0.0
+      },
+      {
+        "name": "gibbs_joint_spectral",
+        "engine": "gibbs",
+        "view": "joint",
+        "init": "spectral",
+        "rho": 0.0
+      }
+    ],
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "K": 11,
+    "min_df": 6,
+    "map": {
+      "theta_prior": 1.5,
+      "phi_prior_excess_base": 0.03,
+      "max_iter": 600,
+      "min_iter": 40,
+      "objective_tol": 1e-07,
+      "theta_tol": 0.0001,
+      "stable": 3,
+      "theta_sweeps": 3
+    },
+    "gibbs": {
+      "alpha": 0.5,
+      "eta_base": 0.03,
+      "iterations": 1000,
+      "infer_iterations": 500,
+      "infer_tol": 1e-08
+    },
+    "spectral_init_mass": 0.9,
+    "shuffle_seed": 20261022,
+    "primary": [
+      "gibbs_joint_spectral",
+      "map_joint_spectral_r1",
+      "map_duration_spectral_r1"
+    ],
+    "graph": "Exact hard3 legacy32 spectral graph, train-only. Laplacian penalty rho*mean_train_token_mass*tr(theta.T L theta); graph mean weighted degree=1.",
+    "probability": "MAP model has Dirichlet(1.5) document prior, Dirichlet(1+.03/blocks) topic-word prior, and graph-coupled prior proportional to exp(-lambda tr(theta.T L theta)). Generalized EM optimizes joint posterior, not collapsed Gibbs or variational Bayes. Positive real counts use a weighted/power likelihood.",
+    "representation": "Global df>=6 on training counts, tiled per channel. Global/hard have N tokens. Literal joint [counts,hard3] has 2N tokens; compare random/warm under identical counts. Overlap joint preserves the same 2N mass. Duration weights are (end-start+1)^power, then temporal row rescaled to retained global count mass; intervals are hulls, not proven continuous graphlet occupancy.",
+    "prediction": "Fixed learned Phi. Gibbs uses library fold-in. MAP infers each query theta independently; graph uses query-to-train links only, fixed training theta, no query-query edges.",
+    "evaluation": "Fit and save before activity scoring. Full score argmax learned theta, never initialization labels. Macro mean of heldout-day V, V/ARI/AMI, all seeds. MAP nested selection over fixed profiles; Gibbs outer-only.",
+    "deterministic_reuse": "Canonicalize spectral topic IDs by first appearance. For MAP spectral initialization, identical train partitions imply identical deterministic optimization; reuse exact results within/across seed blocks and disclose actual optimization count. Gibbs and random MAP always refit.",
+    "robustness": "After initial scoring freeze primary three plus best MAP full and best MAP day, remove duplicates, add seeds601..605 on full and five heldout days. No parameter retuning. Report 5 and10 seeds separately.",
+    "bootstrap": {
+      "repetitions": 5000,
+      "seed": 20261022
+    },
+    "limits": [
+      "Same five previously explored days; retrospective, not independent confirmation.",
+      "Warm-start and likelihood improvement do not guarantee higher external V.",
+      "LapPLSI is not identical to LDA; MAP priors differ from Gibbs priors.",
+      "Overlap conserves one occurrence mass; duration weighting is a separate hypothesis.",
+      "Full clip boundary/length and K=11 known. New seeds are not new days."
+    ]
+  },
+  "files": {
+    "graph_topic_duration_study\\gt_common.py": "a885d055beca2fa9e88bb438275918e022ab835f1e4d728be22e9cf4bde189ec",
+    "graph_topic_duration_study\\gt_core.py": "a5205dad9608e3689f780bb4433c36b8c31ba38047da64fbe27c95ff2161f816",
+    "graph_topic_duration_study\\gt_run.py": "79370c2605df604a475506de90e3f4989ad163ad40f1caf0067244dd57775c3e",
+    "graph_topic_duration_study\\gt_prepare.py": "1b4087fc5a68bfe347ee3def992e35a094e56c9a14066842f1c1db18067312e5",
+    "final_temporal_study\\core.py": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+    "final_temporal_study\\common.py": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+    "final_temporal_study\\outputs\\v1\\prepared.joblib": "80654eebef582fc7335db4289cf9a2ae6a52b139da7f4b2ebc5deff9ec3a2afc",
+    "final_temporal_study\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "duckworth_reproduction\\temporal\\encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3",
+    "v7_pre2018_validation\\pipeline.py": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.0",
+    "lda": "3.0.2",
+    "joblib": "1.6.0"
+  },
+  "created_utc": "2026-10-20T15:29:02.450016+00:00"
+}

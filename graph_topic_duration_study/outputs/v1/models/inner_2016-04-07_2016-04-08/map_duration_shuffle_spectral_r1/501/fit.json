@@ -1,0 +1,54 @@
+{
+  "split": "inner_2016-04-07_2016-04-08",
+  "profile": {
+    "name": "map_duration_shuffle_spectral_r1",
+    "engine": "map",
+    "view": "duration_shuffle",
+    "init": "spectral",
+    "rho": 1.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 61.1496860999996,
+  "labels_read": false,
+  "inference": [
+    {
+      "iterations": 74,
+      "converged": true,
+      "max_change": 6.531741675308567e-09
+    },
+    {
+      "iterations": 79,
+      "converged": true,
+      "max_change": 6.685161105246529e-09
+    },
+    {
+      "iterations": 74,
+      "converged": true,
+      "max_change": 6.531741675308567e-09
+    },
+    {
+      "iterations": 74,
+      "converged": true,
+      "max_change": 6.531741675308567e-09
+    },
+    {
+      "iterations": 74,
+      "converged": true,
+      "max_change": 6.531741675308567e-09
+    }
+  ],
+  "actual_optimizations": 2,
+  "completed_utc": "2026-10-21T01:38:49.184593+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\inner_2016-04-07_2016-04-08\\hard_legacy_spectral",
+  "spectral_sha256": "f08c13fe6c879f96633fd046678d2a95bbf7bd785c1cd531b5cc063bb4bce624",
+  "files": {
+    "model.joblib": "2487fc70bfff489e97c9994e9756d10fea50ec60994dce07a20bd2d592df7c8e",
+    "assignments.npz": "7e80fcce7e298dec4c99c55f83c5aed8ddeeace07a661b508dea882651a23371"
+  }
+}

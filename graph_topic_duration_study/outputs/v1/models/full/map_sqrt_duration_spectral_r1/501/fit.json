@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_sqrt_duration_spectral_r1",
+    "engine": "map",
+    "view": "sqrt_duration",
+    "init": "spectral",
+    "rho": 1.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 30.88821900000039,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 1,
+  "completed_utc": "2026-10-20T15:31:03.533476+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\full\\hard_legacy_spectral",
+  "spectral_sha256": "1405d6cc194ee26241976be08e855a088d25aafbd79cfbb9d34d9354e752c451",
+  "files": {
+    "model.joblib": "894e6421dbb1288a423d86391d68b0c1002adef111eeb403711c0afd6ac4e315",
+    "assignments.npz": "7d4106af3f25fd6446bb586e8246e4a8ab2aa1643e2934f5e308b25019c86820"
+  }
+}

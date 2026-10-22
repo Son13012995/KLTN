@@ -1,0 +1,34 @@
+{
+  "training_groups": 316,
+  "verified_seed_models": 1580,
+  "actual_optimizations": 1064,
+  "exports": 36,
+  "fresh_public_fits": 6,
+  "local_links": 29,
+  "sources": {
+    "training_complete.json": "431b3003de1ff8e3ea4233eca9c43f8c1a0bb1e74e70ab9b75067226149b5512",
+    "robustness_complete.json": "0333617f6bc07611edd62f80df3dce64d837265e1b7830f1dcc83b563e11db83",
+    "initial_verification.json": "0d252caf0aead5d48dc9393fa57faa29246a8151a902fccd330774150d4e0fd2",
+    "initial_evaluation.json": "0419043b8860c9c320077a901fe125968f406d557d21d3351cf360d2d88863cb",
+    "initial_runs.csv": "bf138a5713f190b2e0beb536b541723ab3138d8fc12f8dab6fc76d57d2f40075",
+    "initial_comparisons.csv": "94f8e7b283f6793c2e11c4d4e9f2db7a422a404da0e5d78b79a342e187d416ad",
+    "confirmation_verification.json": "5cdeb2c4e81e947a326169198f02624ba379ac8c3d913600df7b9cdb1cab4020",
+    "confirmation_evaluation.json": "69698ad3fd45a08b211e45c925501512f6ce93688ad02a933f21923a6a9ea99a",
+    "confirmation_runs.csv": "a8926c5972bccbeed0d6f233e029e775183e5075e54876be12840ce70ee8b947",
+    "confirmation_comparisons.csv": "9d15e05c99605866959565ffe0cad5637f8bc65c4bfc0bc3029d017f7d06d17f",
+    "diagnostics.json": "94378e5ee0b7b592d98ee14408c1b6f19551d55704b8e69e83cb46fcbe1ccc04",
+    "topic_results.png": "e3a8cb7b2fe39f5a6c58266b93d034c03ced1cbadb061e4829eb74765bffe084",
+    "topic_results.svg": "710e1bd64f582c9de662ef4ba667472caa3b16efa5592a61e8ebed393ebe645c",
+    "gt_report.py": "62554480b409da4c459c69e3e99d22902e33e1456b29d4f9e55b650b55e7afbc",
+    "export/manifest.json": "491e6ef3b1e962d3427ffd27923518f1641c017185a403447ca3b28dae70546c",
+    "convergence/evaluation.json": "21ee26691b4ef0d4c18437e721c6e4e40484361524e0e127d47c0191933cfffb"
+  },
+  "documents": {
+    "graph_topic_duration_study\\README.md": "370927dbbb84209e60be040e6e5bc2d711d5c6b62bcf00b973a5c339fdf97053",
+    "graph_topic_duration_study\\METHODS.md": "fc5322e675f8aae12d1a8aca1fb7b4d67bf73e85627b789e23c85e602edc3184",
+    "graph_topic_duration_study\\COMPARISONS.md": "e3625f718687a0db7dfcbeff4cb48efb5bc55e27e4350a4c3301972ccccb6699",
+    "BAO_CAO_CHO_CO\\17_TLDA_DO_THI_DURATION_2026_10_21.md": "2ba8e817a1168f4e261d77320a4bb1878498ddca5915de93b58dfb1363f07a96"
+  },
+  "source_sha256": "d8eeabfc7fe103e67830a0bbdc3adda0972a75ab438d01b858d36367eeaa7057",
+  "completed_utc": "2026-10-21T07:30:19.057927+00:00"
+}

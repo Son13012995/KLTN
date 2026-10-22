@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_hard_spectral",
+    "engine": "map",
+    "view": "hard",
+    "init": "spectral",
+    "rho": 0.0
+  },
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "seconds": 7.605173300002207,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 1,
+  "completed_utc": "2026-10-20T15:29:20.569313+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\v1\\models\\full\\hard_legacy_spectral",
+  "spectral_sha256": "1405d6cc194ee26241976be08e855a088d25aafbd79cfbb9d34d9354e752c451",
+  "files": {
+    "model.joblib": "9fe791bbf5df4951eae9a32bc944dd0434d448d0ef75a6b81a9246b0ca44c6bb",
+    "assignments.npz": "b48dcee88bd08e36714a0df2777bc9c3384a8b62ed72099d50e4f5ba7dce434a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "profile": "map_joint_spectral_r1",
+      "seed_models": 5,
+      "clips": 146,
+      "bitwise_equal": true
+    },
+    {
+      "profile": "map_duration_spectral_r1",
+      "seed_models": 5,
+      "clips": 146,
+      "bitwise_equal": true
+    },
+    {
+      "profile": "map_joint_random",
+      "seed_models": 5,
+      "clips": 146,
+      "bitwise_equal": true
+    }
+  ],
+  "core_sha256": "a5205dad9608e3689f780bb4433c36b8c31ba38047da64fbe27c95ff2161f816",
+  "source_sha256": "48e9595036b310665c8fd216ffe6f40a014f29fc2343459ee195dcd6da9f0535",
+  "completed_utc": "2026-10-21T01:08:52.465591+00:00"
+}

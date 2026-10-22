@@ -1,0 +1,21 @@
+{
+  "profiles": [
+    "gibbs_joint_spectral",
+    "map_joint_spectral_r1",
+    "map_duration_spectral_r1",
+    "map_joint_spectral",
+    "gibbs_joint_random",
+    "map_overlap_spectral_r1"
+  ],
+  "best_map_full": "map_joint_spectral_r1",
+  "best_map_day": "map_joint_spectral",
+  "primary": [
+    "gibbs_joint_spectral",
+    "map_joint_spectral_r1",
+    "map_duration_spectral_r1"
+  ],
+  "matched_controls_added": true,
+  "seed_start": 601,
+  "selected_after_exploration": true,
+  "created_utc": "2026-10-21T01:43:14.248804+00:00"
+}

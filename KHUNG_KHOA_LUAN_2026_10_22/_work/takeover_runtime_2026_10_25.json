@@ -1,0 +1,40 @@
+{
+  "date_local": "2026-10-25",
+  "fresh_training": false,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.0",
+    "lda": "3.0.2",
+    "joblib": "1.6.0"
+  },
+  "models": [
+    {
+      "split": "full",
+      "clips": 493,
+      "theta_shape": [
+        493,
+        11
+      ],
+      "phi_shape": [
+        11,
+        11500
+      ],
+      "v": 0.7080577146852333,
+      "assignments_match_saved": true,
+      "train_parameters_unchanged": true
+    },
+    {
+      "split": "2016-04-08",
+      "clips": 31,
+      "max_theta_replay_error": 0.0,
+      "singleton_batch_max_error": 2.669987765602233e-09,
+      "v": 0.2600134096788326,
+      "assignments_match_saved": true,
+      "train_parameters_unchanged": true
+    }
+  ],
+  "status": "passed"
+}

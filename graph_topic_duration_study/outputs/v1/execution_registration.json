@@ -1,0 +1,8 @@
+{
+  "source_sha256": "48e9595036b310665c8fd216ffe6f40a014f29fc2343459ee195dcd6da9f0535",
+  "core_sha256": "a5205dad9608e3689f780bb4433c36b8c31ba38047da64fbe27c95ff2161f816",
+  "workers": 5,
+  "change": "Only reuse query inference for bitwise-identical MAP theta/phi and identical lambda/alpha. Same frozen functions, seed models, objectives and stopping rules. All results replayed by unmodified core in gt_verify.",
+  "original_fit_function_sha256": "79370c2605df604a475506de90e3f4989ad163ad40f1caf0067244dd57775c3e",
+  "created_utc": "2026-10-21T01:09:15.732451+00:00"
+}

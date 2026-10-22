@@ -1,0 +1,28 @@
+{
+  "split": "full",
+  "profile": {
+    "name": "map_overlap_spectral_r1",
+    "engine": "map",
+    "view": "overlap",
+    "init": "spectral",
+    "rho": 1.0
+  },
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "seconds": 0.8834789000002274,
+  "labels_read": false,
+  "inference": [],
+  "actual_optimizations": 0,
+  "completed_utc": "2026-10-21T01:43:26.811873+00:00",
+  "spectral_source": "soft_gaussian_centroid_study\\outputs\\robustness\\models\\full\\hard_legacy_spectral\\601",
+  "spectral_sha256": "7f4bff3b5f51b264af7dab9fa23433a818ee1f6f3f2051ee0ca8b1d1456e3e6a",
+  "files": {
+    "model.joblib": "2b9fcc19850b0f2613b13c50bdea4bef851296b03c6db4c8c6a3cbc8712df15d",
+    "assignments.npz": "ec4b9465814befed68abb138e75bb8e8a86c540b2fa8b739e17df2f3d973bc38"
+  }
+}
