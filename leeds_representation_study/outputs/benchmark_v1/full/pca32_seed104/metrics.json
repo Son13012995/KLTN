@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "seed": 104,
+  "method": "pca32",
+  "train_n": 493,
+  "test_n": 493,
+  "features": 2875,
+  "fit_seconds": 0.06823810000014419,
+  "cluster_seconds": 0.055771699999695556,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.700120660815738,
+    "ari": 0.498508559297235,
+    "homogeneity": 0.7135898918090502,
+    "completeness": 0.6871504819018549
+  },
+  "silhouette_embedding": 0.22799400985240936
+}

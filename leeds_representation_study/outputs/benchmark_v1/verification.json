@@ -1,0 +1,14 @@
+{
+  "all_125_run_metrics_independently_recomputed": true,
+  "all_saved_kmeans_predictions_recomputed": true,
+  "all_300_probe_predictions_recomputed": true,
+  "all_65_neural_checkpoints_forward_checked": true,
+  "all_preprocessors_train_only": true,
+  "no_day_or_recording_overlap_in_heldout_folds": true,
+  "every_OOF_clip_predicted_exactly_once_per_seed_method_probe": true,
+  "neural_checkpoints_checked": 65,
+  "raw_original_activity_labels_read_for_scoring": true,
+  "artifact_files_hashed": 1035,
+  "independent_arithmetic": "Contingency entropy for V-measure; pair counts for ARI; direct TP/FP/FN for F1",
+  "seconds": 14.636819599999853
+}

@@ -1,0 +1,471 @@
+full seed 101 tfidf: V=0.69278 encoder=0.03s
+full seed 101 pca32: V=0.69456 encoder=0.08s
+full seed 101 ae32: V=0.66639 encoder=5.13s
+full seed 101 contrastive32: V=0.38727 encoder=8.74s
+full seed 101 contrastive_noaug32: V=0.30468 encoder=8.80s
+full seed 102 tfidf: V=0.66906 encoder=0.01s
+full seed 102 pca32: V=0.69259 encoder=0.09s
+full seed 102 ae32: V=0.69327 encoder=5.72s
+full seed 102 contrastive32: V=0.33179 encoder=9.11s
+full seed 102 contrastive_noaug32: V=0.30321 encoder=8.14s
+full seed 103 tfidf: V=0.66982 encoder=0.01s
+full seed 103 pca32: V=0.68864 encoder=0.08s
+full seed 103 ae32: V=0.68090 encoder=5.23s
+full seed 103 contrastive32: V=0.29872 encoder=8.49s
+full seed 103 contrastive_noaug32: V=0.31684 encoder=8.51s
+full seed 104 tfidf: V=0.68727 encoder=0.01s
+full seed 104 pca32: V=0.70012 encoder=0.07s
+full seed 104 ae32: V=0.67594 encoder=5.65s
+full seed 104 contrastive32: V=0.40958 encoder=8.69s
+full seed 104 contrastive_noaug32: V=0.41096 encoder=8.45s
+full seed 105 tfidf: V=0.68322 encoder=0.01s
+full seed 105 pca32: V=0.66493 encoder=0.08s
+full seed 105 ae32: V=0.69358 encoder=5.48s
+full seed 105 contrastive32: V=0.39607 encoder=8.65s
+full seed 105 contrastive_noaug32: V=0.30436 encoder=8.67s
+2016-04-05 seed 101 tfidf: V=0.66316 linear-F1=0.84470 encoder=0.01s
+2016-04-05 seed 101 pca32: V=0.67402 linear-F1=0.73531 encoder=0.03s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 101 ae32: V=0.70089 linear-F1=0.82938 encoder=3.10s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 101 contrastive32: V=0.39373 linear-F1=0.79090 encoder=4.99s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 102 tfidf: V=0.63807 linear-F1=0.84470 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 102 pca32: V=0.66745 linear-F1=0.72909 encoder=0.04s
+2016-04-05 seed 102 ae32: V=0.64995 linear-F1=0.82816 encoder=2.82s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 102 contrastive32: V=0.52789 linear-F1=0.63508 encoder=4.51s
+2016-04-05 seed 103 tfidf: V=0.67240 linear-F1=0.84470 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 103 pca32: V=0.68054 linear-F1=0.74592 encoder=0.04s
+2016-04-05 seed 103 ae32: V=0.68427 linear-F1=0.79337 encoder=3.13s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 103 contrastive32: V=0.54481 linear-F1=0.78851 encoder=4.83s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 104 tfidf: V=0.71756 linear-F1=0.84470 encoder=0.01s
+2016-04-05 seed 104 pca32: V=0.66309 linear-F1=0.73318 encoder=0.04s
+2016-04-05 seed 104 ae32: V=0.67897 linear-F1=0.78708 encoder=2.78s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 104 contrastive32: V=0.64157 linear-F1=0.73824 encoder=4.99s
+2016-04-05 seed 105 tfidf: V=0.67371 linear-F1=0.84470 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 105 pca32: V=0.68038 linear-F1=0.73794 encoder=0.05s
+2016-04-05 seed 105 ae32: V=0.68026 linear-F1=0.81017 encoder=2.96s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-05 seed 105 contrastive32: V=0.48467 linear-F1=0.75680 encoder=4.54s
+2016-04-06 seed 101 tfidf: V=0.68062 linear-F1=0.69016 encoder=0.01s
+2016-04-06 seed 101 pca32: V=0.68533 linear-F1=0.73495 encoder=0.03s
+2016-04-06 seed 101 ae32: V=0.63599 linear-F1=0.70489 encoder=2.59s
+2016-04-06 seed 101 contrastive32: V=0.52952 linear-F1=0.63207 encoder=4.30s
+2016-04-06 seed 102 tfidf: V=0.67836 linear-F1=0.69016 encoder=0.01s
+2016-04-06 seed 102 pca32: V=0.66795 linear-F1=0.72949 encoder=0.03s
+2016-04-06 seed 102 ae32: V=0.65543 linear-F1=0.70769 encoder=2.58s
+2016-04-06 seed 102 contrastive32: V=0.47412 linear-F1=0.62710 encoder=4.27s
+2016-04-06 seed 103 tfidf: V=0.65880 linear-F1=0.69016 encoder=0.01s
+2016-04-06 seed 103 pca32: V=0.68577 linear-F1=0.72432 encoder=0.03s
+2016-04-06 seed 103 ae32: V=0.67934 linear-F1=0.67598 encoder=2.66s
+2016-04-06 seed 103 contrastive32: V=0.49508 linear-F1=0.63193 encoder=3.92s
+2016-04-06 seed 104 tfidf: V=0.67164 linear-F1=0.69016 encoder=0.01s
+2016-04-06 seed 104 pca32: V=0.67734 linear-F1=0.72753 encoder=0.03s
+2016-04-06 seed 104 ae32: V=0.68766 linear-F1=0.66723 encoder=2.60s
+2016-04-06 seed 104 contrastive32: V=0.47583 linear-F1=0.63750 encoder=4.08s
+2016-04-06 seed 105 tfidf: V=0.67995 linear-F1=0.69016 encoder=0.01s
+2016-04-06 seed 105 pca32: V=0.67273 linear-F1=0.73808 encoder=0.03s
+2016-04-06 seed 105 ae32: V=0.63771 linear-F1=0.72236 encoder=2.65s
+2016-04-06 seed 105 contrastive32: V=0.50358 linear-F1=0.67374 encoder=4.12s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 101 tfidf: V=0.70591 linear-F1=0.74652 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 101 pca32: V=0.72650 linear-F1=0.76510 encoder=0.07s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 101 ae32: V=0.72650 linear-F1=0.76223 encoder=4.80s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 101 contrastive32: V=0.61669 linear-F1=0.75193 encoder=6.44s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 102 tfidf: V=0.72650 linear-F1=0.74652 encoder=0.00s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 102 pca32: V=0.72650 linear-F1=0.76510 encoder=0.06s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 102 ae32: V=0.70988 linear-F1=0.79500 encoder=4.17s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 102 contrastive32: V=0.51935 linear-F1=0.71447 encoder=5.81s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 103 tfidf: V=0.70591 linear-F1=0.74652 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 103 pca32: V=0.72650 linear-F1=0.78424 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 103 ae32: V=0.67953 linear-F1=0.75274 encoder=3.87s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 103 contrastive32: V=0.57513 linear-F1=0.74424 encoder=5.87s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 104 tfidf: V=0.70591 linear-F1=0.74652 encoder=0.00s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 104 pca32: V=0.72650 linear-F1=0.76510 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 104 ae32: V=0.70591 linear-F1=0.79209 encoder=4.10s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 104 contrastive32: V=0.62231 linear-F1=0.81881 encoder=5.94s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 105 tfidf: V=0.72650 linear-F1=0.74652 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 105 pca32: V=0.72650 linear-F1=0.74384 encoder=0.06s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 105 ae32: V=0.72650 linear-F1=0.81770 encoder=3.80s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-07 seed 105 contrastive32: V=0.73005 linear-F1=0.74161 encoder=6.31s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 101 tfidf: V=0.27186 linear-F1=0.77546 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 101 pca32: V=0.27186 linear-F1=0.83102 encoder=0.05s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 101 ae32: V=0.26001 linear-F1=0.83102 encoder=3.74s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 101 contrastive32: V=0.28685 linear-F1=0.76033 encoder=5.96s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 102 tfidf: V=0.27186 linear-F1=0.77546 encoder=0.00s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 102 pca32: V=0.27186 linear-F1=0.83102 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 102 ae32: V=0.27186 linear-F1=0.83102 encoder=3.58s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 102 contrastive32: V=0.13173 linear-F1=0.83102 encoder=5.74s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 103 tfidf: V=0.27186 linear-F1=0.77546 encoder=0.00s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 103 pca32: V=0.27186 linear-F1=0.83102 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 103 ae32: V=0.27186 linear-F1=0.79976 encoder=3.49s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 103 contrastive32: V=0.24938 linear-F1=0.75987 encoder=5.56s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 104 tfidf: V=0.27186 linear-F1=0.77546 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 104 pca32: V=0.27186 linear-F1=0.83102 encoder=0.05s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 104 ae32: V=0.26001 linear-F1=0.79976 encoder=3.59s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 104 contrastive32: V=0.64560 linear-F1=0.84912 encoder=5.59s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 105 tfidf: V=0.67788 linear-F1=0.77546 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 105 pca32: V=0.27186 linear-F1=0.83102 encoder=0.05s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 105 ae32: V=0.26001 linear-F1=0.83102 encoder=3.60s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-08 seed 105 contrastive32: V=0.19157 linear-F1=0.68844 encoder=5.60s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 101 tfidf: V=0.65359 linear-F1=0.82976 encoder=0.00s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 101 pca32: V=0.64116 linear-F1=0.86725 encoder=0.03s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 101 ae32: V=0.66079 linear-F1=0.82758 encoder=2.88s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 101 contrastive32: V=0.36542 linear-F1=0.73320 encoder=4.53s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 102 tfidf: V=0.66819 linear-F1=0.82976 encoder=0.00s
+2016-04-11 seed 102 pca32: V=0.63565 linear-F1=0.86522 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 102 ae32: V=0.58578 linear-F1=0.77841 encoder=3.07s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 102 contrastive32: V=0.44612 linear-F1=0.73481 encoder=4.75s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 103 tfidf: V=0.62362 linear-F1=0.82976 encoder=0.01s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 103 pca32: V=0.62380 linear-F1=0.86204 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 103 ae32: V=0.61608 linear-F1=0.79428 encoder=3.08s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 103 contrastive32: V=0.34570 linear-F1=0.70164 encoder=4.45s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 104 tfidf: V=0.60868 linear-F1=0.82976 encoder=0.00s
+2016-04-11 seed 104 pca32: V=0.63209 linear-F1=0.87434 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 104 ae32: V=0.62861 linear-F1=0.80516 encoder=2.93s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 104 contrastive32: V=0.50111 linear-F1=0.72027 encoder=4.56s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 105 tfidf: V=0.65684 linear-F1=0.82976 encoder=0.00s
+2016-04-11 seed 105 pca32: V=0.60375 linear-F1=0.85204 encoder=0.04s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 105 ae32: V=0.62725 linear-F1=0.82863 encoder=2.96s
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\KLTN\duckworth_reproduction\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+2016-04-11 seed 105 contrastive32: V=0.42204 linear-F1=0.79468 encoder=4.55s

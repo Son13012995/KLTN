@@ -1,0 +1,35 @@
+{
+  "split": "2016-04-07",
+  "seed": 101,
+  "method": "pca32",
+  "train_n": 457,
+  "test_n": 36,
+  "features": 2750,
+  "fit_seconds": 0.07335310000007667,
+  "cluster_seconds": 0.08854840000003605,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.726503458657946,
+    "ari": 0.5160619607027758,
+    "homogeneity": 0.6316504648799202,
+    "completeness": 0.8548778116561845
+  },
+  "linear": {
+    "accuracy": 0.7222222222222222,
+    "macro_f1": 0.7651036682615631,
+    "balanced_accuracy": 0.8124542124542125
+  },
+  "linear_10pct": {
+    "accuracy": 0.5555555555555556,
+    "macro_f1": 0.572311142963317,
+    "balanced_accuracy": 0.5826007326007325
+  },
+  "knn": {
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.7102842809364549,
+    "balanced_accuracy": 0.7548229548229548
+  },
+  "probe_seconds": 0.06410300000015923,
+  "low_label_n": 52,
+  "test_classes_unseen_in_train": []
+}

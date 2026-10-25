@@ -1,0 +1,35 @@
+{
+  "split": "2016-04-11",
+  "seed": 105,
+  "method": "tfidf",
+  "train_n": 388,
+  "test_n": 105,
+  "features": 2369,
+  "fit_seconds": 0.004497899999932997,
+  "cluster_seconds": 0.8601802999996835,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.6568418855021154,
+    "ari": 0.44547900660659284,
+    "homogeneity": 0.6518191723314062,
+    "completeness": 0.661942606668193
+  },
+  "linear": {
+    "accuracy": 0.8380952380952381,
+    "macro_f1": 0.8297599823181219,
+    "balanced_accuracy": 0.8186551543694401
+  },
+  "linear_10pct": {
+    "accuracy": 0.6571428571428571,
+    "macro_f1": 0.6306958030527825,
+    "balanced_accuracy": 0.6073434502005931
+  },
+  "knn": {
+    "accuracy": 0.7428571428571429,
+    "macro_f1": 0.7515759415889539,
+    "balanced_accuracy": 0.7428309785452643
+  },
+  "probe_seconds": 0.1550321999998232,
+  "low_label_n": 45,
+  "test_classes_unseen_in_train": []
+}

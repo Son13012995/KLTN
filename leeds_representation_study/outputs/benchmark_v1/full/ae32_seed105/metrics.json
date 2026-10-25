@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "seed": 105,
+  "method": "ae32",
+  "train_n": 493,
+  "test_n": 493,
+  "features": 2875,
+  "fit_seconds": 5.4793383999999605,
+  "cluster_seconds": 0.06396089999998367,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.6935806636746754,
+    "ari": 0.5215786210546566,
+    "homogeneity": 0.7128351081266125,
+    "completeness": 0.67533902873449
+  },
+  "silhouette_embedding": 0.19761186838150024
+}

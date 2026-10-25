@@ -1,0 +1,23 @@
+{
+  "title": "Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người",
+  "school": "TRƯỜNG ĐẠI HỌC CÔNG NGHỆ",
+  "university": "ĐẠI HỌC QUỐC GIA HÀ NỘI",
+  "supervisor": "TS. Vũ Thị Hồng Nhạn",
+  "version": "Bản thảo nội dung tháng 10 năm 2026",
+  "abstract": "Phân nhóm các quan sát hành vi đã ghi nhận giúp khai thác những cấu trúc lặp lại mà không cần đưa nhãn hành vi vào quá trình học. Khóa luận nghiên cứu bài toán này trên dữ liệu tư thế và quan hệ người–vật thể trong môi trường trong nhà. Histogram graphlet toàn clip giữ các mẫu quan hệ cục bộ, nhưng không biểu diễn tường minh vị trí xuất hiện tương đối của chúng. Từ hạn chế đó, khóa luận phát triển TriG-LDA, kết hợp số đếm toàn clip với ba đoạn thời gian, khởi tạo Spectral và điều chuẩn đồ thị trong mô hình chủ đề có prior Dirichlet. Các phân phối chủ đề được học bằng MAP với generalized EM; khi suy luận clip mới, tham số train được giữ cố định. Thực nghiệm sử dụng 493 clip, 210 recording, năm ngày và 11 nhãn tham chiếu của Leeds. Lượt chạy mới gồm 1.730 lần fit với năm seed. TriG-LDA đạt V-measure 0,70806 trên toàn tập và 0,61467 khi trung bình đều năm ngày giữ lại, so với 0,61491 và 0,56575 của Gibbs nguồn. Tuy nhiên, phương pháp chưa vượt Spectral về V toàn tập hoặc PAM về chuyển ngày. Lựa chọn MAP bằng vòng trong đạt V ngày 0,55938; 922/1.280 fit MAP chưa đạt ngưỡng hội tụ trước ngân sách 600 vòng. Kết quả xác nhận khả năng thực hiện và tái lập tổ hợp đề xuất trong giao thức đã xét, đồng thời cho thấy lợi ích phụ thuộc bộ học và ngày quan sát. Nghiên cứu giới hạn ở clip đã hoàn tất, chưa triển khai cảm nhận hay học liên tục trên robot thực.",
+  "keywords": "Phân tích hành vi; mô hình chủ đề; graphlet; biểu diễn thời gian; điều chuẩn đồ thị.",
+  "abbreviations": [
+    ["HAR", "Human Activity Recognition", "Nhận dạng hành vi con người"],
+    ["RGB-D", "Red Green Blue and Depth", "Ảnh màu và thông tin độ sâu"],
+    ["QSR", "Qualitative Spatial Relations", "Quan hệ không gian định tính"],
+    ["LDA", "Latent Dirichlet Allocation", "Phân bổ Dirichlet tiềm ẩn"],
+    ["MAP", "Maximum A Posteriori", "Ước lượng hậu nghiệm cực đại"],
+    ["EM", "Expectation Maximization", "Cực đại hóa kỳ vọng"],
+    ["TF-IDF", "Term Frequency Inverse Document Frequency", "Tần suất từ và nghịch đảo tần suất tài liệu"],
+    ["PAM", "Partitioning Around Medoids", "Phân hoạch quanh các điểm đại diện"],
+    ["ARI", "Adjusted Rand Index", "Chỉ số Rand hiệu chỉnh"],
+    ["AMI", "Adjusted Mutual Information", "Thông tin tương hỗ hiệu chỉnh"],
+    ["L2", "Euclidean norm", "Chuẩn Euclid"],
+    ["TriG-LDA", "Three-Segment Graph-Regularized Latent Dirichlet Allocation", "LDA ba đoạn có điều chuẩn đồ thị"]
+  ]
+}

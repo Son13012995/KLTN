@@ -1,0 +1,50 @@
+heading('Phụ lục A Dữ liệu và chia tập')
+p('Các bảng được trích từ metadata và hồ sơ đã kiểm tra của lượt chạy ngày 25/10/2026. Tên nhãn giữ theo dữ liệu nguồn; chúng phục vụ đánh giá, không phải tên chủ đề do mô hình tự tạo.')
+days=sorted(DATA['class_by_day'])
+rows=[['Nhãn tham chiếu']+[s[8:10]+'/04' for s in days]+['Tổng']]
+for label,total in DATA['classes'].items():rows.append([label]+[DATA['class_by_day'][d].get(label,0) for d in days]+[total])
+caption('Bảng A.1 Phân bố nhãn tham chiếu theo ngày','Bảng');table(rows,[6]+[1.65]*5+[1.75],9.5)
+caption('Bảng A.2 Từ vựng chủ đề trong từng tập ngoài','Bảng')
+rows=[['Tập kiểm tra','Clip train','Clip chấm','Graphword giữ','Chiều joint']]
+for r in DATA['vocabulary']['split']:rows.append([r['split'],r['train'],r['test'],r['vocabulary'],r['joint_dimensions']])
+table(rows,[4,3,3,3,3])
+p('Ở hàng toàn tập, tập học và tập chấm là cùng 493 clip. Bank gốc có 20.647 định danh; mask chủ đề được học từ train của từng phép chia. Nhánh đồ thị có bộ lọc riêng, nên kích thước joint không phải kích thước vector TF-IDF.','Source')
+p('Vòng trong dùng mười tập train ba ngày phân biệt. Dự đoán được lọc đúng ngày validation trước khi chọn cấu hình; nhãn test ngoài không tham gia lựa chọn.')
+
+heading('Phụ lục B Kiểm tra thuật toán và trạng thái mô hình')
+p('Bộ giải MAP được đặc tả ở mục 3.3.5; các phép tính tay ở mục 3.3.2 và 3.4.4 là ví dụ tự dựng. Bảng B.1 tổng hợp những bất biến cần kiểm khi hiện thực hoặc chuyển máy, nhằm phân biệt tính hợp lệ của phép tính với hiệu quả phân cụm.')
+caption('Bảng B.1 Những bất biến cần kiểm tra','Bảng')
+table([['Đối tượng','Điều kiện kiểm tra','Ý nghĩa'],['Counts và các kênh','Không âm; tổng joint bằng 2N sau mask','Hai cách mã hóa cùng occurrence'],['Θ và Φ','Hữu hạn, dương, tổng hàng bằng 1','Phân phối hợp lệ'],['Đồ thị W','Đối xứng, đường chéo 0, bậc trung bình 1','Đúng định nghĩa phạt train'],['Từ vựng và IDF','Chỉ fit từ chỉ số train','Giữ ranh giới train và test'],['Query','Giữ Φ và Θ train; không cạnh query–query','Suy luận với mô hình cố định'],['Gibbs warm-start','Dựng lại mọi bảng đếm từ token','Tổng biên nhất quán'],['Trace MAP','Không giảm ngoài dung sai; ghi cờ hội tụ','Giám sát tối ưu dưới ngân sách']],[3.3,6.2,6.5])
+p('Một mô hình nạp được vẫn cần khớp đúng thứ tự từ, encoder và chỉ số clip. Hash xác nhận tệp khớp hồ sơ; nó không thay thế kiểm tra toán học. Ngược lại, dự đoán trùng với lịch sử không có nghĩa chương trình chỉ đọc kết quả cũ. Lượt fresh ghi riêng một phép tối ưu cho mỗi fit topic và lưu artifact mới. Hai loại bằng chứng được xem xét cùng nhau.')
+p('Query không còn từ sau mask vẫn phải được giữ trong phép chấm. Prior đối xứng cho nghiệm đều khi không có graph; khi có graph, nghiệm còn phụ thuộc láng giềng train. Quy tắc phá hòa argmax là một quy ước hiện thực, không phải chứng cứ rằng clip đã được nhận diện đúng.')
+
+heading('Phụ lục C Kết quả đầy đủ của các cấu hình')
+p('Bảng C.1 liệt kê 20 cấu hình chủ đề và ba đối chứng, cùng năm seed 501–505. SD toàn tập là độ lệch chuẩn theo seed; SD giữ ngày tính trên năm giá trị macro, mỗi giá trị là trung bình đều năm ngày của một seed. SD bằng không chỉ cho biết những seed này cho cùng điểm, không nói mô hình không có bất định dữ liệu.')
+caption('Bảng C.1 Điểm V và độ lệch chuẩn của toàn bộ cấu hình','Bảng')
+rows=[['Tên cấu hình trong mã','V toàn tập','SD','V giữ ngày','SD']]
+for r in DATA['all_summary']:
+    rows.append([r['method']]+[f'{float(r[k]):.5f}'.replace('.',',') for k in ('full_v','full_sd_across_seeds','heldout_day_macro_v','heldout_sd_across_seed_macros')])
+table(rows,[7,2.25,2.25,2.25,2.25],9.5)
+p('map_joint_spectral_r1 là TriG-LDA; map_joint_spectral giữ cùng biểu diễn và khởi tạo, bỏ phạt đồ thị. Những tên còn lại chỉ rõ bộ học, biểu diễn, khởi tạo và ρ. spectral_native và pam_l2 là đối chứng phân cụm, không phải LDA.','Source')
+p('Chi tiết từng seed nằm trong fresh_runs.csv và fresh_segments.csv; điểm từng ngày ở audit/per_day_checked.csv. Các tệp được giữ kèm mô hình để truy vết. Bảng này không nhập kết quả 10 seed hoặc bootstrap lịch sử.')
+
+heading('Phụ lục D Tái lập và truy vết thực nghiệm')
+p('Thư mục dự án dùng cho báo cáo là C:\\KLTN\\KLTN. Python thực nghiệm nằm trong .venv-thesis; môi trường dựng tài liệu độc lập với môi trường học mô hình. Trước khi chạy, mở đúng thư mục dự án bên trong bằng VS Code, kiểm tra đặc trưng đã chuẩn bị và các phiên bản khóa trong thesis_protocol/requirements.txt.')
+heading('D.1 Chạy mới khối thực nghiệm',2)
+p('Trong VS Code, mở Run and Debug bằng Ctrl+Shift+D; chọn “KLTN: học mới Chương 4 — 5 seed, 1730 lượt fit (chạy lâu)” rồi chạy bằng Ctrl+F5. Cấu hình này chọn fresh, đủ các họ mô hình, tập chia và năm seed. Nút Run Python File trên trình soạn thảo không tự nhận các đối số của cấu hình Run and Debug.')
+p('Lệnh tương đương trong PowerShell, tại thư mục dự án:')
+for line in ['& .\\.venv-thesis\\Scripts\\python.exe .\\CHAY_THUC_NGHIEM.py `','  --fresh --family chapter4 --profiles all `','  --split all --seeds initial']:
+    a=doc.add_paragraph(style='Algorithm');font(a.add_run(line),10.5,name='Consolas')
+p('Mỗi lượt fresh tạo thư mục kết quả mới, học từ đặc trưng đã chuẩn bị và không dùng checkpoint cũ để tối ưu tiếp. Nó không trích lại graphlet từ raw. Chế độ quick hoặc all khi không có --fresh chỉ kiểm tra/phát lại; thời gian ngắn của chúng không phải thời gian học lại benchmark.')
+heading('D.2 Hồ sơ của lượt đã sử dụng',2)
+p('Lượt được sử dụng có định danh fresh_20261025_124951_791989, nằm dưới thesis_protocol/results. Các đường dẫn trong Bảng D.1 được hiểu tương đối từ thư mục kết quả này.')
+caption('Bảng D.1 Vai trò của các tệp kết quả','Bảng')
+table([['Tệp hoặc nhóm tệp','Tác dụng'],['run_manifest.json','Cấu hình, phiên bản, hash nguồn, thời gian và số fit'],['fresh_runs.csv','1.490 lượt topic và đối chứng, gồm vòng trong'],['fresh_segments.csv','240 lượt Spectral theo số đoạn'],['fresh_summary.csv','Trung bình và SD của 23 phương pháp'],['fresh_nested_selection.csv','Năm quyết định chọn cấu hình vòng trong'],['audit/verification.json','Phạm vi và kết luận kiểm tra'],['audit/model_checks.csv','Kiểm tra từng mô hình'],['audit/artifact_hashes.json','Hash của 1.730 mô hình và 1.730 bộ dự đoán'],['KIEM_TRA_KET_QUA.md','Biên bản và giới hạn sử dụng số liệu']],[6,10])
+p('Có 1.490 hồ sơ fit.json tại lúc học. Nhóm 240 lượt Spectral theo số đoạn lưu đủ mô hình và dự đoán nhưng chưa có fit.json riêng; hash của 480 tệp nhóm này được chụp lần đầu ở bước audit. Vì vậy, không mô tả toàn bộ 3.460 hash như đều được ghi tại thời điểm huấn luyện. Hạn chế này không được sửa bằng cách tạo ngược hồ sơ huấn luyện.')
+p('Bản kiểm tra nạp đủ mô hình, đối chiếu dự đoán và tính lại metric; nó không suy luận lại toàn bộ test bằng từng mô hình. Kéo dài tối ưu, bổ sung seed và bootstrap là các lượt riêng, cần hồ sơ riêng nếu dùng trong phiên bản báo cáo tiếp theo.')
+
+heading('Phụ lục E Các hướng khảo sát ngoài phương pháp chính')
+p('Các nhánh nghiên cứu trước được giữ để truy vết quyết định. Chúng không trở thành thành phần của TriG-LDA chỉ vì dùng chung dữ liệu hoặc tên bài toán. Bảng E.1 chỉ tóm tắt vai trò; không ghép những chỉ số khác đơn vị đánh giá vào bảng V của Chương 4.')
+caption('Bảng E.1 Vai trò của các nhóm nghiên cứu khác','Bảng')
+table([['Nhóm hướng','Câu hỏi được xem xét','Vai trò trong báo cáo'],['LSA và histogram','Tổng hợp quan hệ thành vector clip','Nền tảng và lựa chọn biểu diễn'],['LP-Mine và mẫu cảm biến','Khai phá lịch sử địa điểm hoặc sự kiện','Phân biệt đầu vào, đầu ra và lựa chọn nền tảng'],['DTW và chuỗi đặc trưng','Khoảng cách có xét trình tự','Bối cảnh lựa chọn; không phải thành phần MAP'],['Cập nhật và dự báo','Trạng thái mới hoặc dự báo tiếp theo','Giới hạn phạm vi; không dùng Brier thay V'],['Chuyển ngày và gán cụm','Tác động bộ gán khi train cố định','Bài học về nhập nhằng và tổng quát hóa']],[3.6,6.2,6.2])
+p('Kết quả của các nhánh phải được đọc trong giao thức riêng. Báo cáo hiện tại tập trung vào mô hình chủ đề, vị trí thời gian, đồ thị và chuyển ngày; số lượng hướng đã thử không được xem như một thước đo chất lượng phương pháp.')

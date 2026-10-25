@@ -1,0 +1,459 @@
+Học không giám sát cho phân tích hành vi con người: phương pháp, dữ liệu chuẩn, pipeline và giao thức thực nghiệm
+Tóm tắt điều hành
+Học không giám sát trong phân tích hành vi con người không nên được hiểu như một nhóm thuật toán tách biệt hoàn toàn, mà là một phổ các cách khai thác dữ liệu không có nhãn hành vi thủ công. Ở đầu phổ là các phương pháp cổ điển như phân cụm, giảm chiều và ước lượng mật độ; ở giữa là autoencoder, VAE, mô hình one-class và học biểu diễn; ở đầu hiện đại là học tự giám sát (self-supervised learning, SSL), học tương phản (contrastive learning), masked modeling và các mô hình sinh. Nhiều hệ thống tốt nhất hiện nay thực tế dùng SSL để tiền huấn luyện trên dữ liệu không nhãn, sau đó đánh giá bằng linear probe, fine-tuning ít nhãn hoặc một bộ phát hiện bất thường. CPC, SimCLR, MoCo, TS2Vec, TS-TCC, CrosSCLR và VideoMAE là các ví dụ tiêu biểu cho xu hướng này. 
+
+Một điểm quan trọng về taxonomy là self-supervised không đồng nghĩa hoàn toàn với unsupervised: SSL tự tạo “nhãn” hoặc mục tiêu huấn luyện từ chính dữ liệu, chẳng hạn dự đoán phần bị che, dự đoán tương lai hoặc buộc hai augmentation của cùng một mẫu có embedding gần nhau. Tương tự, anomaly detection là một bài toán hơn là một loại kiến trúc; nó có thể dựa trên mật độ, reconstruction, one-class representation, prediction error, memory bank hoặc contrastive learning. Generative modeling và representation learning cũng chồng lấn: VAE vừa học latent representation vừa mô hình hóa phân phối sinh. 
+
+Đối với video giám sát, kiến trúc nên chuyển dần từ học trực tiếp pixel sang biểu diễn không gian–thời gian hoặc pose/keypoints, sau đó thực hiện modeling of normality. Future-frame prediction và MNAD là hai mốc quan trọng: phương pháp đầu tiên dùng lỗi dự đoán khung hình để phát hiện bất thường, trong khi MNAD bổ sung bộ nhớ các prototype của hành vi bình thường. VideoMAE cho thấy masked video pretraining với tỷ lệ mask rất cao, khoảng 90–95%, có thể khai thác mạnh tính dư thừa theo thời gian của video. 
+
+Đối với wearables/IMU, self-supervised time-series learning thường hấp dẫn hơn autoencoder thuần túy. TS2Vec học biểu diễn ở nhiều thang thời gian; TS-TCC kết hợp augmentation yếu/mạnh với temporal và contextual contrast; các nghiên cứu HAR đã cho thấy transformation prediction hoặc cross-dimensional prediction có thể học representation từ accelerometer không nhãn. Những benchmark chuẩn như UCI HAR, PAMAP2 và OPPORTUNITY cho phép kiểm tra subject generalization, nhưng cần tách người dùng giữa train/test thay vì random-window split để tránh leakage. UCI HAR gồm 30 người, cảm biến 50 Hz và các cửa sổ 2,56 giây chồng 50%; PAMAP2 có 9 người, 18 hoạt động và ba IMU; OPPORTUNITY kết hợp cảm biến đeo, vật thể và môi trường. 
+
+Đối với hành vi trên mạng xã hội, phương án mạnh và dễ kiểm định nhất là embedding → dimensionality reduction tùy chọn → clustering/anomaly detection, kèm một baseline probabilistic như LDA. Với tiếng Việt, PhoBERT là một nền tảng ngôn ngữ đơn ngữ quan trọng, còn ViSoBERT được thiết kế trực tiếp cho tiếng Việt trên mạng xã hội và được đánh giá trên sentiment, emotion, hate speech, spam cùng các tác vụ liên quan. Với cấu trúc mạng xã hội, DeepWalk là mốc sớm của unsupervised graph representation learning bằng random walk. 
+
+Đối với dự đoán quỹ đạo người đi bộ, cần phân biệt rõ: dự đoán tương lai từ quỹ đạo quá khứ thường là conditional prediction, nên các mô hình Social GAN, Trajectron++ và AgentFormer không phải “unsupervised learning thuần túy”. Tuy nhiên, VAE/GAN/self-supervised encoders rất phù hợp để học intent và multimodal latent behavior từ lượng lớn trajectory không nhãn trước khi fine-tune predictor. Social GAN mô hình hóa nhiều tương lai hợp lý bằng adversarial sequence prediction; Trajectron++ sử dụng graph-structured recurrent modeling, dynamics và semantic map; AgentFormer kết hợp tương tác xã hội và thời gian bằng agent-aware attention. 
+
+Cuối cùng, privacy không phải một phụ lục. Video, giọng nói, GPS, trajectory, social graph và thậm chí pose embedding có thể liên quan đến nhận dạng hoặc tái nhận dạng con người. Tại Việt Nam, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 được ban hành ngày 26/6/2025 và có hiệu lực từ 1/1/2026; vì vậy các dự án triển khai tại Việt Nam vào thời điểm hiện tại cần đưa data minimization, purpose limitation, access control, retention policy, consent/legal basis và đánh giá rủi ro vào thiết kế từ đầu. 
+ NIST AI RMF cũng khuyến nghị tích hợp các thuộc tính trustworthiness trong toàn bộ vòng đời AI, còn Hội đồng châu Âu nhấn mạnh quyền riêng tư và bảo vệ dữ liệu trong các ứng dụng nhận dạng khuôn mặt. 
+
+Phạm vi, định nghĩa và taxonomy
+Một taxonomy hữu ích nên có nhiều trục, thay vì ép tất cả kỹ thuật vào các ô loại trừ lẫn nhau.
+
+Họ phương pháp	Câu hỏi cốt lõi	Ví dụ	Vai trò trong phân tích hành vi
+Clustering	Những quan sát nào tạo thành các nhóm tự nhiên?	k-means, GMM clustering, DBSCAN/HDBSCAN, spectral clustering	Khám phá kiểu hoạt động, routine, nhóm người dùng, prototype motion, behavioral phenotype. K-means tối thiểu hóa within-cluster sum of squares; các phương pháp density-based phù hợp hơn khi cluster có hình dạng/kích thước không đều. 
+Dimensionality reduction	Làm thế nào biểu diễn dữ liệu hành vi ở không gian thấp chiều hơn?	PCA, t-SNE, UMAP, autoencoder	Visualization, preprocessing, denoising, feature compression, tạo embedding trước clustering/anomaly detection. t-SNE được thiết kế cho bản đồ 2D/3D từ dữ liệu cao chiều; UMAP là một manifold-learning approach có mục tiêu giảm chiều hiệu quả. 
+Density estimation	“Hành vi bình thường” có xác suất bao nhiêu?	KDE, GMM, normalizing flow/Real NVP	Low-density observations trở thành candidate anomalies; hữu ích khi cần likelihood hoặc probability score. Real NVP dùng phép biến đổi khả nghịch để có exact likelihood và sampling hiệu quả. 
+Representation learning	Có thể học latent factors hữu ích mà không cần nhãn không?	AE/VAE, CPC, masked autoencoder, graph embeddings	Nén video/pose/IMU/text/GPS thành vector giúp transfer, retrieval, clustering và downstream recognition. CPC học bằng dự đoán tương lai trong latent space. 
+Anomaly / novelty detection	Quan sát nào khác đáng kể so với normal behavior?	One-Class SVM, Deep SVDD, reconstruction/prediction error, memory models	Surveillance, fall detection, fraud/bot behavior, abnormal mobility. Deep SVDD học mapping sao cho normal data tập trung quanh một tâm trong feature space. 
+Self-supervised learning	Có thể tạo prediction task từ bản thân dữ liệu không?	masked modeling, transformation prediction, future prediction	Tiền huấn luyện trên kho dữ liệu video/sensor/text không nhãn, sau đó linear probe hoặc fine-tune ít nhãn. VideoMAE và SSL-HAR là ví dụ trực tiếp. 
+Contrastive learning	Các “view” nào nên gần nhau và mẫu nào nên tách xa?	CPC, SimCLR, MoCo, TS-TCC, TS2Vec, CrosSCLR	Học invariance với viewpoint, sensor noise, temporal crop, rotation hoặc augmentation; rất phù hợp video, skeleton và wearables. 
+Generative models	Có thể mô hình hóa/sinh ra các hành vi hợp lý không?	VAE, GAN, conditional VAE/GAN	Multimodal trajectory prediction, behavioral simulation, normality modeling, augmentation. VAE tối ưu variational lower bound; GAN dùng trò chơi minimax giữa generator và discriminator. 
+
+Một pipeline tổng quát cho behavior analytics có thể được hình dung như sau:
+
+Dữ liệu hành vi thô
+video • pose • IMU • GPS • audio • text
+
+Đồng bộ & làm sạch
+
+Phân đoạn theo thời gian
+track / window / session
+
+Biểu diễn đầu vào
+pixel • keypoint • signal • token • graph
+
+Học không nhãn
+
+Clustering / density
+
+AE / VAE / GAN
+
+Self-supervised / contrastive
+
+One-class / anomaly
+
+Embedding / prototype / score
+
+Clustering & khám phá hành vi
+
+Anomaly detection
+
+Linear probe / fine-tune ít nhãn
+
+Forecasting / trajectory prediction
+
+Đánh giá + audit bias/privacy
+
+
+
+Show code
+Ma trận phương pháp và modality
+Ký hiệu: ◎ rất phù hợp, ○ phù hợp, △ dùng được nhưng thường không phải lựa chọn đầu tiên.
+
+Phương pháp	Video	Pose / keypoints	IMU / wearable	GPS / trajectory	Audio	Text / social media
+k-means / HDBSCAN / GMM	○ sau feature extraction	◎	◎	◎	○	◎ sau embedding
+PCA / UMAP / t-SNE	○	◎	◎	◎	○	◎
+Density estimation / flow	○	◎	◎	◎	○	○
+Autoencoder / VAE	◎	◎	◎	◎	◎	○
+Deep SVDD / one-class	◎	◎	◎	◎	○	◎
+Prediction-based SSL	◎	◎	◎	◎	◎	○
+Contrastive SSL	◎	◎	◎	◎	◎	◎
+Masked modeling	◎	◎	◎	○	◎	◎
+GAN	◎	○	○	◎	○	△
+Graph representation learning	△	◎ skeleton graph	○ sensor graph	◎ multi-agent	△	◎ social graph
+
+Bảng trên là tổng hợp kiến trúc từ CPC/SimCLR/MoCo, VideoMAE, SkeletonCLR/CrosSCLR, TS2Vec/TS-TCC, DeepWalk, VAE/GAN và các mô hình trajectory generative. 
+
+Phân tích theo từng họ phương pháp
+Bảng dưới đây tập trung vào các thành phần mà một thiết kế thực nghiệm thực tế cần quyết định.
+
+Họ	Tiền xử lý và feature	Kiến trúc / objective	Đánh giá	Ưu điểm	Hạn chế, dữ liệu, scale và privacy
+Clustering	Video thường phải chuyển thành clip embedding/pose; IMU cần resample, normalize, windowing; GPS chuyển sang displacement/speed/heading; text dùng TF-IDF hoặc language-model embedding.	k-means tối thiểu hóa inertia; GMM dùng mixture likelihood; DBSCAN/HDBSCAN dựa trên local density. MiniBatchKMeans giảm chi phí với dữ liệu lớn. 
+Silhouette; Davies–Bouldin; cluster stability; nếu chỉ dùng label để đánh giá thì ARI/NMI/purity.	Rẻ, dễ giải thích, baseline rất mạnh trên embedding tốt.	Không tự học invariance; kết quả phụ thuộc metric và scale. k-means thiên về cluster gần lồi/isotropic; density-based nhạy tham số mật độ. Cluster hành vi có thể trở thành proxy cho nhân khẩu học hoặc identity nên cần audit. 
+Dimensionality reduction	Chuẩn hóa trước PCA; embedding thường L2-normalize trước UMAP/t-SNE; với sequence nên pool temporal representation trước visualization.	PCA giữ variance tuyến tính; t-SNE tối ưu preservation của local neighborhood cho visualization; UMAP xây dựng manifold/fuzzy graph rồi tối ưu low-dimensional embedding. 
+Trustworthiness, neighborhood preservation, kNN performance sau projection; stability giữa seed; downstream probe.	Khám phá cấu trúc nhanh, hỗ trợ clustering và debug representation.	Không nên suy luận rằng “các nhóm nhìn tách biệt trên t-SNE” là bằng chứng thống kê về cluster. Projection có thể làm mất cấu trúc hoặc tạo ấn tượng thị giác sai. 
+Density estimation	Nên dùng embedding thấp–trung bình chiều thay vì raw pixel; dữ liệu temporal cần conditional density hoặc window representation.	KDE/GMM hoặc invertible normalizing flow. Real NVP cho phép exact log-likelihood qua biến đổi khả nghịch. 
+NLL/log-likelihood, calibration; anomaly ROC-AUC/PR-AUC khi density được dùng làm score.	Có diễn giải xác suất và threshold tự nhiên hơn distance-only.	Density trong không gian cực cao khó học; likelihood cao không phải lúc nào cũng đồng nghĩa semantic normality. Flow có chi phí mô hình đáng kể. Location/audio/video density có rủi ro học identity thay vì hành vi.
+Representation learning	Tùy modality: frame/tube, skeleton graph, fixed sensor windows, GPS subsequences, spectrogram/waveform, token/document/graph.	AE tối thiểu reconstruction; VAE tối ưu ELBO gồm reconstruction + KL; CPC dự đoán future latent bằng contrastive objective. 
+Linear probe, kNN probe, low-label fine-tuning, retrieval, transfer giữa subject/device/site.	Tách bước “học feature” khỏi bài toán downstream; có thể tái sử dụng embedding.	Reconstruction có thể ưu tiên chi tiết không liên quan hành vi. Representation có thể mã hóa identity, giới, tuổi, location hoặc giọng nói ngay cả khi downstream task không cần chúng.
+Anomaly detection	Rất quan trọng phải xác định “normal training set”. Video: frame/clip/pose; wearable: windows; GPS: trajectories; social: user/session embeddings.	Prediction error, reconstruction AE, one-class Deep SVDD, memory prototype như MNAD, density score hoặc ensemble. 
+ROC-AUC, PR-AUC, event-level recall/F1, false alarms/hour, detection delay; calibration trên validation set.	Có thể huấn luyện khi anomaly hiếm hoặc chưa biết trước.	“Bất thường” không đồng nghĩa “nguy hiểm” hay “xấu”. Dataset shift làm false positive tăng mạnh; class imbalance khiến ROC-AUC đơn độc dễ gây hiểu nhầm.
+Self-supervised learning	Tạo pseudo-task từ dữ liệu: mask, crop, temporal shift, transformation, future prediction.	VideoMAE reconstruct các tube bị mask; HAR SSL có thể phân loại transformations hoặc dự đoán thành phần sensor bị ẩn. 
+Linear probe là phép thử quan trọng để tách chất lượng representation khỏi sức mạnh classifier; thêm low-label fine-tuning và cross-dataset transfer.	Tận dụng được kho dữ liệu không nhãn rất lớn.	Chất lượng phụ thuộc pretext task; augmentation sai có thể phá thông tin hành vi thật. Compute pretraining cao hơn classical methods.
+Contrastive learning	Hai hoặc nhiều view của cùng behavior segment: video crop, viewpoint, temporal crop, sensor jitter/scaling/rotation, graph subview, text augmentation.	InfoNCE/CPC; SimCLR dùng augmented pairs + projection head; MoCo dùng queue và momentum encoder; TS2Vec dùng hierarchical temporal contrasting; CrosSCLR khai thác consistency giữa skeleton views. 
+Linear/kNN probe; cross-subject/cross-view transfer; retrieval Recall@K; clustering ARI/NMI.	Thường tạo embedding phân biệt tốt và robust với nuisance factors.	Negative sampling hoặc batch/queue lớn có thể tốn tài nguyên; false negatives đặc biệt nguy hiểm khi nhiều người đang thực hiện cùng hoạt động.
+VAE	Chuẩn hóa sequence; encoder có thể là CNN, TCN, LSTM, Transformer hoặc GNN; latent thường Gaussian.	(q_\phi(z	x)), decoder (p_\theta(x	z)); objective ELBO = reconstruction − KL. Reparameterization cho phép stochastic gradient training. 
+Reconstruction/NLL proxy, latent clustering; với trajectory: ADE/FDE/minADE/minFDE; generative diversity.
+GAN	Tương tự VAE nhưng cần chuẩn hóa output và ổn định discriminator/generator.	Minimax generator–discriminator; conditional GAN có thể conditioning trên quá khứ, scene hoặc agent context. GAN là nền tảng trực tiếp của Social GAN. 
+Trajectory ADE/FDE, diversity, collisions; ảnh/video có thể dùng distributional metrics nhưng các metric thị giác không đánh giá đầy đủ semantics hành vi.	Sinh mẫu sắc nét/đa dạng, hữu ích khi cần nhiều futures.	Mode collapse, optimization không ổn định, likelihood thường không trực tiếp; synthetic human behavior có thể khuếch đại bias hoặc được dùng sai mục đích.
+
+Dữ liệu cụ thể theo modality
+Video. Input có thể là RGB frames, optical-flow-like motion representation, track crop hoặc pose sequence. Một pipeline privacy-aware thường ưu tiên phát hiện người → pose/keypoints → bỏ frame gốc càng sớm càng tốt nếu bài toán không cần appearance; nhưng việc chuyển sang skeleton không làm dữ liệu tự động trở thành vô danh, vì gait và motion pattern vẫn có thể mang thông tin nhận dạng. NTU RGB+D 120 chứa 114.480 mẫu thuộc 120 lớp với RGB, depth, infrared và skeleton 25 joints, đồng thời trang dữ liệu chính thức nêu rõ điều kiện sử dụng và hạn chế liên quan đến privacy. 
+
+Pose/keypoints. Các joint được chuẩn hóa theo root joint, scale cơ thể và có thể theo orientation; representation có thể là tọa độ joint, bone vector, velocity, acceleration hoặc graph node features. CrosSCLR cho thấy consistency qua nhiều “view” của skeleton là một tín hiệu SSL hữu ích trên NTU RGB+D 60/120. 
+
+Inertial sensors. Gia tốc kế/gyroscope cần đồng bộ sampling rate, xử lý missing value, normalize từng channel và windowing. UCI HAR là ví dụ benchmark cổ điển dùng 50 Hz, cửa sổ 128 mẫu tương đương 2,56 s và overlap 50%; PAMAP2 dùng ba IMU 100 Hz cùng heart-rate monitor; OPPORTUNITY có dữ liệu đeo người, vật thể và ambient sensor. 
+
+GPS và trajectory. Nên tránh học trực tiếp latitude/longitude tuyệt đối khi mục tiêu là motion behavior tổng quát; thường chuyển sang local coordinates, displacement, speed, acceleration, heading, dwell time và relative agent positions. GeoLife của Microsoft Research có 17.621 trajectories từ 182 người trong hơn ba năm, tạo một benchmark hữu ích cho mobility-pattern discovery và location-based behavior research. 
+
+Audio. Có thể dùng waveform, log-mel spectrogram, MFCC hoặc learned audio embedding. CPC ban đầu đã được thử trên speech bên cạnh image, text và reinforcement-learning domains, minh họa khả năng học latent temporal structure mà không cần nhãn semantic. 
+ Đối với hành vi con người, audio phải được xem là dữ liệu privacy cao vì giọng nói và nội dung lời nói có thể tiết lộ identity hoặc thông tin nhạy cảm.
+
+Text/social media. Baseline cổ điển là TF-IDF → PCA/SVD → k-means/HDBSCAN hoặc LDA; hiện đại hơn là Transformer embedding → clustering/anomaly analysis. LDA mô hình hóa mỗi document như hỗn hợp các latent topics. 
+ Với dữ liệu Việt Nam, PhoBERT cung cấp monolingual Vietnamese representation, còn ViSoBERT được tiền huấn luyện cho miền social-media tiếng Việt và đánh giá trên nhiều tác vụ social-media. 
+
+Bài báo nền tảng, benchmark và mã nguồn mở
+Các công trình nên đọc
+Năm	Công trình	Đóng góp liên quan đến behavior analysis
+2003	LDA — Blei, Ng, Jordan	Topic modeling không giám sát cho văn bản/social behavior. 
+2008	t-SNE — van der Maaten & Hinton	Visualization của embedding hành vi cao chiều. 
+2013/2014	Auto-Encoding Variational Bayes	Nền tảng VAE và variational latent behavior modeling. 
+2014	Generative Adversarial Networks	Nền tảng GAN cho sequence/trajectory generation. 
+2014	DeepWalk	Unsupervised social-graph embedding bằng random walks. 
+2016	Real NVP	Exact-likelihood normalizing flow cho density modeling. 
+2018	Deep SVDD	Deep one-class representation cho anomaly detection. 
+2018	Future Frame Prediction for Anomaly Detection	Prediction error làm tín hiệu video anomaly. 
+2018	CPC	Contrastive prediction của future latent representations. 
+2018	Social GAN	Adversarial multimodal pedestrian trajectory prediction. 
+2019	Self-supervised multi-task HAR	Dự đoán transformations từ sensor signals để học wearable representation. 
+2020	SimCLR	Framework contrastive đơn giản; augmentation, projection head và batch/training scale rất quan trọng. 
+2020	MoCo	Queue + momentum encoder cho dictionary contrastive lớn. 
+2020	MNAD	Memory-guided normality cho video anomaly. 
+2020	Trajectron++	Graph-structured probabilistic multi-agent trajectory forecasting. 
+2020	PhoBERT	Pretrained Vietnamese language model. 
+2021	CrosSCLR	Cross-view contrastive skeleton action representations. 
+2021	TS2Vec	Hierarchical contrastive representation learning cho time series. 
+2021	TS-TCC	Temporal + contextual contrasting cho time series. 
+2021	TNC	Temporal Neighborhood Coding cho non-stationary time series. 
+2021	AgentFormer	Agent-aware Transformer cho socio-temporal forecasting. 
+2022	VideoMAE	Masked video autoencoding với masking 90–95%. 
+2022	UBnormal	Open-set video anomaly benchmark có anomaly types khác nhau giữa train/test. 
+2023	ViSoBERT	Vietnamese social-media language representation. 
+
+2003
+LDA
+2008
+t-SNE
+2013
+VariationalAutoencoder
+2014
+GAN
+DeepWalk
+2016
+Real NVP
+2018
+Deep SVDD
+CPC
+Future-frame videoanomaly
+Social GAN
+2019
+Self-supervised HAR
+2020
+SimCLR
+MoCo
+MNAD
+Trajectron++
+PhoBERT
+2021
+CrosSCLR
+TS2Vec
+TS-TCC
+TNC
+AgentFormer
+2022
+VideoMAE
+UBnormal
+2023
+ViSoBERT
+Các mốc chính của học không giám sát / tự giám sát cho hành vi
+
+
+Show code
+Benchmark datasets và metric nên dùng
+Dataset	Modality / mục đích	Quy mô hoặc đặc tính đáng chú ý	Metric phù hợp
+CUHK Avenue	Video surveillance anomaly	16 video train, 21 test, tổng 30.652 frames; anomaly trên campus avenue. 
+Frame ROC-AUC/PR-AUC; event recall; false alarms
+UBnormal	Video anomaly / open-set	Thiết kế để đánh giá generalization sang anomaly categories khác train. 
+ROC-AUC, PR-AUC, open-set generalization
+NTU RGB+D / RGB+D 120	RGB, depth, IR, skeleton/action	NTU120 có 120 action classes, 114.480 samples và skeleton 25 joints. 
+Linear-probe accuracy, top-1, cross-subject/cross-setup, retrieval
+UCI HAR	Smartphone accelerometer + gyro	30 subjects; 6 activities; 50 Hz; window 2,56 s, 50% overlap. 
+Macro-F1, balanced accuracy, κ, subject-independent accuracy
+PAMAP2	IMU + HR	9 subjects, 18 activities, 3 IMU; IMU 100 Hz. 
+Macro-F1, balanced accuracy, per-subject performance
+OPPORTUNITY	Wearable + object + ambient sensors	4 users, 6 runs/user; nhiều level annotation, sensor fusion. 
+Macro-F1; class-balanced metrics; activity segmentation
+GeoLife	GPS mobility	182 users, 17.621 trajectories, hơn 48.000 giờ. 
+Clustering stability/NMI nếu có labels; retrieval; anomaly AUPRC
+ETH/UCY family	Pedestrian trajectories	Benchmark cổ điển cho pedestrian forecasting và được sử dụng rộng trong Social GAN/trajectory literature. 
+ADE, FDE, minADE/minFDE, collision rate
+Vietnamese social-media corpora trong ViSoBERT	Text social media tiếng Việt	Các benchmark về emotion, hate speech, sentiment, spam và hate-span. 
+Clustering NMI/ARI khi dùng nhãn hậu nghiệm; linear probe macro-F1; topic coherence
+
+Mã nguồn và framework
+Công cụ / repository	Vai trò
+scikit-learn	k-means, DBSCAN/HDBSCAN, GMM, PCA, manifold learning, novelty/outlier baselines; tài liệu chính thức so sánh rõ scalability của các clusterers. 
+UMAP	Manifold reduction và visualization. 
+PyOD	Thư viện anomaly detection gồm classical/deep, time-series, graph, text/image embedding workflows. 
+TS2Vec	Reference implementation cho hierarchical contrastive time-series representation learning. 
+TS-TCC	Temporal/contextual contrastive learning cho time series. 
+VideoMAE	Official implementation của VideoMAE. 
+CrosSCLR	Official implementation cho cross-view skeleton SSL. 
+MNAD	Official PyTorch code cho memory-guided video anomaly detection. 
+Future Frame Prediction	Reference TensorFlow implementation cho prediction-based video anomaly. 
+PhoBERT	Vietnamese pretrained language representation. 
+PyTorch	Nền tảng chính cho Transformer, CNN/TCN/GNN, VAE/GAN và distributed pretraining.
+Hugging Face Transformers/Datasets	Quản lý NLP/multimodal datasets và pretrained-model workflows. 
+
+Pipeline khuyến nghị cho các use case chính
+Bảng quyết định nhanh
+Use case	Pipeline ưu tiên	Baseline bắt buộc	Phương án nâng cao	Metric chính
+Surveillance / anomaly	Video/pose → VideoMAE/CPC embedding → memory/Deep-SVDD score	optical/pixel feature + prediction/reconstruction error	VideoMAE + temporal Transformer + memory bank; RGB+pose ensemble	PR-AUC, ROC-AUC, event recall, false alarms/hour, delay
+Wearable HAR	IMU → window → TS2Vec/TS-TCC → linear probe / clustering	handcrafted features + k-means; AE	multi-sensor contrastive TCN/Transformer	Macro-F1, balanced accuracy, κ
+Social-media behavior	Vietnamese text/user graph → ViSoBERT/DeepWalk → UMAP → HDBSCAN	TF-IDF + LDA/k-means	joint text+graph+temporal embedding, anomaly layer	coherence, ARI/NMI, macro-F1 probe, temporal stability
+Pedestrian trajectory	past XY → normalized multi-agent representation → SSL/VAE encoder → conditional predictor	constant velocity; deterministic LSTM	CVAE/Trajectron++/AgentFormer-style multimodal predictor	ADE/FDE, minADE/FDE, collision rate, NLL
+
+Giám sát và phát hiện bất thường
+Đây là use case mà “unsupervised” phù hợp nhất về mặt tự nhiên vì trong thực tế normal video thường nhiều hơn anomaly video rất nhiều, và không thể định nghĩa trước tất cả hành vi bất thường. Future Frame Prediction đã thiết lập một baseline quan trọng dựa trên giả thuyết rằng model học normal dynamics sẽ dự đoán kém hơn khi gặp behavior chưa quen; MNAD thay đổi góc nhìn bằng việc học memory items đại diện cho normal patterns. 
+
+Pipeline khuyến nghị:
+
+Camera video
+
+Person detection / tracking
+
+RGB clips
+
+Pose/keypoints
+privacy-reduced branch
+
+VideoMAE / CPC encoder
+
+Skeleton SSL encoder
+
+Temporal embeddings
+
+Deep SVDD
+
+Memory bank / MNAD
+
+kNN / density score
+
+Normalized anomaly score
+
+Temporal smoothing
+
+Validation-only threshold
+
+Event alert
+
+Human review + audit
+
+
+
+Show code
+Tiền xử lý. Decode video ở frame rate nhất quán; track người; nếu có camera cố định thì có thể crop ROI. Với pose branch, normalize skeleton theo pelvis/root và body scale. Đối với RGB branch, clip-based masked pretraining phù hợp hơn frame-independent autoencoder vì hành vi vốn mang cấu trúc thời gian; VideoMAE được thiết kế trực tiếp cho video và sử dụng masking 90–95% nhờ temporal redundancy. 
+
+Huấn luyện. Nếu mục tiêu thực sự là unknown-anomaly detection, pretrain encoder và fit detector chủ yếu trên normal data. Anomaly labels có thể được dùng trong validation/evaluation, nhưng không được dùng để chọn threshold sau khi xem test set. Deep SVDD hoặc memory-based normality là hai head hợp lý. 
+
+Đánh giá. Không chỉ báo frame ROC-AUC. Với deployment nên thêm PR-AUC, event-level recall, false alarms trên mỗi giờ camera, time-to-detection và kết quả theo từng site/camera. Việc đánh giá riêng từng camera quan trọng vì background, viewpoint và density shift có thể biến detector thành “camera/domain detector” thay vì behavior detector.
+
+Rủi ro. Không gắn nhãn “suspicious person” chỉ dựa trên anomaly score. “Khác thường” về thống kê không có nghĩa là nguy hiểm. Đặc biệt với camera công cộng, cần human review, logging, retention limits và kiểm tra disparity giữa nhóm người. Hướng dẫn của Hội đồng châu Âu về facial recognition nhấn mạnh yêu cầu bảo vệ privacy và fundamental rights trong các hệ thống thị giác nhận dạng người. 
+
+Nhận dạng hoạt động từ wearables
+Một pipeline khả thi nhất hiện nay là:
+
+raw accelerometer/gyro → synchronization → train-only normalization → windowing → augmentation → TS2Vec/TS-TCC/TCN SSL → frozen linear probe → subject-independent test
+
+TS2Vec học representation ở timestamp level và nhiều resolution; TS-TCC kết hợp weak/strong augmentations với temporal/contextual contrasting; các nghiên cứu HAR trước đó cũng cho thấy transformation prediction có thể tạo self-supervision trực tiếp từ sensor signal. 
+
+Feature/input. Raw xyz acceleration/gyro thường tốt hơn handcrafted statistics cho SSL; có thể bổ sung magnitude (\sqrt{x^2+y^2+z^2}). Normalize bằng statistics chỉ từ training subjects. Với PAMAP2 phải xử lý missing values và khác sampling rate giữa IMU và HR. 
+
+Augmentation. Rotation phù hợp khi orientation thiết bị thay đổi nhưng activity semantics không đổi; jitter, magnitude scaling, temporal masking/crop và channel dropout cũng hữu ích. Tuy nhiên, augmentation phải phản ánh invariance thật: time reversal chẳng hạn có thể làm thay đổi semantics của “ngồi xuống” thành “đứng lên”.
+
+Split. Ưu tiên leave-one-subject-out hoặc train/validation/test theo subject. UCI HAR gốc đã tách volunteer giữa train/test, vì vậy không nên gộp toàn bộ windows rồi random split lại. 
+
+Phân tích hành vi trên mạng xã hội
+Với tiếng Việt, một pipeline mạnh và dễ audit là:
+
+post/comment history → Unicode/URL/user mention processing → ViSoBERT/PhoBERT embeddings → aggregate theo user/session → UMAP/PCA → HDBSCAN → topic/keyphrase interpretation → temporal drift/anomaly analysis
+
+ViSoBERT đặc biệt đáng ưu tiên cho social-media domain tiếng Việt; PhoBERT nên được giữ làm baseline để kiểm tra xem domain-specific pretraining thực sự có lợi hay không. 
+
+Một baseline cổ điển vẫn rất quan trọng:
+
+TF-IDF → LDA hoặc Truncated-SVD → k-means
+
+LDA cung cấp một probabilistic topic representation có khả năng giải thích tốt hơn opaque embedding clusters trong nhiều trường hợp. 
+
+Nếu có graph follower/reply/mention, thêm một branch:
+
+interaction graph → DeepWalk/node embedding → concatenate hoặc late-fuse với text embedding
+
+DeepWalk học latent node representation từ truncated random walks và được phát triển chính cho social-network representation learning. 
+
+Điểm cần tránh là biến clustering thành pseudo-label “loại người”. Một cluster chỉ nên được diễn giải sau khi kiểm tra keyword/topic distribution, temporal patterns và robustness qua seed. Không nên suy luận thuộc tính nhạy cảm của người dùng từ embedding nếu nghiên cứu không thật sự cần.
+
+Dự đoán quỹ đạo người đi bộ
+Đây là trường hợp cần dùng thuật ngữ cẩn thận. Training từ past → future pairs là supervision có sẵn trong chuỗi thời gian, dù không cần annotator gắn nhãn semantic. Do đó tốt hơn nên gọi phần này là self-supervised/conditional generative forecasting, không phải pure unsupervised learning.
+
+Pipeline khuyến nghị:
+
+tracks → agent-centric coordinates → velocity/heading → unsupervised trajectory encoder → social-interaction module → conditional VAE/GAN/Transformer → K future samples
+
+Social GAN cho thấy GAN có thể tạo nhiều tương lai socially plausible và kết hợp recurrent sequence-to-sequence với social pooling. 
+ Trajectron++ tổ chức agents dưới dạng graph, đưa dynamics và heterogeneous context như semantic maps vào predictor. 
+ AgentFormer dùng agent-aware attention để mô hình hóa đồng thời tương tác theo thời gian và giữa agents, đồng thời có latent stochasticity cho multimodal futures. 
+
+Đừng chỉ báo minADE/minFDE với số samples lớn, vì một model có thể cải thiện “best-of-K” bằng cách sinh nhiều trajectories nhưng phân phối lại kém calibrated. Nên báo song song ADE/FDE hoặc expected error, minADE/minFDE với K cố định, collision rate và probabilistic NLL/calibration nếu model có explicit density.
+
+Giao thức thực nghiệm, siêu tham số và thiết kế đánh giá
+Các giá trị trong phần này là khởi điểm thực nghiệm đề xuất, không phải một bộ hyperparameter “chuẩn” áp dụng cho mọi dataset. Những con số lấy trực tiếp từ benchmark/paper được ghi rõ.
+
+Nguyên tắc split và chống leakage
+Đơn vị split phải là đơn vị độc lập thật sự của bài toán.
+
+Modality	Split nên ưu tiên	Leakage thường gặp
+Video surveillance	theo camera/site/time block	clip liền kề của cùng event xuất hiện cả train/test
+Pose/action	theo subject và/hoặc camera setup	cùng người xuất hiện ở hai split
+Wearable	theo subject	random windows từ cùng recording
+GPS	theo user hoặc trip/session	các đoạn chồng lấn cùng trajectory
+Social media	theo user + temporal cutoff	post của cùng user xuất hiện cả train/test
+Trajectory	theo scene/recording block	overlapping time windows của cùng pedestrian track
+
+UCI HAR là ví dụ tốt về tách volunteer ở cấp subject; NTU RGB+D cũng cung cấp các evaluation protocols dựa trên subject/setup thay vì chia ngẫu nhiên từng sample. 
+
+Với self-supervised pretraining, cần công bố rõ ba chế độ khác nhau:
+
+Inductive strict: SSL chỉ được xem raw train split.
+
+Transductive unlabeled: SSL được xem input test distribution nhưng không nhãn.
+
+External pretraining: encoder đã được huấn luyện trên corpus khác.
+
+Không được so sánh ba chế độ trên như thể chúng tương đương.
+
+Protocol đánh giá representation
+Một representation model nên có ít nhất ba phép thử:
+
+Probe	Ý nghĩa
+Frozen linear probe	Đo xem semantics đã có trong embedding hay chưa mà không dựa nhiều vào classifier
+kNN probe	Kiểm tra local geometry của embedding với rất ít modeling
+Low-label fine-tuning	Kiểm tra sample efficiency với 1%, 5%, 10% hoặc cố định số mẫu/class
+
+Contrastive frameworks như SimCLR được đánh giá mạnh bằng linear protocol; các skeleton/time-series SSL methods cũng dùng downstream recognition để đánh giá chất lượng representation. 
+
+Nên thêm cross-domain transfer: pretrain PAMAP2 → probe OPPORTUNITY, hoặc pretrain trên một camera/site → test camera/site khác, vì representation tốt cho hành vi phải ít phụ thuộc domain nuisance hơn raw features.
+
+Hyperparameter khởi điểm
+Thành phần	Khởi điểm nên thử
+IMU window	2–5 s cho activity ngắn; 5–10 s cho activity dài; overlap 50%
+Sensor normalization	z-score từng channel bằng train-only statistics
+Jitter	Gaussian noise với SD khoảng 1–5% SD của channel
+Scale augmentation	factor khoảng 0,8–1,2
+Temporal masking	10–30% timestep
+Contrastive embedding	128–256 dimensions
+Temperature (τ)	grid 0,07; 0,1; 0,2
+Contrastive training	100–300 epochs cho dataset vừa; early stopping theo unsupervised/validation proxy
+Optimizer	AdamW là baseline thực dụng; LR sweep (10^{-4}) đến (10^{-3})
+Video clip	16–32 frames ban đầu; spatial resolution 224×224 nếu dùng standard vision backbone
+VideoMAE masking	90% và 95% nên có trong grid vì đây là vùng paper gốc nhấn mạnh. 
+VAE latent	32, 64, 128, 256; chọn bằng downstream probe chứ không chỉ reconstruction
+VAE KL	β=1 baseline; thử warm-up KL trong 10–30% đầu training nếu collapse
+k-means	10–20 random initializations; chọn k bằng stability + silhouette, không chỉ inertia
+HDBSCAN/DBSCAN	tuning trên standardized embedding; kiểm tra sensitivity với neighborhood/min-cluster size
+Anomaly threshold	chọn hoàn toàn trên validation; nếu validation chỉ normal có thể thử quantile 95–99,5% rồi báo sensitivity
+Trajectory samples	cố định K, ví dụ 20, cho mọi phương pháp khi báo minADE/minFDE
+Random seeds	ít nhất 5 khi training variance đáng kể; báo mean ± SD hoặc bootstrap CI
+
+Các giá trị augmentation, learning rate và latent dimension ở trên là search ranges đề xuất, không phải tuyên bố rằng có một giá trị tối ưu phổ quát. Với contrastive learning, nghiên cứu SimCLR cho thấy augmentation design, projection head và scale huấn luyện ảnh hưởng đáng kể đến chất lượng representation; MoCo đưa ra queue/momentum mechanism để giảm phụ thuộc vào việc đặt toàn bộ negative examples trong cùng mini-batch. 
+
+Metric theo mục tiêu
+Clustering: nên báo silhouette cùng stability qua bootstrap/seed. Khi benchmark có ground-truth labels nhưng labels không tham gia training, ARI và NMI là phép đánh giá hậu nghiệm hợp lệ.
+
+Dimensionality reduction: trustworthiness/local-neighborhood preservation và downstream kNN accuracy quan trọng hơn một scatter plot đẹp. t-SNE vốn là phương pháp visualization; khoảng cách toàn cục giữa hai cluster trên bản đồ 2D không nên được diễn giải quá mức. 
+
+Anomaly: AUPRC nên được đặt cạnh AUROC khi anomalies hiếm; deployment thêm false positives/hour và event-level detection. Threshold phải cố định trước khi mở test labels.
+
+HAR: macro-F1 và balanced accuracy quan trọng khi activity classes mất cân bằng; Cohen’s κ có thể dùng bổ sung.
+
+Trajectory: ADE/FDE cho accuracy, minADE/minFDE cho multimodal sampling, collision rate cho physical/social plausibility và NLL/calibration cho probabilistic quality. Social GAN nhấn mạnh cả accuracy, diversity và collision behavior, trong khi Trajectron++/AgentFormer tập trung vào probabilistic multi-agent futures. 
+
+Ablation tối thiểu
+Một paper hoặc thesis nghiêm túc nên tách riêng tác động của encoder, objective và downstream detector. Ví dụ:
+
+raw features + k-means
+so với
+AE embedding + k-means
+so với
+contrastive embedding + k-means
+so với
+contrastive embedding + Deep SVDD.
+
+Nếu chỉ so mô hình cuối cùng, không thể biết improvement đến từ representation hay anomaly head.
+
+Tương tự, với SSL phải ablate từng augmentation. Với pose, kiểm tra joint coordinates so với bone/velocity; với video, RGB so với pose; với social media, text-only so với graph-only so với multimodal fusion.
+
+Báo cáo uncertainty và reproducibility
+Mỗi kết quả deep model nên kèm nhiều seed; với dataset nhỏ nên bootstrap theo subject/event/scene, không bootstrap từng frame/window nếu các quan sát có autocorrelation. Lưu config, git commit, split file và checkpoint selection rule. Với clustering, báo cả variation theo initialization vì k-means có thể hội tụ tới local minima và phụ thuộc khởi tạo. 
+
+Quyền riêng tư, đạo đức, khả năng mở rộng và kết luận
+Privacy-by-design theo modality
+Dữ liệu	Rủi ro chính	Biện pháp kỹ thuật ưu tiên
+RGB/video	mặt, quần áo, biển số, không gian riêng tư, bystanders	on-device person/pose extraction; face/background redaction; retention ngắn; access audit
+Pose/keypoints	gait/body-shape re-identification, health inference	bỏ absolute location khi không cần; quantization/noise; không lưu liên kết identity
+IMU/wearable	routine, sức khỏe, identity qua gait	local feature extraction; pseudonymization; data minimization
+GPS	nhà, nơi làm việc, thói quen và quan hệ	spatial aggregation; remove exact endpoints; minimum retention; access separation
+Audio	nội dung hội thoại, voice identity	ưu tiên acoustic embedding/on-device features nếu transcript không cần; xóa waveform sớm
+Social media	profiling, political/social inference, deanonymization	không coi “public post” là đồng nghĩa với unrestricted research use; aggregate; strip identifiers
+Learned embedding	identity leakage và model inversion	privacy attack evaluation, restricted export, differential privacy/federated learning khi phù hợp
+
+NIST AI RMF coi risk management là một quá trình xuyên suốt thiết kế, phát triển, triển khai và đánh giá hệ thống AI. 
+ Với computer vision có yếu tố nhận dạng người, các hướng dẫn của Hội đồng châu Âu cũng nhấn mạnh privacy, protection of personal data và fundamental rights. 
+
+Đối với nghiên cứu hoặc triển khai tại Việt Nam, một thay đổi quan trọng so với nhiều tài liệu cũ là Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 đã có hiệu lực từ ngày 1/1/2026, thay vì chỉ dựa vào khung Nghị định 13/2023/NĐ-CP như trước đây. Cổng thông tin Chính phủ xác nhận luật được ban hành ngày 26/6/2025; Cổng quốc gia về bảo vệ dữ liệu cá nhân cũng duy trì thông tin về Nghị định 13 và hệ thống pháp lý liên quan. 
+ Vì vậy, mọi thiết kế dùng camera, GPS, audio, social-media identifiers hoặc wearable telemetry tại Việt Nam nên có legal/privacy review riêng; phần này không nên được suy ra đơn giản từ benchmark academic licenses.
+
+Khả năng mở rộng
+Ở mức triệu sample, MiniBatchKMeans là baseline hợp lý hơn k-means toàn bộ; tài liệu scikit-learn ghi nhận nó sử dụng mini-batches để giảm đáng kể lượng tính toán, đổi lại một mức giảm chất lượng thường nhỏ. 
+ HDBSCAN/nearest-neighbor techniques phù hợp hơn với embedding sau dimensionality reduction so với raw million-dimensional video features.
+
+Deep SSL thường scale tốt về mặt statistical performance nhưng đòi hỏi GPU compute. MoCo được thiết kế để duy trì một dictionary lớn bằng queue và momentum encoder; VideoMAE giảm độ dư thừa của input bằng masking rất cao. 
+ Đối với wearable/GPS ở quy mô lớn, TCN/1D-CNN thường là điểm khởi đầu compute-efficient hơn full Transformer; Transformer trở nên hấp dẫn hơn khi sequence dài và lượng pretraining data đủ lớn.
+
+PyOD là lựa chọn thực dụng để benchmark nhiều detector dưới một API và hiện bao gồm các workflow cho tabular, time-series, graph, text/image embedding và audio. 
+ Tuy nhiên, framework convenience không thay thế protocol khoa học: detector selection vẫn phải được thực hiện trên validation data, không dựa vào test labels.
+
+Kết luận phân tích
+Không có một “thuật toán học không giám sát tốt nhất” cho human behavior analysis. Lựa chọn nên bắt đầu từ cấu trúc của modality và câu hỏi khoa học.
+
+Với video/skeleton, masked hoặc contrastive spatiotemporal representation learning hiện là điểm xuất phát mạnh; VideoMAE phù hợp RGB clips, còn cross-view skeleton SSL phù hợp khi keypoints đáng tin cậy. 
+
+Với wearables, TS2Vec/TS-TCC hoặc transformation-prediction SSL nên được đặt cạnh AE và handcrafted-feature baselines. Chất lượng split theo subject quan trọng không kém kiến trúc. 
+
+Với surveillance anomaly detection, một encoder mạnh cộng với normality model như Deep SVDD, memory bank hoặc density/kNN detector thường tạo pipeline dễ kiểm soát hơn một end-to-end “black-box anomaly classifier”. Future-frame prediction và MNAD vẫn là những reference points hữu ích để hiểu hai paradigm prediction-error và memory-guided normality. 
+
+Với social-media behavior, embeddings không nên thay thế hoàn toàn các mô hình diễn giải được. Một thiết kế tốt cho tiếng Việt nên giữ TF-IDF/LDA baseline, so sánh PhoBERT và ViSoBERT, sau đó clustering ở user/session level và kiểm tra stability theo thời gian. 
+
+Với pedestrian trajectory, conditional VAE/GAN/Transformer là hướng phù hợp cho multimodality, nhưng nên mô tả đúng bản chất là self-supervised/conditional forecasting khi future coordinates đóng vai trò training target. Social GAN, Trajectron++ và AgentFormer tạo thành ba mốc kiến trúc hữu ích: adversarial recurrent, probabilistic graph-structured và agent-aware Transformer. 
+
+Quan trọng nhất, thành công của một hệ thống phân tích hành vi không nên được đo duy nhất bằng AUC, F1 hay ADE. Một hệ thống đáng tin cậy phải đồng thời chứng minh generalization sang người/site/thời gian mới; calibration và uncertainty; robustness với sensor/domain shift; reproducibility; và mức độ thu thập dữ liệu cá nhân thực sự cần thiết. Điều này đặc biệt quan trọng tại Việt Nam kể từ khi Luật Bảo vệ dữ liệu cá nhân có hiệu lực ngày 1/1/2026, và phù hợp với cách tiếp cận risk-management xuyên vòng đời của NIST AI RMF. 

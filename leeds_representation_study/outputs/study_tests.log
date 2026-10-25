@@ -1,0 +1,9 @@
+test_correct_contrastive_pairs_have_lower_loss (test_study.ScientificContracts.test_correct_contrastive_pairs_have_lower_loss) ... ok
+test_no_mask_preserves_direction_and_mask_cannot_add_features (test_study.ScientificContracts.test_no_mask_preserves_direction_and_mask_cannot_add_features) ... ok
+test_test_only_graphword_never_enters_vocabulary (test_study.ScientificContracts.test_test_only_graphword_never_enters_vocabulary) ... ok
+test_unseen_only_document_retained_as_zero (test_study.ScientificContracts.test_unseen_only_document_retained_as_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.019s
+
+OK

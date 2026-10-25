@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "seed": 104,
+  "method": "tfidf",
+  "train_n": 493,
+  "test_n": 493,
+  "features": 2875,
+  "fit_seconds": 0.007322599999952217,
+  "cluster_seconds": 1.5759720999999445,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.6872721498803089,
+    "ari": 0.4735508978596974,
+    "homogeneity": 0.698554543102714,
+    "completeness": 0.6763484091605024
+  },
+  "silhouette_embedding": 0.06982176005840302
+}

@@ -1,0 +1,14 @@
+{
+  "configured_torch_threads": 2,
+  "effective_threads_inside_fit": null,
+  "blas_limit": 1,
+  "device": "cpu",
+  "CPU": "AMD Ryzen 5 6600H",
+  "cores": 6,
+  "logical_processors": 12,
+  "physical_RAM_bytes": 16312639488,
+  "GPU_used": false,
+  "note": "Raw QSR rebuild and benchmark partly overlapped; fit times are local observations, not an isolated hardware benchmark",
+  "effective_thread_count_was_recorded_during_benchmark": false,
+  "posthoc_diagnostic": "Importing run_study before setting limits yielded 1; torch-first import in neural replay yielded 2; backend/thread effect depends on import order"
+}

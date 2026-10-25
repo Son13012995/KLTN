@@ -1,0 +1,1684 @@
+{
+  "policy": "First-party tree. Virtual environments, bundled/vendor/reference code, node_modules, runtime and dist are inventoried separately; first-party text/structured files and opaque data here are read.",
+  "stats": {
+    "(root)": {
+      "files": 1,
+      "bytes": 15393,
+      "text_files": 1,
+      "text_bytes": 15393
+    },
+    ".report_validation_20261017": {
+      "files": 1,
+      "bytes": 9270,
+      "text_files": 1,
+      "text_bytes": 9270
+    },
+    "adaptive_graphlet_study": {
+      "files": 918,
+      "bytes": 448880912,
+      "text_files": 364,
+      "text_bytes": 8725292,
+      "zip_crc_ok": 211,
+      "opaque_read": 343,
+      "opaque_bytes": 439515465
+    },
+    "BAO_CAO_CHO_CO": {
+      "files": 699,
+      "bytes": 45367951,
+      "text_files": 427,
+      "text_bytes": 26443922,
+      "zip_crc_ok": 7,
+      "pdf_opened": 3,
+      "opaque_read": 262,
+      "opaque_bytes": 11768234
+    },
+    "classical_sequence_study": {
+      "files": 950,
+      "bytes": 247110060,
+      "opaque_read": 338,
+      "opaque_bytes": 245253702,
+      "text_files": 342,
+      "text_bytes": 1175132,
+      "zip_crc_ok": 270
+    },
+    "demonstrations": {
+      "files": 12,
+      "bytes": 34404,
+      "text_files": 12,
+      "text_bytes": 34404
+    },
+    "duckworth_reproduction": {
+      "files": 137602,
+      "bytes": 255200339,
+      "opaque_read": 36,
+      "opaque_bytes": 64536836,
+      "text_files": 137101,
+      "text_bytes": 154825897,
+      "zip_crc_ok": 465
+    },
+    "history_transition_study": {
+      "files": 2178,
+      "bytes": 730965128,
+      "text_files": 838,
+      "text_bytes": 4664811,
+      "gzip_decoded": 870,
+      "gzip_decoded_bytes": 1629301927,
+      "opaque_read": 470,
+      "opaque_bytes": 520846307
+    },
+    "leeds_representation_study": {
+      "files": 1093,
+      "bytes": 271814517,
+      "text_files": 224,
+      "text_bytes": 950118,
+      "opaque_read": 631,
+      "opaque_bytes": 250886590,
+      "zip_crc_ok": 238
+    },
+    "lp_mine_reproduction": {
+      "files": 18971,
+      "bytes": 1986267210,
+      "opaque_read": 3,
+      "opaque_bytes": 667685,
+      "text_files": 18966,
+      "text_bytes": 1671936522,
+      "zip_crc_ok": 1,
+      "pdf_opened": 1
+    },
+    "part1": {
+      "files": 3,
+      "bytes": 25714832,
+      "pdf_opened": 1,
+      "text_files": 2,
+      "text_bytes": 497240
+    },
+    "part2": {
+      "files": 5,
+      "bytes": 3295317,
+      "pdf_opened": 2,
+      "text_files": 3,
+      "text_bytes": 247176
+    },
+    "tools": {
+      "files": 7,
+      "bytes": 56269,
+      "text_files": 7,
+      "text_bytes": 56269
+    },
+    "v7_pre2018_validation": {
+      "files": 907,
+      "bytes": 145622878,
+      "text_files": 709,
+      "text_bytes": 46361881,
+      "zip_crc_ok": 4,
+      "opaque_read": 194,
+      "opaque_bytes": 98173617
+    },
+    "v8_predictive_structure": {
+      "files": 2507,
+      "bytes": 2732309790,
+      "text_files": 1601,
+      "text_bytes": 52255307,
+      "zip_crc_ok": 493,
+      "gzip_decoded": 340,
+      "gzip_decoded_bytes": 1096873759,
+      "opaque_read": 71,
+      "opaque_bytes": 2605122140,
+      "pdf_opened": 2
+    }
+  },
+  "issue_count": 160598,
+  "issues": [
+    {
+      "path": "README.md",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": ".report_validation_20261017\\validation.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\adaptive_common.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\adaptive_core.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\BAO_CAO.md",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\diagnose.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\DTW_GIAI_THICH.md",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\evaluate.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\protocol.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\README.md",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\report.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\run.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\test_adaptive.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\verify_adaptive.py",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\comparisons.csv",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\delivery_manifest.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\diagnosis.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\evaluation.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\preparation.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\registration.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\runs.csv",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\splits.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\training_complete.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\verification.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-05\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-06\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-07\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-08\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\2016-04-11\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_double\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_double\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_half\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_half\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_501\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_501\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_502\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_502\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_503\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_503\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_504\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_504\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_505\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\adaptive_shuffled_505\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\fixed3_dtw\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\fixed3_dtw\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\phase3_medoids\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\phase3_medoids\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\uniform_matched\\segments.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\distances\\full\\uniform_matched\\summary.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_double_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_double_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_double_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_double_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_double_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_half_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_half_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_half_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_half_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_half_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_shuffled_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_shuffled_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_shuffled_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_shuffled_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\adaptive_shuffled_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\fixed3_dtw_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\fixed3_dtw_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\fixed3_dtw_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\fixed3_dtw_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\fixed3_dtw_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\phase3_medoids_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\phase3_medoids_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\phase3_medoids_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\phase3_medoids_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\phase3_medoids_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\uniform_matched_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\uniform_matched_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\uniform_matched_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\uniform_matched_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-05\\uniform_matched_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_double_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_double_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_double_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_double_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_double_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_half_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_half_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_half_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_half_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_half_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_shuffled_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_shuffled_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_shuffled_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_shuffled_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\adaptive_shuffled_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\fixed3_dtw_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\fixed3_dtw_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\fixed3_dtw_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\fixed3_dtw_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\fixed3_dtw_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\phase3_medoids_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\phase3_medoids_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\phase3_medoids_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\phase3_medoids_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\phase3_medoids_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\uniform_matched_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\uniform_matched_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\uniform_matched_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\uniform_matched_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-06\\uniform_matched_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_double_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_double_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_double_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_double_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_double_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_half_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_half_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_half_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_half_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_half_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_shuffled_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_shuffled_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_shuffled_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_shuffled_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\adaptive_shuffled_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\fixed3_dtw_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\fixed3_dtw_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\fixed3_dtw_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\fixed3_dtw_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\fixed3_dtw_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\phase3_medoids_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\phase3_medoids_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\phase3_medoids_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\phase3_medoids_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\phase3_medoids_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\uniform_matched_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\uniform_matched_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\uniform_matched_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\uniform_matched_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-07\\uniform_matched_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_double_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_double_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_double_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_double_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_double_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_half_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_half_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_half_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_half_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_half_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_shuffled_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_shuffled_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_shuffled_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_shuffled_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\adaptive_shuffled_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\fixed3_dtw_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\fixed3_dtw_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\fixed3_dtw_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\fixed3_dtw_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\fixed3_dtw_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\phase3_medoids_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\phase3_medoids_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\phase3_medoids_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\phase3_medoids_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\phase3_medoids_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\uniform_matched_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\uniform_matched_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\uniform_matched_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\uniform_matched_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-08\\uniform_matched_505\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-11\\adaptive_501\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-11\\adaptive_502\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-11\\adaptive_503\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    },
+    {
+      "path": "adaptive_graphlet_study\\outputs\\v1\\models\\2016-04-11\\adaptive_504\\fit.json",
+      "kind": "read_or_parse",
+      "detail": "LookupError: unknown encoding: utf8-sig"
+    }
+  ],
+  "missing_markdown_links_count": 0,
+  "missing_markdown_links": [],
+  "pdfs": [
+    {
+      "path": "BAO_CAO_CHO_CO\\08_V7_2017\\BAO_CAO_V7_2017.pdf",
+      "pages": 6,
+      "size": 98786
+    },
+    {
+      "path": "BAO_CAO_CHO_CO\\12_BAO_CAO_2026_10_17\\HUONG_DAN_TRINH_CHIEU_VA_CODE.pdf",
+      "pages": 14,
+      "size": 138888
+    },
+    {
+      "path": "BAO_CAO_CHO_CO\\12_BAO_CAO_2026_10_17\\SCRIPT_THUYET_TRINH_VA_GIAI_DAP.pdf",
+      "pages": 34,
+      "size": 178661
+    },
+    {
+      "path": "lp_mine_reproduction\\raw\\Geolife Trajectories 1.3\\User Guide-1.3.pdf",
+      "pages": 5,
+      "size": 498597
+    },
+    {
+      "path": "part1\\20217 Unsupervised Human Activity Analysis for Intelligent mobile robots.pdf",
+      "pages": 213,
+      "size": 25217592
+    },
+    {
+      "path": "part2\\Mining20Individual20Life20Pattern20Based20on20Location20History.pdf",
+      "pages": 10,
+      "size": 797140
+    },
+    {
+      "path": "part2\\p_rashidi_120707.pdf",
+      "pages": 164,
+      "size": 2251001
+    },
+    {
+      "path": "v8_predictive_structure\\references\\hoffman2010.pdf",
+      "pages": 9,
+      "size": 730851
+    },
+    {
+      "path": "v8_predictive_structure\\references\\parisi2017.pdf",
+      "pages": 13,
+      "size": 1526584
+    }
+  ],
+  "large_json": [],
+  "elapsed_seconds": 3779.5
+}

@@ -1,0 +1,117 @@
+{
+  "created_utc": "2026-10-11T03:43:33.040701+00:00",
+  "url": "https://archive.researchdata.leeds.ac.uk/235/27/segmented_dataset.zip",
+  "etag": "8d1fa50f0300e2046eb7f9be8b1d4049",
+  "archive_bytes": 6085295848,
+  "index_sha256": "e92ff9fc84e0d185c5fc742c3f96cb19094d91167fb4ff735085c3a79b153cd2",
+  "entire_archive_index_matches": true,
+  "checks": [
+    {
+      "date": "2016-04-05",
+      "member": "vid348/label.txt",
+      "bytes": 69,
+      "sha256": "efe0f11edf0998c882bd1fb2dc19dc0cfcde9ee591a1724de8e5ba7145a0533d",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-05",
+      "member": "vid348/skeleton/00001.txt",
+      "bytes": 1622,
+      "sha256": "f9b3318c6f67ab0b0d4f49ec7583663a5704c8c38230408b93df35f96478a87e",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-05",
+      "member": "vid348/robot/00001.txt",
+      "bytes": 122,
+      "sha256": "df7f775e9564b58a936cf7704878b9840be36075e94701713fc964271bb38c64",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-06",
+      "member": "vid142/label.txt",
+      "bytes": 69,
+      "sha256": "7802fc5332feb172def1f5337140f3acdc7d588627a5fde751fb0591d6ff0c09",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-06",
+      "member": "vid142/skeleton/00001.txt",
+      "bytes": 1625,
+      "sha256": "29b2b580c1facad87ee3b389a682cf2c4698aacae7c05510ba7ee9b7e1b7941e",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-06",
+      "member": "vid142/robot/00001.txt",
+      "bytes": 121,
+      "sha256": "eea54c357ea360a54c178a59ba5b245e5e1a30ff3222df733bf93b6318ed7717",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-07",
+      "member": "vid1/label.txt",
+      "bytes": 76,
+      "sha256": "7825d8f9071965a500fcb00a265b3bb8749151a11c1f90946cf08427a8cb79b4",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-07",
+      "member": "vid1/skeleton/00001.txt",
+      "bytes": 1628,
+      "sha256": "f111a69e8dc92b5702b783626192df9f3a1570bb28a115265c30d109289906d1",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-07",
+      "member": "vid1/robot/00001.txt",
+      "bytes": 107,
+      "sha256": "b9a2edae175c70a1af9c6c3c9d8bc14327bff525e9103184b775c10a355ca3de",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-08",
+      "member": "vid317/label.txt",
+      "bytes": 76,
+      "sha256": "a2532b5136ebe0021fbe490472e8752edbff81416d982c441899c94c223f0704",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-08",
+      "member": "vid317/skeleton/00001.txt",
+      "bytes": 1640,
+      "sha256": "bcfa6367ad19decc7540258c02af74ef4f6b0083361a46c4ab72fd64e1ff7dae",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-08",
+      "member": "vid317/robot/00001.txt",
+      "bytes": 123,
+      "sha256": "a34ed79f62059e14f183e1416f5e7903e2c7d8c31a4abcb13e93f5ba8fea2fe2",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-11",
+      "member": "vid37/label.txt",
+      "bytes": 68,
+      "sha256": "1f61a9dfd415476c4c769caafc76b3c1c1d24209a05cb8c39ada3a0decdf28d1",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-11",
+      "member": "vid37/skeleton/00001.txt",
+      "bytes": 1623,
+      "sha256": "e619957ac418c6985f6c99f238d0c7ab589e2b7bc0e7d136a2ea8371f0223739",
+      "exact_local_match": true
+    },
+    {
+      "date": "2016-04-11",
+      "member": "vid37/robot/00001.txt",
+      "bytes": 120,
+      "sha256": "fe777fa30dbcda6976da94ef0aeca2f5369be61e43d09c96e644311f47e82d67",
+      "exact_local_match": true
+    }
+  ],
+  "scope": "Fresh network spot check of 15 files from five dates, not a re-download of every member",
+  "seconds": 19.467813100000058
+}

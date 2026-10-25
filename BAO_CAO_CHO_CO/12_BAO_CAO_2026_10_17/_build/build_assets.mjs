@@ -1,0 +1,23 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const P=path.dirname(fileURLToPath(import.meta.url));
+const require=createRequire('C:/Users/sorry/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/package.json');
+const {mathjax}=require('mathjax-full/js/mathjax.js');
+const {TeX}=require('mathjax-full/js/input/tex.js');
+const {SVG}=require('mathjax-full/js/output/svg.js');
+const {liteAdaptor}=require('mathjax-full/js/adaptors/liteAdaptor.js');
+const {RegisterHTMLHandler}=require('mathjax-full/js/handlers/html.js');
+const {AllPackages}=require('mathjax-full/js/input/tex/AllPackages.js');
+const sharp=require('sharp');
+const adaptor=liteAdaptor();RegisterHTMLHandler(adaptor);
+const doc=mathjax.document('',{InputJax:new TeX({packages:AllPackages}),OutputJax:new SVG({fontCache:'local'})});
+await fs.mkdir(path.join(P,'assets'),{recursive:true});
+for(const s of JSON.parse(await fs.readFile(path.join(P,'slides.json'),'utf8'))){for(const key of ['formula','formula2']){if(!s[key])continue;
+ const html=adaptor.outerHTML(doc.convert(s[key],{display:true}));let svg=html.slice(html.indexOf('<svg'),html.indexOf('</svg>')+6);
+ const v=svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);const ratio=v[2]/v[3];
+ svg=svg.replace(/width="[^"]+"/,'width="1600"').replace(/height="[^"]+"/,`height="${Math.round(1600/ratio)}"`).replace(/currentColor/g,'#173440');
+ await sharp(Buffer.from(svg)).png().toFile(path.join(P,'assets',`formula_${s.number}_${key}.png`));
+}}
+console.log('equations ready');

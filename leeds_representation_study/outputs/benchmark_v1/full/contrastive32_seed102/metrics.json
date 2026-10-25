@@ -1,0 +1,18 @@
+{
+  "split": "full",
+  "seed": 102,
+  "method": "contrastive32",
+  "train_n": 493,
+  "test_n": 493,
+  "features": 2875,
+  "fit_seconds": 9.106968400000369,
+  "cluster_seconds": 0.09145269999999073,
+  "test_zero_vectors": 0,
+  "clustering": {
+    "v_measure": 0.3317932015884941,
+    "ari": 0.17797097082482213,
+    "homogeneity": 0.3422348585399951,
+    "completeness": 0.3219698347419688
+  },
+  "silhouette_embedding": 0.07957657426595688
+}
