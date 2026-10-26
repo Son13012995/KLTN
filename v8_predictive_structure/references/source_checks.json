@@ -1,0 +1,82 @@
+[
+  {
+    "name": "parisi2017.pdf",
+    "url": "https://www2.informatik.uni-hamburg.de/wtm/publications/2017/PTWW17/1-s2.0-S0893608017302034-main.pdf",
+    "checked_utc": "2026-10-11T12:47:08.690944+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "name": "gammagwr_reference.py",
+    "url": "https://raw.githubusercontent.com/giparisi/gwr-tb/master/gammagwr.py",
+    "checked_utc": "2026-10-11T12:47:08.690944+00:00",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/giparisi/gwr-tb/master/gammagwr.py",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 11825,
+    "sha256": "9779907c112293f33b16edd0be0df692e52b0ebf437ff97529c48c03760b201f"
+  },
+  {
+    "name": "gwr_license.txt",
+    "url": "https://raw.githubusercontent.com/giparisi/gwr-tb/master/LICENSE",
+    "checked_utc": "2026-10-11T12:47:08.690944+00:00",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/giparisi/gwr-tb/master/LICENSE",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "name": "cssr.html",
+    "url": "https://www.bactra.org/CSSR/",
+    "checked_utc": "2026-10-11T12:47:08.690944+00:00",
+    "status": 200,
+    "final_url": "https://www.bactra.org/CSSR/",
+    "content_type": "text/html",
+    "bytes": 10643,
+    "sha256": "54003bb849f08233dba852e025917222dd6fb6b6d808b30e3d37ce58ee97f8ce"
+  },
+  {
+    "name": "hoffman2010.pdf",
+    "url": "https://www.cs.columbia.edu/~blei/papers/HoffmanBleiBach2010b.pdf",
+    "checked_utc": "2026-10-11T12:47:08.690944+00:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "cad120_https.html",
+    "url": "https://pr.cs.cornell.edu/humanactivities/data.php",
+    "checked_utc": "2026-10-11T12:47:09.317865+00:00",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "name": "cad120_http.html",
+    "url": "http://pr.cs.cornell.edu/humanactivities/data.php",
+    "checked_utc": "2026-10-11T12:47:09.576789+00:00",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "name": "cad120_www.html",
+    "url": "https://www.cs.cornell.edu/~hema/CAD120/",
+    "checked_utc": "2026-10-11T12:47:09.576789+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "name": "saxena_projects.html",
+    "url": "https://cs.stanford.edu/~asaxena/projects-page.html",
+    "checked_utc": "2026-10-11T12:47:09.576789+00:00",
+    "status": 200,
+    "final_url": "https://cs.stanford.edu/~asaxena/projects-page.html",
+    "content_type": "text/html",
+    "bytes": 53771,
+    "sha256": "611c85d6686b25c585efaf088633f1516144c31d8caf0454ec0f085e4b8390e0"
+  },
+  {
+    "name": "parisi2018.html",
+    "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2018.00078/full",
+    "checked_utc": "2026-10-11T12:47:09.815369+00:00",
+    "status": 200,
+    "final_url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2018.00078/full",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 1021258,
+    "sha256": "e2b6340efeccfe7a1f52b751333353312116dcdfe9ae21ecdd1586c23ab9313e"
+  }
+]

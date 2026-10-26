@@ -1,0 +1,636 @@
+{
+  "analysis_type": "post-hoc explanation; not a new benchmark",
+  "source_evaluation_sha256": "049d023a858b54b32db2e99103cfebbc746774ea3d6f7176210fab3228bf8333",
+  "frozen_code_unchanged": true,
+  "primary_windows": 2397,
+  "recordings": 81,
+  "oracle_floor_macro": 0.18666004792672344,
+  "floor_warning": "Hindsight lower bound only for a single probability vector shared across all future frames of each window. Not achievable from past-only inputs in general; not a bound for per-step future predictions; not a replacement preregistered metric.",
+  "decomposition": [
+    {
+      "method": "v7_refit",
+      "macro_brier": 0.339889876259492,
+      "macro_squared_distance_to_future_frequency": 0.1532298283327686,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "online_lda",
+      "macro_brier": 0.3445540470580524,
+      "macro_squared_distance_to_future_frequency": 0.15789399913132895,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "gamma_gwr",
+      "macro_brier": 0.3502180647198568,
+      "macro_squared_distance_to_future_frequency": 0.16355801679313334,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "decoder_only",
+      "macro_brier": 0.35079150993125785,
+      "macro_squared_distance_to_future_frequency": 0.16413146200453438,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "v8_frozen",
+      "macro_brier": 0.36701808467914887,
+      "macro_squared_distance_to_future_frequency": 0.1803580367524254,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "v8_no_split",
+      "macro_brier": 0.35819945585403234,
+      "macro_squared_distance_to_future_frequency": 0.17153940792730887,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    },
+    {
+      "method": "v8",
+      "macro_brier": 0.3589896444323508,
+      "macro_squared_distance_to_future_frequency": 0.17232959650562743,
+      "same_posthoc_constant_prediction_floor": 0.18666004792672344,
+      "maximum_identity_error": 4.440892098500626e-16
+    }
+  ],
+  "real_example_same_window": {
+    "v7_refit": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "method": "v7_refit",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 4,
+      "state": 1,
+      "current_region": 2,
+      "probabilities": [
+        4.196307223971872e-05,
+        6.386367323657632e-06,
+        0.8818330768015732,
+        7.497616165447539e-05,
+        0.00023841972953355604,
+        0.000158633736890919,
+        2.8810155157516127e-06,
+        0.08395155112982462,
+        0.0001112853281423377,
+        0.00016156358317812405,
+        4.457900642472321e-05,
+        5.580659594676247e-08,
+        1.800111510507757e-05,
+        0.00019938999149328896,
+        0.033157237154504714
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.6522684475343482,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "online_lda": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "method": "online_lda",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 4,
+      "state": 11,
+      "current_region": 2,
+      "probabilities": [
+        0.0002453909390834408,
+        7.275105352732964e-05,
+        0.8742403723884735,
+        0.00044528975393788535,
+        0.001551093652473608,
+        0.0006769906529737189,
+        1.8233194930662974e-05,
+        0.0714554911356385,
+        0.0008296406570443856,
+        0.0012830475143733302,
+        0.00036533022799610754,
+        9.69206375051852e-07,
+        9.910135184905187e-05,
+        0.0011076817358873856,
+        0.04760861653543612
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.6401877421778669,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "gamma_gwr": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "method": "gamma_gwr",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 4,
+      "state": 6,
+      "current_region": 2,
+      "probabilities": [
+        0.0017177365735840857,
+        0.0005092573746913075,
+        0.788432606719314,
+        0.0031170282775651974,
+        0.010857655567315256,
+        0.004738934570816032,
+        0.0001276323645146408,
+        0.06893843794946945,
+        0.005807484599310699,
+        0.008981332600613312,
+        0.0025573115959727525,
+        6.784444625362966e-06,
+        0.0006937094629433632,
+        0.007753772151211699,
+        0.09576031574805284
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.5818750827712047,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "decoder_only": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "method": "decoder_only",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 4,
+      "state": 11,
+      "current_region": 2,
+      "probabilities": [
+        0.0009040718808337293,
+        0.0002680301972059513,
+        0.8261487403785863,
+        0.0016405411987185248,
+        0.005714555561744872,
+        0.0024941760899031746,
+        6.717492869191622e-05,
+        0.09549391471024708,
+        0.0030565708417424732,
+        0.004727017158217533,
+        0.0013459534715646066,
+        3.570760329138403e-06,
+        0.00036511024365440165,
+        0.004080932711164052,
+        0.05368963986739623
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.6164374650467564,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "v8_frozen": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-06/17:59:27_1164de99-88e5-5b97-9429-8312f252c1ba",
+      "method": "v8_frozen",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 0,
+      "state": 11,
+      "current_region": 2,
+      "probabilities": [
+        0.001592422286962122,
+        0.00047210544720846927,
+        0.766118450431208,
+        0.002718635531135531,
+        0.010065555438151592,
+        0.004393214386346255,
+        0.00011832118202310509,
+        0.11443651286328141,
+        0.003956880459284306,
+        0.005313053475828202,
+        0.002087720258221632,
+        6.289498047739805e-06,
+        0.0006431011753813952,
+        0.007188110081310631,
+        0.08088962748560963
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.5842987890483307,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "v8_no_split": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "method": "v8_no_split",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 1,
+      "state": 11,
+      "current_region": 2,
+      "probabilities": [
+        0.0009694653127177765,
+        0.000287417388440891,
+        0.7829499027423591,
+        0.0017592050145120645,
+        0.006127901455801377,
+        0.0026745851234099903,
+        7.203383340608509e-05,
+        0.1386179363766551,
+        0.0032776590775074462,
+        0.005068932310213583,
+        0.0014433091337943496,
+        3.82904097839655e-06,
+        0.00039151944004104717,
+        0.004376115208184956,
+        0.051980188541977765
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.6065318351729213,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    },
+    "v8": {
+      "id": "vid12:16",
+      "clip": "vid12",
+      "recording": "2016-04-07/14:01:12_4291286e-c922-5de5-8475-1ef2375cea54",
+      "day": "2016-04-07",
+      "tags": [
+        "grid"
+      ],
+      "horizon": 16,
+      "cut": 16,
+      "observed_frame": 16,
+      "last_training_recording": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "method": "v8",
+      "seed": 101,
+      "phase": "final",
+      "role": "active",
+      "model_version": 1,
+      "state": 11,
+      "current_region": 2,
+      "probabilities": [
+        0.0009694653127177765,
+        0.000287417388440891,
+        0.7829499027423591,
+        0.0017592050145120645,
+        0.006127901455801377,
+        0.0026745851234099903,
+        7.203383340608509e-05,
+        0.1386179363766551,
+        0.0032776590775074462,
+        0.005068932310213583,
+        0.0014433091337943496,
+        3.82904097839655e-06,
+        0.00039151944004104717,
+        0.004376115208184956,
+        0.051980188541977765
+      ],
+      "target_frequency": [
+        0.0,
+        0.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3125
+      ],
+      "valid_target_frames": 16,
+      "brier": 0.6065318351729213,
+      "choice": 2,
+      "object_hit": 0.625,
+      "object_mass": 0.6875,
+      "changed": false,
+      "none_choice": false
+    }
+  },
+  "toy_examples_not_data": {
+    "single_observation": [
+      {
+        "p": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 0.0
+      },
+      {
+        "p": [
+          0.9,
+          0.05,
+          0.05
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 0.014999999999999996
+      },
+      {
+        "p": [
+          0.7,
+          0.2,
+          0.1
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 0.14000000000000004
+      },
+      {
+        "p": [
+          0.4,
+          0.35,
+          0.25
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 0.5449999999999999
+      },
+      {
+        "p": [
+          0.1,
+          0.8,
+          0.1
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 1.4600000000000002
+      },
+      {
+        "p": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "truth": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "brier": 2.0
+      }
+    ],
+    "four_observation_window": [
+      {
+        "p": [
+          0.75,
+          0.25,
+          0.0
+        ],
+        "future": [
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "per_frame_brier": [
+          0.125,
+          0.125,
+          0.125,
+          1.125
+        ],
+        "mean_brier": 0.375
+      },
+      {
+        "p": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "future": [
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "per_frame_brier": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "mean_brier": 0.5
+      },
+      {
+        "p": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "future": [
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "per_frame_brier": [
+          0.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        "mean_brier": 0.5
+      }
+    ],
+    "recording_macro": 0.5,
+    "incorrect_window_micro_for_this_protocol": 0.6,
+    "uniform_15_classes": 0.9333333333333333
+  }
+}

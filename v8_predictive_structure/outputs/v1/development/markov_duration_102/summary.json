@@ -1,0 +1,21 @@
+{
+  "method": "markov_duration",
+  "seed": 102,
+  "phase": "development",
+  "brier": 0.471184966992588,
+  "predictions": 5363,
+  "recordings": 65,
+  "initial_fit_seconds": 0.0031022999974084087,
+  "update_seconds": 0.16990049996820744,
+  "prediction_seconds": 0.33548780002456624,
+  "wall_seconds": 0.811391299997922,
+  "process_peak_rss_bytes": null,
+  "memory_windows_peak": 1182,
+  "states": null,
+  "accepted_updates": 0,
+  "proposed_splits": 0,
+  "accepted_splits": 0,
+  "audit_initial": null,
+  "audit_final": null,
+  "forgetting": null
+}

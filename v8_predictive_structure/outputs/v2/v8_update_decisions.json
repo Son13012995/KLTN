@@ -1,0 +1,1864 @@
+{
+  "events": [
+    {
+      "split": true,
+      "parent": 1,
+      "child": 62,
+      "support": 58,
+      "child_support": [
+        28,
+        30
+      ],
+      "states": 63,
+      "trained_through": "2016-04-07/10:45:01_116e0c72-820f-59d3-b327-3539533049f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "active_loss": 0.12489348263925573,
+      "candidate_loss": 0.12578272698423512,
+      "anchor_before": 0.35075678067962135,
+      "anchor_after": 0.3518807943455177,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 6,
+      "child": 62,
+      "support": 20,
+      "child_support": [
+        6,
+        14
+      ],
+      "states": 63,
+      "trained_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "active_loss": 0.07915586261888514,
+      "candidate_loss": 0.07073550564897689,
+      "anchor_before": 0.35075678067962135,
+      "anchor_after": 0.3527958655712555,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 101,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 62,
+      "support": 50,
+      "child_support": [
+        26,
+        24
+      ],
+      "states": 63,
+      "trained_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "active_loss": 0.08378182603756755,
+      "candidate_loss": 0.07601882085650363,
+      "anchor_before": 0.35075678067962135,
+      "anchor_after": 0.3522763227327964,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 63,
+      "support": 26,
+      "child_support": [
+        13,
+        13
+      ],
+      "states": 64,
+      "trained_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "active_loss": 0.3223256213419844,
+      "candidate_loss": 0.32191003753219316,
+      "anchor_before": 0.3522763227327964,
+      "anchor_after": 0.3536011166776248,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 63,
+      "support": 28,
+      "child_support": [
+        15,
+        13
+      ],
+      "states": 64,
+      "trained_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "active_loss": 0.5138619089493729,
+      "candidate_loss": 0.48507914933357493,
+      "anchor_before": 0.3522763227327964,
+      "anchor_after": 0.35455819182640314,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 2,
+      "child": 64,
+      "support": 86,
+      "child_support": [
+        29,
+        57
+      ],
+      "states": 65,
+      "trained_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "active_loss": 0.35673578265286016,
+      "candidate_loss": 0.35071897458928314,
+      "anchor_before": 0.35455819182640314,
+      "anchor_after": 0.3551990045681026,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 60,
+      "child_support": [
+        17,
+        43
+      ],
+      "states": 66,
+      "trained_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "active_loss": 0.2629970580200082,
+      "candidate_loss": 0.253718230685884,
+      "anchor_before": 0.3551990045681026,
+      "anchor_after": 0.35519726190362316,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 101,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 60,
+      "child_support": [
+        17,
+        43
+      ],
+      "states": 66,
+      "trained_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "active_loss": 0.38639726628871635,
+      "candidate_loss": 0.36451225919842367,
+      "anchor_before": 0.3551990045681026,
+      "anchor_after": 0.3552340308382796,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "active_loss": 0.37091330316848237,
+      "candidate_loss": 0.37052869824019624,
+      "anchor_before": 0.3552340308382796,
+      "anchor_after": 0.35693873159079936,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "active_loss": 0.398223169466029,
+      "candidate_loss": 0.3898575868973644,
+      "anchor_before": 0.3552340308382796,
+      "anchor_after": 0.3536688149329198,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 101,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 66,
+      "support": 52,
+      "child_support": [
+        27,
+        25
+      ],
+      "states": 67,
+      "trained_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "active_loss": 0.4188564165956009,
+      "candidate_loss": 0.4056721626508401,
+      "anchor_before": 0.3552340308382796,
+      "anchor_after": 0.3505117139107522,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "active_loss": 0.303955235104087,
+      "candidate_loss": 0.31168978515815476,
+      "anchor_before": 0.3505117139107522,
+      "anchor_after": 0.3510512410218502,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 101,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "active_loss": 0.4912215559081803,
+      "candidate_loss": 0.4724487516384204,
+      "anchor_before": 0.3505117139107522,
+      "anchor_after": 0.350752591155101,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "active_loss": 0.3677329986214155,
+      "candidate_loss": 0.36713789735234303,
+      "anchor_before": 0.350752591155101,
+      "anchor_after": 0.35269886913533155,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 35,
+      "child_support": [
+        10,
+        25
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "active_loss": 0.36284672250487826,
+      "candidate_loss": 0.3648880788859359,
+      "anchor_before": 0.350752591155101,
+      "anchor_after": 0.35120120216996686,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 101,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 44,
+      "child_support": [
+        9,
+        35
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/16:46:41_c11177dd-4455-5aef-9f21-568a08081f15",
+      "active_loss": 0.528109588188248,
+      "candidate_loss": 0.5234937444613255,
+      "anchor_before": 0.350752591155101,
+      "anchor_after": 0.35248839373945356,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 101,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 81,
+      "child_support": [
+        51,
+        30
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/10:45:01_116e0c72-820f-59d3-b327-3539533049f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "active_loss": 0.12357144142610914,
+      "candidate_loss": 0.1249813050781122,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.35703080643274687,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 80,
+      "child_support": [
+        50,
+        30
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "active_loss": 0.08229367227513647,
+      "candidate_loss": 0.07705094120743207,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.3564645822632777,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 102,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 80,
+      "child_support": [
+        50,
+        30
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "active_loss": 0.08122252826771363,
+      "candidate_loss": 0.07857337223024985,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.3554087932132464,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 79,
+      "child_support": [
+        30,
+        49
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "active_loss": 0.3201580851326443,
+      "candidate_loss": 0.31798864870016674,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.3572322440202178,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 82,
+      "child_support": [
+        30,
+        52
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "active_loss": 0.4990188125238224,
+      "candidate_loss": 0.49958263359367966,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.356829006436885,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 7,
+      "child": 64,
+      "support": 81,
+      "child_support": [
+        51,
+        30
+      ],
+      "states": 65,
+      "trained_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "active_loss": 0.3778830995916174,
+      "candidate_loss": 0.34652625035800566,
+      "anchor_before": 0.35904573918806093,
+      "anchor_after": 0.35589247171441607,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 52,
+      "child_support": [
+        14,
+        38
+      ],
+      "states": 66,
+      "trained_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "active_loss": 0.2539344065239018,
+      "candidate_loss": 0.2442780874730228,
+      "anchor_before": 0.35589247171441607,
+      "anchor_after": 0.35932030809435866,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 102,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 53,
+      "child_support": [
+        14,
+        39
+      ],
+      "states": 66,
+      "trained_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "active_loss": 0.3713713951049745,
+      "candidate_loss": 0.3638565819933895,
+      "anchor_before": 0.35589247171441607,
+      "anchor_after": 0.36011503298790987,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 66,
+      "support": 38,
+      "child_support": [
+        33,
+        5
+      ],
+      "states": 67,
+      "trained_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "active_loss": 0.36597273454732343,
+      "candidate_loss": 0.36758634822576713,
+      "anchor_before": 0.36011503298790987,
+      "anchor_after": 0.36228688492941385,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 66,
+      "support": 41,
+      "child_support": [
+        5,
+        36
+      ],
+      "states": 67,
+      "trained_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "active_loss": 0.4095044005508178,
+      "candidate_loss": 0.404305415174687,
+      "anchor_before": 0.36011503298790987,
+      "anchor_after": 0.3635832235102348,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 102,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 66,
+      "support": 41,
+      "child_support": [
+        5,
+        36
+      ],
+      "states": 67,
+      "trained_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "active_loss": 0.4249120652659489,
+      "candidate_loss": 0.40381564449538654,
+      "anchor_before": 0.36011503298790987,
+      "anchor_after": 0.3633663336863137,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 43,
+      "child_support": [
+        37,
+        6
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "active_loss": 0.3073360475505862,
+      "candidate_loss": 0.3068262647662591,
+      "anchor_before": 0.3633663336863137,
+      "anchor_after": 0.35775343716283675,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 102,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 45,
+      "child_support": [
+        39,
+        6
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "active_loss": 0.4773600533419618,
+      "candidate_loss": 0.47354080202779664,
+      "anchor_before": 0.3633663336863137,
+      "anchor_after": 0.35895168325004545,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 46,
+      "child_support": [
+        6,
+        40
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "active_loss": 0.3758896814257757,
+      "candidate_loss": 0.36783875118647924,
+      "anchor_before": 0.3633663336863137,
+      "anchor_after": 0.35502116719709187,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "active_loss": 0.36344330995772034,
+      "candidate_loss": 0.3633670860857998,
+      "anchor_before": 0.35502116719709187,
+      "anchor_after": 0.3552194040172777,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 102,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/16:46:41_c11177dd-4455-5aef-9f21-568a08081f15",
+      "active_loss": 0.5424140172322663,
+      "candidate_loss": 0.5250480870676331,
+      "anchor_before": 0.35502116719709187,
+      "anchor_after": 0.35441813148237106,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 102,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 60,
+      "support": 46,
+      "child_support": [
+        23,
+        23
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/10:45:01_116e0c72-820f-59d3-b327-3539533049f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "active_loss": 0.13651073152317025,
+      "candidate_loss": 0.1360904537652315,
+      "anchor_before": 0.3416814382058065,
+      "anchor_after": 0.3415928419685319,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 60,
+      "support": 44,
+      "child_support": [
+        21,
+        23
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "active_loss": 0.09520539615786147,
+      "candidate_loss": 0.07829612325696968,
+      "anchor_before": 0.3416814382058065,
+      "anchor_after": 0.3408451874370496,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 103,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 60,
+      "support": 44,
+      "child_support": [
+        21,
+        23
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "active_loss": 0.09707208208349105,
+      "candidate_loss": 0.08054309231842456,
+      "anchor_before": 0.3416814382058065,
+      "anchor_after": 0.34125483047410415,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 0,
+      "trained_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "active_loss": 0.30803315980467155,
+      "candidate_loss": 0.30764650282220735,
+      "anchor_before": 0.34125483047410415,
+      "anchor_after": 0.34024769654802933,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 61,
+      "support": 27,
+      "child_support": [
+        16,
+        11
+      ],
+      "states": 62,
+      "trained_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "active_loss": 0.5139097562122422,
+      "candidate_loss": 0.5070061185284183,
+      "anchor_before": 0.34125483047410415,
+      "anchor_after": 0.33991941983324037,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 4,
+      "child": 62,
+      "support": 77,
+      "child_support": [
+        45,
+        32
+      ],
+      "states": 63,
+      "trained_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "active_loss": 0.36024657590883363,
+      "candidate_loss": 0.3492116108514055,
+      "anchor_before": 0.33991941983324037,
+      "anchor_after": 0.3425456045303427,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 63,
+      "support": 20,
+      "child_support": [
+        8,
+        12
+      ],
+      "states": 64,
+      "trained_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "active_loss": 0.25280908528705065,
+      "candidate_loss": 0.23948615969868045,
+      "anchor_before": 0.3425456045303427,
+      "anchor_after": 0.3405607498593364,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 103,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 62,
+      "child": 63,
+      "support": 44,
+      "child_support": [
+        33,
+        11
+      ],
+      "states": 64,
+      "trained_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "active_loss": 0.391980314800223,
+      "candidate_loss": 0.37398393972813554,
+      "anchor_before": 0.3425456045303427,
+      "anchor_after": 0.3421774644160267,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 62,
+      "trained_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "active_loss": 0.36727497357651984,
+      "candidate_loss": 0.36512303110143657,
+      "anchor_before": 0.3421774644160267,
+      "anchor_after": 0.3400088338595094,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 62,
+      "child": 64,
+      "support": 39,
+      "child_support": [
+        19,
+        20
+      ],
+      "states": 65,
+      "trained_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "active_loss": 0.4197746704673591,
+      "candidate_loss": 0.4053252823504851,
+      "anchor_before": 0.3421774644160267,
+      "anchor_after": 0.33276871298264943,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 103,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 62,
+      "trained_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "active_loss": 0.46408971560357754,
+      "candidate_loss": 0.43500936866733736,
+      "anchor_before": 0.3421774644160267,
+      "anchor_after": 0.33303591679046957,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 64,
+      "support": 21,
+      "child_support": [
+        12,
+        9
+      ],
+      "states": 65,
+      "trained_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "active_loss": 0.3117582674778858,
+      "candidate_loss": 0.31409427595569406,
+      "anchor_before": 0.33303591679046957,
+      "anchor_after": 0.32761639966038875,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 103,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 0,
+      "child": 64,
+      "support": 21,
+      "child_support": [
+        12,
+        9
+      ],
+      "states": 65,
+      "trained_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "active_loss": 0.5035950185509467,
+      "candidate_loss": 0.487305336257897,
+      "anchor_before": 0.33303591679046957,
+      "anchor_after": 0.32844461395467184,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 62,
+      "child": 65,
+      "support": 55,
+      "child_support": [
+        43,
+        12
+      ],
+      "states": 66,
+      "trained_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "active_loss": 0.3654549189126766,
+      "candidate_loss": 0.36519092487622673,
+      "anchor_before": 0.32844461395467184,
+      "anchor_after": 0.3325372793369479,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 63,
+      "child": 65,
+      "support": 22,
+      "child_support": [
+        11,
+        11
+      ],
+      "states": 66,
+      "trained_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "active_loss": 0.36014339565813286,
+      "candidate_loss": 0.36351414939152044,
+      "anchor_before": 0.32844461395467184,
+      "anchor_after": 0.32974579066817894,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 103,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 62,
+      "child": 65,
+      "support": 60,
+      "child_support": [
+        10,
+        50
+      ],
+      "states": 66,
+      "trained_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/16:46:41_c11177dd-4455-5aef-9f21-568a08081f15",
+      "active_loss": 0.5641305939120314,
+      "candidate_loss": 0.549517967953847,
+      "anchor_before": 0.32844461395467184,
+      "anchor_after": 0.3329041168128957,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 103,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 60,
+      "support": 82,
+      "child_support": [
+        49,
+        33
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/10:45:01_116e0c72-820f-59d3-b327-3539533049f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "active_loss": 0.12820616895787101,
+      "candidate_loss": 0.12966235308589733,
+      "anchor_before": 0.3530946720959251,
+      "anchor_after": 0.3546197950195244,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 60,
+      "support": 82,
+      "child_support": [
+        49,
+        33
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "active_loss": 0.08607501097870479,
+      "candidate_loss": 0.07636197382230163,
+      "anchor_before": 0.3530946720959251,
+      "anchor_after": 0.35431553005187283,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 104,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 1,
+      "child": 60,
+      "support": 82,
+      "child_support": [
+        49,
+        33
+      ],
+      "states": 61,
+      "trained_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "active_loss": 0.08893762417160442,
+      "candidate_loss": 0.07854489687304587,
+      "anchor_before": 0.3530946720959251,
+      "anchor_after": 0.3542862122140903,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 60,
+      "child": 61,
+      "support": 54,
+      "child_support": [
+        38,
+        16
+      ],
+      "states": 62,
+      "trained_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "active_loss": 0.31437556134077477,
+      "candidate_loss": 0.308906821907193,
+      "anchor_before": 0.3542862122140903,
+      "anchor_after": 0.355764790399717,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "active_loss": 0.48483194392007983,
+      "candidate_loss": 0.4595175087009407,
+      "anchor_before": 0.355764790399717,
+      "anchor_after": 0.35495576903502263,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "active_loss": 0.3724083303860065,
+      "candidate_loss": 0.3625644772400961,
+      "anchor_before": 0.35495576903502263,
+      "anchor_after": 0.3552697730165158,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "active_loss": 0.2584153665181341,
+      "candidate_loss": 0.2436849600337573,
+      "anchor_before": 0.3552697730165158,
+      "anchor_after": 0.355937587216951,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 104,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "active_loss": 0.37417763233054435,
+      "candidate_loss": 0.3550100792636939,
+      "anchor_before": 0.3552697730165158,
+      "anchor_after": 0.3558157052927727,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "active_loss": 0.3705143654913922,
+      "candidate_loss": 0.3703798266837162,
+      "anchor_before": 0.3558157052927727,
+      "anchor_after": 0.35641278460548087,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "active_loss": 0.4265649690899372,
+      "candidate_loss": 0.4135919582110493,
+      "anchor_before": 0.3558157052927727,
+      "anchor_after": 0.3556173761301502,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 104,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "active_loss": 0.46226463393990197,
+      "candidate_loss": 0.43598417924841887,
+      "anchor_before": 0.3558157052927727,
+      "anchor_after": 0.35505472695600365,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 13,
+      "child": 62,
+      "support": 31,
+      "child_support": [
+        14,
+        17
+      ],
+      "states": 63,
+      "trained_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "active_loss": 0.31155057877152803,
+      "candidate_loss": 0.31056005991957814,
+      "anchor_before": 0.35505472695600365,
+      "anchor_after": 0.34928971694033695,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 104,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 13,
+      "child": 62,
+      "support": 31,
+      "child_support": [
+        14,
+        17
+      ],
+      "states": 63,
+      "trained_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "active_loss": 0.4943968072055103,
+      "candidate_loss": 0.4847451089248252,
+      "anchor_before": 0.35505472695600365,
+      "anchor_after": 0.3525304286831442,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "parent_version": 7,
+      "candidate_version": 8,
+      "validated_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "active_loss": 0.3708693487300574,
+      "candidate_loss": 0.36697777226511935,
+      "anchor_before": 0.3525304286831442,
+      "anchor_after": 0.352090526937307,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 13,
+      "child": 63,
+      "support": 22,
+      "child_support": [
+        16,
+        6
+      ],
+      "states": 64,
+      "trained_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "parent_version": 7,
+      "candidate_version": 8,
+      "validated_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "active_loss": 0.3574582137965802,
+      "candidate_loss": 0.36132591112162726,
+      "anchor_before": 0.3525304286831442,
+      "anchor_after": 0.35203899657562276,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 104,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 60,
+      "trained_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "parent_version": 7,
+      "candidate_version": 8,
+      "validated_through": "2016-04-11/16:46:41_c11177dd-4455-5aef-9f21-568a08081f15",
+      "active_loss": 0.5430261746683918,
+      "candidate_loss": 0.528939594678928,
+      "anchor_before": 0.3525304286831442,
+      "anchor_after": 0.35011387155476137,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 104,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 5,
+      "child": 64,
+      "support": 81,
+      "child_support": [
+        54,
+        27
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/10:45:01_116e0c72-820f-59d3-b327-3539533049f5",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "active_loss": 0.1274979620376255,
+      "candidate_loss": 0.1288673953603123,
+      "anchor_before": 0.35732834602702135,
+      "anchor_after": 0.3606705566227853,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 5,
+      "child": 64,
+      "support": 81,
+      "child_support": [
+        54,
+        27
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/12:49:26_4b69f993-f90f-5997-bb0d-5998b201bfaf",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "active_loss": 0.08644101794284915,
+      "candidate_loss": 0.0813269333716093,
+      "anchor_before": 0.35732834602702135,
+      "anchor_after": 0.3604405591282068,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 105,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 5,
+      "child": 64,
+      "support": 81,
+      "child_support": [
+        54,
+        27
+      ],
+      "states": 65,
+      "trained_through": "2016-04-07/13:19:28_428b982e-ffe8-5c3a-948d-b8b63d2c1e1d",
+      "parent_version": 0,
+      "candidate_version": 1,
+      "validated_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "active_loss": 0.0890893369406774,
+      "candidate_loss": 0.07804311286950036,
+      "anchor_before": 0.35732834602702135,
+      "anchor_after": 0.36025287449860843,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 53,
+      "child_support": [
+        11,
+        42
+      ],
+      "states": 66,
+      "trained_through": "2016-04-07/13:37:13_b9ae5cdb-9fcc-54b9-907d-60bfc4807cb8",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "active_loss": 0.30825906341660236,
+      "candidate_loss": 0.3099565628141792,
+      "anchor_before": 0.36025287449860843,
+      "anchor_after": 0.3604095508311932,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 65,
+      "support": 53,
+      "child_support": [
+        11,
+        42
+      ],
+      "states": 66,
+      "trained_through": "2016-04-07/16:54:18_c6cdf64a-3385-5cac-9c8c-a8594806471b",
+      "parent_version": 1,
+      "candidate_version": 2,
+      "validated_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "active_loss": 0.4855173215794128,
+      "candidate_loss": 0.4763837501479717,
+      "anchor_before": 0.36025287449860843,
+      "anchor_after": 0.36052968673898245,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 66,
+      "support": 44,
+      "child_support": [
+        15,
+        29
+      ],
+      "states": 67,
+      "trained_through": "2016-04-08/09:29:05_3713a877-0bf6-5371-84ca-4c09559ec7f5",
+      "parent_version": 2,
+      "candidate_version": 3,
+      "validated_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "active_loss": 0.36102684426559994,
+      "candidate_loss": 0.34373336141922556,
+      "anchor_before": 0.36052968673898245,
+      "anchor_after": 0.36048024604851164,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-08/12:55:23_5c052e60-24e6-58c4-a22a-2de8074e1356",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "active_loss": 0.26327456283576645,
+      "candidate_loss": 0.24592679385030108,
+      "anchor_before": 0.36048024604851164,
+      "anchor_after": 0.36037201420255993,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 105,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-08/14:08:08_c7fb0050-699a-5336-8924-39c192726c86",
+      "parent_version": 3,
+      "candidate_version": 4,
+      "validated_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "active_loss": 0.3808507860626696,
+      "candidate_loss": 0.36484865955318735,
+      "anchor_before": 0.36048024604851164,
+      "anchor_after": 0.3608164285443804,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/09:43:23_e2128f3e-ceb4-5d4e-990a-bc1a07147e8a",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "active_loss": 0.36620132167049857,
+      "candidate_loss": 0.36906430325979084,
+      "anchor_before": 0.3608164285443804,
+      "anchor_after": 0.36191551457908355,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/10:28:02_57688b58-94ad-5617-92af-e9657e522e86",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "active_loss": 0.39958074864264,
+      "candidate_loss": 0.394301694954566,
+      "anchor_before": 0.3608164285443804,
+      "anchor_after": 0.3591301116194244,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 105,
+      "decision_reasons": [
+        "insufficient_future_recordings"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 64,
+      "trained_through": "2016-04-11/10:48:10_7d25ed0f-806e-57a5-8179-7681ac4db5d8",
+      "parent_version": 4,
+      "candidate_version": 5,
+      "validated_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "active_loss": 0.43343795331311197,
+      "candidate_loss": 0.4159551796877651,
+      "anchor_before": 0.3608164285443804,
+      "anchor_after": 0.3584424390272201,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 28,
+      "child_support": [
+        16,
+        12
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/12:35:51_67ca133c-a77c-54e6-b4b9-856297ede668",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "active_loss": 0.307292709108833,
+      "candidate_loss": 0.3092935882993063,
+      "anchor_before": 0.3584424390272201,
+      "anchor_after": 0.3525149802231013,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 105,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 64,
+      "child": 67,
+      "support": 34,
+      "child_support": [
+        15,
+        19
+      ],
+      "states": 68,
+      "trained_through": "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "parent_version": 5,
+      "candidate_version": 6,
+      "validated_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "active_loss": 0.5072733503250832,
+      "candidate_loss": 0.48982932914360433,
+      "anchor_before": 0.3584424390272201,
+      "anchor_after": 0.3525861778974244,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": true,
+      "parent": 34,
+      "child": 68,
+      "support": 23,
+      "child_support": [
+        17,
+        6
+      ],
+      "states": 69,
+      "trained_through": "2016-04-11/14:04:26_49bae414-c4e5-5eeb-8a82-0761a06ea8b9",
+      "parent_version": 6,
+      "candidate_version": 7,
+      "validated_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "active_loss": 0.37790261536062575,
+      "candidate_loss": 0.37154823385765556,
+      "anchor_before": 0.3525861778974244,
+      "anchor_after": 0.3515726656842093,
+      "accepted": true,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "accepted_gain_and_preservation_passed"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 68,
+      "trained_through": "2016-04-11/15:10:05_8f2abf6e-6eaa-559f-a2e5-6a8338eef6cf",
+      "parent_version": 7,
+      "candidate_version": 8,
+      "validated_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "active_loss": 0.3669713850515277,
+      "candidate_loss": 0.3620617086649824,
+      "anchor_before": 0.3515726656842093,
+      "anchor_after": 0.3512058116356431,
+      "accepted": false,
+      "enough_recordings": false,
+      "seed": 105,
+      "decision_reasons": [
+        "insufficient_future_recordings",
+        "future_brier_gain_below_0.005"
+      ]
+    },
+    {
+      "split": false,
+      "reason": "child_support_below_5",
+      "parent": 67,
+      "trained_through": "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e",
+      "parent_version": 7,
+      "candidate_version": 8,
+      "validated_through": "2016-04-11/16:46:41_c11177dd-4455-5aef-9f21-568a08081f15",
+      "active_loss": 0.5409402053991592,
+      "candidate_loss": 0.5384992229564027,
+      "anchor_before": 0.3515726656842093,
+      "anchor_after": 0.35229240753683333,
+      "accepted": false,
+      "enough_recordings": true,
+      "seed": 105,
+      "decision_reasons": [
+        "future_brier_gain_below_0.005"
+      ]
+    }
+  ],
+  "counts": {
+    "future_brier_gain_below_0.005": 32,
+    "insufficient_future_recordings": 25,
+    "accepted_gain_and_preservation_passed": 33
+  },
+  "definition": "Decision reasons derived from immutable updates.json thresholds; split-proposal reason remains distinct from model-promotion reason."
+}

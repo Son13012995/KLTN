@@ -1,0 +1,21 @@
+{
+  "method": "pca_kmeans",
+  "seed": 101,
+  "phase": "development",
+  "brier": 0.4232601683329044,
+  "predictions": 5363,
+  "recordings": 65,
+  "initial_fit_seconds": 0.08931200000370154,
+  "update_seconds": 2.1424797999789007,
+  "prediction_seconds": 3.670466099938494,
+  "wall_seconds": 6.263272700001835,
+  "process_peak_rss_bytes": null,
+  "memory_windows_peak": 1182,
+  "states": null,
+  "accepted_updates": 0,
+  "proposed_splits": 0,
+  "accepted_splits": 0,
+  "audit_initial": null,
+  "audit_final": null,
+  "forgetting": null
+}

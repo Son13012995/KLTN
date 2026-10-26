@@ -1,0 +1,21 @@
+{
+  "method": "global_prior",
+  "seed": 101,
+  "phase": "development",
+  "brier": 0.7526624708860362,
+  "predictions": 5363,
+  "recordings": 65,
+  "initial_fit_seconds": 0.002759300004981924,
+  "update_seconds": 0.18256670003029285,
+  "prediction_seconds": 0.2351288000063505,
+  "wall_seconds": 0.7089836000013747,
+  "process_peak_rss_bytes": null,
+  "memory_windows_peak": 1182,
+  "states": null,
+  "accepted_updates": 0,
+  "proposed_splits": 0,
+  "accepted_splits": 0,
+  "audit_initial": null,
+  "audit_final": null,
+  "forgetting": null
+}

@@ -1,0 +1,15 @@
+test_causal_feature_extraction (__main__.Integrity.test_causal_feature_extraction) ... ok
+test_expected_brier (__main__.Integrity.test_expected_brier) ... ok
+test_future_and_labels_inaccessible_to_predict (__main__.Integrity.test_future_and_labels_inaccessible_to_predict) ... ok
+test_memory_is_recording_capped (__main__.Integrity.test_memory_is_recording_capped) ... ok
+test_online_vb_prior_statistics_and_pure_inference (__main__.Integrity.test_online_vb_prior_statistics_and_pure_inference) ... ok
+test_paper_distance_and_vectorized_encoding (__main__.Integrity.test_paper_distance_and_vectorized_encoding) ... ok
+test_snapshot_and_resume (__main__.Integrity.test_snapshot_and_resume) ... ok
+test_source_counts (__main__.Integrity.test_source_counts) ... ok
+test_split_disjoint (__main__.Integrity.test_split_disjoint) ... ok
+test_training_ignores_semantic_labels (__main__.Integrity.test_training_ignores_semantic_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.132s
+
+OK

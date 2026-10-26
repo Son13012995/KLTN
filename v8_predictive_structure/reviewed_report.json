@@ -1,0 +1,1140 @@
+{
+  "surface": "report",
+  "title": "V8: kiểm chứng việc tự cải tiến cấu trúc hành vi",
+  "generatedAt": "2026-10-11T17:41:10.157749+00:00",
+  "status": "reviewed",
+  "buildStatus": "creating",
+  "filters": [],
+  "queries": {
+    "development": {
+      "rows": [
+        {
+          "method": "current_region",
+          "brier": 0.4396553215787494
+        },
+        {
+          "method": "global_prior",
+          "brier": 0.7529691995486727
+        },
+        {
+          "method": "markov_duration",
+          "brier": 0.47142833687608166
+        },
+        {
+          "method": "v7_frozen",
+          "brier": 0.510808720777741
+        },
+        {
+          "method": "v7_refit",
+          "brier": 0.4226587532341416
+        },
+        {
+          "method": "pca_kmeans",
+          "brier": 0.422990544051472
+        },
+        {
+          "method": "online_lda",
+          "brier": 0.4410436431298271
+        },
+        {
+          "method": "gamma_gwr",
+          "brier": 0.4426952344331654
+        }
+      ],
+      "source": {
+        "label": "Tập phát triển 06/04",
+        "files": [
+          "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\baseline_selection.json"
+        ]
+      }
+    },
+    "results": {
+      "rows": [
+        {
+          "method": "current_region",
+          "brier": 0.4729886355917519,
+          "brier_ci95": [
+            0.39160168561533965,
+            0.5572548056701792
+          ],
+          "seed_brier": [
+            0.4729886355917519,
+            0.4729886355917519,
+            0.4729886355917519,
+            0.4729886355917519,
+            0.4729886355917519
+          ],
+          "forgetting": 0.0,
+          "forgetting_per_seed": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 0.7220488199993269,
+          "update_seconds_mean": 0.24388614000054076,
+          "predict_ms_per_saved_row": 0.042242298533617544,
+          "object_accuracy_macro": 0.694162219924857,
+          "new_object_accuracy_macro": 0.0,
+          "none_choice_rate_macro": 0.37047631076643617,
+          "dominant_region_change_brier": 1.578676825811097
+        },
+        {
+          "method": "global_prior",
+          "brier": 0.8114980611357667,
+          "brier_ci95": [
+            0.7605848834565151,
+            0.8622183701960188
+          ],
+          "seed_brier": [
+            0.811140266861487,
+            0.8093394784522177,
+            0.8129551457433937,
+            0.8120731749057218,
+            0.8119822397160136
+          ],
+          "forgetting": 0.026731106867381983,
+          "forgetting_per_seed": [
+            0.025683781655658766,
+            0.027502954634156862,
+            0.027225661009839253,
+            0.027409292949504227,
+            0.0258338440877508
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 1.0485490600010963,
+          "update_seconds_mean": 0.4651561199920252,
+          "predict_ms_per_saved_row": 0.045436316096257964,
+          "object_accuracy_macro": 0.0,
+          "new_object_accuracy_macro": 0.0,
+          "none_choice_rate_macro": 1.0,
+          "dominant_region_change_brier": 0.8151762659545696
+        },
+        {
+          "method": "markov_duration",
+          "brier": 0.3714155179493502,
+          "brier_ci95": [
+            0.3189543718369503,
+            0.42549325604695665
+          ],
+          "seed_brier": [
+            0.3706839770361624,
+            0.3692666247796478,
+            0.3724973977541265,
+            0.37200489774517514,
+            0.3726246924316391
+          ],
+          "forgetting": -0.01629773804820963,
+          "forgetting_per_seed": [
+            -0.01849929509307069,
+            -0.011125276994071509,
+            -0.020250406389365816,
+            -0.021313706153559875,
+            -0.010300005610980267
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 1.1168040599979576,
+          "update_seconds_mean": 0.449888839997584,
+          "predict_ms_per_saved_row": 0.05347994926595697,
+          "object_accuracy_macro": 0.5645592506363238,
+          "new_object_accuracy_macro": 0.009285689903825639,
+          "none_choice_rate_macro": 0.48153223818851193,
+          "dominant_region_change_brier": 0.8734433436742369
+        },
+        {
+          "method": "v7_frozen",
+          "brier": 0.3450818977106878,
+          "brier_ci95": [
+            0.2929648491395581,
+            0.3978504992096279
+          ],
+          "seed_brier": [
+            0.34501858299798444,
+            0.34501858299798444,
+            0.34517686977974305,
+            0.34501858299798444,
+            0.34517686977974305
+          ],
+          "forgetting": 0.0,
+          "forgetting_per_seed": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 6.848522899999807,
+          "update_seconds_mean": 0.26645482001040366,
+          "predict_ms_per_saved_row": 0.7810169209737512,
+          "object_accuracy_macro": 0.5759416969022072,
+          "new_object_accuracy_macro": 0.009285689903825639,
+          "none_choice_rate_macro": 0.46665445686062024,
+          "dominant_region_change_brier": 0.9105623338422856
+        },
+        {
+          "method": "v7_refit",
+          "brier": 0.3398898762594921,
+          "brier_ci95": [
+            0.28831779363616095,
+            0.39251149487574877
+          ],
+          "seed_brier": [
+            0.3394207315426035,
+            0.3407712261368605,
+            0.3402187414501417,
+            0.3396934598864563,
+            0.3393452222813982
+          ],
+          "forgetting": -0.003876385155502793,
+          "forgetting_per_seed": [
+            -0.004168879351042876,
+            -0.00440701292747292,
+            -0.0032773613434003424,
+            -0.00440013018610147,
+            -0.0031285419694963568
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 19.457924419999472,
+          "update_seconds_mean": 12.903682120003214,
+          "predict_ms_per_saved_row": 0.7885511648835523,
+          "object_accuracy_macro": 0.5738414096225612,
+          "new_object_accuracy_macro": 0.009285689903825639,
+          "none_choice_rate_macro": 0.467426398010194,
+          "dominant_region_change_brier": 0.8939477686772277
+        },
+        {
+          "method": "pca_kmeans",
+          "brier": 0.34215781885750757,
+          "brier_ci95": [
+            0.29015468810875256,
+            0.39612702787952087
+          ],
+          "seed_brier": [
+            0.3398280500872031,
+            0.34219664613333967,
+            0.3403638991610567,
+            0.3437730775344671,
+            0.3446274213714709
+          ],
+          "forgetting": -0.0033607954028707756,
+          "forgetting_per_seed": [
+            -0.0023744939007286914,
+            -0.004835846695468604,
+            -0.0034611734198737865,
+            -0.0028023336310702973,
+            -0.0033301293672124976
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 15.247421519996715,
+          "update_seconds_mean": 9.772700919990893,
+          "predict_ms_per_saved_row": 0.6398224273179771,
+          "object_accuracy_macro": 0.5799840598047424,
+          "new_object_accuracy_macro": 0.02396674360390182,
+          "none_choice_rate_macro": 0.46239561262509843,
+          "dominant_region_change_brier": 0.8962089947035718
+        },
+        {
+          "method": "online_lda",
+          "brier": 0.3445540470580524,
+          "brier_ci95": [
+            0.2927161801795988,
+            0.39849733724430975
+          ],
+          "seed_brier": [
+            0.34280153088629534,
+            0.34320843801243417,
+            0.34676197668963316,
+            0.34456146876637295,
+            0.3454368209355265
+          ],
+          "forgetting": 0.012786510194742307,
+          "forgetting_per_seed": [
+            0.007554048616782882,
+            0.015548538823651592,
+            0.017426184931291444,
+            0.010988600291736372,
+            0.012415178310249242
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wall_seconds_mean": 28.478397199999016,
+          "update_seconds_mean": 15.96958374001115,
+          "predict_ms_per_saved_row": 1.2815371512216742,
+          "object_accuracy_macro": 0.5873323423274233,
+          "new_object_accuracy_macro": 0.009701721254804892,
+          "none_choice_rate_macro": 0.45983394985986054,
+          "dominant_region_change_brier": 0.8781542009697174
+        },
+        {
+          "method": "gamma_gwr",
+          "brier": 0.3502180647198568,
+          "brier_ci95": [
+            0.2993619797983336,
+            0.4019625888866719
+          ],
+          "seed_brier": [
+            0.3460883242021044,
+            0.34704273954056525,
+            0.35475341611657885,
+            0.35005827027120917,
+            0.35314757346882614
+          ],
+          "forgetting": -0.01520552050425128,
+          "forgetting_per_seed": [
+            -0.01251820203000964,
+            -0.020917975608110873,
+            -0.016214463702974635,
+            -0.017063742889848466,
+            -0.009313218290312786
+          ],
+          "accepted_updates_per_seed": [
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            79,
+            80,
+            78,
+            78,
+            84
+          ],
+          "wall_seconds_mean": 19.04169697999896,
+          "update_seconds_mean": 9.112661099992692,
+          "predict_ms_per_saved_row": 0.67100821853922,
+          "object_accuracy_macro": 0.581173395514418,
+          "new_object_accuracy_macro": 0.021179206051901982,
+          "none_choice_rate_macro": 0.46783203301304743,
+          "dominant_region_change_brier": 0.8676372794529945
+        },
+        {
+          "method": "v8_frozen",
+          "brier": 0.36701808467914887,
+          "brier_ci95": [
+            0.31478959342695323,
+            0.420163304477459
+          ],
+          "seed_brier": [
+            0.3616691682292294,
+            0.36165394262115075,
+            0.369970053743219,
+            0.36921701947594937,
+            0.3725802393261957
+          ],
+          "forgetting": 0.0,
+          "forgetting_per_seed": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accepted_updates_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            62,
+            64,
+            60,
+            60,
+            64
+          ],
+          "wall_seconds_mean": 5.811130099999718,
+          "update_seconds_mean": 0.25132262000988703,
+          "predict_ms_per_saved_row": 0.6834991921991587,
+          "object_accuracy_macro": 0.565401085581033,
+          "new_object_accuracy_macro": 0.007909075627089332,
+          "none_choice_rate_macro": 0.47751805477498904,
+          "dominant_region_change_brier": 0.8881298003493676
+        },
+        {
+          "method": "decoder_only",
+          "brier": 0.3507915099312578,
+          "brier_ci95": [
+            0.29929619879317265,
+            0.4033536555335854
+          ],
+          "seed_brier": [
+            0.3481165647196572,
+            0.3494672551437042,
+            0.35212758612481937,
+            0.35024114327409595,
+            0.3540050003940124
+          ],
+          "forgetting": -0.012287186454524502,
+          "forgetting_per_seed": [
+            -0.011295337479693912,
+            -0.006936915390943987,
+            -0.014343749027061203,
+            -0.020945836798763273,
+            -0.00791409357616013
+          ],
+          "accepted_updates_per_seed": [
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            62,
+            64,
+            60,
+            60,
+            64
+          ],
+          "wall_seconds_mean": 7.963236899998447,
+          "update_seconds_mean": 2.920952600022429,
+          "predict_ms_per_saved_row": 0.5961038126811816,
+          "object_accuracy_macro": 0.581074114657742,
+          "new_object_accuracy_macro": 0.015726852808941698,
+          "none_choice_rate_macro": 0.4658272915317542,
+          "dominant_region_change_brier": 0.8685272399272039
+        },
+        {
+          "method": "v8_no_split",
+          "brier": 0.3581994558540323,
+          "brier_ci95": [
+            0.3074710740073163,
+            0.41066923877730244
+          ],
+          "seed_brier": [
+            0.35428622932862625,
+            0.35421662429214035,
+            0.362619009454367,
+            0.35977973659571133,
+            0.3600956795993166
+          ],
+          "forgetting": -0.015223014627411036,
+          "forgetting_per_seed": [
+            -0.012286173620493446,
+            -0.016993007298410134,
+            -0.013357654483762083,
+            -0.019549365030637422,
+            -0.013928872703752093
+          ],
+          "accepted_updates_per_seed": [
+            6,
+            5,
+            7,
+            8,
+            7
+          ],
+          "accepted_splits_per_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_states_per_seed": [
+            62,
+            64,
+            60,
+            60,
+            64
+          ],
+          "wall_seconds_mean": 23.469463399998496,
+          "update_seconds_mean": 14.145011880018865,
+          "predict_ms_per_saved_row": 0.6888012136562682,
+          "object_accuracy_macro": 0.5750000128006176,
+          "new_object_accuracy_macro": 0.00836413310129634,
+          "none_choice_rate_macro": 0.4706695869344584,
+          "dominant_region_change_brier": 0.8812517847022698
+        },
+        {
+          "method": "v8_no_guard",
+          "brier": 0.3589896444323509,
+          "brier_ci95": [
+            0.3080352729991827,
+            0.4117950581497422
+          ],
+          "seed_brier": [
+            0.35680634755874663,
+            0.35465224061149986,
+            0.3632271503064773,
+            0.35934255666769915,
+            0.36091992701733144
+          ],
+          "forgetting": -0.013138663139651629,
+          "forgetting_per_seed": [
+            -0.012946864067442831,
+            -0.017940880457958608,
+            0.0003235869641913802,
+            -0.019405081192439444,
+            -0.015724076944608645
+          ],
+          "accepted_updates_per_seed": [
+            6,
+            5,
+            7,
+            8,
+            7
+          ],
+          "accepted_splits_per_seed": [
+            5,
+            4,
+            6,
+            3,
+            5
+          ],
+          "final_states_per_seed": [
+            67,
+            68,
+            66,
+            63,
+            69
+          ],
+          "wall_seconds_mean": 41.51964531999984,
+          "update_seconds_mean": 32.03657247997908,
+          "predict_ms_per_saved_row": 0.7015414321939916,
+          "object_accuracy_macro": 0.5727421164026445,
+          "new_object_accuracy_macro": 0.00836413310129634,
+          "none_choice_rate_macro": 0.473060653875981,
+          "dominant_region_change_brier": 0.8792740863889323
+        },
+        {
+          "method": "v8_shuffle",
+          "brier": 0.3607856436208245,
+          "brier_ci95": [
+            0.3095489843093206,
+            0.4142726194543187
+          ],
+          "seed_brier": [
+            0.35839910441254863,
+            0.35655146633335955,
+            0.36447247012244094,
+            0.3599315385729388,
+            0.36457363866283443
+          ],
+          "forgetting": -0.014430183747777537,
+          "forgetting_per_seed": [
+            -0.015338333146060812,
+            -0.006935043823105613,
+            -0.020295561261775674,
+            -0.017295156937558065,
+            -0.012286823570387517
+          ],
+          "accepted_updates_per_seed": [
+            7,
+            6,
+            8,
+            7,
+            6
+          ],
+          "accepted_splits_per_seed": [
+            6,
+            4,
+            6,
+            3,
+            5
+          ],
+          "final_states_per_seed": [
+            69,
+            68,
+            70,
+            66,
+            68
+          ],
+          "wall_seconds_mean": 46.725366100000976,
+          "update_seconds_mean": 32.069870280004395,
+          "predict_ms_per_saved_row": 0.7230338380527228,
+          "object_accuracy_macro": 0.570542707521014,
+          "new_object_accuracy_macro": 0.01133491320682524,
+          "none_choice_rate_macro": 0.4741646731470787,
+          "dominant_region_change_brier": 0.8752972534182542
+        },
+        {
+          "method": "v8",
+          "brier": 0.3589896444323509,
+          "brier_ci95": [
+            0.3080352729991827,
+            0.4117950581497422
+          ],
+          "seed_brier": [
+            0.35680634755874663,
+            0.35465224061149986,
+            0.3632271503064773,
+            0.35934255666769915,
+            0.36091992701733144
+          ],
+          "forgetting": -0.013138663139651629,
+          "forgetting_per_seed": [
+            -0.012946864067442831,
+            -0.017940880457958608,
+            0.0003235869641913802,
+            -0.019405081192439444,
+            -0.015724076944608645
+          ],
+          "accepted_updates_per_seed": [
+            6,
+            5,
+            7,
+            8,
+            7
+          ],
+          "accepted_splits_per_seed": [
+            5,
+            4,
+            6,
+            3,
+            5
+          ],
+          "final_states_per_seed": [
+            67,
+            68,
+            66,
+            63,
+            69
+          ],
+          "wall_seconds_mean": 41.04214591999771,
+          "update_seconds_mean": 31.666750559995126,
+          "predict_ms_per_saved_row": 0.7048157619508324,
+          "object_accuracy_macro": 0.5727421164026445,
+          "new_object_accuracy_macro": 0.00836413310129634,
+          "none_choice_rate_macro": 0.473060653875981,
+          "dominant_region_change_brier": 0.8792740863889323
+        }
+      ],
+      "source": {
+        "label": "Leeds Kitchen, thực nghiệm V8 v2 trên dữ liệu gốc",
+        "files": [
+          "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\evaluation.json",
+          "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\registration.json",
+          "D:\\KLTN\\v8_predictive_structure\\cache\\data_manifest.json"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Dữ liệu gốc",
+            "detail": "Leeds Research Data DOI 10.5518/86; 493 segmented clips, skeleton/robot text, 14 automatic object centres; SHA-256 in data_manifest.json."
+          },
+          {
+            "title": "Dự báo trước khi học",
+            "detail": "Fit 05/06 April excluding audit/anchor recordings; predict each 07/08/11 April recording before updates; five fixed seeds 101–105."
+          },
+          {
+            "title": "Tính lại điểm",
+            "detail": "evaluate.py recomputes expected Brier from saved probabilities and geometric target frequencies, then recording means. Bootstrap averages seeds within recordings before 5000 paired draws."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Brier",
+            "definition": "Mean expected multiclass Brier over future valid frames; average windows within recording then recordings. Lower is better. Primary horizon 16 observation steps.",
+            "componentIds": [
+              "results-table"
+            ]
+          },
+          {
+            "label": "Quên",
+            "definition": "Audit Brier after learning minus initial Brier, on disjoint old recordings. Positive means deterioration.",
+            "componentIds": [
+              "results-table"
+            ]
+          }
+        ]
+      }
+    },
+    "comparisons": {
+      "rows": [
+        {
+          "comparator": "current_region",
+          "brier_gain": 0.11399899115940106,
+          "gain_ci95": [
+            0.07608090475974566,
+            0.15456896838307208
+          ],
+          "relative_gain": 0.2410184570645718,
+          "relative_gain_ci95": [
+            0.18649827614361458,
+            0.2900762045125391
+          ]
+        },
+        {
+          "comparator": "global_prior",
+          "brier_gain": 0.45250841670341585,
+          "gain_ci95": [
+            0.39042259494852316,
+            0.5163127805656395
+          ],
+          "relative_gain": 0.5576210694454259,
+          "relative_gain_ci95": [
+            0.4939801087842748,
+            0.6211197551529062
+          ]
+        },
+        {
+          "comparator": "markov_duration",
+          "brier_gain": 0.012425873516999319,
+          "gain_ci95": [
+            0.006823504830352101,
+            0.019399561123792985
+          ],
+          "relative_gain": 0.03345545061123112,
+          "relative_gain_ci95": [
+            0.01846647907449745,
+            0.05099020195037557
+          ]
+        },
+        {
+          "comparator": "v7_frozen",
+          "brier_gain": -0.013907746721663023,
+          "gain_ci95": [
+            -0.02449896834914455,
+            -0.00219736357886816
+          ],
+          "relative_gain": -0.04030274208507789,
+          "relative_gain_ci95": [
+            -0.07471512998587598,
+            -0.006265524114566591
+          ]
+        },
+        {
+          "comparator": "v7_refit",
+          "brier_gain": -0.019099768172858834,
+          "gain_ci95": [
+            -0.028810474008019765,
+            -0.00819906548363318
+          ],
+          "relative_gain": -0.0561939896034942,
+          "relative_gain_ci95": [
+            -0.09024284017523086,
+            -0.023528019961043947
+          ]
+        },
+        {
+          "comparator": "pca_kmeans",
+          "brier_gain": -0.016831825574843345,
+          "gain_ci95": [
+            -0.026492655573636198,
+            -0.0058379456610971325
+          ],
+          "relative_gain": -0.049193163643157733,
+          "relative_gain_ci95": [
+            -0.08290581389413951,
+            -0.016644190983732977
+          ]
+        },
+        {
+          "comparator": "online_lda",
+          "brier_gain": -0.014435597374298472,
+          "gain_ci95": [
+            -0.022047879949000832,
+            -0.0064775970172496
+          ],
+          "relative_gain": -0.04189646732509944,
+          "relative_gain_ci95": [
+            -0.06769613918077592,
+            -0.017771487247130343
+          ]
+        },
+        {
+          "comparator": "gamma_gwr",
+          "brier_gain": -0.008771579712494109,
+          "gain_ci95": [
+            -0.011797266623258732,
+            -0.006064517605882476
+          ],
+          "relative_gain": -0.02504605157792361,
+          "relative_gain_ci95": [
+            -0.03423951788384124,
+            -0.01720404954994416
+          ]
+        },
+        {
+          "comparator": "v8_frozen",
+          "brier_gain": 0.008028440246797991,
+          "gain_ci95": [
+            0.0036775763315693003,
+            0.012728200514381999
+          ],
+          "relative_gain": 0.02187478105831364,
+          "relative_gain_ci95": [
+            0.009972493005322172,
+            0.0345740180051166
+          ]
+        },
+        {
+          "comparator": "decoder_only",
+          "brier_gain": -0.008198134501093041,
+          "gain_ci95": [
+            -0.0115060379162634,
+            -0.0049837634264268665
+          ],
+          "relative_gain": -0.023370390300208932,
+          "relative_gain_ci95": [
+            -0.03407745959894564,
+            -0.013569753426524628
+          ]
+        },
+        {
+          "comparator": "v8_no_split",
+          "brier_gain": -0.0007901885783185545,
+          "gain_ci95": [
+            -0.002115204390149014,
+            0.0001721464259534468
+          ],
+          "relative_gain": -0.002206001615593145,
+          "relative_gain_ci95": [
+            -0.005903640657270987,
+            0.0004913783973699438
+          ]
+        },
+        {
+          "comparator": "v8_no_guard",
+          "brier_gain": 0.0,
+          "gain_ci95": [
+            0.0,
+            0.0
+          ],
+          "relative_gain": 0.0,
+          "relative_gain_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "comparator": "v8_shuffle",
+          "brier_gain": 0.0017959991884736106,
+          "gain_ci95": [
+            -3.5321604933282445e-05,
+            0.004496482319482921
+          ],
+          "relative_gain": 0.0049780228793171455,
+          "relative_gain_ci95": [
+            -9.808214094997325e-05,
+            0.012348649710964629
+          ]
+        }
+      ],
+      "source": {
+        "label": "Leeds Kitchen, thực nghiệm V8 v2 trên dữ liệu gốc",
+        "files": [
+          "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\comparisons.csv"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Dữ liệu gốc",
+            "detail": "Leeds Research Data DOI 10.5518/86; 493 segmented clips, skeleton/robot text, 14 automatic object centres; SHA-256 in data_manifest.json."
+          },
+          {
+            "title": "Dự báo trước khi học",
+            "detail": "Fit 05/06 April excluding audit/anchor recordings; predict each 07/08/11 April recording before updates; five fixed seeds 101–105."
+          },
+          {
+            "title": "Tính lại điểm",
+            "detail": "evaluate.py recomputes expected Brier from saved probabilities and geometric target frequencies, then recording means. Bootstrap averages seeds within recordings before 5000 paired draws."
+          }
+        ],
+        "metricDefinitions": []
+      }
+    },
+    "days": {
+      "rows": [
+        {
+          "method": "v8",
+          "day": "2016-04-07",
+          "brier": 0.29535749809214507,
+          "recordings": 26,
+          "windows": 530
+        },
+        {
+          "method": "v8",
+          "day": "2016-04-08",
+          "brier": 0.3092218414773569,
+          "recordings": 16,
+          "windows": 785
+        },
+        {
+          "method": "v8",
+          "day": "2016-04-11",
+          "brier": 0.4218286355124857,
+          "recordings": 39,
+          "windows": 1082
+        },
+        {
+          "method": "v8_frozen",
+          "day": "2016-04-07",
+          "brier": 0.2927490744551221,
+          "recordings": 26,
+          "windows": 530
+        },
+        {
+          "method": "v8_frozen",
+          "day": "2016-04-08",
+          "brier": 0.3341665324616414,
+          "recordings": 16,
+          "windows": 785
+        },
+        {
+          "method": "v8_frozen",
+          "day": "2016-04-11",
+          "brier": 0.430008318045939,
+          "recordings": 39,
+          "windows": 1082
+        },
+        {
+          "method": "v7_refit",
+          "day": "2016-04-07",
+          "brier": 0.2791100249893437,
+          "recordings": 26,
+          "windows": 530
+        },
+        {
+          "method": "v7_refit",
+          "day": "2016-04-08",
+          "brier": 0.28831770864272555,
+          "recordings": 16,
+          "windows": 785
+        },
+        {
+          "method": "v7_refit",
+          "day": "2016-04-11",
+          "brier": 0.4015675894618541,
+          "recordings": 39,
+          "windows": 1082
+        },
+        {
+          "method": "decoder_only",
+          "day": "2016-04-07",
+          "brier": 0.2896220713035572,
+          "recordings": 26,
+          "windows": 530
+        },
+        {
+          "method": "decoder_only",
+          "day": "2016-04-08",
+          "brier": 0.29438152363693393,
+          "recordings": 16,
+          "windows": 785
+        },
+        {
+          "method": "decoder_only",
+          "day": "2016-04-11",
+          "brier": 0.4147136941627809,
+          "recordings": 39,
+          "windows": 1082
+        },
+        {
+          "method": "gamma_gwr",
+          "day": "2016-04-07",
+          "brier": 0.28928259092811687,
+          "recordings": 26,
+          "windows": 530
+        },
+        {
+          "method": "gamma_gwr",
+          "day": "2016-04-08",
+          "brier": 0.2968512789664662,
+          "recordings": 16,
+          "windows": 785
+        },
+        {
+          "method": "gamma_gwr",
+          "day": "2016-04-11",
+          "brier": 0.41273577986445903,
+          "recordings": 39,
+          "windows": 1082
+        }
+      ],
+      "source": {
+        "label": "Leeds Kitchen, thực nghiệm V8 v2 trên dữ liệu gốc",
+        "files": [
+          "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\stratified_metrics.json"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Dữ liệu gốc",
+            "detail": "Leeds Research Data DOI 10.5518/86; 493 segmented clips, skeleton/robot text, 14 automatic object centres; SHA-256 in data_manifest.json."
+          },
+          {
+            "title": "Dự báo trước khi học",
+            "detail": "Fit 05/06 April excluding audit/anchor recordings; predict each 07/08/11 April recording before updates; five fixed seeds 101–105."
+          },
+          {
+            "title": "Tính lại điểm",
+            "detail": "evaluate.py recomputes expected Brier from saved probabilities and geometric target frequencies, then recording means. Bootstrap averages seeds within recordings before 5000 paired draws."
+          }
+        ],
+        "metricDefinitions": []
+      }
+    }
+  },
+  "report": {
+    "asOf": "2016-04-11"
+  },
+  "scope": {
+    "clips": 493,
+    "frames": 67486,
+    "selectedBaseline": "v7_refit"
+  }
+}

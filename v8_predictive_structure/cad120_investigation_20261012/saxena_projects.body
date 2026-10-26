@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
+<!--[if !IE]><!--> <html lang="en"> <!--<![endif]-->
+<head>
+	<title>Ashutosh Saxena --- Microsoft Faculty Fellow and Sloan Fellow, Computer Science, Cornell/Stanford University</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="keywords" content="ashutosh, saxena, 3d images, cornell, stanford, machine learning, artificial intelligence, grasping, robot grasping, dishwasher unloading, make3d, robots, humanoid, robot manipulation, computer vision, robotics, robot learning, research, computer, cs, learning, vision, ai, perception, videos, personal robots">
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<!-- Favicon -->
+	<link rel="shortcut icon" href="favicon.ico">
+
+	<!-- CSS Global Compulsory -->
+	<link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+
+	<!-- CSS Implementing Plugins -->
+	<link rel="stylesheet" href="assets/plugins/line-icons/line-icons.css">
+	<link rel="stylesheet" href="assets/plugins/font-awesome/css/font-awesome.min.css">
+
+	<!-- CSS Page Style -->
+	<link rel="stylesheet" href="assets/css/pages/portfolio-v2.css">
+	<link rel="stylesheet" href="assets/css/pages/profile.css">
+	<link rel="stylesheet" href="assets/css/pages/feature_timeline2.css">
+
+	<!-- CSS Theme -->
+	<link rel="stylesheet" href="assets/css/theme-colors/default.css">
+
+	<!-- CSS Customization -->
+	<link rel="stylesheet" href="assets/css/custom.css">
+	<script>
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+		ga('create', 'UA-2378673-1', 'auto');
+		ga('send', 'pageview');
+	</script>
+</head>
+
+<body>
+<div class="wrapper">
+	<!--=== Header ===-->
+	<div class="header">
+		<!-- Navbar -->
+		<div class="navbar navbar-default mega-menu" role="navigation">
+			<!-- Brand and toggle get grouped for better mobile display -->
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-responsive-collapse">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="fa fa-bars"></span>
+				</button>
+			</div>
+			<!-- Collect the nav links, forms, and other content for toggling -->
+			<div class="collapse navbar-collapse navbar-responsive-collapse">
+				<ul class="nav navbar-nav">
+					<li><a href="index.html">Homepage</a></li>
+					<!--<li><a href="projects-page.html">Research</a></li>-->
+					<li><a href="media-page.html">Press</a></li>
+					<li><a href="initiatives.html">Initiatives</a></li>
+					<!--<li><a href="news-page.html">Lab News</a></li>-->
+					<li class="dropdown">
+						<a href="javascript:void(0);" class="dropdown-toggle" data-toggle="dropdown">
+							Research
+						</a>
+						<ul class="dropdown-menu">
+							<li  class="active"><a href="projects-page.html">Autonomous Vehicles</a></li>
+							<li><a href="large-robot-model.html">Large Scale Robot Models</a></li>
+							<li><a href="projects-page.html">Make3D</a></li>
+							<li><a href="initiatives.html#students">PhD Students</a></li>				
+						</ul>
+					</li>
+					<li><a href="publications-page.html">Publications</a></li>
+				</ul>
+			</div><!--/navbar-collapse-->
+		</div>
+		<!-- End Navbar -->
+	</div>
+	<!--=== End Header ===-->
+	<!--=== Breadcrumbs ===-->
+	<div class="breadcrumbs">
+		<div class="container">
+			<h1 class="pull-left">PROJECTS</h1>
+		</div>
+	</div>
+	<!--=== End Breadcrumbs ===-->
+	<!--=== Projects block ===-->
+	<div class="container content">
+		<!--<h3>Projects <span>(LAST UPDATED 2016.)</span></h3>-->
+		<!-- <div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="">
+						<img class="img-responsive" src="images/">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2></h2>
+					<p></p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green"></span>
+						</li>
+						<li>
+							<span class="color-green"></span>
+						</li>
+						<li>
+							<span class="color-green"></span>
+						</li>
+						<li>
+							<span class="color-green"></span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div> -->
+		
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://pr.cs.cornell.edu/hallucinatinghumans">
+						<img class="img-responsive" src="images/room3d.jpg" width="212">
+						<img class="img-responsive" src="images/floorlight.jpg" width="129">
+						<img class="img-responsive" src="images/human_pose_samples.jpg" width="212">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu/hallucinatinghumans">Robot 3D Perception with Generative Models</a></h2>
+					<p>For reasoning about human environments, it is critical that the models retain understanding of human structure and activities. Trained on large-scale 3D data, the AI model learns how humans use the objects and the environments.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/jianglimsaxena_icml12_arrangement.pdf" target="_blank">ICML'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_saxena_hallucinatinghumans_iser2012.pdf" target="_blank">ISER'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang-hallucinatinghumans-labeling3d-cvpr13.pdf" target="_blank">CVPR'13 (<span class="color-red">oral</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_saxena_rss13_ILCRF.pdf" target="_blank">RSS'13</a>.
+						</li>
+						<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~yunjiang" target="_blank">Yun Jiang</a>, Marcus Lim.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://pr.cs.cornell.edu/hallucinatinghumans" target="_blank">project webpage</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> ACM Technews, Ubergizmo, Gizmodo, Smart Planet, News India Times.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://mav.cs.cornell.edu">
+						
+						<!--<img class="img-responsive" src="images/car_small.jpg" width="100">-->
+								
+						<img class="img-responsive" src="images/brain4cars_street.jpg" width="300">
+						<br /> <br />
+						<img class="img-responsive" src="images/drone.jpg" width="170">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2>Brain4Cars: End-to-end trained AI for Autonomous Navigation for Cars and Drones</h2>
+					<p>For autonomous driving through unstructured outdoor environments, large-scale end-to-end models map multi-modal input from camera and sensors to behavior prediction and trajectories. Applications include ADAS, autonomous off-road driving, and drones.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/rccar/ICML_ObstacleAvoidance.pdf" target="_blank">ICML'05</a>, <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/saxena_ijcv07_learningdepth.pdf" target="_blank">IJCV'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/helicopter/autonomousindoorhelicopter_iros.pdf" target="_blank">IROS 2009</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/HalpernRongSaxena_MDPU2010.pdf" target="_blank">UAI'10</a>, <a href="http://www.cs.cornell.edu/~asaxena/MAV/saxena_MAV_perspectivecues_stairs.pdf" target="_blank">ICRA 2011</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lowpower_obstacleavoidance_mav.pdf" target="_blank">IROS'12</a>,
+							<a href="https://arxiv.org/abs/1509.05016" target="_blank">ICRA'16</a>, 
+							<a href="https://arxiv.org/abs/1504.02789" target="_blank">ICCV'15</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/rccar/" target="_blank">Car</a>, <a href="http://mav.cs.cornell.edu" target="_blank">MAVs</a>.
+						</li>
+						<li>
+							<span class="color-green">Video:</span> <a href="http://www.youtube.com/watch?v=UZ7_ED9g4FY" target="_blank">Autonomous</a>, <a href="https://youtu.be/O5I1hBwkwJc?feature=shared" target="_blank">ADAS</a>.
+							<!--<a href="http://www.cs.cornell.edu/~asaxena/MAV/" target="_blank">Youtube</a>.-->
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> KTVU news, New Scientist, Forbes, CNN, MIT Technology Review.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/brain_graph.jpg" width="300" />
+					<!--<img class="img-responsive" src="images/deepGrasp_thin.jpg" width="345">-->
+					<img class="img-responsive" src="images/deepmultimodalembedding.jpg" />
+					<!--<img class="img-responsive" src="images/deepGrasp_features.jpg" width="150">-->
+					
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu/deepgrasping">Large-scale robot models with joint multi-modal embeddings - language, 3D, images and planning</a></h2>
+					<p>RoboBrain, a large-scale robot model, learns from publicly available Internet resources, computer simulations, and real-life robot trials. The model embeds everything robotics - images, language, trajectories - all into a joint space. Applications include prototyping for robotics research, household robots, and self-driving cars. Drives robots at Cornell, Stanford, UC Berkeley and Brown University.</p>
+					</p>
+						<!--Although a robot should be able to reason about how to grasp any object, even one it has not seen before, it can be difficult to design good features which allow it to do so. In this work, we use a deep neural network to <i>learn</i> these features instead, both avoiding the need to hand-engineer them, and improving the performance of our grasp detection system.</p>-->
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://pr.cs.cornell.edu/grasping/NIPS_LearningGrasp.pdf" target="_blank">NIPS'06</a>, <a href="http://pr.cs.cornell.edu/grasping/IJRR_saxena_etal_roboticgraspingofnovelobjects.pdf" target="_blank">IJRR'08</a>, <a href="http://pr.cs.cornell.edu/grasping/graspingpartialshape.pdf" target="_blank">AAAI'08a</a>, <a href="http://pr.cs.cornell.edu/grasping/jiang_rectanglerepresentation_fastgrasping.pdf" target="_blank">ICRA'11</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_hardware_agnostic_grasps.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lenz_saxena_rss2013_deepgrasping.pdf" target="_blank">RSS'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lenz_saxena_rss2013_deepgrasping.pdf" target="_blank">RSS'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_to_place_new_objects.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_placingnewobjects.pdf" target="_blank">IJRR'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/klingbeil-saxena-ng-opennewdoors.pdf" target="_blank">IROS 2010</a>.
+						</li>
+						<!--<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~ianlenz" target="_blank">Ian Lenz</a>, <a href="http://www.shikharsharma.com/" target="_blank">Shikhar Sharma</a>.
+						</li>-->
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/learninggrasp/" target="_blank">Dishwasher</a>, <a href="http://www.cs.cornell.edu/~asaxena/clutteredgrasping/" target="_blank">Cluttered (Barrett)</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>, <a href="http://pr.cs.cornell.edu/deepgrasping" target="_blank">project webpage</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> New York Times, Wired Magazine, NBC, ABC, BBC, CBS WBNG Action News, <a href="http://www.marketwatch.com/story/rethink-robotics-launches-baxter-research-robot-in-europe-as-demand-surges-among-us-universities-and-corporate-research-labs-2013-09-16" target="_blank">MarketWatch</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/dishwashergrasping.jpg" width="150">
+					<!--<img class="img-responsive" src="images/deepGrasp_thin.jpg" width="345">-->
+					<img class="img-responsive" src="images/robobarista.jpg" width="300">
+					<!--<img class="img-responsive" src="images/deepGrasp_features.jpg" width="150">-->
+					
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu/deepgrasping">Deep Multi-modal Embeddings for Robots: Grasping, Manipulation, Cooking Food, Opening Doors</a></h2>
+					<p>Deep Learning to predict robotic grasps, even for objects of types never seen before by the robot.  Enabled numerous robotic tasks such as unloading items from a dishwasher, clearing up a cluttered table, opening new doors, place objects in a fridge, and more.</p>
+						<!--Although a robot should be able to reason about how to grasp any object, even one it has not seen before, it can be difficult to design good features which allow it to do so. In this work, we use a deep neural network to <i>learn</i> these features instead, both avoiding the need to hand-engineer them, and improving the performance of our grasp detection system.</p>-->
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://pr.cs.cornell.edu/grasping/NIPS_LearningGrasp.pdf" target="_blank">NIPS'06</a>, <a href="http://pr.cs.cornell.edu/grasping/IJRR_saxena_etal_roboticgraspingofnovelobjects.pdf" target="_blank">IJRR'08</a>, <a href="http://pr.cs.cornell.edu/grasping/graspingpartialshape.pdf" target="_blank">AAAI'08a</a>, <a href="http://pr.cs.cornell.edu/grasping/jiang_rectanglerepresentation_fastgrasping.pdf" target="_blank">ICRA'11</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_hardware_agnostic_grasps.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lenz_saxena_rss2013_deepgrasping.pdf" target="_blank">RSS'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lenz_saxena_rss2013_deepgrasping.pdf" target="_blank">RSS'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_to_place_new_objects.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_placingnewobjects.pdf" target="_blank">IJRR'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/klingbeil-saxena-ng-opennewdoors.pdf" target="_blank">IROS 2010</a>.
+						</li>
+						<!--<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~ianlenz" target="_blank">Ian Lenz</a>, <a href="http://www.shikharsharma.com/" target="_blank">Shikhar Sharma</a>.
+						</li>-->
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/learninggrasp/" target="_blank">Dishwasher</a>, <a href="http://www.cs.cornell.edu/~asaxena/clutteredgrasping/" target="_blank">Cluttered (Barrett)</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>, <a href="http://pr.cs.cornell.edu/deepgrasping" target="_blank">project webpage</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> New York Times, Wired Magazine, NBC, ABC, BBC, CBS WBNG Action News, <a href="http://www.marketwatch.com/story/rethink-robotics-launches-baxter-research-robot-in-europe-as-demand-surges-among-us-universities-and-corporate-research-labs-2013-09-16" target="_blank">MarketWatch</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/main_traj.jpg" width="145">
+					<img class="img-responsive" src="images/room3d.jpg" width="190">
+					<!--<img class="img-responsive" src="images/object_affordances_activity.jpg" width="197">-->
+					
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu/anticipation">Generative AI Models for 3D Perception and Anticipating Human Activities</a></h2>
+					<p>Anticipating which activities will a human do next (and how) enables a robot to do better planning. We propose a generative model that captures the rich context of human structure, activities and how humans use objects. It generates a distribution over a large space of future human activities. </p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/koppula-saxena-learninggraphstructure-activities-icml13.pdf" target="_blank">ICML'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/anticipation_RSS_2013.pdf" target="_blank">RSS'13 (<span class="color-red">best student paper</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jianglimsaxena_icml12_arrangement.pdf" target="_blank">ICML'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_saxena_hallucinatinghumans_iser2012.pdf" target="_blank">ISER'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang-hallucinatinghumans-labeling3d-cvpr13.pdf" target="_blank">CVPR'13 (<span class="color-red">oral</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_saxena_rss13_ILCRF.pdf" target="_blank">RSS'13</a>.
+						</li>
+						<!--<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~hema" target="_blank">Hema Koppula</a>.
+						</li>-->
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://pr.cs.cornell.edu/anticipation">project webpage</a>
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> <a href="http://www.kurzweilai.net/teaching-a-robot-to-anticipate-human-actions" target="_blank">Kurzweil AI</a>, <a href="http://www.wired.com/gadgetlab/2013/05/robot-learns-to-pour-beer-by-predicting-your-future/" target="_blank">Wired</a>, <a href="http://www.theverge.com/2013/5/29/4375306/reactive-kinect-learning-robot-predicts-future" target="_blank">The Verge</a>, <a href="http://techland.time.com/2013/05/29/wish-granted-this-robot-knows-when-to-pour-you-a-brewski/" target="_blank">Time Magazine</a>, <a href="http://touch.latimes.com/#section/-1/article/p2p-76098817/" target="_blank">LA Times</a>, <a href="http://www.cbsnews.com/8301-205_162-57586654/robot-knows-when-to-pour-you-a-beer/" target="_blank">CBS News</a>, <a href="http://www.nbcnews.com/technology/robot-predicts-your-actions-so-it-can-help-or-pour-6C10105026" target="_blank">NBC News</a>, <a href="http://news.discovery.com/tech/robotics/smart-robots-130503.htm" target="_blank">Discovery News</a>, <a href="http://news.nationalgeographic.com/news/2013/05/130531-personal-robot-beer-microsoft-kinect-saxena-science/" target="_blank">National Geographic</a>, <a href="http://video.foxnews.com/v/2424159131001/robot-bartender-can-read-your-mind/">FOX News (Studio B),</a> <a href="http://www.thedailyshow.com/watch/wed-june-12-2013/back-in-black---future-technology">Daily Show.</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://pr.cs.cornell.edu/grasping">
+						<img class="img-responsive" src="images/dishwashergrasping.jpg" width="100">
+						<img class="img-responsive" src="images/clutteredgrasping.jpg" width="157">
+						<img class="img-responsive" src="images/openingnewdoorsteaser.jpg" width="79">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu">Personal Robots</a>: <a href="http://pr.cs.cornell.edu/grasping">Learning Robotic Grasps</a></h2>
+					<p>Learning algorithms to predict robotic grasps, even for objects of types never seen before by the robot.  Applied to tasks such as unloading items from a dishwasher, clearing up a cluttered table, opening new doors, etc.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://pr.cs.cornell.edu/grasping/NIPS_LearningGrasp.pdf" target="_blank">NIPS'06</a>, <a href="http://pr.cs.cornell.edu/grasping/IJRR_saxena_etal_roboticgraspingofnovelobjects.pdf" target="_blank">IJRR'08</a>, <a href="http://pr.cs.cornell.edu/grasping/graspingpartialshape.pdf" target="_blank">AAAI'08a</a>, <a href="http://pr.cs.cornell.edu/grasping/jiang_rectanglerepresentation_fastgrasping.pdf" target="_blank">ICRA'11</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_hardware_agnostic_grasps.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/lenz_saxena_rss2013_deepgrasping.pdf" target="_blank">RSS'13</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/learninggrasp/" target="_blank">Dishwasher</a>, <a href="http://www.cs.cornell.edu/~asaxena/clutteredgrasping/" target="_blank">Cluttered (Barrett)</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>.
+						</li>
+						<li>
+							<span class="color-green">Details:</span> <a href="http://stair.stanford.edu" target="_blank">STAIR</a>, <a href="http://pr.cs.cornell.edu" target="_blank">Personal Robotics</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> New York Times, Wired Magazine, NBC, ABC, BBC, CBS WBNG Action News.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+
+
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://pr.cs.cornell.edu/placingobjects">
+						<img class="img-responsive" src="images/placing_overview.jpg" width="143">
+						<img class="img-responsive" src="images/placing_fridge.jpg" width="199">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu">Personal Robots</a>: <a href="http://pr.cs.cornell.edu/placingobjects">Learning Object Placements</a></h2>
+					<p>Learning algorithms to predict robotic placements, even for objects of types never seen before by the robot. pplied to tasks such as arranging a cluttered room, loading items onto a dish-rack, or putting items in a fridge, etc.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/learning_to_place_new_objects.pdf" target="_blank">ICRA'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang_placingnewobjects.pdf" target="_blank">IJRR'12</a>.
+						</li>
+						<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~yunjiang" target="_blank">Yun Jiang</a>, Marcus Lim, Changxi Zheng.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://pr.cs.cornell.edu/placingobjects" target="_blank">project webpage</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> Newswise, Zee News, News Tonight, ACM Technews, Communications of the ACM, UPI, NDTV, CBS WBNG Action News.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+
+		
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://make3d.cs.cornell.edu">
+						<img class="img-responsive" src="images/make3dexample.jpg" width="206">
+						<img class="img-responsive" src="images/mountain_snapshot_small.jpg" width="136">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://make3d.cs.cornell.edu">Make3D</a>: Single Image Depth Perception</h2>
+					<p>Learning algorithms to predict depth and infer 3-d models, given just a <i>single still</i> image. Applications included creating immersive 3-d experience from users' photos, improving performance of stereovision, creating large-scale models from a few images, robot navigation, etc. Tens of thousands of users have converted their single photographs into 3D models.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/NIPS_LearningDepth.pdf" target="_blank">NIPS'05</a>, <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/saxena_ijcv07_learningdepth.pdf" target="_blank">IJCV'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/saxena_iccv_3drr07_learning3d.pdf" target="_blank">ICCV-3dRR'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/Saxena_depthperception_aaai08.pdf" target="_blank">AAAI-Nectar'08</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/saxena_make3d_learning3dstructure.pdf" target="_blank">IEEE-PAMI'08</a>, <a href="http://www.cs.cornell.edu/~asaxena/ccm/" target="_blank">NIPS'08</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/" target="_blank">2005</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d" target="_blank">2007</a>, <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/data.html" target="_blank">data</a>.
+						</li>
+						<li>
+							<span class="color-green">Online demo:</span> <a href="http://make3d.cs.cornell.edu" target="_blank">Make3D.cs.cornell.edu</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> <a href="media-page.html">New Scientist, Technology Review, Scientific Computing, NTT (Japan).</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/ccm/"><img src="images/ccpteaser.gif" width="97"></a>
+					<a href="http://www.cs.cornell.edu/~asaxena/ccm/"><img src="images/feccm.jpg" width="245"></a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://www.cs.cornell.edu/~asaxena/ccm/">Deep Cascaded Models: Holistic Scene Understanding</a></h2>
+					<p>Holistic scene understanding requires solving several tasks simultaneously, including object detection, scene categorization, labeling of meaningful regions, and 3-d reconstruction. We develop a learning method that couples these individual sub-tasks for improving performance in <i>each</i> of them.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/HeitzGouldSaxena-NIPS-2008.pdf" target="_blank">NIPS'08</a>, <a href="http://www.cs.cornell.edu/~asaxena/ccm/feccm_nips2010_saxena.pdf" target="_blank">NIPS'10</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/theta-mrf-saxena.pdf" target="_blank">NIPS'11</a>, <a href="http://arxiv.org/pdf/1110.5102.pdf" target="_blank">TPAMI'12</a>.
+						</li>
+						<li>
+							<span class="color-green">Related:</span> <a href="http://make3d.cs.cornell.edu">Make3D</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> New Scientist (May 24, 2011).
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/">
+						<img class="img-responsive" src="images/dooropeningteaser.jpg" width="200">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://stair.stanford.edu">STAIR:</a> <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/">Opening New Doors</a></h2>
+					<p>For a robot to practically deployed in home and office environments, they should be able to manipulate their environment to gain access to new spaces. We present learning algorithms to do so, thus making our robot the first one able to navigate anywhere in a new building by opening doors and elevators, even ones it has never seen before.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/openingnewdoors.pdf" target="_blank">RSS Manipulation workshop'08</a>, <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/klingbeil-saxena-ng-opennewdoors.pdf" target="_blank">IROS 2010</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/openingnewdoors/" target="_blank">Opening New Doors</a>.
+						</li>
+						<li>
+							<span class="color-green">Details:</span> <a href="http://stair.stanford.edu" target="_blank">STAIR</a>, <a href="http://pr.cs.cornell.edu" target="_blank">Personal Robotics</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="#">
+						<img class="img-responsive" src="images/transferfunction.jpg" width="102">
+						<img class="img-responsive" src="images/setup.jpg" width="240">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2>Sound Location from Single Microphone</h2>
+					<p>The ability to perform monaural (single-ear) localization is important to many animals; indeed, monaural cues are also the primary method by which humans decide if a sound comes from the front or back, as well as estimate its elevation. In this paper, we propose a machine learning approach to monaural localization, using only a single microphone and an "artificial pinna" (that distorts sound in a direction-dependent way).</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/monaural.pdf" target="_blank">ICRA 2009a</a>
+						</li>
+						<li>
+							<span class="color-green">Details:</span> <a href="">Project page</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/proximitygrasping/">
+						<img class="img-responsive" src="images/proximitysensorsteaser.jpg" width="170">
+						<img class="img-responsive" src="images/brownbowlgraspteaser.jpg" width="172">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://stair.stanford.edu">STAIR:</a> <a href="http://www.cs.cornell.edu/~asaxena/proximitygrasping/">Optical Proximity Sensors</a></h2>
+					<p>We propose novel optical proximity sensors for improving grasping. These sensors, mounted on fingertips, allow pre-touch pose estimation, and therefore allow for online grasp adjustments to an initial grasp point without the need for premature object contact or regrasping strategies.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/proximitygrasping/proximitygrasping.pdf" target="_blank">ICRA'09b</a>.
+						</li>
+						<li>
+							<span class="color-green">Details:</span> <a href="proximitygrasping/" target="_blank">Project page</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://pr.cs.cornell.edu/humanactivities">
+						<img class="img-responsive" src="images/memm.jpg" width="203">
+						<img class="img-responsive" src="images/robot_activity_response.jpg" width="138">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu/humanactivities">3D Scene Perception and Human Activities from Videos</a></h2>
+					<p>Being able to detect human activities is important for making personal assistant robots useful in performing assistive tasks. Our CAD dataset comprises twelve different activities (composed of several sub-activities) performed by four people in different environments, such as a kitchen, a living room, and office, etc. Tested on robots reactively responding to the detected activities. (<a href="http://www.cs.cornell.edu/~asaxena/humanactivities/data.php" target="_blank">Code + CAD dataset available</a>).</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> AAAI PAIR'11, <a href="http://www.cs.cornell.edu/~asaxena/papers/unstructured_human_activity_learning.pdf" target="_blank">ICRA'12</a>, GECCO'12, <a href="http://arxiv.org/pdf/1210.1207.pdf" target="_blank">IJRR'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/koppula-saxena-learninggraphstructure-activities-icml13.pdf" target="_blank">ICML'13</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/anticipation_RSS_2013.pdf" target="_blank">RSS'13 (<span class="color-red">best student paper</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/saxena_3dlabeling_nips2011.pdf" target="_blank">NIPS'11a</a>, TPAMI'12, NIPS'11b, <a href="http://www.cs.cornell.edu/~asaxena/papers/contextuallabeling3d_saxena_ijrr12.pdf" target="_blank">IJRR'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang-hallucinatinghumans-labeling3d-cvpr13.pdf" target="_blank">CVPR'13a (<span class="color-red">oral</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/rgbd-segmentation-3d-reasoning-cvpr13.pdf" target="_blank">CVPR'13b (<span class="color-red">oral</span>)</a>.
+						</li>
+						<!--<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~hema" target="_blank">Hema Koppula</a>, <a href="http://www.cs.cornell.edu/~jysung" target="_blank">Jaeyong Sung</a>, Rudhir Gupta.
+						</li>-->
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://pr.cs.cornell.edu/humanactivities" target="_blank">project webpage, with CAD-60 and CAD-120 dataset and code</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> E&amp;T Magazine, R&amp;D Magazine, <a href="http://www.gizmag.com/kinect-lets-robots-understand-activities/19151/" target="_blank">Gizmag</a>, GizmoWatch, myScience, WonderHowTo, <a href="http://www.geekosystem.com/robots-learning-human-behavior/" target="_blank">Geekosystem</a>, New Scientist (July 21).
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://pr.cs.cornell.edu/sceneunderstanding">
+						<img class="img-responsive" src="images/AARoomPredicted.jpg" width="133">
+						<img class="img-responsive" src="images/segmentation_stability.jpg" width="209">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://pr.cs.cornell.edu">Personal Robots</a>: <a href="http://pr.cs.cornell.edu/sceneunderstanding">3D Scene Understanding</a></h2>
+					<p>Learning algorithms to understand the 3D structure of the scenes.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/saxena_3dlabeling_nips2011.pdf" target="_blank">NIPS'11a</a>, TPAMI'12, NIPS'11b, <a href="http://www.cs.cornell.edu/~asaxena/papers/contextuallabeling3d_saxena_ijrr12.pdf" target="_blank">IJRR'12</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/jiang-hallucinatinghumans-labeling3d-cvpr13.pdf" target="_blank">CVPR'13a (<span class="color-red">oral</span>)</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/rgbd-segmentation-3d-reasoning-cvpr13.pdf" target="_blank">CVPR'13b (<span class="color-red">oral</span>)</a>.
+						</li>
+						<li>
+							<span class="color-green">Students:</span> <a href="http://www.cs.cornell.edu/~aa755" target="_blank">Abhishek Anand</a>, <a href="http://www.cs.cornell.edu/~hema" target="_blank">Hema Koppula</a>, Congcong Li.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://pr.cs.cornell.edu/sceneunderstanding" target="_blank">project webpage</a>.
+						</li>
+						<li>
+							<span class="color-green">Popular Press:</span> New Scientist (July 21).
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/robotdatacollection/">
+						<img class="img-responsive" src="images/datacollectionteaser.jpg" width="240">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://www.cs.cornell.edu/~asaxena/robotdatacollection/">Sim2Real: Large-scale AI model training with synthetic datasets for Robots</a></h2>
+					<p>The issue of what data is there to learn from is at the heart of all learning algorithms---often even an inferior learning algorithm will outperform a superior one, if it is given more data to learn from.  We proposed a novel and practical solution to the dataset collection problem; we use AI models to generate and synthesize a large training set based on rare, real-world examples.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/robotdatacollection/stairdatacollection.pdf" target="_blank">AAAI'08</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/robotdatacollection/" target="_blank">here</a>.
+						</li>
+						<li>
+							<span class="color-green">Video:</span> <a href="http://www.cs.cornell.edu/~asaxena/robotdatacollection/" target="_blank">coming soon</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<div class="responsive-video">
+						<iframe width="267" height="200" src="http://www.youtube.com/embed/CR3tQmxrPo8?rel=0" frameborder="0" allowfullscreen></iframe>
+					</div>
+					<div class="responsive-video">
+						<object><param name="movie" value="http://www.youtube.com/v/eNyXwC5YUsc&hl=en_US&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/eNyXwC5YUsc&hl=en_US&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true"></embed></object>
+					</div>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://www.zunavision.com" target="_blank">Zunavision</a></h2>
+					<p>We developed algorithms to automatically modify videos by adding textures in them.  Our algorithms perform robust tracking, occlusion inference, and color correction to make the texture look part of the original scene.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Details:</span> <a href="http://www.zunavision.com" target="_blank">Project page</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/rccar/">
+						<img class="img-responsive" src="images/car_small.jpg" width="196">
+						<img class="img-responsive" src="images/carviewteaser.jpg" width="146">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2>Visual Navigation: <a href="http://www.cs.cornell.edu/~asaxena/rccar/">High speed obstacle avoidance</a></h2>
+					<p>Use monocular depth perception and reinforcement learning techniques to drive a small rc-car at high speeds in unstructured environments.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/rccar/ICML_ObstacleAvoidance.pdf" target="_blank">ICML'05</a>, <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/saxena_ijcv07_learningdepth.pdf" target="_blank">IJCV'07</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/rccar/" target="_blank">here</a>.
+						</li>
+						<li>
+							<span class="color-green">Video:</span> <a href="http://www.youtube.com/watch?v=UZ7_ED9g4FY" target="_blank">Youtube</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/largescalemodelteaser.jpg">
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://make3d.stanford.edu">Make3D</a> extension: Large Scale Models from Sparse View</h2>
+					<p>Create 3-d models of large environments, given only a small number of (possibly) non-overlapping images. This technique integrates Structure from Motion (SFM) techniques with Make3D's single image depth perception algorithms.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/DepthEstimation_Saxena_IJCAI.pdf" target="_blank">IJCAI'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/saxena_iccv_vrml07_multiview_monovision.pdf" target="_blank">ICCV-VRML'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/Saxena_depthperception_aaai08.pdf" target="_blank">AAAI-Nectar'08</a>, <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/saxena_make3d_learning3dstructure.pdf" target="_blank">IEEE-PAMI</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Results:</span> <a href="http://www.cs.cornell.edu/~asaxena/reconstruction3d/ResultsMultiView2007" target="_blank">here</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/rccar/">
+						<img class="img-responsive" src="images/stereoresultsteaser.jpg">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://www.cs.cornell.edu/~asaxena/learningdepth/">Improving Stereovision using monocular cues</a></h2>
+					<p>Stereovision is fundamentally limited by the baseline distance between the two cameras. I.e., the depth estimates tend to be inaccurate when the distances considered are large.  We believe that monocular visual cues give largely orthogonal, and therefore complementary, types of information about depth. We propose a method to incorporate monocular cues to stereo (triangulation) cues to obtain significantly more accurate depth estimates than is possible with either alone.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/DepthEstimation_Saxena_IJCAI.pdf" target="_blank">IJCAI'07</a>, <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/saxena_ijcv07_learningdepth.pdf" target="_blank">IJCV'07</a>.
+						</li>
+						<li>
+							<span class="color-green">Research/Code/Data:</span> <a href="http://www.cs.cornell.edu/~asaxena/learningdepth/" target="_blank">here</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<a href="http://www.cs.cornell.edu/~asaxena/mouse6dof/">
+						<img class="img-responsive" src="images/mouse6dof.jpg">
+					</a>
+				</div>
+				<div class="col-md-8">
+					<h2><a href="http://www.cs.cornell.edu/~asaxena/rccar/">6-D wireless sourceless mouse</a></h2>
+					<p>This device uses accelerometers and gyrometers to estimate its 3-d location and 3-d orientation. This device can be used, for example, to conveniently navigate in a 3-d virtual world.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/mouse6dof/saxena_lncs_mouse6dof.pdf" target="_blank">LNCS-KES'05</a>.
+						</li>
+						<li>
+							<span class="color-green">Research page:</span> <a href="http://www.cs.cornell.edu/~asaxena/mouse6dof/" target="_blank">here</a>.
+						</li>
+						<li>
+							<span class="color-green">Video:</span> <a href="http://www.cs.cornell.edu/~asaxena/mouse6dof/mouse6dof.wmv" target="_blank">wmv</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		
+		
+		<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/LL_Isomap.jpg">
+				</div>
+				<div class="col-md-8">
+					<h2>Noise tolerant Embeddings with Locally Linear Isomaps</h2>
+					<p>Isomaps (for non-linear dimensionality reduction) suffer from the problem of short-circuiting, which occurs when the neighborhood distance is larger than the distance between the folds in the manifolds. We proposed a new variant of Isomap algorithm based on local linear properties of manifolds to increase its robustness to short-circuiting.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/LNCS_LLIsomap.pdf" target="_blank">Int'l Conf NIP'05</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/faceexpression.jpg" width="128">
+					<img class="img-responsive" src="images/handgesture.jpg" width="214">
+				</div>
+				<div class="col-md-8">
+					<h2>Expression/Gesture Recognition</h2>
+					<p>Infer facial expressions (e.g., smile, surprise, disgust, etc.) given an image of a face.  This algorithm builds a sparse geometric model of face, and uses the parameters of the geometric model as features in a learning algorithm.  Reasonably robust to partial occlusions.  In a similar project, we use a web camera to track the hand and to infer the hand gestures for controlling a simple computer GUI. (No other equipment such as gloves were needed.)</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/icsci2004_facial.pdf" target="_blank">ICONIP'04</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/conductingbiopolymer.jpg" width="210">
+				</div>
+				<div class="col-md-8">
+					<h2>Converting insulator polystyrene to moderately conducting polymer</h2>
+					<p>We described a simple, bioinspired approach for the conversion of an insulator, polystyrene, to a moderately conducting polymer by introducing adenine nucleobases.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/33_740.pdf" target="_blank">Chemistry Letters'04</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<!--<div class="funny-boxes funny-boxes-custom funny-boxes-top-green">
+			<div class="row">
+				<div class="col-md-4 funny-boxes-img">
+					<img class="img-responsive" src="images/elifebeltteaser.gif" width="345">
+					<img class="img-responsive" src="images/elifebeltteaser2.gif" width="345">
+				</div>
+				<div class="col-md-8">
+					<h2>ELifebelt: Wristworn device to save a person from electric shock</h2>
+					<p>We developed a electronic device that when worn as a wrist-watch protects the person from electric shocks.  It monitors the skin potentials continuously and trips the power circuit wirelessly to save the person's life.</p>
+					<ul class="list-unstyled">
+						<li>
+							<span class="color-green">Selected Papers:</span> <a href="http://www.cs.cornell.edu/~asaxena/papers/ShockProtection_Saxena.pdf" target="_blank">NPSC'04</a>, <a href="http://www.cs.cornell.edu/~asaxena/papers/IEEEPD-shock.pdf" target="_blank">Extended version</a>.
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>-->
+		<p><b>Other projects</b> See <a href="publications-page.html">publications</a> page for more.</p>
+	</div>
+	<!--=== Projects block ===-->
+	<!--=== Footer Version 2 ===-->
+	<div class="footer-v2">
+		<div class="footer">
+			<div class="container">
+				<div class="row">
+					<!-- Link List -->
+					<div class="col-md-2 col-sm-4">
+						<div class="headline"><h2>Useful Links</h2></div>
+						<ul class="list-unstyled link-list">
+							<li><a href="index.html">Homepage</a></li>
+							<li><a href="publications-page.html">Publications</a></li>
+							<li><a href="projects-page.html">Projects</a></li>
+							<li><a href="media-page.html">Press</a></li>
+							<!--<li><a href="bio-page.html">Bio</a></li>
+							<li><a href="news-page.html">Lab News</a></li>-->
+						</ul>
+					</div>
+					<div class="col-md-3 col-md-offset-2 col-sm-4">
+						<div class="headline"><h2>Research</h2></div>
+						<ul class="list-unstyled link-list">
+							<li><a href="large-robot-model.html">Large Scale Robot Models</a></li>
+							<li><a href="http://pr.cs.cornell.edu" target="_blank" >3D Perception &amp; Manipulation</a></li>
+							<li><a href="http://make3d.cs.cornell.edu" target="_blank" >Make3D</a></li>
+							<li><a href="http://mav.cs.cornell.edu" target="_blank" >Aerial Robots</a></li>
+							<li><a href="http://pr.cs.cornell.edu" target="_blank" >Robot Learning</a></li>
+						</ul>
+					</div>
+					<!-- End Link List -->
+					<!-- Address -->
+					<div class="col-md-3 map-img col-md-offset-2 col-sm-4">
+						<div class="headline"><h2>Contact</h2></div>
+						<address>
+							Gates Building 138, <br />
+							353 Serra Mall, Stanford, CA.<br>
+							asaxena at <a href="http://www.cs.stanford.edu/">cs.stanford.edu</a>
+						</address>
+					</div>
+					<!-- End Address -->
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--=== End Footer Version 2 ===-->
+</div><!--/End Wrapepr-->
+<!-- JS Global Compulsory -->
+<script type="text/javascript" src="assets/plugins/jquery/jquery.min.js"></script>
+<script type="text/javascript" src="assets/plugins/jquery/jquery-migrate.min.js"></script>
+<script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<!-- JS Implementing Plugins -->
+<script type="text/javascript" src="assets/plugins/back-to-top.js"></script>
+<script type="text/javascript" src="assets/plugins/circles-master/circles.js"></script>
+<script type="text/javascript" src="assets/plugins/jquery.mixitup.min.js"></script>
+<!-- JS Customization -->
+<script type="text/javascript" src="assets/js/custom.js"></script>
+<!-- JS Page Level -->
+<script type="text/javascript" src="assets/js/app.js"></script>
+<script type="text/javascript" src="assets/js/pages/page_portfolio.js"></script>
+<script type="text/javascript">
+	jQuery(document).ready(function() {
+		App.init();
+		//PortfolioPage.init();
+		//CirclesMaster.initCirclesMaster1();
+	});
+</script>
+<!--[if lt IE 9]>
+	<script src="assets/plugins/respond.js"></script>
+	<script src="assets/plugins/html5shiv.js"></script>
+	<script src="assets/js/plugins/placeholder-IE-fixes.js"></script>
+<![endif]-->
+</body>
+</html>

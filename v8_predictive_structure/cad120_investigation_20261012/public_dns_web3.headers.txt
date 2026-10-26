@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Access-Control-Allow-Origin: *
+Date: Mon, 12 Oct 2026 03:00:49 GMT
+Expires: Mon, 12 Oct 2026 03:00:49 GMT
+Cache-Control: private, max-age=1800
+Content-Type: application/json; charset=UTF-8
+Server: HTTP server (unknown)
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Accept-Ranges: none
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+

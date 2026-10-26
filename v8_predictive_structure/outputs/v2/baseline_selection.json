@@ -1,0 +1,16 @@
+{
+  "selected": "v7_refit",
+  "development_recording_brier": {
+    "current_region": 0.4396553215787494,
+    "global_prior": 0.7529691995486727,
+    "markov_duration": 0.47142833687608166,
+    "v7_frozen": 0.510808720777741,
+    "v7_refit": 0.4226587532341416,
+    "pca_kmeans": 0.422990544051472,
+    "online_lda": 0.4410436431298271,
+    "gamma_gwr": 0.4426952344331654
+  },
+  "selection_metric": "h16 grid recording-macro Brier; all five seeds",
+  "chosen_utc": "2026-10-11T17:22:08.114799+00:00",
+  "protocol_sha256": "615dcf30ea4ae32c2be75b461b3ef07bde0b84f2b3e263d4d3fcf1f1b116e20e"
+}

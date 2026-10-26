@@ -1,0 +1,139 @@
+{
+  "cohort": {
+    "original_clips": 493,
+    "original_recordings": 210,
+    "original_frames": 67486,
+    "unknown_frames": 0,
+    "none_frames": 33667,
+    "negative_timestamp_steps": 4579,
+    "zero_timestamp_steps": 717,
+    "eligible_clips": 475,
+    "excluded_clips": [
+      "vid17",
+      "vid46",
+      "vid61",
+      "vid67",
+      "vid70",
+      "vid134",
+      "vid137",
+      "vid160",
+      "vid169",
+      "vid205",
+      "vid206",
+      "vid214",
+      "vid243",
+      "vid256",
+      "vid306",
+      "vid329",
+      "vid337",
+      "vid341"
+    ],
+    "split_recordings": {
+      "audit": 12,
+      "anchor": 16,
+      "train": 91,
+      "test": 91
+    },
+    "test_stream_eligible_recordings": 86,
+    "test_primary_eligible_recordings": 81,
+    "test_recordings_without_eligible_window": [
+      "2016-04-07/11:12:31_29f6761d-df3a-53ec-ba80-efd03ba65cce",
+      "2016-04-08/13:18:04_7d6c0af6-7e27-51a2-b263-79eddea35809",
+      "2016-04-08/13:22:48_4c3ea705-d6e2-5971-a799-c7dbfc8c5d81",
+      "2016-04-08/14:10:39_8d09928f-d319-5dec-8ca4-c7e433de3562",
+      "2016-04-11/13:43:27_5c2574fd-fa70-5820-a31c-f5c311f37fa2"
+    ],
+    "test_recordings_without_primary_window": [
+      "2016-04-07/11:12:31_29f6761d-df3a-53ec-ba80-efd03ba65cce",
+      "2016-04-07/13:00:59_6048fdb8-7835-5484-b004-a7f3180e4ba4",
+      "2016-04-08/12:57:06_e3387f0f-330a-5db7-b6a3-6b718029bb4a",
+      "2016-04-08/13:18:04_7d6c0af6-7e27-51a2-b263-79eddea35809",
+      "2016-04-08/13:22:48_4c3ea705-d6e2-5971-a799-c7dbfc8c5d81",
+      "2016-04-08/14:10:39_8d09928f-d319-5dec-8ca4-c7e433de3562",
+      "2016-04-11/10:45:40_dd17af7c-5a2f-5077-b2d0-290c513690a0",
+      "2016-04-11/13:43:27_5c2574fd-fa70-5820-a31c-f5c311f37fa2",
+      "2016-04-11/13:43:28_7ce1b5a5-877d-5b54-bafc-affa87ccabbe",
+      "2016-04-11/15:55:05_ca5ed90d-d9af-5671-a762-b639784df60e"
+    ],
+    "exclusion_reason": "No complete forecast horizon at requested cuts in supplied segmented clip; no unknown-hand frames found by finite/depth>0 test.",
+    "target_masks": [
+      {
+        "horizon": 16,
+        "tag": "grid",
+        "windows": 2397,
+        "clips": 147,
+        "recordings": 81,
+        "valid_target_frames_with_overlap": 38352,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 16,
+        "tag": "prefix_0.25",
+        "windows": 162,
+        "clips": 162,
+        "recordings": 86,
+        "valid_target_frames_with_overlap": 2592,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 16,
+        "tag": "prefix_0.5",
+        "windows": 148,
+        "clips": 148,
+        "recordings": 82,
+        "valid_target_frames_with_overlap": 2368,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 16,
+        "tag": "prefix_0.75",
+        "windows": 94,
+        "clips": 94,
+        "recordings": 65,
+        "valid_target_frames_with_overlap": 1504,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 32,
+        "tag": "grid",
+        "windows": 2127,
+        "clips": 109,
+        "recordings": 71,
+        "valid_target_frames_with_overlap": 68064,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 32,
+        "tag": "prefix_0.25",
+        "windows": 122,
+        "clips": 122,
+        "recordings": 74,
+        "valid_target_frames_with_overlap": 3904,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 32,
+        "tag": "prefix_0.5",
+        "windows": 91,
+        "clips": 91,
+        "recordings": 64,
+        "valid_target_frames_with_overlap": 2912,
+        "unknown_target_frames": 0
+      },
+      {
+        "horizon": 32,
+        "tag": "prefix_0.75",
+        "windows": 51,
+        "clips": 51,
+        "recordings": 45,
+        "valid_target_frames_with_overlap": 1632,
+        "unknown_target_frames": 0
+      }
+    ]
+  },
+  "gate_reasons": {
+    "future_brier_gain_below_0.005": 32,
+    "insufficient_future_recordings": 25,
+    "accepted_gain_and_preservation_passed": 33
+  }
+}

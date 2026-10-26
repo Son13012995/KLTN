@@ -1,0 +1,4297 @@
+{
+  "created_utc": "2026-10-12T02:48:07.106777+00:00",
+  "files": [
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\BAO_CAO_V8.md",
+      "bytes": 25926,
+      "sha256": "9c13d7f87c4e1be709e1c2fa75e347c1ca977999c8a6c1cf0dae6ac8687a1b86"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\dist\\data-app-build.json",
+      "bytes": 592,
+      "sha256": "51b7c02a7a53e1e257091d58be959c3b20a49df7b962d29c49fdaf9eef64953e"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\dist\\index.html",
+      "bytes": 2876999,
+      "sha256": "483401e4a562507df48eb2e08c392aff69e3f4c1dfd1d85529cfc09d71043272"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\dist\\snapshot.d8cb99a757fb4bacde753fdc004087216246aa92bacbb76cf04adb4fe4068aa7.json",
+      "bytes": 40191,
+      "sha256": "d8cb99a757fb4bacde753fdc004087216246aa92bacbb76cf04adb4fe4068aa7"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\src\\content\\report\\narrative.json",
+      "bytes": 26417,
+      "sha256": "4501e1c75db8bdd980d5981048318acf114f019447cf6740b716c3b1462cda16"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\src\\content\\report\\report.css",
+      "bytes": 9807,
+      "sha256": "6637463a1dfba02141b68b71ce0c17f890c03e589855d3229361b7d564243c87"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\src\\content\\report\\ReportContent.jsx",
+      "bytes": 4341,
+      "sha256": "ebd7f67728ebcdc058e75049086b604acece38980a43e52274c6b570f4a17b14"
+    },
+    {
+      "path": "D:\\KLTN\\BAO_CAO_CHO_CO\\09_V8\\report-app\\src\\data.json",
+      "bytes": 40191,
+      "sha256": "d8cb99a757fb4bacde753fdc004087216246aa92bacbb76cf04adb4fe4068aa7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\build_report.py",
+      "bytes": 26281,
+      "sha256": "7e27c9f66e1c1920c3942e5ab4a6a840bc14cc221e6670d218870ea0cac02212"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\cache\\data_manifest.json",
+      "bytes": 202446,
+      "sha256": "9f8e60f7f89b1867c34be0f95763169176eea39bf5ff1cdf2b5217e962138b21"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\clip_clustering.py",
+      "bytes": 3493,
+      "sha256": "ec6e7a2d77d5b8b01bcee831a43b6df17b46044d983bba296251953c1e550cef"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\common.py",
+      "bytes": 734,
+      "sha256": "99fe5f6e245bb1fe2f610702320c2d18ea3925c010b5fb2c761810c7ab9a5fed"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\data.py",
+      "bytes": 6571,
+      "sha256": "0375a8b10cbeab796799b6c97cf99771a82908597a8800d8b2314c643143f744"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\diagnostics.py",
+      "bytes": 4377,
+      "sha256": "94c5416e19a2c873926ce8b9ac55f7f54ac9096dd66286668a3591bed01f8897"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\evaluate.py",
+      "bytes": 11451,
+      "sha256": "7b0a87eedaafd13cc7fcb45a781c00975f53e35bb3bc0aa79c1f436f96c9740f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\finalize.py",
+      "bytes": 3438,
+      "sha256": "bbfa889544637de909d614a849f66b116aabac72af1242e29c8f03244b57c372"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\graphlets.py",
+      "bytes": 1895,
+      "sha256": "90b5c83dff2d77a906bc977d945f309f6f4497a86198400d169519c5b6b10222"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\instrument.py",
+      "bytes": 4967,
+      "sha256": "a4c54576a69d5696b4b8ed4a1998bb3690919f03bd42ed3a80ad5ea3a5ad8929"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\integrity_test_log.txt",
+      "bytes": 1048,
+      "sha256": "819486d7c7c5a557e774d40dea0a402fb6ed238e9432c1cbb71b872f3fe1b14c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\models.py",
+      "bytes": 16002,
+      "sha256": "6c3ede29f7f03a5dcbd2f56b9258a584a6a6a8c744efe739393219da9b92ce9e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\all_summaries.json",
+      "bytes": 86681,
+      "sha256": "704f020303776c08c39b5546e20dd7ab4f826bf974ac2b311bdc72ebb2d14539"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\baseline_selection.json",
+      "bytes": 607,
+      "sha256": "2f0722615d6c138b650f7fdffa703bd843876f45a5240123282539330e614282"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\cohort_audit.json",
+      "bytes": 3701,
+      "sha256": "bcffe4863e7939780770727792bfaaf85afafb7936eaaddad55fa97f88fb567d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\comparisons.csv",
+      "bytes": 1911,
+      "sha256": "2c8251956f38fc6a3b1280944eb154632d4e290f59f02b341c202ec0b83d7f1a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "bcff7a2a06dd65d5a322a425dc363cb022852ce8bfd8db75fef47642bb6b11e8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_101\\predictions.jsonl.gz",
+      "bytes": 99926,
+      "sha256": "0583b52d675510892ae5fa4c172aff1f85f45f9ff648a210871f34913cfcf00b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_101\\summary.json",
+      "bytes": 565,
+      "sha256": "f39b5a04d706c0fe40a2166fb82b5afcade1dd50aa13ad9d1b94e43b977cab54"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "bcff7a2a06dd65d5a322a425dc363cb022852ce8bfd8db75fef47642bb6b11e8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_102\\predictions.jsonl.gz",
+      "bytes": 99926,
+      "sha256": "5ed3a92cf6401446c2a2afae7b3b50a1f737aee9c9d20b01af665134ed424e5b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_102\\summary.json",
+      "bytes": 565,
+      "sha256": "bfc454475ecf07509fcab4245c8145140b661c2ea53bc4d9add100549138fe94"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "bcff7a2a06dd65d5a322a425dc363cb022852ce8bfd8db75fef47642bb6b11e8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_103\\predictions.jsonl.gz",
+      "bytes": 99927,
+      "sha256": "b7637c29dcf60258276e84397c53903f52ce06e965278db6b088f9f1243c738c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_103\\summary.json",
+      "bytes": 567,
+      "sha256": "264ece6c690d810dc62ae44109a6f176273e770a27e7315200cba7b573f8cf31"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "aa40c24efbeebd462415634c41786bc51f385a8be920bac8a2b802eb9c93306e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_104\\predictions.jsonl.gz",
+      "bytes": 99933,
+      "sha256": "1d5dde13f27bc459b2038dca7348e7ae04f31dee9590d389c7a600b32fbaf33f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_104\\summary.json",
+      "bytes": 565,
+      "sha256": "689ea8999585e7079a08e418b5c309fbe93f8313773050218ccbdf43bffc6cee"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b8b053c8ff449c9e9bea82e6664a37e0d1db5c0957a5d9d0e03e16cd9b37b642"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_105\\predictions.jsonl.gz",
+      "bytes": 99927,
+      "sha256": "2c022ef7f9746081f4f715d7ee53d5b8e3152ad5f31e1f83d98bdfad4515356e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_105\\summary.json",
+      "bytes": 566,
+      "sha256": "e11127ccc1cb57b5f7a778c82660940fc824843a96d218fca48b0d75a98d137b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\current_region_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "eab1c862a60ae2acee3144d1f89593ae99717c24f8d02809f4a5b5345b46efba"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\checkpoint.pkl",
+      "bytes": 28207571,
+      "sha256": "1c0ad9ad641b4986519f8ad6e675c4d77299d90fbd9c016c3040244630ac2225"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\predictions.jsonl.gz",
+      "bytes": 374445,
+      "sha256": "28368ec64af5fe94b8ee2bc012d4467a958eb4ec568fb08791d1c0ca731d1f5d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\summary.json",
+      "bytes": 562,
+      "sha256": "c6ae11d9a83d5b046f41922d6f8e656275369285cf811d67d1a92b13cc30e63d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_101\\updates.json",
+      "bytes": 2046,
+      "sha256": "78f08195ed6f01bd29ba574cbfdf9083baf6c5784722e71c17b76d1bb0141fd5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "0e18312ad7d3aaa942dda5af1525cce3453d5838c7e6a904c9635ba2b5162b8a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\checkpoint.pkl",
+      "bytes": 28230214,
+      "sha256": "9a7853254419ee4b67c520b2c6fb2a148f22898ae097e8628e953a4e885d41fc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\predictions.jsonl.gz",
+      "bytes": 376741,
+      "sha256": "44c56850da85dfddc1dc4d38b9804d292d82b826754c161091ab60e937fbc744"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\summary.json",
+      "bytes": 559,
+      "sha256": "f461027740de4d41dda1bbbe14a380a96059a15679c9622a25d142bb7afd7f2b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_102\\updates.json",
+      "bytes": 2046,
+      "sha256": "208d19fe89e099ba7e00d35749ff2cf1c2bff0c58b5e0a8dc85aae99df37ab66"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "d7451314481733a79717e11fa9b0e01f782b50bf0840f5de4a79909ea53c43c6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\checkpoint.pkl",
+      "bytes": 28127027,
+      "sha256": "2c5881a5b0cc7ffc434f48b8c4294008b9797979f4b5d6dfb2d81e67fb65bc40"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\predictions.jsonl.gz",
+      "bytes": 373450,
+      "sha256": "d8727db68126804670f3a0fe3e7d1515486dd38dc8e9ca640c94003c137c29cf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\summary.json",
+      "bytes": 560,
+      "sha256": "64fcd1a44241792712269298989a11ba3eaadcd6e42e522cacd4c6fff7ce5b50"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_103\\updates.json",
+      "bytes": 2046,
+      "sha256": "65e1cc4b65fe5e352a2229050941dfa5532debc491ab7e1f6f0e7a399d7ed27d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "6dd3dfa594c73768572195bad22068aa42b98b4bfab2e5718024578b9d6e8b42"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\checkpoint.pkl",
+      "bytes": 28165676,
+      "sha256": "4f9aa2c06b4d4699059c55d9950b42640250306741af0d6feeffaae84d088022"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\predictions.jsonl.gz",
+      "bytes": 376843,
+      "sha256": "ae4b39841d9ef461c342f134b04bdc4db27d8ed2c25f2d136114fa5ae880562f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\summary.json",
+      "bytes": 562,
+      "sha256": "8d0e9933e14ba50ddd9083c4f2c2cfe04bd7b0ee40b8e97c8ec4c88721ef0d16"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_104\\updates.json",
+      "bytes": 2046,
+      "sha256": "65e1cc4b65fe5e352a2229050941dfa5532debc491ab7e1f6f0e7a399d7ed27d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "64e955598a90fe402f04f4758fb5bef3863f6de4c3aaf5253f71c0f8c832a06e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\checkpoint.pkl",
+      "bytes": 28187500,
+      "sha256": "4c5c966da3ed491c5feef5c45e2c37b87f762e91cb80d6208cd229f6f9c5f194"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\predictions.jsonl.gz",
+      "bytes": 370219,
+      "sha256": "1cdc5bc8ec66265d6cf603c1bd05e478a68bd025b21680c7ceece24ca5746118"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\summary.json",
+      "bytes": 562,
+      "sha256": "074e7268a3d275a4facb237b8c277d3fdf32c358302d30421306603e083cdfdc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\decoder_only_105\\updates.json",
+      "bytes": 2046,
+      "sha256": "141d9b825d6793e80d4eaa7d16a297671bcac9842eb8f2a60d1de19f907b83ab"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "252e4ab2b1853a46af455ea4a4ec4cc340e432cd885d083800f864b53dd74203"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\checkpoint.pkl",
+      "bytes": 28252750,
+      "sha256": "dd5b81e00e223d8797c1204d66966534a90d5f1f0c326b9886de2356a5e0f355"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\predictions.jsonl.gz",
+      "bytes": 387434,
+      "sha256": "02d9602542ff6837cb12bd1da9131569ed3269bc2a8882c416bbf38716e0c991"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\summary.json",
+      "bytes": 555,
+      "sha256": "a3a8b2ef66130d64f7879355c43c1ead7b6c30c44770d7726688e15671c4e461"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_101\\updates.json",
+      "bytes": 2046,
+      "sha256": "f1ff3746ccf14b49a68a20fde5c82663315fe86af79795e4d5831c3042c5d3f4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4159c7a5d3b5f90c4f788fac33c8adb82cd8c59c52a573d186b88b914a830d2c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\checkpoint.pkl",
+      "bytes": 28290409,
+      "sha256": "b128457aa2930fba3f2be68b21b57feb5e8578ec22978e59906b89f4adbb7758"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\predictions.jsonl.gz",
+      "bytes": 388263,
+      "sha256": "9d5cce228c798a90c1053b9fb3bfe054e09b6af4afaa47c3c90d630f5995be7c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\summary.json",
+      "bytes": 553,
+      "sha256": "bfb7ca978031e7b5789b06a23536eb7d3051ee8fc2281a4f4b399a8d250e7c20"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_102\\updates.json",
+      "bytes": 2046,
+      "sha256": "644e90ec8fffb89409bd9ba13168c38e4c93de77d30e58988443753819fee764"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "dcf4c664e86ec772df4e9229bb5c94be0ca85bb154cf43e3c2d96188e66d1fb7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\checkpoint.pkl",
+      "bytes": 28177039,
+      "sha256": "027da59a792eabeee80effe60a4506c262d14b064ccbd9607cf5113a0d57d8ee"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\predictions.jsonl.gz",
+      "bytes": 388809,
+      "sha256": "3738acfaa8f4a69f12a27b84f8a811f1b1f146dd9c8745859c0d29376e912deb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\summary.json",
+      "bytes": 556,
+      "sha256": "5e60f79fe03eab50b915c4203d25c00f626eae88792aebb2e0de0ed48349e300"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_103\\updates.json",
+      "bytes": 2046,
+      "sha256": "cd6e09fc23f729e3dc97e69771f92d5d796d72d7bb9f95f2320fba3c65e11973"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5c9525d637499dcf553f2a7e377f3544f470ded98f87988be80e9c37c891e4c2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\checkpoint.pkl",
+      "bytes": 28200928,
+      "sha256": "ff2035113363345b0146d33b3e29e56ae40d068d7daf23e913ade2a65d1b8949"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\predictions.jsonl.gz",
+      "bytes": 387526,
+      "sha256": "4bc1ee5c9382fa70c3d64efb835e5fe7f54652b5d317c98c553361bf63f9ed30"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\summary.json",
+      "bytes": 554,
+      "sha256": "68c9b98be255822fd94d04ea306c491af53f897918f032fd8a392573240b10ec"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_104\\updates.json",
+      "bytes": 2046,
+      "sha256": "0a9eb51e053bbf493434d63f8ae81ad27802b0d33aebf5fc8be85f40f2981f41"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "6cb4b137e88490b6d1468bfc903e5956d7f8e57f1e31806e06060e0aeb3c17ad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\checkpoint.pkl",
+      "bytes": 28235857,
+      "sha256": "21b6836a9e3207010c59aaa1fa2b74f45b7d10717478d1d1bfad7c9c0b0e3969"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\predictions.jsonl.gz",
+      "bytes": 398268,
+      "sha256": "9aaba73cdc0df3388b837dbd2c980996dedb9bf12d43f5620d0f431050890333"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\summary.json",
+      "bytes": 554,
+      "sha256": "9b0a430b378648f0a3fac6978498952163bb6578ec8fa31312f8348275552a92"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\gamma_gwr_105\\updates.json",
+      "bytes": 2046,
+      "sha256": "40a58afef8320d6b7cddddb1fc5ab164e383e4dd967fe01bda0c2985e1987bc8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c5fe608d4031d0d95cd98f553514e8c5f02355a20bf7201ab7e2a63bcf275cf4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_101\\predictions.jsonl.gz",
+      "bytes": 134935,
+      "sha256": "cd63f522a887baac08e470ce9a5480c92aabe210314275f63614c8eacf99d046"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_101\\summary.json",
+      "bytes": 565,
+      "sha256": "f0fbb291824d0cd83099de08585892d22e4d6f3f782c6a47c0393ea82b4da6ab"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c5fe608d4031d0d95cd98f553514e8c5f02355a20bf7201ab7e2a63bcf275cf4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_102\\predictions.jsonl.gz",
+      "bytes": 134146,
+      "sha256": "92b2096bd50a1787badb47af8713eae6a5083611169442d28e046cb03c47fec7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_102\\summary.json",
+      "bytes": 563,
+      "sha256": "2a1d6bfdd633f874b2fa16e29f0d2b37af5f49165f2a0c08fd3ef7fd53ad8987"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c5fe608d4031d0d95cd98f553514e8c5f02355a20bf7201ab7e2a63bcf275cf4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_103\\predictions.jsonl.gz",
+      "bytes": 134875,
+      "sha256": "36e658fb02fc038ac9590109978cc6a3a431b939635469e0df4ad8b3b9e0c6e7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_103\\summary.json",
+      "bytes": 562,
+      "sha256": "ab32855541a5f71989d1db86ba1047351cf48472e7e4ef39a8bee0e9e867756e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b8b053c8ff449c9e9bea82e6664a37e0d1db5c0957a5d9d0e03e16cd9b37b642"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_104\\predictions.jsonl.gz",
+      "bytes": 133814,
+      "sha256": "e979b394dc52b5ee8bd93d614e9c732e5ac028edd71100ac0be1cb151b746fde"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_104\\summary.json",
+      "bytes": 564,
+      "sha256": "8092c183d8c43f15319fa0fc482f71fd2fcffb69f4da0ade2ea74d41796d9f0c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5c856be3cd85e595d2126cf8e74dba649cf199c9ecff41f527f8cd823d7def36"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_105\\predictions.jsonl.gz",
+      "bytes": 134887,
+      "sha256": "aaf9802d437a29f8384aafcb232627e09430e15c50756461378f76505324bdd6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_105\\summary.json",
+      "bytes": 563,
+      "sha256": "851938320a08ad872a5adfe36a94dcb58c76c0dc3f58aa06fd2154b5fe46ad2c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\global_prior_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b4e47a8cced6e5a882bfc0bffc200b70e59ec2746e8481d8b3af32e7aad60536"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_101\\predictions.jsonl.gz",
+      "bytes": 254952,
+      "sha256": "82b7ce7a95020d962f104fd296381d43957415ac9960fa0bb81181f9f7f38c89"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_101\\summary.json",
+      "bytes": 567,
+      "sha256": "575734d934591132b78d6987fa17445c987ee7b078c1e82e65d9f995400f3d3e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b4e47a8cced6e5a882bfc0bffc200b70e59ec2746e8481d8b3af32e7aad60536"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_102\\predictions.jsonl.gz",
+      "bytes": 256758,
+      "sha256": "94553a36134183722cfd3173e12e845f763671db9480be4321807c8e56a7a609"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_102\\summary.json",
+      "bytes": 566,
+      "sha256": "b3ea54de42e4462cd535bbf042732f77666fb45e595b89ecc098347f348f18ea"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b4e47a8cced6e5a882bfc0bffc200b70e59ec2746e8481d8b3af32e7aad60536"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_103\\predictions.jsonl.gz",
+      "bytes": 252501,
+      "sha256": "69f09a03240d87e454ee6f7db4451adad1d7eefd5c2c43eafeef2e8180f009df"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_103\\summary.json",
+      "bytes": 568,
+      "sha256": "2b95dcb514bc6b88de8bee34c4bdcb32b8adfef095d5778e36e4dc00ed94cae8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5c856be3cd85e595d2126cf8e74dba649cf199c9ecff41f527f8cd823d7def36"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_104\\predictions.jsonl.gz",
+      "bytes": 253151,
+      "sha256": "75e7564be2b5ce47170fef4fe9c5e20af6eaf6bdef9fb51a82312d7b0d22c44b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_104\\summary.json",
+      "bytes": 568,
+      "sha256": "3d789b51f1f15fd84886cb825ed74657ffee81e8b6b17def6d3bc179443496da"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "39e2456d6f0d25468c1d9a983ed2d011d70d01f5f19fc3b2540b7d64b1d03f4f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_105\\predictions.jsonl.gz",
+      "bytes": 256768,
+      "sha256": "8c3c9a5a11ff04d86e47e511169ba9c7697f226c398e328b7eb19f5cbb61235d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_105\\summary.json",
+      "bytes": 568,
+      "sha256": "2322b099f7102445202ddbb14cde6494867e3c875b3aee00cc92bfd40cf9ba06"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\markov_duration_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "462b14efc4af8472ea610887181c53ec10e29d3c6624e96b414566bea5b77057"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_101\\predictions.jsonl.gz",
+      "bytes": 306716,
+      "sha256": "3d946dc2eabfbbc661592f0088d36b7acdc0865a5ffc5c9d312e9dbd0c134e32"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_101\\summary.json",
+      "bytes": 557,
+      "sha256": "811e9a6be2fbefeaf69a0af8093d6217e85675573bdc70686980f1f3e764f102"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "856dbc836834e219f90ba59d019d24cd9d131767af2b01ea13492383a239bc2d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_102\\predictions.jsonl.gz",
+      "bytes": 313134,
+      "sha256": "4068b6f30e618c0a67e3f6bee87176ebaf2e0a4f3675bad6d5240693100f5255"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_102\\summary.json",
+      "bytes": 555,
+      "sha256": "8d75c164fb7f2918cf65aaaf922b7fd60fdb8c72df3406e09a78a98d0d846f90"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "9d81cef79a27ac271094b284466d7de84865101d2da0d6c34e98b0bd332d215f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_103\\predictions.jsonl.gz",
+      "bytes": 310752,
+      "sha256": "1762a73aecbcfa4bca56def3c156340317ea7cfd75a41e8617942f5d8fa7c316"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_103\\summary.json",
+      "bytes": 557,
+      "sha256": "ba93e10bcec2fed0619a95ec7cde09791b659bb79d17a617811f343da1c794c0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4f3f7f569fcedd6b8bb4ec8397d01ecdc6a0728937675b4361a4b8e60f6bc802"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_104\\predictions.jsonl.gz",
+      "bytes": 312267,
+      "sha256": "4fd23edbe7b2e63ca727a19a1c1aba10260947fecf9c63eeac97f0f2ded38720"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_104\\summary.json",
+      "bytes": 557,
+      "sha256": "9d78c3ced39f0df83b78b3b2557f15b23fb1d4b0554ef0e4657219e58e63dcb6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c8a03c3ab959847ee8d00bbc052186437e3bc4481777aedd6ec441da9c971001"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_105\\predictions.jsonl.gz",
+      "bytes": 321096,
+      "sha256": "f636f5ac2c917c7976e9b179e1c6252763ec00657894e8095d21f410c8eb09b5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_105\\summary.json",
+      "bytes": 556,
+      "sha256": "1efbc5df2b7f33266c09d10470628e3f794ce5f2b6d4515ed1a32e5043d4f8d6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\online_lda_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "3c5e0a8d8c29ae24c873f3c8cbc875cfa6c15e465fbc557591b1331c02da947d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_101\\predictions.jsonl.gz",
+      "bytes": 320053,
+      "sha256": "8478a27809fda51c54700b0707a520c4d301b3217ca9b8214698a9d8b42cc98e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_101\\summary.json",
+      "bytes": 558,
+      "sha256": "e78c30eff861aafd7d82458d402e947b73b58cf2ba23451f4cb44f32b8f3bd2b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "3c5e0a8d8c29ae24c873f3c8cbc875cfa6c15e465fbc557591b1331c02da947d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_102\\predictions.jsonl.gz",
+      "bytes": 318477,
+      "sha256": "154774dd8ed67ca3ea7acc567df3cb215fa446cf8d2c6c41e9a36db311d4435e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_102\\summary.json",
+      "bytes": 556,
+      "sha256": "b9784708d72ce2f744329de5260281823dfcf5cddbc425173093cb579709280a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "3c5e0a8d8c29ae24c873f3c8cbc875cfa6c15e465fbc557591b1331c02da947d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_103\\predictions.jsonl.gz",
+      "bytes": 327769,
+      "sha256": "59f682427a677c01b35456245648953ab9ab88f7329f0063a4e2ed5ba8be4cfa"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_103\\summary.json",
+      "bytes": 558,
+      "sha256": "d571b49b68fe7bb02cdab9775cadeffc4afce78a1c0bb8ffd374de62e5e44ec8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "1d173e5334a8c48ac36e2012d4f0f87aa6d04bda4fc80744f00867f2b76354ab"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_104\\predictions.jsonl.gz",
+      "bytes": 322681,
+      "sha256": "158372454216e1f66f45a7926d66430b5121b632c995719d6d09976dfa0d64f0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_104\\summary.json",
+      "bytes": 559,
+      "sha256": "e1a9e590630c5d040575fcf1dbc821b352f8d4ccf9f468879f0bb1e76cf442b9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "1bc5466cab105ac02a1d0ebb90de3abe299f80db64339c60a895343f446e4f75"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_105\\predictions.jsonl.gz",
+      "bytes": 326185,
+      "sha256": "51632e2ae6e2147fa55121b5ef0d8eb3f0954bea47a99f428d6cbcd045457185"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_105\\summary.json",
+      "bytes": 556,
+      "sha256": "21d5e739442a4e3609b1589367c94a9aec65e2a82cd6699ab0824a8406620997"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\pca_kmeans_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "7d777637e1d2c5d2d3be7c3c12f02e7cf124beaf31b48c7b37e021940c31b2eb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_101\\predictions.jsonl.gz",
+      "bytes": 290574,
+      "sha256": "5f3f82bb417603e40dbfffbc864a7da5d80d6f3b9a21d5ba8ea68bdcf9ce300d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_101\\summary.json",
+      "bytes": 557,
+      "sha256": "da09313ab2b8305b2f1101bf369c75eb5c198c57ea1881ece561d6e0d1e29242"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "7d777637e1d2c5d2d3be7c3c12f02e7cf124beaf31b48c7b37e021940c31b2eb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_102\\predictions.jsonl.gz",
+      "bytes": 289818,
+      "sha256": "2c28087319c8563e289e46427cb729b613dc017851be085e554c78468ad76f80"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_102\\summary.json",
+      "bytes": 555,
+      "sha256": "d0715d4b644f5034f30f0f163d04ec0273d7736b1e6723f6efbad513dbf569ea"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "7d777637e1d2c5d2d3be7c3c12f02e7cf124beaf31b48c7b37e021940c31b2eb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_103\\predictions.jsonl.gz",
+      "bytes": 292984,
+      "sha256": "fc18098e942702df661ae6f714902e585c98efe892fe54ecd13e2d906c6f93fe"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_103\\summary.json",
+      "bytes": 557,
+      "sha256": "3371288eea5741f385718a8c13b6f6ba966cfc0da9bc0acd992aaa7d66375d48"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c8dcd6e0317738aa07312334e2daf9952281e7846037c4fe2f54a1fbdbe14c69"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_104\\predictions.jsonl.gz",
+      "bytes": 291586,
+      "sha256": "dcb55ac0d3ff9121a2ddf1b494dce2097c3ed43391a31ae3278cc0e1c8cd49a6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_104\\summary.json",
+      "bytes": 558,
+      "sha256": "417fa9c4f32ced2e1c88b9f07de44861ff44790924d80ce966327fc780dbfe32"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "dd2997d877c66373003653d0e589ee8d08c26f6d9ba9d5da1711b339c479162c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_105\\predictions.jsonl.gz",
+      "bytes": 286277,
+      "sha256": "539529778b719ba12675168f368e72ae9da5287a03b1552ba141cfa476b1b859"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_105\\summary.json",
+      "bytes": 557,
+      "sha256": "d9fe5abf819fa65bd8fc1f98db687ad93089d4ea776c657fe8953773771bbd92"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_frozen_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "dbbdfd6071431357280014cba5e30f48bd219b40c7078b1d3a2f946815e291b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_101\\predictions.jsonl.gz",
+      "bytes": 325064,
+      "sha256": "5226817f5d258561e43093699818993182dedf06cb963ecf3ec69d0668192bb5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_101\\summary.json",
+      "bytes": 556,
+      "sha256": "b81854a9c50f5558092a9062d49e8c8084be3b38a0b2fb2089def7d8156d29e3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "dbbdfd6071431357280014cba5e30f48bd219b40c7078b1d3a2f946815e291b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_102\\predictions.jsonl.gz",
+      "bytes": 325245,
+      "sha256": "2115c27556549236f353f9ee673aa44ab0f9e412f780f463a60aaf6e6cbb9c28"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_102\\summary.json",
+      "bytes": 556,
+      "sha256": "e922aa169b4a9ffa4f62c41017960e2716a3a9ee86902204545d0fa7119579cb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "dbbdfd6071431357280014cba5e30f48bd219b40c7078b1d3a2f946815e291b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_103\\predictions.jsonl.gz",
+      "bytes": 324580,
+      "sha256": "840bba9daaee852c456816a9a818c5b37617a3e6663c1045af44b78f8273b3c7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_103\\summary.json",
+      "bytes": 556,
+      "sha256": "da0d66de3e4b3653bfbd30948478f90b6a89a340bc7a6feca6b0d0f5ea2c77c4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "a7e6d2ab4c9fbd9e5f656751d663bc91c803e8205003f0b420c5e013914cc4f3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_104\\predictions.jsonl.gz",
+      "bytes": 326182,
+      "sha256": "7c86c5680f521287578744f0c0a5429013ee5c3a937837f11f3ba2180f450c22"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_104\\summary.json",
+      "bytes": 556,
+      "sha256": "92c7744cda09732403a82ab0092db92e9f4b54e584d31adcc4d404f357802a77"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b6f62c35227b2849449162aae9961e3de8a854f15b0c4f73289cad2e3656eb0e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_105\\predictions.jsonl.gz",
+      "bytes": 324527,
+      "sha256": "2a6e29acde426c2ed47a308ff1a048d0e307fbf71c5b95b6f8a93ad167f008d5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_105\\summary.json",
+      "bytes": 555,
+      "sha256": "30258ee378a5eb6f9570b79e39d9bb01431c5a882f5a8b5580746ed441042053"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v7_refit_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\candidate_predictions.jsonl.gz",
+      "bytes": 389545,
+      "sha256": "7f407deca43a488bbacf8ed63a354234e3c035f08e1933bf4795aee5bec1253f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\checkpoint.pkl",
+      "bytes": 28389058,
+      "sha256": "1474f352c4f428f235bd00f9be200e531427f84b44a97725d45f5b8b81680f66"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\pending_update.json",
+      "bytes": 270,
+      "sha256": "f93c2765354099f80a932d41ddce7544f7f6bef4499ed0c7957352203538e732"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\predictions.jsonl.gz",
+      "bytes": 357719,
+      "sha256": "e0cba1437e286dedb790dbb42819e5da4bbe9bbea17b3b9c8d68101410312dc1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\summary.json",
+      "bytes": 551,
+      "sha256": "e17482908586cbfbdb24f95ef3a2410882a103ef3ca31475e9f464f8ad40b4fd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_101\\updates.json",
+      "bytes": 7136,
+      "sha256": "a11939b0b90db88f5d63581aacc1e27ee56bcc5ea507ee1e46378b3445f6d680"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\candidate_predictions.jsonl.gz",
+      "bytes": 383220,
+      "sha256": "7a76fd49b7a213a9b477af55154c4ffe616673703a712d6097a51409c44188f5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\checkpoint.pkl",
+      "bytes": 28414237,
+      "sha256": "151ff9c46c4ca2412eb160ae2eef4bb7469b7f5b36b01a1cfc8d959dd6b875e7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\pending_update.json",
+      "bytes": 269,
+      "sha256": "bbf5c350b267dc772e9d510348a81fa6bdde9b67ae6c3338e4794c2739494568"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\predictions.jsonl.gz",
+      "bytes": 357840,
+      "sha256": "99af30fa3545f8b8b9b2b20fdf3feacd980da03b2170e688fef14edeb0bfc262"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\summary.json",
+      "bytes": 551,
+      "sha256": "f72de4d8964e2e15eeb76dc4598349f1003e0c017b200fcbe8170067d884e92a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_102\\updates.json",
+      "bytes": 7066,
+      "sha256": "1d34f8f1b416d8b47d7736b8ae4723e2447cfc9669ef0ec4253b4fec71493cbe"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\candidate_predictions.jsonl.gz",
+      "bytes": 395808,
+      "sha256": "9b79c0b40db0dbb8c5eaa8ba827dce42d7ea702d967b9e57c63a3048149b7d08"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\checkpoint.pkl",
+      "bytes": 28305523,
+      "sha256": "601983a4fc80ea0ff488a6e28b59ffc29a53c14b394b455be3f5cbd0772cf64c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\pending_update.json",
+      "bytes": 269,
+      "sha256": "fd3fbaff690b83b89534de368b1a8c95a937a1a1e0017ab4caa4a89a8c8d5a4b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\predictions.jsonl.gz",
+      "bytes": 361727,
+      "sha256": "4a878d8baf8ac5f443bd3a41884623efa96882acefdcc12a06058e7c5b669030"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\summary.json",
+      "bytes": 552,
+      "sha256": "c5a6e4960007295dd2d40cb91d088d0aac30f51054b441c97873644f843d601d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_103\\updates.json",
+      "bytes": 7202,
+      "sha256": "e63cad22945b4cad56e2afe32677a0aff6dc798f6601eb18e9fa202c0b06f35f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\candidate_predictions.jsonl.gz",
+      "bytes": 379379,
+      "sha256": "e098d752ed3011e769bb10798c8f20e0ef3ef09b280870fdaa2291f9b863a2db"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\checkpoint.pkl",
+      "bytes": 28332895,
+      "sha256": "c166474bc3b7cd24f55ad8fcd3426ba709bd47402e6bbc76bd384df980b1a65e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\pending_update.json",
+      "bytes": 270,
+      "sha256": "cdb6ff856fdbc71de7b6f8985a9d70765d21c00d1499d0cca1a81ab031b58564"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\predictions.jsonl.gz",
+      "bytes": 349757,
+      "sha256": "27f7972eea4871010106ef9064a4d3ce2477544d146526f5a6f9ecd11abf2c59"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\summary.json",
+      "bytes": 552,
+      "sha256": "20747f99e798d6d00c2362250399d630dd3b11702aa37d03e2366ce202c9550f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_104\\updates.json",
+      "bytes": 7155,
+      "sha256": "6976bce92c43456f53c2dda012ace015a0934120bebb1a6c89fa9a0188d3747c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\candidate_predictions.jsonl.gz",
+      "bytes": 389111,
+      "sha256": "544153d89e4f92f3c598213075abfbd347ec6829611f3599e5d3c3c97070e333"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\checkpoint.pkl",
+      "bytes": 28360405,
+      "sha256": "6bbb7ca496b4176e194c2b881896a87970ec175af1e38e6cebb66f7bc24671e3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\pending_update.json",
+      "bytes": 270,
+      "sha256": "5427b251347f37e6171ab332388c18f30aad84f3a45bfa92ca15a3f83bd6bb94"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\predictions.jsonl.gz",
+      "bytes": 363419,
+      "sha256": "5b846d3e5e985eb2aceec95ef52480f7bc9d7db221251f2c3b438109219930ec"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\summary.json",
+      "bytes": 550,
+      "sha256": "0a8ff6e7bc85fa8ecdf116708c554085c2c4730b323066ee903dc9e0bdc3642e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_105\\updates.json",
+      "bytes": 7143,
+      "sha256": "f93b40b0761eef18cecc2f06f5766c560eb3edc7d340088eb487c0d1220e7783"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "07d821f2712cdc6a15c4194160819238711b5d5a9f69758166f76a216aadd784"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\checkpoint.pkl",
+      "bytes": 28177376,
+      "sha256": "729275cf518ca8ba606986ed5d04d7615b2a36ff3665ddaad2b012b6bab9d32c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\predictions.jsonl.gz",
+      "bytes": 296897,
+      "sha256": "3427369ef0b139046b5966bfb584be176b92628473e965b0bac65036467a27c9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\summary.json",
+      "bytes": 557,
+      "sha256": "0ed22520bca120ac187988354d024d90ce58d652beaab1c6b4f0c336066f4942"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5c3c4d9c1a8125f2c4fed40a44a96b48d802ba4b30c37242d21fc2b7489d4ce6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\checkpoint.pkl",
+      "bytes": 28201111,
+      "sha256": "8307b48c5ca52ae400d6583320ff86538754b61944c7642ef6864a413d61afe1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\predictions.jsonl.gz",
+      "bytes": 300447,
+      "sha256": "fcb5c220aef2fbbc21a433640564e139aff5f0ae745c9eee5e8ae0fe900ae9b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\summary.json",
+      "bytes": 558,
+      "sha256": "b76054f0070dd829442129c724c618f4afb682fd0fd646fb6ca893bd510bc019"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "cfa934d93dba44c2a75137fb5853c5b00c6098b6bd32255e18da95f75517bf30"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\checkpoint.pkl",
+      "bytes": 28101527,
+      "sha256": "af9334fb867357903a7515e10e0c2afcb737f1bf05a5fec5f051337a0278f822"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\predictions.jsonl.gz",
+      "bytes": 296053,
+      "sha256": "a843521f523ca77e92b742a3fa69f31292989b77c4a74c2f56ec5bfa11a87313"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\summary.json",
+      "bytes": 557,
+      "sha256": "b44f2f830fad9ea49290ed0a4e97b8fdba1af2185f627e0a5bb5bb9377e9196c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "6cb4b137e88490b6d1468bfc903e5956d7f8e57f1e31806e06060e0aeb3c17ad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\checkpoint.pkl",
+      "bytes": 28137221,
+      "sha256": "e39bf55e4d165a997aaa7a7535e12d04bf2582500523ad3b02f3024efeaeef31"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\predictions.jsonl.gz",
+      "bytes": 302045,
+      "sha256": "33c7be0e004bc165f228bb47c5ff8dc756855d12b17131d376e2bed4e1f1ef40"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\summary.json",
+      "bytes": 558,
+      "sha256": "035b80841692032f9e83bd3535216784a688fdd754e8fd2a947b054c25fb3a34"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "7dd2d3814e57fcd4f0c516763e7838ebc5e2acb9922e06d4faf0ad70d8c5d7a5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\checkpoint.pkl",
+      "bytes": 28160431,
+      "sha256": "81bcc509ebc79e6c042949034033cf66e7e68b67e0c6a8796a80dd13c09a72d3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\predictions.jsonl.gz",
+      "bytes": 297276,
+      "sha256": "fd5e8a4b2551e0e595517a98c41df950b81648b0e6110a356934f956711285b8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\summary.json",
+      "bytes": 557,
+      "sha256": "78da908a35aa6fb74fd05b6fe3da4aa4a74fd3fd33852c535219a65d05c5b3bf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_frozen_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\candidate_predictions.jsonl.gz",
+      "bytes": 391327,
+      "sha256": "3ccf94d33a5b5b08ed45f644f54d438916e83587abcc2285d00397aea942ff0d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\checkpoint.pkl",
+      "bytes": 28389067,
+      "sha256": "40e962ee9059d7fbb645e32697d40ef038f8a81ae4da4fc25d5c130853ca1c4c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\pending_update.json",
+      "bytes": 270,
+      "sha256": "f93c2765354099f80a932d41ddce7544f7f6bef4499ed0c7957352203538e732"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\predictions.jsonl.gz",
+      "bytes": 359713,
+      "sha256": "37827b13720aeaf8ad32c6a1cb84c04bcd3e285d230d72a46a7f9f4d6a1e6db1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\summary.json",
+      "bytes": 559,
+      "sha256": "993703b611883809ea4e4a77132d9779d6504d7a4a4101cb09a6231873671513"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_101\\updates.json",
+      "bytes": 7136,
+      "sha256": "a11939b0b90db88f5d63581aacc1e27ee56bcc5ea507ee1e46378b3445f6d680"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\candidate_predictions.jsonl.gz",
+      "bytes": 384675,
+      "sha256": "7d33803ccdab380b98b947a386e51361daff907a5e4e93a20237fd91913a1cae"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\checkpoint.pkl",
+      "bytes": 28414246,
+      "sha256": "6db81e9f73b840bcc2d10a31e3a590f4ca722de05a218b5138b750603865ca33"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\pending_update.json",
+      "bytes": 269,
+      "sha256": "bbf5c350b267dc772e9d510348a81fa6bdde9b67ae6c3338e4794c2739494568"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\predictions.jsonl.gz",
+      "bytes": 359738,
+      "sha256": "397d790860f908fabcaf7375073fc84524590960b4afdb87942967da5f85cd16"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\summary.json",
+      "bytes": 560,
+      "sha256": "c2c7d6709c61ec34d325626d53dfd48750f3bef20bf57e648cecfe3fce3f55b7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_102\\updates.json",
+      "bytes": 7066,
+      "sha256": "1d34f8f1b416d8b47d7736b8ae4723e2447cfc9669ef0ec4253b4fec71493cbe"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\candidate_predictions.jsonl.gz",
+      "bytes": 397517,
+      "sha256": "e81b3058e61a9845a9a34b7a60480dde284418a733e2f6dbd3d47a7062661b7f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\checkpoint.pkl",
+      "bytes": 28305532,
+      "sha256": "56c2d1fbac3082b3d3b38ef117bebe6906b158031a441279cf300330f4d616fe"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\pending_update.json",
+      "bytes": 269,
+      "sha256": "fd3fbaff690b83b89534de368b1a8c95a937a1a1e0017ab4caa4a89a8c8d5a4b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\predictions.jsonl.gz",
+      "bytes": 364134,
+      "sha256": "1a60cdbbe3e22c4bae9cde58f4f2974639ddb4bbfa10d2a3312090b60916b68e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\summary.json",
+      "bytes": 561,
+      "sha256": "6a6753370567fa9679afc14e426d34893d5f25eafa487486d7d758afb97ea220"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_103\\updates.json",
+      "bytes": 7202,
+      "sha256": "e63cad22945b4cad56e2afe32677a0aff6dc798f6601eb18e9fa202c0b06f35f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\candidate_predictions.jsonl.gz",
+      "bytes": 380942,
+      "sha256": "9d853d56fc04b1a964fdd23e46ccb32a318c993b1fdd99db0edfc9617ce387bc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\checkpoint.pkl",
+      "bytes": 28332904,
+      "sha256": "bdafbfb100846406772ed03a38a5a84809c0349155cb7412d4105ae096033c76"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\pending_update.json",
+      "bytes": 270,
+      "sha256": "cdb6ff856fdbc71de7b6f8985a9d70765d21c00d1499d0cca1a81ab031b58564"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\predictions.jsonl.gz",
+      "bytes": 352193,
+      "sha256": "bbd9a21ffcddf878ec7404fbb9494c671eb9dacb02d6be8bd348fb25dc21d765"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\summary.json",
+      "bytes": 558,
+      "sha256": "972c7508b31e34ff750465e4465af17d3ecc20ebb6dbe69f4da9fa56ac532875"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_104\\updates.json",
+      "bytes": 7155,
+      "sha256": "6976bce92c43456f53c2dda012ace015a0934120bebb1a6c89fa9a0188d3747c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\candidate_predictions.jsonl.gz",
+      "bytes": 391288,
+      "sha256": "48ad2f01071cd60f9e35bed651f630582fff5c3e6e1c0c4f3e2632b74da4787a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\checkpoint.pkl",
+      "bytes": 28360414,
+      "sha256": "ad3845b49c6d6002ed0fbf9b30661ee6608d944b75ab24e88123342e36acc8af"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\pending_update.json",
+      "bytes": 270,
+      "sha256": "5427b251347f37e6171ab332388c18f30aad84f3a45bfa92ca15a3f83bd6bb94"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\predictions.jsonl.gz",
+      "bytes": 366275,
+      "sha256": "4337b174d65fe2714c828fd9e2aeb9602a598ed3d59bbe99f312d0568a8d3f07"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\summary.json",
+      "bytes": 559,
+      "sha256": "5b93c3dd37f46e6b79258c74af8412fd4294b2e1cf87bf6362f9b804950be15d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_guard_105\\updates.json",
+      "bytes": 7143,
+      "sha256": "f93b40b0761eef18cecc2f06f5766c560eb3edc7d340088eb487c0d1220e7783"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\candidate_predictions.jsonl.gz",
+      "bytes": 384663,
+      "sha256": "4fee10f46fb6d2119b76a91a1a88adf643128caac5e7d265ffa492c0b0ebc510"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\checkpoint.pkl",
+      "bytes": 28363665,
+      "sha256": "5dea4b3e1a1a1e59e45496323c167dbff3c6a470073d8e536e4fde4943f7bbee"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\pending_update.json",
+      "bytes": 232,
+      "sha256": "2dda072cd2d7bef76d5f8d78d1bcfe053e21b6d0f6612c6fa4003d2fd51aeedf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\predictions.jsonl.gz",
+      "bytes": 354623,
+      "sha256": "ecf0524fe9947d7bdc7790f0f2eab68e1ca92c4be793e41a0031ebb614116d6c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\summary.json",
+      "bytes": 556,
+      "sha256": "5acf4e7d6a8292f6c9ee1e2859f02584d6a45acdff86ab52063b233e94e1107a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_101\\updates.json",
+      "bytes": 5976,
+      "sha256": "21f2e3644fbd0a3f696871eb13e85b75705c14ba29e21c12e0b3ae12bf9a1ae2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\candidate_predictions.jsonl.gz",
+      "bytes": 381568,
+      "sha256": "4c783ac36f244e43b8f6bb79db4b0168d20cddf805fa25c73827653a79c12ea6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\checkpoint.pkl",
+      "bytes": 28392284,
+      "sha256": "7a9b7bed421dee8f35bb00dd52eecc623a1f101feadaedaab31ecd68b65a289f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\pending_update.json",
+      "bytes": 232,
+      "sha256": "66e43b5ae49fc16062aa5c263dea856c904259a686eb6db829e2184eee871e0d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\predictions.jsonl.gz",
+      "bytes": 356223,
+      "sha256": "1e527e632294f557116c9b6707f87862447e19c10bf63644bc4134432f8a1e17"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\summary.json",
+      "bytes": 557,
+      "sha256": "7d5502b0f212abd08999614aa888e79535120df05a698c90187ab72590c4227d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_102\\updates.json",
+      "bytes": 5971,
+      "sha256": "d4671b7bafd4a997d53f02a5518a3ebaa3ef0eebf0c1d0877d29c7f95519ace4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\candidate_predictions.jsonl.gz",
+      "bytes": 388428,
+      "sha256": "edfa63ba5ec0ab1113ab6534cabef03a4b4f4121ea01be8702593c0395260c8c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\checkpoint.pkl",
+      "bytes": 28285186,
+      "sha256": "de2f0eb143732ba7d1b5fe56f1e80351b6ede93bb05886f051af546ec70b7180"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\pending_update.json",
+      "bytes": 232,
+      "sha256": "301437477a46937ddb9ac4060ff42aa1659c0ba3ec0039aa4f37d98eba9f68ba"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\predictions.jsonl.gz",
+      "bytes": 360390,
+      "sha256": "3e83ee0bc5a76a5feb9e0671d274ee95899df7e9ac0b7727685b4d3ed31eb511"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\summary.json",
+      "bytes": 559,
+      "sha256": "70af41ed73ea799aa8ae4b3cc6c4b8c3a38275ebd8d19afe728f26c865ca7f85"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_103\\updates.json",
+      "bytes": 5981,
+      "sha256": "ffd034f8b686899b1eccaec9e2377aff97ab9c3e854714b92f4a74e24c09726a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\candidate_predictions.jsonl.gz",
+      "bytes": 373062,
+      "sha256": "335c13594da929976fa0a44e07418044b65eafcfc00ec73d1ea6dab49cef2680"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\checkpoint.pkl",
+      "bytes": 28312278,
+      "sha256": "e29696c5e6fbea77c6425c81261841595a0824583716d1f7feb11a72aae12dc1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\pending_update.json",
+      "bytes": 232,
+      "sha256": "8da93b624edaba09d608270a5f2713c4af20c7c394b6ef548ad1a81c371bc64e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\predictions.jsonl.gz",
+      "bytes": 352242,
+      "sha256": "8a27707acc26883f175b35d28ab1d32903fb468b73fa1d8b4448a6f79ce8881e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\summary.json",
+      "bytes": 558,
+      "sha256": "ba650cc870e9ea09550bd8dbb6d9df6d1f929185c4e3e4dc880ec7ed9b1f55c1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_104\\updates.json",
+      "bytes": 5981,
+      "sha256": "c3f477d6e674aef3bfb065bb9dae6aa10af4b44978c1ee943aed9575f0af1ae9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\candidate_predictions.jsonl.gz",
+      "bytes": 386750,
+      "sha256": "108d7925041fa2dcd0a0f6151c43be593c432bdc906551e2c5eff7edb6e7bc07"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\checkpoint.pkl",
+      "bytes": 28333138,
+      "sha256": "311e3117fdffcf97ea85650168804f5528d7c7f34f2b9f2dc4decddac0f07d24"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\pending_update.json",
+      "bytes": 232,
+      "sha256": "7d7bbe2ec7278a6841fbc4881bfc1e5304b0a9fdc5be4ab2fcea2256924985c2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\predictions.jsonl.gz",
+      "bytes": 360164,
+      "sha256": "93a4e124ce4d090d2db873a7a0cd29853248b9203d48b6a3c59f8bc5fe1601c2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\summary.json",
+      "bytes": 559,
+      "sha256": "95ebc80e29a2af21663e4373828deeb89434f5350a70919d99cd6465f8b1b4ff"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_no_split_105\\updates.json",
+      "bytes": 5983,
+      "sha256": "1197fe3a521de6e1136978d3b9e4b079362d5d310635b7e1e6d9d752d0310491"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\candidate_predictions.jsonl.gz",
+      "bytes": 389241,
+      "sha256": "490c50816bb9d06173505b1cd82c285a1354b785d379c5b036c62214f7ba3047"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\checkpoint.pkl",
+      "bytes": 28400798,
+      "sha256": "325349be3d384d9394ad6ffce97d81fcc7e9e8e7df2e32dd9c1afef2be75962f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\pending_update.json",
+      "bytes": 327,
+      "sha256": "3af29200ee8250621c9c1b1f6c20c7b1bbdcba00a1805458ca317949ca767cfa"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\predictions.jsonl.gz",
+      "bytes": 357167,
+      "sha256": "7fe9cabc70b800496025a5fef2e1878b2c2967e3f6ced3427c3389de77c23e5b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\summary.json",
+      "bytes": 555,
+      "sha256": "ce08d5bec027150a26bbf9ba0f7ee63d38dde067bc80879ae12c91ac945f63cd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_101\\updates.json",
+      "bytes": 6931,
+      "sha256": "3f3811b81344c6fc23efb64bdf18de50b854266ad9367166906cd413ce0dcefc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\candidate_predictions.jsonl.gz",
+      "bytes": 390899,
+      "sha256": "77e88651f5a83a91f9f1422aef1e84486d4cdef195d2793ae3736d3ce22b5d3e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\checkpoint.pkl",
+      "bytes": 28425203,
+      "sha256": "986871af45d9d75d2e4ffacd560368ffea1fcf301db752af9475ae09548f4e23"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\pending_update.json",
+      "bytes": 327,
+      "sha256": "7f16ec667ce33e88b5142a03c32aaa22ce057f65f43da4458f0015f8e0620ce4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\predictions.jsonl.gz",
+      "bytes": 357580,
+      "sha256": "d5b385e2934f9eebf46a49676a0a98eb4ab385bbe315be5ef9fdb37fc13222ff"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\summary.json",
+      "bytes": 555,
+      "sha256": "ed435c4a977d98eec3e7365a147dcd9dac25429f58a519e19a8296f4cc980e72"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_102\\updates.json",
+      "bytes": 7146,
+      "sha256": "d0cfcabf5e97ae94e15225833c5e40b8e629583abcc99f6a866fbdab6aa0c88c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\candidate_predictions.jsonl.gz",
+      "bytes": 380070,
+      "sha256": "40f6765509b564ee8b2417f88eae6443613a3cddc3ee3c136bc92c8b18298aa2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\checkpoint.pkl",
+      "bytes": 28289088,
+      "sha256": "758c1dc2645203a9390150381f137bb21c1019c6ea8ee524c3ad05c58a3ab438"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\pending_update.json",
+      "bytes": 269,
+      "sha256": "aa1b913674257c05286a55df9479cc6f89a1d2d01b1c64e2672ae93c8ec98728"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\predictions.jsonl.gz",
+      "bytes": 357162,
+      "sha256": "a675f53c69375d0b17dc27dcc2ba2ed1b2c19a2c7fb913f95c12c3d5882017e2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\summary.json",
+      "bytes": 556,
+      "sha256": "cb054106a1c31aee19c35f0f8d20fc058ae6d12411a085049270606887a3e4dc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_103\\updates.json",
+      "bytes": 6933,
+      "sha256": "bf8efd3448f8b4bcebf871a6a20e0a8abe7a7799d07224a62716306e0ab0f084"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\candidate_predictions.jsonl.gz",
+      "bytes": 381853,
+      "sha256": "2d8bb1b96c17360d1c24597b9b07cea6bf097c6b6a37464217405651d5db2382"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\checkpoint.pkl",
+      "bytes": 28328705,
+      "sha256": "a5739d788a3f5434da844559ad9991466eb21bd6c4671a1c0a59e74c2b09717b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\pending_update.json",
+      "bytes": 326,
+      "sha256": "0b62d4139c8cb4ea9d3a118f3d17adf17efcb5ee8544c82e550dacf358535976"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\predictions.jsonl.gz",
+      "bytes": 353301,
+      "sha256": "38ae1e4b2686d81022679e6c0c3c123b31fae77e53f959cf90b9610c7dc84b35"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\summary.json",
+      "bytes": 556,
+      "sha256": "760ed29281ca1bf9fbd199b66f41b9166ad350daca7d51830f4f5db3dff8dc7e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_104\\updates.json",
+      "bytes": 7283,
+      "sha256": "2ce9c7cbc10fd0df4d8987c340772f4b59487f0d3582ef46637d3e6ef5df6c95"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\candidate_predictions.jsonl.gz",
+      "bytes": 387591,
+      "sha256": "950c1770e0fe15cb479c9968715b68a999064ddd343c7a65885516dc2af44726"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\checkpoint.pkl",
+      "bytes": 28378071,
+      "sha256": "ae8ed5db86ed3c5513a40013b5dce8145e31ade8a22c38514f70b0ad7168a497"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\forgetting.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\pending_update.json",
+      "bytes": 269,
+      "sha256": "b3c8cf5eed61261b6364439d959f3320649dc3cf2a0b6d8211860d335f4bdbaf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\predictions.jsonl.gz",
+      "bytes": 362052,
+      "sha256": "c6db3b7a9f67ae28f01d760a6a1b8faa28dcf18e17281d3078d0ed1d764891d2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\summary.json",
+      "bytes": 554,
+      "sha256": "792dbcc9d3d3fbcbc65999109bc2592fc73fd24418945eee33bd87c53ea490fe"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development\\v8_shuffle_105\\updates.json",
+      "bytes": 7010,
+      "sha256": "aaf644d2132bfcd46fbdb03e53af001c10380abf29f2dcf4df355d44d4f2aad6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\development_splits.json",
+      "bytes": 22036,
+      "sha256": "aff7e1d6ed52939c599b7b29e732b07fd7e8ac871cab96b14e30b80ea53dc26a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\evaluation.json",
+      "bytes": 24332,
+      "sha256": "049d023a858b54b32db2e99103cfebbc746774ea3d6f7176210fab3228bf8333"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\failure_cases.json",
+      "bytes": 36519,
+      "sha256": "eb3f78253596adc4dbd81e9212fc4dcdfa92ee8c7869bbf915beb37ea3a08e3a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "de5acb2f1dc68f2fff2543850c698ae9c15d0de2289567f53fe798a48cf45415"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_101\\forgetting.json",
+      "bytes": 291,
+      "sha256": "aaa4ed8c85e90adc654d6cf932bcb0390787024651871a29ee86b3fb5ba35ed1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_101\\predictions.jsonl.gz",
+      "bytes": 98963,
+      "sha256": "010bfbaa71d5d47346f15abd6d973b3728b344048f108f9842249bfe8bcaab27"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_101\\summary.json",
+      "bytes": 586,
+      "sha256": "a390d1e2cb3585a550c24ad2a3b5f214ef4eaa84932b5c38f96131ab9762f95b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "de5acb2f1dc68f2fff2543850c698ae9c15d0de2289567f53fe798a48cf45415"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_102\\forgetting.json",
+      "bytes": 291,
+      "sha256": "aaa4ed8c85e90adc654d6cf932bcb0390787024651871a29ee86b3fb5ba35ed1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_102\\predictions.jsonl.gz",
+      "bytes": 98961,
+      "sha256": "a5817d8385fafd60857cd827c475a3f29f383606a5a2fe25c9554cc671eb76a5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_102\\summary.json",
+      "bytes": 586,
+      "sha256": "7ea58a41fce10e67abc739618b209398eaaf72f8de57b05ae2ba427bdbc64b04"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "de5acb2f1dc68f2fff2543850c698ae9c15d0de2289567f53fe798a48cf45415"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_103\\forgetting.json",
+      "bytes": 291,
+      "sha256": "aaa4ed8c85e90adc654d6cf932bcb0390787024651871a29ee86b3fb5ba35ed1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_103\\predictions.jsonl.gz",
+      "bytes": 98961,
+      "sha256": "29949e8aa027c1d7d29d680496ad5f2361a27571642b12093bfe026bd4515d57"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_103\\summary.json",
+      "bytes": 586,
+      "sha256": "513a0e6ea77537020d8717057c0826acf4a356dd151a6d4b05af1dbba86816a0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "3d54624c43c78825aca1a30191b495c370d675546781ac90558ec4d66f353c92"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_104\\forgetting.json",
+      "bytes": 291,
+      "sha256": "aaa4ed8c85e90adc654d6cf932bcb0390787024651871a29ee86b3fb5ba35ed1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_104\\predictions.jsonl.gz",
+      "bytes": 98969,
+      "sha256": "f549f146a733491186d78b057db2a33ae166635db164257b5cff205e97479b23"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_104\\summary.json",
+      "bytes": 587,
+      "sha256": "20ce5702d4dc27a3cf388da9b63239fc7194e00a3bb93dcd5325a0f6f5ac4665"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4b6cb7e9f21058a7f379d365a50e35679c3d348588afac1190b4474aac2d8a43"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_105\\forgetting.json",
+      "bytes": 291,
+      "sha256": "aaa4ed8c85e90adc654d6cf932bcb0390787024651871a29ee86b3fb5ba35ed1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_105\\predictions.jsonl.gz",
+      "bytes": 98962,
+      "sha256": "97fbbf5410efcc16e3aab08ff23d8a69a946857a56a7a269186147a733992a56"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_105\\summary.json",
+      "bytes": 587,
+      "sha256": "d770b5148e349383ddc9c99fe9427ce81c0a710d9828d1e7fa1d95d9ccb96e6c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\current_region_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "75034549344a7a36c52d6e288e139ccbb49530159f3bc6e2084147def9af4b8d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\checkpoint.pkl",
+      "bytes": 46018256,
+      "sha256": "8ec1f6c52b0adbb6c42317e2344d7d15bdb1ba371bc5ff0c185004da434b80be"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\forgetting.json",
+      "bytes": 290,
+      "sha256": "d2afaffc3d75d3a36042f4357952ce3f8edf56420b1e623a865e77d4a1371c8a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\predictions.jsonl.gz",
+      "bytes": 407821,
+      "sha256": "7c728d9e1ee76409faa14041e9c4e4a10c85b57d1f5a3481137cea1370a5a97b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\summary.json",
+      "bytes": 598,
+      "sha256": "04ff4960dfab64f101f81d9257bff5abfb400488e4583307b6c4811f6e29d4ff"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_101\\updates.json",
+      "bytes": 2674,
+      "sha256": "cd3ee8581bce36077adc03ebea413578d3bb760737b14ac3112858300c5fdde3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "76af0c08a92d0b6cfa3c194e67ab961e99fc6d97ae2feb288bde842eb31ed2c9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\checkpoint.pkl",
+      "bytes": 46024540,
+      "sha256": "3d5d9948e1b754bb7d8cb5907dc8350109abcb38c648685a612d71a61d689590"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\forgetting.json",
+      "bytes": 293,
+      "sha256": "a43f480d655931747644f0477d4fd816a47454ab2e76234410bbb3de614196d9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\predictions.jsonl.gz",
+      "bytes": 417296,
+      "sha256": "4af2da11528f75c9822fdf9cc0a2adf9fa88775f34a0eb2eb996c35f6b4b7bf3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\summary.json",
+      "bytes": 600,
+      "sha256": "152a822bc162097e4c73fb755a1b312201b59d98a40bb16475a3a1709735bfd6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_102\\updates.json",
+      "bytes": 2674,
+      "sha256": "ea3f252488e0ca66500cc013d3a0a06f4ce756f19b6d28f10fa5f3508785e821"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "449021ad7ed32b984f13ebdd4e9cbb5e1794fa0fc8fde28018a58154a52577d6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\checkpoint.pkl",
+      "bytes": 45965388,
+      "sha256": "6a0c31f5aacecd174d359dad842972434b311050b82f3d82c59076c6ffa765b6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\forgetting.json",
+      "bytes": 292,
+      "sha256": "6a5fe6669d0fe5faf70e81a246da825915b6b4950d883cf1f464c64b44f3364c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\predictions.jsonl.gz",
+      "bytes": 416288,
+      "sha256": "84044666f243cca7d93922cdabfee44465293d51ab3c62da8fb52c4ff0b7bd98"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\summary.json",
+      "bytes": 599,
+      "sha256": "2cf93f5047c58331b9fd0d7556fc2fe716a2d93fa2640f884cdddb23241828f8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_103\\updates.json",
+      "bytes": 2674,
+      "sha256": "0c4a3e2362911da08b0bc1b36d3851f0e1fc8ab3312175e2de30990a11944256"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b92c4f0b495f247ff909a49106f929565102f70c2fcabfe2be77346bc6714297"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\checkpoint.pkl",
+      "bytes": 46018005,
+      "sha256": "958ad4f786a0b33801dcac59ba7c50babb25aa421408f8d91dd31c3f010c0c46"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\forgetting.json",
+      "bytes": 293,
+      "sha256": "aed6add8114e05da8f3d59a7763b8ab277509d49bb2ea856445ea5ccf6ede98b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\predictions.jsonl.gz",
+      "bytes": 403058,
+      "sha256": "c0a80d0ff2ec8484d37898f4d769f68ed14e1efd6e00b9386fc774ef7aeb5b8f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\summary.json",
+      "bytes": 599,
+      "sha256": "d70ae481a95c74f6f18401182e25913d8dbba3e4d424ec3a2ebd46c25332304d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_104\\updates.json",
+      "bytes": 2674,
+      "sha256": "0c4a3e2362911da08b0bc1b36d3851f0e1fc8ab3312175e2de30990a11944256"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "529fca6a1af6898fadfbf8b9b2123a266c00813802384b08f8b0562d47218e0d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\checkpoint.pkl",
+      "bytes": 45962582,
+      "sha256": "6e9c88ab8f26327c43a1979c8fa906e013aa7b7a3bf5b3e9541b250313b6169c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\forgetting.json",
+      "bytes": 293,
+      "sha256": "3da4ab13acbc2c907ff2cf019d6e4032937e8dc54a922258815a00a854c193f5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\predictions.jsonl.gz",
+      "bytes": 413865,
+      "sha256": "ad48178457ee0b51e2d77158ae1a5115d176d76b68218c82021186ecf1510623"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\summary.json",
+      "bytes": 601,
+      "sha256": "130d8fddcb857268e7416d1500133099fe0f0edd2004f18f58c1f1a9d996d27e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\decoder_only_105\\updates.json",
+      "bytes": 2674,
+      "sha256": "ea3f252488e0ca66500cc013d3a0a06f4ce756f19b6d28f10fa5f3508785e821"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "cc5dd1df13b8f5dd97ff0ca36bc1605b22f67dcf13b90732714bac3f4301d3d7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\checkpoint.pkl",
+      "bytes": 46060255,
+      "sha256": "3e779e2a0161eedd932c6e3b793bb695a3657d213626d2d79054b52b49333aee"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "8051ec137f26bb2f13dfc3d8058068e040a6c01106ff5964ca2829bb60129ed7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\predictions.jsonl.gz",
+      "bytes": 437408,
+      "sha256": "eaf2df42899b9c4f53250197106d152ca62d0aa741ab8c294bace3221c955f44"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\summary.json",
+      "bytes": 592,
+      "sha256": "a4d8a283941cb1e4c73b10ac941cbe69574c8de222aaf5545a8171a6b9823c78"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_101\\updates.json",
+      "bytes": 2674,
+      "sha256": "09cee77a2c5438a844f336008173a3c681e5f1958b40a8ef83b8ce1f89868cbf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c43312e71899a91d5dab29f9cc14ad294a496a676eeeb151594b054b36b12fad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\checkpoint.pkl",
+      "bytes": 46064930,
+      "sha256": "ffa1d04162c2d78c925a6bf59bb31b57b349136cd1acbcbc9cbcae5ef2c58855"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\forgetting.json",
+      "bytes": 294,
+      "sha256": "ca069f7cab286022dfdfa74867a4a40cf81967957e45c0c1af23852f848ac161"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\predictions.jsonl.gz",
+      "bytes": 438469,
+      "sha256": "ea5a4e7ebb6f3d2ff81b9f1c26519d0a27452bc66f063748366117d146e8f173"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\summary.json",
+      "bytes": 593,
+      "sha256": "3586bddcbc82ee41fe929acdf9e2836e1394c8cf946c70fdfd49e69297369470"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_102\\updates.json",
+      "bytes": 2674,
+      "sha256": "6c003aac26ec289e0564fa3f4f1bb63d109e096573678bd3cb310883f766d697"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "48f5c9befafd0a5cfaca0b3ba195f9721a42fadcf21c4eb0f91968a183fa3c4e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\checkpoint.pkl",
+      "bytes": 46008990,
+      "sha256": "7e91f2f703db7ec862c4f24ee5e355d2e5b66a250fe1e9a65377261f18873d5c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\forgetting.json",
+      "bytes": 292,
+      "sha256": "fbf6a7d8bfc58a0014261875a887221ada5b4d2d3d10dd1de30b6eac63309467"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\predictions.jsonl.gz",
+      "bytes": 427761,
+      "sha256": "8c6a281dcc3ad4c9c85bd4236b56a56a21c29596f1ee2f3c1b8fa7f38edc0373"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\summary.json",
+      "bytes": 594,
+      "sha256": "980926c5729ecce59f3aec0641134b47e43c2e220abeb5fbfac5edb1dbe5c0a3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_103\\updates.json",
+      "bytes": 2674,
+      "sha256": "4f5f7a24d67a9c2011e5e9a3c75240aabb7fdeea79bced990abd25d2e66fb4b8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5b3a6e5f572f2a6cbe683d829952e0ad622f9c606366f6b9438466cb3808ebcd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\checkpoint.pkl",
+      "bytes": 46056918,
+      "sha256": "6836a1c3abfa6782bddb83cde9fd62e375523693ff43d05871c056ea14600c8e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\forgetting.json",
+      "bytes": 293,
+      "sha256": "c8818718fb6e5151923d2bf7a0d1f80f42d70b56d0dc2031c2c3653914515d21"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\predictions.jsonl.gz",
+      "bytes": 419997,
+      "sha256": "b7b955e8586c5a0b961377874790686387c8e81b78aa7b4afb9cc641a5291173"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\summary.json",
+      "bytes": 593,
+      "sha256": "e7387a6940b3cc11aad311dd02b23afc3f0d731ef087acca52311632c8250bb8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_104\\updates.json",
+      "bytes": 2674,
+      "sha256": "8621de09c3ce4ef783b359a3af92485d8fa01ee61f43e1f76b1409711b93ec78"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "79bd55162809797a8a12d5b480e6511f29645e805e5b90824c3eea76519fd2af"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\checkpoint.pkl",
+      "bytes": 46009479,
+      "sha256": "5a5ecf704950c28793f487ce796b79bc3dfaa4e999757d454f1d27dedc656adb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\forgetting.json",
+      "bytes": 291,
+      "sha256": "6ba0254bf5d1f88e9a37c6734c63e6f37b5314806a1d9ce516b2ac968b97d45b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\predictions.jsonl.gz",
+      "bytes": 423851,
+      "sha256": "2ceb177c1e24b3776a3512084beef1217698b02fac2cdf5412a3b597ba8b245c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\summary.json",
+      "bytes": 594,
+      "sha256": "13521796a7bd1d789b6a5d4a78245d7dfafb0d11333621a513b89d16aeb9c216"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\gamma_gwr_105\\updates.json",
+      "bytes": 2674,
+      "sha256": "48f240fd614b1bf8cdf0d59fa6871daec5a2c3e70ea9e2d19a02f47086a804d9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "ae062dc3354166d20cbbdb80aff1d83679c41096703f7d9b499d0f28eb5aa6f3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_101\\forgetting.json",
+      "bytes": 291,
+      "sha256": "4fae2b1096a8d00d7d98475fd90463dfd9d61975fda25c265756e91218ddf773"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_101\\predictions.jsonl.gz",
+      "bytes": 136989,
+      "sha256": "e945513ebaed7a86c3aa397b81edbd7804a85a944e65af50a778162568c24727"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_101\\summary.json",
+      "bytes": 600,
+      "sha256": "60a40d31744942c35bb1bec2cff035614aebec30a9e218a9bd6e10e8733c4734"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "b0a88c4acc05e164745f7d9ad6173bde215b8d5400d0a7199b4929d64cfa7141"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_102\\forgetting.json",
+      "bytes": 291,
+      "sha256": "9c323804ae7d50e285c4abfd31e43e3eebf5a2380c6079e2161229bcc432029d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_102\\predictions.jsonl.gz",
+      "bytes": 136706,
+      "sha256": "f9d3332e419e0a6a07f29edfb7ce729e8e6b9cfb047b779be19482bcc31b4a56"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_102\\summary.json",
+      "bytes": 603,
+      "sha256": "11ef5e6be6d74681e629f0a55a83969ceb0056362134b00055d09d0e8f84d55b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "ae062dc3354166d20cbbdb80aff1d83679c41096703f7d9b499d0f28eb5aa6f3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_103\\forgetting.json",
+      "bytes": 291,
+      "sha256": "d0d9a811e9981dfddbdabc655d4edb06114447fcf8ba4a421f785b8c6a199e1d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_103\\predictions.jsonl.gz",
+      "bytes": 136119,
+      "sha256": "b6aa077184ce49469ee2c67e8949ca157b15c827a95519ead147a37d9be4485d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_103\\summary.json",
+      "bytes": 598,
+      "sha256": "1e607e448a34907948d2ae3d84f9184b3e252de59357daf3a1f0cbbbb6a4cf62"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "ac56add78cf93e6e13097e962d28ed0a00d1f6d5d3a099e6424b6cff9d6ab2b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_104\\forgetting.json",
+      "bytes": 291,
+      "sha256": "e6229eed4fde61c95b714052c3b67e9b36dea237a33ba79431318d6b489c9b30"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_104\\predictions.jsonl.gz",
+      "bytes": 136691,
+      "sha256": "27e2e9917a750cce863752b258a86b37f48f467c1471c040a709fa90787fa2e2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_104\\summary.json",
+      "bytes": 601,
+      "sha256": "67e04359028cab726f660fd5d4f4623fdc8e64990bfe8de7658f1648c35e76d5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "5facef85522a043f134cf8562be877b2f86ad362fc06e67f39ab8379389d8acc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_105\\forgetting.json",
+      "bytes": 291,
+      "sha256": "4723a9e01aba436a60e98a37c035fb435a1df905a8d35a7f402510320d04f176"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_105\\predictions.jsonl.gz",
+      "bytes": 136940,
+      "sha256": "cd8264ebe2dae2f67e56ba118f1b008fc689fe22a57f1cf6bc5796bb893931c3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_105\\summary.json",
+      "bytes": 598,
+      "sha256": "36d79a0b1c2476f59d4c9e4870269cf64f34b8dffd59376bf4b2c388ab40f2dc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\global_prior_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "698f519c8983e09da91fad125abd683de5da6c37b9de09d2a7c91c81e5f90967"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_101\\forgetting.json",
+      "bytes": 294,
+      "sha256": "ba259b0d4774998d6f2844ca8be79945c1d1f4a1dbaf6deb7b944b9bcd56ea69"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_101\\predictions.jsonl.gz",
+      "bytes": 271721,
+      "sha256": "9e6f077f0dddcd18e05b23995ccbbd66f81bae646c37ab90c1b0718a529bafcb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_101\\summary.json",
+      "bytes": 604,
+      "sha256": "37ab466d05c7164f43d0861adc48dda2ec0b6e77f209d276a0321db0f3b448d1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "698f519c8983e09da91fad125abd683de5da6c37b9de09d2a7c91c81e5f90967"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_102\\forgetting.json",
+      "bytes": 293,
+      "sha256": "e77b3e4fc1d080028b05724e9f8c0f388f4ad71d410a5017a3a9fa6f2e198213"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_102\\predictions.jsonl.gz",
+      "bytes": 271971,
+      "sha256": "1955a24e1f61cdce8d299efd9cb6aec3b92180020d487d6a5a69ecf94fde9923"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_102\\summary.json",
+      "bytes": 606,
+      "sha256": "4b07ef75d1327e922d73c94df1e32450bb4ba8820bbdb811324da78ade88046c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "698f519c8983e09da91fad125abd683de5da6c37b9de09d2a7c91c81e5f90967"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_103\\forgetting.json",
+      "bytes": 292,
+      "sha256": "33288099b74f1e1a5476d60628a911df6c07aaaf68449ab47d10e7fb0f9935d8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_103\\predictions.jsonl.gz",
+      "bytes": 269909,
+      "sha256": "8cf366e03b478e70069e0affffbfd59e1cf5631095ad4de52b73b96c256484af"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_103\\summary.json",
+      "bytes": 603,
+      "sha256": "095c67abc3f000fa0dc67b27ca17debbafb232da557a8b9f1bf935db3e21af82"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4b6cb7e9f21058a7f379d365a50e35679c3d348588afac1190b4474aac2d8a43"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_104\\forgetting.json",
+      "bytes": 293,
+      "sha256": "2279dab2d0cac4ab3155883860817a13ec6d607577bce05679cd8d5c2899bd1e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_104\\predictions.jsonl.gz",
+      "bytes": 271172,
+      "sha256": "d266f39772fd35ad0d51c341e38fe3210824f5b25639796f254b9cf6f5ac8476"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_104\\summary.json",
+      "bytes": 607,
+      "sha256": "d58fb28d6a9503defb69546d72829dd4b2e929e2f0a398990c29d87ba7d979e2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "2b1398e1f6a4c26e6d22d6f50ebbdea1a84e95e8018e26f1df15fe8544bf7e16"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_105\\forgetting.json",
+      "bytes": 294,
+      "sha256": "16aa85a5fc5cc7e06c72328e10106df41363df8e7e0dad982c3dd2c4667a355a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_105\\predictions.jsonl.gz",
+      "bytes": 271353,
+      "sha256": "ccc5e09b6f7a4539576fa8a1db6d9a3a38c32a3642d7d3f61299a781cc5dbd05"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_105\\summary.json",
+      "bytes": 606,
+      "sha256": "ad7ab61f118ffcfcca422594ff15d3d42900720d7609ace446a3f7790547c120"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\markov_duration_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "05411c464af4805cdf0d173dbb2b3724acde5d8262ed4e8e21e51742ff5d982d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "962e75ed419a2e925a751a702221dee488e1015fd3521b0fe1b2c26592eb02b2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_101\\predictions.jsonl.gz",
+      "bytes": 304078,
+      "sha256": "1dbd612e57bec25a0b83eaf5c0e91d5dd55a955e74c6b92bd19dec4808b89502"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_101\\summary.json",
+      "bytes": 595,
+      "sha256": "8481ae8b3ca4a4d150df58cbf7c2709d03a89002152250c4f8e3be848f6aa059"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "77fa30aa43e53533b1b2683a26c2308e290cb1043e559bf37af059d2d4e13a97"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_102\\forgetting.json",
+      "bytes": 292,
+      "sha256": "425f958f74323e5d6dab94041d6abf7476703de1393397059ac04f51c5f30dd7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_102\\predictions.jsonl.gz",
+      "bytes": 312204,
+      "sha256": "79091f1ee2111871a12e876161f1c705e68449299a8c020ee7e3ec029a13ca85"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_102\\summary.json",
+      "bytes": 595,
+      "sha256": "5f34fea836de702f3e2d1e2e7353367d40d278e3b5dbeee283ad11ccf40f649c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c36733d4cf9dc1455e31addec3e53304b3c4494ac8e88876509ba9b6b822a2e5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_103\\forgetting.json",
+      "bytes": 292,
+      "sha256": "0d7280ce6c59d51e9fc99d7aea5d3af5f3d80c7875e6a30ea54933de07c69c56"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_103\\predictions.jsonl.gz",
+      "bytes": 305333,
+      "sha256": "3aef822002b7815793eba7175e6abc52f63308ccb08f86764c63994eeb0a8436"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_103\\summary.json",
+      "bytes": 593,
+      "sha256": "bfb6ccafeb867d44f9c0a81c3474cf7ee8206161b99f67a29f7d8bcfe3e2fb5d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "a6814d99ab2c49d141c53c1b57819440869141a2bad37bfaf159b4d829941c9a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_104\\forgetting.json",
+      "bytes": 293,
+      "sha256": "625cb12cec96870a003ba4b2463f0ca8d0a14ae7b975c9c39f36c93b41ded77c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_104\\predictions.jsonl.gz",
+      "bytes": 305953,
+      "sha256": "ac3e4d32b53688f305a1b7bb6c3fc0592ef3d929358667eb7c6bb90b25d321c9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_104\\summary.json",
+      "bytes": 597,
+      "sha256": "4401f6e71445051c656dd90f64542e4f0b1d03bba4310f069aec02cdb18ea689"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "41a2f3820e195f953400af2eb52c4d0507b77a15ded23a164e7c4ee12194c68f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_105\\forgetting.json",
+      "bytes": 291,
+      "sha256": "2499b126f0dbd707f7961b52af8183c07de24143eed7d3fd6400063495f74459"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_105\\predictions.jsonl.gz",
+      "bytes": 307851,
+      "sha256": "3502cd290ebb9f350327e475a1d166c44dd153cf4b08877b8d1a685a87a61906"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_105\\summary.json",
+      "bytes": 595,
+      "sha256": "a2cc82107d1f2c3ac7d6e175026da272308523b59d8a018921127fb92458858c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\online_lda_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "2bcef2d102414fd8692920cf2ea6638bd5ed72f0e33dbc734b510bd006c43dcf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_101\\forgetting.json",
+      "bytes": 293,
+      "sha256": "fe2b38c4e0b50b6369738711800a0d0dad3fb07ae0bb4c9b960aebbbbf8ab04f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_101\\predictions.jsonl.gz",
+      "bytes": 331789,
+      "sha256": "732e811660c905161f917caab8c170f3f812dc01f1277649704f8ad54504165c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_101\\summary.json",
+      "bytes": 598,
+      "sha256": "36eea1e1d117939f78fcf1479d3d44354c386338c06cb70ef80b65039ad787f6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "2bcef2d102414fd8692920cf2ea6638bd5ed72f0e33dbc734b510bd006c43dcf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_102\\forgetting.json",
+      "bytes": 293,
+      "sha256": "c753fe9978d7b46fbf7488b06c9ed3b0fd160f58f3c2639bcd91c0757941a632"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_102\\predictions.jsonl.gz",
+      "bytes": 325002,
+      "sha256": "a5ba5166f722b34352fc02dd7657087ff9ee01d9816af0faf429454c0f49703c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_102\\summary.json",
+      "bytes": 599,
+      "sha256": "3b79c77ac56e34983abaa08f8a9b0d691374f197e7570a61eddbef77f808a378"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "2bcef2d102414fd8692920cf2ea6638bd5ed72f0e33dbc734b510bd006c43dcf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_103\\forgetting.json",
+      "bytes": 293,
+      "sha256": "f8c3c795221b46ea5df37d20e59fef6062955871dde36a524f7cca0a9c2e1465"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_103\\predictions.jsonl.gz",
+      "bytes": 334311,
+      "sha256": "233aa946fa3ae51c91fbbf96257853a63a4932d7375693761cce43e9ad476a2d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_103\\summary.json",
+      "bytes": 598,
+      "sha256": "c9c690e9bdb91587c5b1772a80d5e37171f72142952467848f9c42c8e842ad88"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4f185de8db9ab0d0f19744d8b79115ec9b4ca2652f94eaf0f551eb4779320e1e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_104\\forgetting.json",
+      "bytes": 293,
+      "sha256": "64947c2af7e2cf1f5407718afb5fc4fb58ec1192af2e28cd0225ef96591af235"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_104\\predictions.jsonl.gz",
+      "bytes": 331834,
+      "sha256": "dc8d18662b00eb200fb05606dc599c38a17e18836ef952da566dd43a6e8b2998"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_104\\summary.json",
+      "bytes": 599,
+      "sha256": "a2937bd2ee34798f9062da3df782dc1c0483391d2c0012ba397bba290427587e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "ebff63778d388f1539e944397901a490451b68f50998df57c3a7841482dfed36"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_105\\forgetting.json",
+      "bytes": 292,
+      "sha256": "77321e919aadce054016d428360b0ccd6e6d15167f1baa93b02a793aa09265cb"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_105\\predictions.jsonl.gz",
+      "bytes": 326837,
+      "sha256": "63013a3c0c67832e0823dd74bf360042ddfa21ce12238fc68d116af174518149"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_105\\summary.json",
+      "bytes": 597,
+      "sha256": "49a9b14219ee0fe380cc87e3922f63e3591242ed8d8743eb304e75a1847d2cd0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\pca_kmeans_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "f8489c3bface29f7f84e3abceedc850b0921bd3b28c26489ac4b4de100c6db1e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_101\\forgetting.json",
+      "bytes": 294,
+      "sha256": "6945864b77583391e107bfbc660ac848c505ab3f266f0004c6547e3068bb1fad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_101\\predictions.jsonl.gz",
+      "bytes": 316844,
+      "sha256": "4514859763be75d841d16c571079c208748d27d6217ba3048a7323e4c48a9c7a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_101\\summary.json",
+      "bytes": 581,
+      "sha256": "6118893d214cc18926b69da7de2028c8396961377798800f4a28b5d30402918f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "3f28f35debfefc9193c4d4e0a32152487524f050ff12f0a924ad9b73533e283c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_102\\forgetting.json",
+      "bytes": 294,
+      "sha256": "6945864b77583391e107bfbc660ac848c505ab3f266f0004c6547e3068bb1fad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_102\\predictions.jsonl.gz",
+      "bytes": 316818,
+      "sha256": "a56717a9e9fe46331f0f95e53080a0ac8d5195d5b3c12a4cdc12f119f254dc23"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_102\\summary.json",
+      "bytes": 578,
+      "sha256": "03de31b52a9dba45a848cf094a3de7fe504b7de20bc53cafdf1e691f1dd8f388"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "f8489c3bface29f7f84e3abceedc850b0921bd3b28c26489ac4b4de100c6db1e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_103\\forgetting.json",
+      "bytes": 294,
+      "sha256": "e83b61ff835f6a7ee74b7e6e8629e1835501489db41622c59aa0765de73c403f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_103\\predictions.jsonl.gz",
+      "bytes": 316366,
+      "sha256": "5d305fa359522f7d5fee699cad7bd53b6fcbaff9cb683803a85bce2d2bb573f4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_103\\summary.json",
+      "bytes": 580,
+      "sha256": "2d86276f1ce82f3d23fdfcfb03e69e7a287fd203b97c88c437978491d4e5acb7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "a367ee48f0178923dfcea265a88a15437403c8960aeafab697740e6992450e1a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_104\\forgetting.json",
+      "bytes": 294,
+      "sha256": "6945864b77583391e107bfbc660ac848c505ab3f266f0004c6547e3068bb1fad"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_104\\predictions.jsonl.gz",
+      "bytes": 316854,
+      "sha256": "9b8ad4c8dd5050f7635fb74d81a925de0b04a0ff3d31b2704bfa414ea3963f31"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_104\\summary.json",
+      "bytes": 580,
+      "sha256": "90ab7028d2d05a22fe8698c5837e8458b52fa5a49695f135c45fadca6e4bb467"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "e4a1aee2238c927634ba980812d9fb968e45e8ea1b11a5f4d9a2d2ac5ead70f7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_105\\forgetting.json",
+      "bytes": 294,
+      "sha256": "e83b61ff835f6a7ee74b7e6e8629e1835501489db41622c59aa0765de73c403f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_105\\predictions.jsonl.gz",
+      "bytes": 316388,
+      "sha256": "85dc7b6fa6aa7579bd101c3841352a15e87367066bcd45d55136be133e12069c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_105\\summary.json",
+      "bytes": 581,
+      "sha256": "dcb30440f8447379ffcfa9dce77f4e71b249bc427f528b1c219e2db213e875f9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_frozen_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "8350b7b485293d2395faca083f977a1fc3e9a1b50cd03519fdbc65b940d22a40"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_101\\forgetting.json",
+      "bytes": 293,
+      "sha256": "3f15ad9c23f3d711d0fb91935047956559e429b144f9d07704b9c89095e97457"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_101\\predictions.jsonl.gz",
+      "bytes": 323659,
+      "sha256": "12ac0dc6cf84b1e204c4f46ec4c30d5613b93794a8755f25e1ef63195593ecb0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_101\\summary.json",
+      "bytes": 595,
+      "sha256": "ecf3976fa0fcf1db8d6633e9069af491fcd2bcc00c0cd308ec86a6f8f48ed10e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "081019730c394395743716eff90ab1294951e8ee5cf039b35a551dbb2d204d98"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_102\\forgetting.json",
+      "bytes": 293,
+      "sha256": "0c25794cc1945f80ca72c1c5f9f32ff4bdce7ff67327fddf1994a99fe1078e61"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_102\\predictions.jsonl.gz",
+      "bytes": 320389,
+      "sha256": "ad8367868dade34ddfc6abcf5264f61f8fe4a3af7667a98ef6220f38bf2a5a5d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_102\\summary.json",
+      "bytes": 594,
+      "sha256": "28f8f05fedc0cd74ae719e25019ab458886fbc20c2133659a219398f8fb7df1d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "081019730c394395743716eff90ab1294951e8ee5cf039b35a551dbb2d204d98"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_103\\forgetting.json",
+      "bytes": 291,
+      "sha256": "c30631580573495e29bce164db609430a5518e6277f6f21a437b25e854288634"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_103\\predictions.jsonl.gz",
+      "bytes": 322678,
+      "sha256": "e277cd9a0ba7e95272c50c52dc64e757a526d90be11b8c5eac88f3fa9cf02ae0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_103\\summary.json",
+      "bytes": 596,
+      "sha256": "16a3008359c63203be9caf3e61086aed6e6989a2b6fa301dc084745ff1b6bc40"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "2310c01d673a8820c74d4139cf88478f5cdd76bb1d60482db28b5e38492158ec"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_104\\forgetting.json",
+      "bytes": 292,
+      "sha256": "73ba6eeefd0e5f25202c7ce178e1d19fe599abf2f1ae75a0e944734ce3706d72"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_104\\predictions.jsonl.gz",
+      "bytes": 321796,
+      "sha256": "36b74fc0fb66b7c9b3be507687ee3c043e2bb792c7bfc8667ff3131929f6ccb1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_104\\summary.json",
+      "bytes": 594,
+      "sha256": "1125a248feff8370f791730c2149d9a63f879f35c510072cc97b228552130038"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "1e4526ef4a22286c41474fe73e5797b4c1f0c6054f6d3f64c12e85e993af45ae"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_105\\forgetting.json",
+      "bytes": 293,
+      "sha256": "81910d6bb36d87b3024ea67af96186cfd2872f79dc7e209cdf0b532eb2961fe6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_105\\predictions.jsonl.gz",
+      "bytes": 323699,
+      "sha256": "bcb9d5f68903970eebd2d8f67244aeb338e64f81ed63020c526ba83da463266b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_105\\summary.json",
+      "bytes": 597,
+      "sha256": "d1709c796d6845c78571de9b3f24b74799872801a2635e20feb53e59715d6d6a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v7_refit_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\candidate_predictions.jsonl.gz",
+      "bytes": 406870,
+      "sha256": "1854c8b78936ce709788b0f6669b1468a13c83b7490c2b389a2b31ee3157d060"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\checkpoint.pkl",
+      "bytes": 46251230,
+      "sha256": "c3d2d6eb3bd84abde8dd33e9eadf9c0ca2fffac69087b849b9c6eda0d0869e13"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "6c8a8af47ca5184b56e8f846af340293745c7f31b98acc1c9d6a59e37a6bc47d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\pending_update.json",
+      "bytes": 270,
+      "sha256": "eb16bbb3bb6fba1a2aafb675cdb6da6bf680766dd63776ab1911624cf04a67a9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\predictions.jsonl.gz",
+      "bytes": 423792,
+      "sha256": "fe9081a526c38f812f56389afdbac81ca2388061d0c0729bcba54302be2d757a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\summary.json",
+      "bytes": 593,
+      "sha256": "fc6851ca4ba9f4521364d5a0835f443ae5994edb331f487822bf4e1ef516e81d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_101\\updates.json",
+      "bytes": 9366,
+      "sha256": "ee31a1c2e8a0f198bc9fb3c50eb9f9fe1128fa9398316a467b0d06a20b70fce3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\candidate_predictions.jsonl.gz",
+      "bytes": 409888,
+      "sha256": "f53f21d3f878d368524de1bf08c58b2c8971e089f5b57816fa4900d66c7f408a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\checkpoint.pkl",
+      "bytes": 46267193,
+      "sha256": "17eea678c2d07aed8d9e1c7ae53b14c2f2f3e7558b92cb42f499b62df971daf5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\forgetting.json",
+      "bytes": 291,
+      "sha256": "2aba307cb4e881b4bb3e417c4d4aa7baa93f706d9c3d5def9a9789d02dbbd043"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\pending_update.json",
+      "bytes": 326,
+      "sha256": "b47dd61e5a55c13e6d48df6c174957be617e7c160ab1c38157b41f5e337c987d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\predictions.jsonl.gz",
+      "bytes": 419076,
+      "sha256": "4eeb6f78a070c568b3deec6cba450999c3589814d0d7bf36e20ac7a41884a6a7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\summary.json",
+      "bytes": 589,
+      "sha256": "8ffbf9c2ebfdf34156ac137bd4175cb72156e1e117fc3400369fec761af52451"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_102\\updates.json",
+      "bytes": 9585,
+      "sha256": "b390f712778a88198697170e27a1bc9390b1bf6977172d4e44e50c51897702d4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\candidate_predictions.jsonl.gz",
+      "bytes": 404636,
+      "sha256": "d1d9efaff821f54210d5717ae8220ca77f5e09de4e4582aa26d7e8f09648b3e3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\checkpoint.pkl",
+      "bytes": 46207667,
+      "sha256": "f1bc08bb27cd5414da40def4d4c23dc36ac4d51f8975d3b31d192c2f010d0553"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\forgetting.json",
+      "bytes": 290,
+      "sha256": "5a72dd0e2694adab3186f3043f9234881aee776a88d008b8b96d65c407dbedd7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\pending_update.json",
+      "bytes": 327,
+      "sha256": "98c03c2f9f831f38529b9b65bc2e387f1677922d5d4f604adadc578707abed67"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\predictions.jsonl.gz",
+      "bytes": 411103,
+      "sha256": "eaceb84537236e9ebc2d1545570e1bbc17a1ea0a826c9dd473fd1ad8696e3147"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\summary.json",
+      "bytes": 588,
+      "sha256": "91e6b5045772a2721bf2975145ba8ae0b96005d44a28dc3ed5830009c4c29434"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_103\\updates.json",
+      "bytes": 9512,
+      "sha256": "a9d2d6e22255229497ab0e96437c819efd410f17324cb086035a0a8584963a94"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\candidate_predictions.jsonl.gz",
+      "bytes": 400303,
+      "sha256": "bf351e0f4679940aab2fa4468a497efd3488de56d9dc622a18980255eda9794c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\checkpoint.pkl",
+      "bytes": 46232177,
+      "sha256": "a269267e3f4e014c5e0fa35bc45fd68a04f82dbc12695920612fe82f32760f37"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\forgetting.json",
+      "bytes": 290,
+      "sha256": "fb09569b01a3c201385ee30f6a8c872179a00bd3fdbb3bfe92d858dd5fe83275"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\pending_update.json",
+      "bytes": 270,
+      "sha256": "2ac0ad57e26ddbfb9df9af7a5e5ed0ae1e3c08a35d371a7b9a7ef152c6201814"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\predictions.jsonl.gz",
+      "bytes": 414232,
+      "sha256": "5681ae6d88bf3121ed0d29c8a5790ac2595c632c1661903fc340bddecd5c4c1c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\summary.json",
+      "bytes": 591,
+      "sha256": "0ed86b4db7bea65a96fd3e72b3fa1beeb09cadac3bacf6c79f95972eb90e1fdc"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_104\\updates.json",
+      "bytes": 9092,
+      "sha256": "11febe25d505f229b404be5a15a4ac43e848826fc0f6bc228c2f99bdf59bbc9f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\candidate_predictions.jsonl.gz",
+      "bytes": 405632,
+      "sha256": "3464ce91be09fedc7427fc1473e6d9b765e577886962bfbeef11aca98e927d6d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\checkpoint.pkl",
+      "bytes": 46204978,
+      "sha256": "02f211a38842a1f992c9c664de95f1530d1b13ebb6c78ea54e75d67157f97ce1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\forgetting.json",
+      "bytes": 292,
+      "sha256": "2d7c80ab0819973a0d889085e889aa71afacf62e2f23c1b77a3e71e8bce794ba"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\pending_update.json",
+      "bytes": 270,
+      "sha256": "e9b146adacc40a8261d6233f5f1038276a52c7709ae0945220f592219473f071"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\predictions.jsonl.gz",
+      "bytes": 418959,
+      "sha256": "119e17aae29283436d8297f5fad1be5d0ae67284fec83d7a0e94bae6811c6942"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\summary.json",
+      "bytes": 590,
+      "sha256": "3e0b80ccdc8801571c336582eb9f39f3cf9bf1dec9fedac4d8d90558dedd710c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_105\\updates.json",
+      "bytes": 9236,
+      "sha256": "1823549acb46226bfbf92cc5c7d9d93bec3662380fed29da34f4ba6bfc0f06f8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "fd3bb1c484552b393e72e32628557e2ea2c5b8bbdb36f38de93969337e30ed00"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\checkpoint.pkl",
+      "bytes": 46000511,
+      "sha256": "0248bf8acc95ebdd321ce187ba434fa8913109ee63a8c2ed88c8e91c82c825db"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\forgetting.json",
+      "bytes": 290,
+      "sha256": "0c47568751b6c35628236a98aeb5ccbbe2d928ce1a3b41dd036c28441007c73d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\predictions.jsonl.gz",
+      "bytes": 396970,
+      "sha256": "4e466e622fe799e500e396f13adf37bb2960cce0b989c08a74d93733c9b9b7d2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\summary.json",
+      "bytes": 578,
+      "sha256": "24d48a321afd90444a9d16c6c5900f6530a8064d00ec115aa890aefc3bbff7fd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_101\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "fd3bb1c484552b393e72e32628557e2ea2c5b8bbdb36f38de93969337e30ed00"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\checkpoint.pkl",
+      "bytes": 46006648,
+      "sha256": "6c63dba87a7341ed6c21db7a977d9eb3ca8d9ac9ecceb958c0367fe13f55944d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\forgetting.json",
+      "bytes": 290,
+      "sha256": "cc08b21c6ebce76328d6a698a8708d706037b1fccef01550b5fa6bb47a034010"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\predictions.jsonl.gz",
+      "bytes": 403816,
+      "sha256": "c72c1215d0238968909d7f6aef86d649556e703b11564637fc2c32002a625913"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\summary.json",
+      "bytes": 577,
+      "sha256": "e7946e7a3cc360f055f7f25cf0a3b800df78e1aefcffb61632a7dbe3d183034d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_102\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "4bc424deea00094a1dd3426fe1adc4e3c844371f4f7a71c5dc8732a7ac13b343"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\checkpoint.pkl",
+      "bytes": 45946554,
+      "sha256": "9f4fd02af85072c8af531d9dbca24cde7eea021573bb808fc14909b4a6765fe5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\forgetting.json",
+      "bytes": 290,
+      "sha256": "24cf02f5bbe76c40c8670187eafa37690e3199d115fb410a51fec6593619c816"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\predictions.jsonl.gz",
+      "bytes": 397637,
+      "sha256": "6db297099a2f8f187a03ae07307e750330030b29de4a6ecbbf0cf513a11c2292"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\summary.json",
+      "bytes": 576,
+      "sha256": "dfdc6f10f9d61ec7f7c8851e043b702ec318db415f2784821ca11b34800a350a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_103\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "79bd55162809797a8a12d5b480e6511f29645e805e5b90824c3eea76519fd2af"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\checkpoint.pkl",
+      "bytes": 45999480,
+      "sha256": "f756bfe19d5fc8a881160ae9198cda5305d6980e581a513bdcd5bc5c8b876e21"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\forgetting.json",
+      "bytes": 290,
+      "sha256": "77af923421bd5a048510db64ff4bc1f0a27fcdde0a1e302c0ab8189d1d758d32"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\predictions.jsonl.gz",
+      "bytes": 386807,
+      "sha256": "1c374541108edea0eb346d5fd8f71a94d19a1a68b60e92b3869bfc855715044c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\summary.json",
+      "bytes": 579,
+      "sha256": "abab1764bcabc8b33356b2ebef8c9320e9a208b5471914385e77b68e2edf2ef9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_104\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\candidate_predictions.jsonl.gz",
+      "bytes": 53,
+      "sha256": "c941c516894f6b707033d071ad729611250e9a66872c114b9422eba2ee8c27ee"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\checkpoint.pkl",
+      "bytes": 45944222,
+      "sha256": "cadcee2dd113d3a905441dcc30160d7ba47175f0f05d0baa60e67f59b31a2ac6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\forgetting.json",
+      "bytes": 293,
+      "sha256": "c57fdf9a7cdb07c7cd9f066ae01438176c2a6ec1b24207756a15c0c7918a9282"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\predictions.jsonl.gz",
+      "bytes": 400322,
+      "sha256": "3e9eca0d57eb850f5a452704da4398db777ee689118f83fdff6a4e43a528654a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\summary.json",
+      "bytes": 580,
+      "sha256": "ddc57b4a20d34168319dd8306874164703508764a5adf6281fe82dbfe402c99c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_frozen_105\\updates.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\candidate_predictions.jsonl.gz",
+      "bytes": 410037,
+      "sha256": "df7d5176d225dc97b76c1aded03f0c3bb6ba550d1c3ca8f7ac386e970f0176da"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\checkpoint.pkl",
+      "bytes": 46251239,
+      "sha256": "59da0ec74eae65ad72cd9c183f152c764846fa127dd9ef4d01cfeff3a61c5202"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "6c8a8af47ca5184b56e8f846af340293745c7f31b98acc1c9d6a59e37a6bc47d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\pending_update.json",
+      "bytes": 270,
+      "sha256": "eb16bbb3bb6fba1a2aafb675cdb6da6bf680766dd63776ab1911624cf04a67a9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\predictions.jsonl.gz",
+      "bytes": 427342,
+      "sha256": "4322ea6a6f914aef1d887d98df5d457b33189416d3af7976d0c8f1272c44654f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\summary.json",
+      "bytes": 599,
+      "sha256": "7dbe55b40bc0eb953277ff2689354279cf10867ed276d94a442c94d576da1233"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_101\\updates.json",
+      "bytes": 9366,
+      "sha256": "ee31a1c2e8a0f198bc9fb3c50eb9f9fe1128fa9398316a467b0d06a20b70fce3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\candidate_predictions.jsonl.gz",
+      "bytes": 412743,
+      "sha256": "90d9b73900053700610d7632c3793b76af4c5c4e32c20435e1f3f1f0061284c8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\checkpoint.pkl",
+      "bytes": 46267202,
+      "sha256": "5974a9e6d0ddee407a8efbceb5e12a161b1bf5410b780de1a80da5d20fb6f622"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\forgetting.json",
+      "bytes": 291,
+      "sha256": "2aba307cb4e881b4bb3e417c4d4aa7baa93f706d9c3d5def9a9789d02dbbd043"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\pending_update.json",
+      "bytes": 326,
+      "sha256": "b47dd61e5a55c13e6d48df6c174957be617e7c160ab1c38157b41f5e337c987d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\predictions.jsonl.gz",
+      "bytes": 421387,
+      "sha256": "8ebb9ced77f4b31288c534ff64ed96c37487b9ab6a48c604df9c0ab83bc8a5cd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\summary.json",
+      "bytes": 598,
+      "sha256": "79ccb41a3113fb7305ac09fa3ac800c0811f73aaf5c14be4a62283ba9aa75648"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_102\\updates.json",
+      "bytes": 9585,
+      "sha256": "b390f712778a88198697170e27a1bc9390b1bf6977172d4e44e50c51897702d4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\candidate_predictions.jsonl.gz",
+      "bytes": 407666,
+      "sha256": "4ddf8f2874fd1c8f7f900e2c02b3414e30af01f92beab775af47a7693a9acfdf"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\checkpoint.pkl",
+      "bytes": 46207676,
+      "sha256": "e935277adfa3fdb509788eb157cacdbb535731391f32e7f0cd4d5a92eb930c22"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\forgetting.json",
+      "bytes": 290,
+      "sha256": "5a72dd0e2694adab3186f3043f9234881aee776a88d008b8b96d65c407dbedd7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\pending_update.json",
+      "bytes": 327,
+      "sha256": "98c03c2f9f831f38529b9b65bc2e387f1677922d5d4f604adadc578707abed67"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\predictions.jsonl.gz",
+      "bytes": 413793,
+      "sha256": "80b271b6f5640c35872c76ba5d7fa9624d5ccabfcda08a11d56392ed0e74e486"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\summary.json",
+      "bytes": 598,
+      "sha256": "69ec054c7d22911bda6ee3046226d704ee6fedbb6a72552090750f67a5eeec49"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_103\\updates.json",
+      "bytes": 9512,
+      "sha256": "a9d2d6e22255229497ab0e96437c819efd410f17324cb086035a0a8584963a94"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\candidate_predictions.jsonl.gz",
+      "bytes": 403452,
+      "sha256": "ff8d22f3c66704111d63f45f41066e2f3e83e242f674b562f09de6b8880d2fd5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\checkpoint.pkl",
+      "bytes": 46232186,
+      "sha256": "17f649a0a0fe349c279f1860edd902459e502e51fb43d59b31d06381195a8296"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\forgetting.json",
+      "bytes": 290,
+      "sha256": "fb09569b01a3c201385ee30f6a8c872179a00bd3fdbb3bfe92d858dd5fe83275"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\pending_update.json",
+      "bytes": 270,
+      "sha256": "2ac0ad57e26ddbfb9df9af7a5e5ed0ae1e3c08a35d371a7b9a7ef152c6201814"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\predictions.jsonl.gz",
+      "bytes": 417841,
+      "sha256": "5e5836b37a41fcd55c498df329c6ad2b26fc8747c1015cf905616044a9c703ae"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\summary.json",
+      "bytes": 598,
+      "sha256": "35fdd92879bc3d154bdb3b6dda1b8fe3899d86d59fc2342a43131e8b240b4b9e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_104\\updates.json",
+      "bytes": 9092,
+      "sha256": "11febe25d505f229b404be5a15a4ac43e848826fc0f6bc228c2f99bdf59bbc9f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\candidate_predictions.jsonl.gz",
+      "bytes": 409059,
+      "sha256": "eadd0505fd2a3c42ee0ca369373b7591ddb21df8c5736c5a8fbcd82a1c6eb037"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\checkpoint.pkl",
+      "bytes": 46204987,
+      "sha256": "540238c2217216da2189f54766ccd153f7486475b459bff3d7749f207f7a24ff"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\forgetting.json",
+      "bytes": 292,
+      "sha256": "2d7c80ab0819973a0d889085e889aa71afacf62e2f23c1b77a3e71e8bce794ba"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\pending_update.json",
+      "bytes": 270,
+      "sha256": "e9b146adacc40a8261d6233f5f1038276a52c7709ae0945220f592219473f071"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\predictions.jsonl.gz",
+      "bytes": 421607,
+      "sha256": "e4a16b12f396e93ec82d6126b82deb0df4c3e1a161a14d9fa4713f1159e906d1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\summary.json",
+      "bytes": 598,
+      "sha256": "3cf0de1a67c58b9ea64e49942209ad288c16bab079acb667c53681045fa0ecc1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_guard_105\\updates.json",
+      "bytes": 9236,
+      "sha256": "1823549acb46226bfbf92cc5c7d9d93bec3662380fed29da34f4ba6bfc0f06f8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\candidate_predictions.jsonl.gz",
+      "bytes": 402499,
+      "sha256": "401191fe4e3fa73b3627ad916109ca538d82e30245afb53e9eb79a94ebf98985"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\checkpoint.pkl",
+      "bytes": 46221003,
+      "sha256": "36d0b22fa45fda255a9056b7fe5f62868a760b747faf60ae83750c1f8f17490d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "52de50c6eed671704bf80b8645f366e64c3bffbb88aca1d0fc5470e0d8d339c3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\pending_update.json",
+      "bytes": 232,
+      "sha256": "8346b3ce279945fbfd2a10543902ec6a86f1b1639337c9a20cdff7c6cd1b6147"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\predictions.jsonl.gz",
+      "bytes": 419736,
+      "sha256": "9460bf0ced5a617bfdae98688faece5e298a0bf116a7447959536c1aa2b8712b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\summary.json",
+      "bytes": 599,
+      "sha256": "e088b8b158e29544123f66aaf74e24c3d00a61680b10aad2211ad2b8a30a60ca"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_101\\updates.json",
+      "bytes": 7980,
+      "sha256": "51ff4b17f12e3c75877dfd3835ebe66658566e8286b85a75e1ef49b41f313f60"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\candidate_predictions.jsonl.gz",
+      "bytes": 404790,
+      "sha256": "2c4fe9fa399004207a1104d69efef91cbedc05fc3448f666ac2ba807d69fdf20"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\checkpoint.pkl",
+      "bytes": 46244042,
+      "sha256": "4c5bf34d3b02fa3ac2046ecb3607770706ec23ed2a509a384ee8ea9489e54e52"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\forgetting.json",
+      "bytes": 291,
+      "sha256": "c5687c23c33fda52cfe88e666e9734f1cebd568156ac77c40e905abf7560a0b5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\pending_update.json",
+      "bytes": 232,
+      "sha256": "db614d26a036cc2dc2b468bb53d0a322be5c8862047d0705c62b0bfb58ef3aff"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\predictions.jsonl.gz",
+      "bytes": 413397,
+      "sha256": "d83e87c91891684c8550126613b341adefd2272229e7618100d8a736e1451595"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\summary.json",
+      "bytes": 600,
+      "sha256": "11d8748b3f28e99dcd3307f5b3c061b98aded65348acd992f8ee44652b8b04b8"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_102\\updates.json",
+      "bytes": 7981,
+      "sha256": "6ec59949e03edd7603dd15961c232ba50d5705b9802b5678b3aef8505fbb7789"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\candidate_predictions.jsonl.gz",
+      "bytes": 396201,
+      "sha256": "93bd25aa7c3980307f40dc9f5efc0a8af06e8eab376a24a5d463ca1a01fa7d0f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\checkpoint.pkl",
+      "bytes": 46173248,
+      "sha256": "b509a8c5a3013508b6fe39b0981e7d1b7b06ecb9c2c4c0f751bfc9ad48541607"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\forgetting.json",
+      "bytes": 292,
+      "sha256": "8b376fec9f0156964e76b1dde0811480070c3a1c58cb69828ece856c99baf163"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\pending_update.json",
+      "bytes": 232,
+      "sha256": "610f48a1c1b81f4aa3d6f66146ad858a6e7aff4a0fce273a2bc3ad7cb7889d24"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\predictions.jsonl.gz",
+      "bytes": 407281,
+      "sha256": "984386f22ad0ab3d9afa2249fd536b26223d23bcf04c7e8f8685a616d2a5df7f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\summary.json",
+      "bytes": 599,
+      "sha256": "8257557af023157bfa21826585f2978d1cbba9537d013d853dc6c06b3fdf8975"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_103\\updates.json",
+      "bytes": 7982,
+      "sha256": "e11c65377d1e9494e070e53f2c296377398ecf509ed32331f84e57da30a25253"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\candidate_predictions.jsonl.gz",
+      "bytes": 401550,
+      "sha256": "d84f9cdd9aedeb2f3eeda42520826b6364585affe411bdf14295cc5a6d1a568c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\checkpoint.pkl",
+      "bytes": 46218529,
+      "sha256": "50c88341f9f8c015eea51d70ba272acfcdec50c7972f9fe44cd2410d42044241"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\forgetting.json",
+      "bytes": 292,
+      "sha256": "4d2d68a70118a2188ef35b587d8e2453813f5d006e21784ef5c1d0cf388d9f37"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\pending_update.json",
+      "bytes": 232,
+      "sha256": "c3380d0963586dd9a31c15961631c9aa5d9236d17649c3ad9dc8f75741268bac"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\predictions.jsonl.gz",
+      "bytes": 413134,
+      "sha256": "4460a0af55faacb268fe98590d704fb043854f73ce6698e63c57e7ab2e78d562"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\summary.json",
+      "bytes": 600,
+      "sha256": "a5c0dd2c00d246b5bdf7b0df1d5f982417d0c840e9a939b9a63bfdecd1654539"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_104\\updates.json",
+      "bytes": 7980,
+      "sha256": "bdb31956f1dbc7b334bf5e72b0af4980313819435810719fd8f79952c8cead9a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\candidate_predictions.jsonl.gz",
+      "bytes": 402425,
+      "sha256": "c3d1d1d00ca24dca81e142207c3c8fca25e608e85be3e114d8126fe7dd988b9b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\checkpoint.pkl",
+      "bytes": 46179448,
+      "sha256": "f20c829e70fde9d5163bf4595ea0245a9c4fbbea71b4dd1f3241bec68b04d598"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\forgetting.json",
+      "bytes": 293,
+      "sha256": "9abbd1733079da5a77acc3a486b0d05a1c3ac542f6215ccbee7cd7ff44b6905c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\pending_update.json",
+      "bytes": 232,
+      "sha256": "8180ea14f0b71c057cbfabe7ac497ba33479d678eff4f3967f606f4dc897f18e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\predictions.jsonl.gz",
+      "bytes": 414421,
+      "sha256": "6f41361e98477b3dd63085c246b9d8c7e17c5876713f5af49705f430d64d9a2c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\summary.json",
+      "bytes": 601,
+      "sha256": "e1a76c32aa0ddcf11ab312085f1401b8428f332490b95526a433e0382402da38"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_no_split_105\\updates.json",
+      "bytes": 7985,
+      "sha256": "61abbcb5446c46f85cb8c998da6fdb621b148e30bf28bca043b3bb75618e97fa"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\candidate_predictions.jsonl.gz",
+      "bytes": 414644,
+      "sha256": "e967f4bf1ff06c15fe4b8a4786cd058b2ffab4da2f2ee7438f08077e32b7c3f3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\checkpoint.pkl",
+      "bytes": 46275479,
+      "sha256": "54ee113ac6cca07e130f2edb0ae5e3dd3a729030374cb091887843346733cca6"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\forgetting.json",
+      "bytes": 292,
+      "sha256": "2586126c9012aeb06ba9d2d61e8f3cb759a7626c06474a85ea567ff805898849"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\pending_update.json",
+      "bytes": 327,
+      "sha256": "9893a9216f93feb2257a3b681bbfb6d8d1a3710905572d6550549114c7b8154d"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\predictions.jsonl.gz",
+      "bytes": 424816,
+      "sha256": "292e29e70f7008393ee963c8b508f96bbf36f52696653daac5f470d30be5847a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\summary.json",
+      "bytes": 591,
+      "sha256": "f54f2ae5a7956ba6e04719732cb76c52be1a747eae39f0ff0a1b1a9f979138ed"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_101\\updates.json",
+      "bytes": 9573,
+      "sha256": "b7bbe0084ab4b6c32998cac959ef0eb69f5c1748e29d0b8f9a54704026bb2b50"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\candidate_predictions.jsonl.gz",
+      "bytes": 414219,
+      "sha256": "df3a25d875fa19a1f4b737679a2b57498fa849b209341b5524fa09aaaf36c3e2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\checkpoint.pkl",
+      "bytes": 46262977,
+      "sha256": "155ac043a83f51b252acf4fb3d4f6e38699fe90a559126655d2e7e2676ae64d9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\forgetting.json",
+      "bytes": 290,
+      "sha256": "95c4de5b1bad238a401e170ed05bdf1cb55fbe168eb25b6571f4a16421aef0c5"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\pending_update.json",
+      "bytes": 270,
+      "sha256": "28651c5b32b8d6e758b1b77184fb4e84c58d3a1ab874a3dfa37b520fa935f470"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\predictions.jsonl.gz",
+      "bytes": 426972,
+      "sha256": "ed96a39e5275bd2d142dfb47c327a4907daeba86495d5a395784ca9e9de2b650"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\summary.json",
+      "bytes": 592,
+      "sha256": "751825ac8a65e8ef1d2763cc6be34ff1cffc0acdc189f970b640a1c8fa0a50b4"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_102\\updates.json",
+      "bytes": 9299,
+      "sha256": "1243bad2c7c061079e64383d72b1927b36314060c5adf6bd15ae1f3c1277d1fd"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\candidate_predictions.jsonl.gz",
+      "bytes": 407550,
+      "sha256": "a5242ed255dadb11819c5d82cbf1cefbb56083f13d591f94330f5d058a54253b"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\checkpoint.pkl",
+      "bytes": 46220620,
+      "sha256": "8f281d5cde8091bfc8507992ad44884c1b9fc3aa684b0778e3a246ba00543ad3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\forgetting.json",
+      "bytes": 291,
+      "sha256": "5891a6269b0fbcf8f9bf6d89658704190334989b23ba5dc9b8ada4bc75fdc34c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\pending_update.json",
+      "bytes": 327,
+      "sha256": "cb94658f28760c951c6722198f10719f4d665e509f9340404cb23f54152ec243"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\predictions.jsonl.gz",
+      "bytes": 418007,
+      "sha256": "21dbc6ad11b14e0321799a6f575979e9c6888a90cb7a4f288f90d06a2d035498"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\summary.json",
+      "bytes": 597,
+      "sha256": "73de08ab0b6865fff058f459bfa9ffd21e8049f959aa27644407a096323f677a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_103\\updates.json",
+      "bytes": 9430,
+      "sha256": "b88b2cb304ba7257e4e3eb3049b455c12df67aa16dcace9ad18baf9a17ca517a"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\candidate_predictions.jsonl.gz",
+      "bytes": 412823,
+      "sha256": "10a558cdd6185adc063e652e0faffb14130df778dffae9a4ad4cb7318e4a2e15"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\checkpoint.pkl",
+      "bytes": 46246177,
+      "sha256": "1e7da5ef73b5acc8a9f085218db6e1d3db0ba791a37f55bba065802703e78713"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\forgetting.json",
+      "bytes": 291,
+      "sha256": "095964dec88611c6c1d945fa2df05c131f8f6f03373fef23c185e7a213d78b32"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\pending_update.json",
+      "bytes": 270,
+      "sha256": "d5219127e6b8907335359846f9a92790acab4ec23bccef319208191193bcee03"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\predictions.jsonl.gz",
+      "bytes": 416866,
+      "sha256": "6a3257a380cdf458d4e7a7722791c2a1fd1178ed24cc59479bd538d365227d84"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\summary.json",
+      "bytes": 591,
+      "sha256": "aa9e687c869f0314e1fea9ca2e9fb8d8b01bc8431ef4056f7392bb0446acf02f"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_104\\updates.json",
+      "bytes": 9024,
+      "sha256": "d480e478e80a178c8eb6f3320de003c9d346d7dffd8079316a2dadb4f43b3c58"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\candidate_predictions.jsonl.gz",
+      "bytes": 411264,
+      "sha256": "244251f7bf916eed32ae0c3db3e0b2f44bc5a863ce056258906616acb698aab3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\checkpoint.pkl",
+      "bytes": 46198758,
+      "sha256": "dcb5c88cb2b24a3c64e914be4f6992063c17e5dbbdc69f8a8599bc2ba1ad53f9"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\forgetting.json",
+      "bytes": 292,
+      "sha256": "06d31c1cca4f8cd26134402da1670eaaac7907b38b824b6f40c906e2f8923816"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\pending_update.json",
+      "bytes": 270,
+      "sha256": "9e00695776f0c2cbd1d3222358d33a8fa6f5ce6bc8aaac7d89a1f879278c7bb7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\predictions.jsonl.gz",
+      "bytes": 423986,
+      "sha256": "f53ba3c423ced60adc9afd5872ad93a3b48550ee3e9b284ef759f87706ff0218"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\summary.json",
+      "bytes": 595,
+      "sha256": "4fa13906e5cc8bebff8c81cd9eaeecc32489d716cca90e480eb0c330fc6c1122"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final\\v8_shuffle_105\\updates.json",
+      "bytes": 9305,
+      "sha256": "2157eb1bf4aa76c2ffab2b0dec8cff28c502c7a923ea8c01a85db35dfd81512c"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\final_splits.json",
+      "bytes": 27823,
+      "sha256": "f8bd070b46dea59a2b36f486ec7170b2f1a79e1820ac09717e5ba54dcb9acc41"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\instrumentation.json",
+      "bytes": 83485,
+      "sha256": "bc3a5f217979483dc36e92365fb6a2551ddb0127926a47d726d81ce102401c29"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\registration.json",
+      "bytes": 4292,
+      "sha256": "39028643ce0da732bbeeff39b39fdd9b4b34d226d16c4e84847b33d33fcb42ea"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\results.csv",
+      "bytes": 7169,
+      "sha256": "d09c2aac37f55f082a71a6c8a1f81f826d48a51f142f7a14c60b4d2b1aa0d3c2"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\secondary_clip_assignments.json",
+      "bytes": 129595,
+      "sha256": "fad72036e186d71c9a20031b32470cedbb8bf8b80d452b0798e8fc1fd3d44a93"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\secondary_clip_metrics.json",
+      "bytes": 4323,
+      "sha256": "d24c9bc4d51a7af6c1fcdecda5a9fee19a00fc373919877551f7dd385ceb05ed"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\stratified_metrics.csv",
+      "bytes": 294245,
+      "sha256": "1a568e505127ad337c3812febf57c31f627b776f7affbdc7a8a76be8cbd9d2c0"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\stratified_metrics.json",
+      "bytes": 1082515,
+      "sha256": "6eb36c033657c7008e83c344e37fcb073ecdfa77cf28667c9b066ddc8b5d6ec1"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\outputs\\v2\\v8_update_decisions.json",
+      "bytes": 58856,
+      "sha256": "5d8ba32f746a71aec4cf7eca7b2f698413f4415a6435c1a8c885953930d13097"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\PRIOR_ART.md",
+      "bytes": 5764,
+      "sha256": "449214f18d400d0c6b8b1d3da4d3f7a7f4cce3a81d23d7eb8ca0bc53059f97a3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\protocol.json",
+      "bytes": 2798,
+      "sha256": "615dcf30ea4ae32c2be75b461b3ef07bde0b84f2b3e263d4d3fcf1f1b116e20e"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\README.md",
+      "bytes": 8949,
+      "sha256": "289d3d457a1e498126763c5de8abf231d322f5e4de1fd99e7f404a332cb30f60"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\references\\cad120_status.json",
+      "bytes": 818,
+      "sha256": "1b0393181c7045a540b3f3e0069558e3c36c303f2ced2dc83e1c1c5f7adf0779"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\references\\source_checks.json",
+      "bytes": 3472,
+      "sha256": "f9de93a2c65042dc1c004df2391cc6ba672b02cfc26abb294b0d1bde8eb7eec7"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\references\\source_checks_complete.json",
+      "bytes": 4655,
+      "sha256": "f1234012a15519d468046ab4d868f0f822f3240eb717b986907153373732cba3"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\report_snapshot.py",
+      "bytes": 3036,
+      "sha256": "75b1a3e36982ccb3735f35454c007ff137b75467dd76b9524935f0ff83e9e027"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\reproduce.ps1",
+      "bytes": 1392,
+      "sha256": "20b831dc8d38dc170ac7e44a7ca376443c04e0aee0c6a64cfaf9d0eec464ac99"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\runner.py",
+      "bytes": 14018,
+      "sha256": "3660c209b8e74beb938e01bc39f849ccde2430136efda8c84c7c147b11f8ef22"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\source_audit.py",
+      "bytes": 1773,
+      "sha256": "eea91c71b449e73c528c2095d78f0595974999f65c08c681826b36110aae4b82"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\source_followup.py",
+      "bytes": 1830,
+      "sha256": "9f8dcd914b4e8d6e7795db687c20d7c9b1ea7d99c4306c7b8cc9d5b22ecf7c08"
+    },
+    {
+      "path": "D:\\KLTN\\v8_predictive_structure\\test_integrity.py",
+      "bytes": 5517,
+      "sha256": "669aa8ab88bdb84ca0038e7ae8b3e522f0c2d05514ecfdf63ab19eadb90f2b3b"
+    }
+  ],
+  "total_bytes": 2670849921,
+  "excludes": "Per-clip cache binaries use source/hash manifests; original archives stay in duckworth_reproduction. This inventory excludes itself and delivery_status.json."
+}
