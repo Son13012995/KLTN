@@ -1,0 +1,87 @@
+{
+  "names": {
+    "source_gibbs": "Gibbs LDA cơ sở",
+    "gibbs_hard_random": "Gibbs ba đoạn, ngẫu nhiên",
+    "gibbs_hard_spectral": "Gibbs ba đoạn, khởi tạo phổ",
+    "gibbs_joint_random": "Gibbs ghép, ngẫu nhiên",
+    "gibbs_joint_spectral": "Gibbs ghép, khởi tạo phổ",
+    "spectral_native": "Khởi tạo Spectral ba đoạn",
+    "map_joint_spectral_r1": "TriG-LDA (ρ = 1)",
+    "map_joint_spectral": "TriG-LDA (ρ = 0)",
+    "pam_l2": "PAM Hellinger + tâm L2"
+  },
+  "rows": [
+    [
+      "Gibbs LDA cơ sở",
+      "0,61491",
+      "0,41829",
+      "0,59463",
+      "0,56575",
+      "0,37534",
+      "0,50514"
+    ],
+    [
+      "Gibbs ba đoạn, ngẫu nhiên",
+      "0,62509",
+      "0,46551",
+      "0,60511",
+      "0,59055",
+      "0,42658",
+      "0,52907"
+    ],
+    [
+      "Gibbs ba đoạn, khởi tạo phổ",
+      "0,62553",
+      "0,41373",
+      "0,60608",
+      "0,59419",
+      "0,39906",
+      "0,53613"
+    ],
+    [
+      "Gibbs ghép, ngẫu nhiên",
+      "0,63843",
+      "0,48746",
+      "0,61920",
+      "0,59778",
+      "0,42847",
+      "0,53884"
+    ],
+    [
+      "Gibbs ghép, khởi tạo phổ",
+      "0,64649",
+      "0,47471",
+      "0,62761",
+      "0,55465",
+      "0,37716",
+      "0,48740"
+    ],
+    [
+      "Khởi tạo Spectral ba đoạn",
+      "0,71271",
+      "0,51038",
+      "0,69795",
+      "0,59030",
+      "0,40039",
+      "0,53204"
+    ],
+    [
+      "TriG-LDA (ρ = 1)",
+      "0,70806",
+      "0,47228",
+      "0,69255",
+      "0,61467",
+      "0,40696",
+      "0,56757"
+    ],
+    [
+      "TriG-LDA (ρ = 0)",
+      "0,65920",
+      "0,46464",
+      "0,64149",
+      "0,62425",
+      "0,41344",
+      "0,57473"
+    ]
+  ]
+}
