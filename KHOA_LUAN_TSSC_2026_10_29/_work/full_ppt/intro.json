@@ -1,0 +1,353 @@
+[
+  {
+    "n": 1,
+    "title": "Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người",
+    "lead": "Báo cáo khóa luận tốt nghiệp · Phân tích tương tác người–vật thể trong nhà",
+    "kind": "cover",
+    "blocks": [],
+    "source": "Pre_final.docx · Bìa, §1.2",
+    "notes": "Báo cáo trình bày cách tổ chức các đoạn quan sát tương tác người–vật thể thành những nhóm có cấu trúc tương đồng. Phương pháp chính là phân cụm phổ ba phân đoạn thời gian TSSC. TriG-LDA là phần mở rộng để học các phân phối chủ đề trên cùng dữ liệu. Buổi báo cáo đi theo năm chương của khóa luận và dành thêm phần giải thích mối liên hệ giữa thuật toán, mã nguồn và hồ sơ kết quả. Tính không giám sát được xác định tại bước học không dùng nhãn hành vi. Ranh giới clip và số cụm là các điều kiện đầu vào. Thông tin cá nhân trên bìa được để trống theo yêu cầu của tác giả."
+  },
+  {
+    "n": 2,
+    "title": "Lộ trình báo cáo",
+    "lead": "46 slide đi từ nhu cầu ứng dụng đến thuật toán, mã nguồn và bằng chứng thực nghiệm.",
+    "kind": "agenda",
+    "blocks": [
+      {
+        "heading": "Chương 1 · Slide 3–7",
+        "body": "Bài toán, dữ liệu đầu vào, phạm vi và các đóng góp cần kiểm chứng."
+      },
+      {
+        "heading": "Chương 2 · Slide 8–14",
+        "body": "Các cách khai thác thời gian, QSR–LDA và khoảng trống của histogram toàn clip."
+      },
+      {
+        "heading": "Chương 3 · Slide 15–30",
+        "body": "TSSC, mở rộng TriG-LDA, điều kiện tối ưu và hiện thực trong mã nguồn."
+      },
+      {
+        "heading": "Chương 4–5 · Slide 31–46",
+        "body": "Đánh giá toàn tập, đối chứng cùng giao thức, giới hạn và hướng phát triển."
+      }
+    ],
+    "source": "Pre_final.docx · Mục lục, §1.3",
+    "notes": "Cấu trúc báo cáo giữ năm chương của bản khóa luận cuối. Phần mở đầu xác định rõ đơn vị phân tích là clip đã có ranh giới. Phần nghiên cứu liên quan giải thích những cơ chế thời gian dẫn đến thiết kế của phương pháp. Trọng tâm của Chương 3 là theo một lần xuất hiện graphword qua các bước mã hóa, tạo đồ thị và sinh đầu ra. Phần mã nguồn xuất hiện ngay sau thuật toán tương ứng để người nghe kiểm tra được mối liên hệ giữa công thức và chương trình. Chương 4 phân biệt khảo sát cấu hình với đối chứng trên cùng 493 clip và mốc kết quả của tài liệu gốc. Tổng thời gian dự kiến khoảng 49 phút, sau đó dành 10–15 phút trao đổi."
+  },
+  {
+    "n": 3,
+    "title": "Hành vi trong không gian sinh hoạt chung",
+    "lead": "Một dịch vụ tổng hợp thói quen cần biến quan sát cảm biến thành các mẫu tương tác có thể xem xét.",
+    "kind": "columns",
+    "sourceFigure": "1.1",
+    "blocks": [
+      {
+        "heading": "Quan sát và phân tích",
+        "body": "Robot RGB-D ghi tư thế người và vật thể. Quan hệ người–vật thể được mã hóa để gom các clip tương đồng."
+      },
+      {
+        "heading": "Dịch vụ định hướng",
+        "body": "Người dùng xem mẫu đại diện để diễn giải nhóm. Khóa luận đánh giá thành phần phân tích ngoại tuyến."
+      }
+    ],
+    "source": "Pre_final.docx · §1.1.1–1.1.2, Hình 1.1",
+    "notes": "Có thể hình dung một robot quan sát khu bếp chung. Người quản lý muốn xem những kiểu tương tác thường gặp và các clip tiêu biểu để hiểu việc sử dụng không gian. Việc duyệt toàn bộ bản ghi tốn công, trong khi một danh sách luật viết trước khó bao quát mọi cách thực hiện. Hình 1.1 đặt thành phần phân tích giữa cảm nhận và dịch vụ. Thành phần cảm nhận cung cấp thông tin hình học đã xử lý. Thành phần phân tích học cấu trúc nhóm của các đoạn quan sát. Sau đó, người sử dụng còn cần kiểm tra clip và đặt ý nghĩa cho nhóm. Kịch bản tổng hợp thói quen là định hướng ứng dụng. Khóa luận kiểm chứng phương pháp trên dữ liệu đã thu nhận, với ranh giới clip được cung cấp trước. Nguồn nền tảng của hướng quan sát robot là Duckworth, Unsupervised Human Activity Analysis for Intelligent Mobile Robots, luận án tiến sĩ, University of Leeds, 2017."
+  },
+  {
+    "n": 4,
+    "title": "Vì sao động tác riêng lẻ chưa đủ?",
+    "lead": "Biểu diễn hành vi cần giữ cả vật thể tương tác và vị trí của các mẫu trong diễn biến toàn clip.",
+    "kind": "columns",
+    "blocks": [
+      {
+        "heading": "Ngữ cảnh vật thể",
+        "body": "Cùng động tác đưa tay có thể xuất hiện khi lấy cốc, mở tủ hoặc sử dụng thiết bị. Quan hệ người–vật thể bổ sung thông tin cho tư thế."
+      },
+      {
+        "heading": "Vị trí trong clip",
+        "body": "Hai clip có cùng số đếm graphword vẫn có thể khác nhau ở việc một mẫu tập trung ở đầu hay cuối."
+      },
+      {
+        "heading": "Đánh đổi khi chia đoạn",
+        "body": "Chia nhỏ giữ thêm chi tiết nhưng tăng số chiều và độ thưa. Tốc độ thực hiện khác nhau cũng có thể làm mẫu đổi đoạn."
+      }
+    ],
+    "source": "Pre_final.docx · §1.1.3–1.1.5, Bảng 1.1",
+    "notes": "Khó khăn đầu tiên là chuyển động gần nhau có thể mang ý nghĩa khác tùy vật thể hoặc khu vực tương tác. Quan hệ định tính giúp đưa ngữ cảnh này vào biểu diễn thay vì chỉ so sánh tọa độ tư thế. Khó khăn thứ hai nằm ở cách tổng hợp. Graphlet có thể đã giữ quan hệ trước–sau hoặc chồng lấp bên trong một mẫu. Tuy nhiên, cộng mọi lần xuất hiện vào một histogram toàn clip làm mất vị trí của mẫu trong hoạt động hoàn chỉnh. Vì vậy cần phân biệt thời gian cục bộ bên trong graphlet với vị trí tương đối của graphlet trong clip. Chia clip thành nhiều đoạn có thể khôi phục một phần thông tin thứ hai, đồng thời làm thống kê thưa hơn. Đây là lý do số đoạn được khảo sát trong thực nghiệm thay vì chọn theo trực giác."
+  },
+  {
+    "n": 5,
+    "title": "Bài toán phân cụm ở cấp clip",
+    "lead": "Học cấu trúc nhóm từ các clip quan sát, sau đó dùng nhãn tham chiếu để đánh giá mức phù hợp của phân hoạch.",
+    "kind": "flow",
+    "blocks": [
+      {
+        "heading": "Đầu vào",
+        "body": "Tập clip có thứ tự thời gian, tư thế người, vị trí robot và vật thể. Graphword được ghi cùng số lần và khoảng xuất hiện."
+      },
+      {
+        "heading": "Bước học",
+        "body": "Tạo biểu diễn và đồ thị tương đồng. Với K đã cho, TSSC tìm các nhóm có liên kết mạnh bên trong và yếu giữa các nhóm."
+      },
+      {
+        "heading": "Đầu ra",
+        "body": "Mỗi clip nhận mã cụm zᵈ. Nhánh TriG-LDA bổ sung Θ và Φ. Mã cụm cần được diễn giải từ clip và graphword tiêu biểu."
+      }
+    ],
+    "source": "Pre_final.docx · §1.2.1",
+    "notes": "Đơn vị đầu vào và đầu ra ở đây đều là một clip đã có ranh giới. Mô hình nhận thông tin hình học đã được xử lý và các mẫu quan hệ trích từ thông tin đó. K là số cụm được cung cấp trước. Trong nhánh TSSC, quan hệ giữa các clip được đưa thành đồ thị để tìm một phân hoạch. Nhãn đầu ra chỉ là mã định danh từ một đến K. Mã này chưa tự mang tên của một hành vi. Nhánh mô hình chủ đề cho thêm phân phối của từng clip trên các chủ đề và phân phối từ vựng của mỗi chủ đề. Việc học không tối ưu V-measure như một hàm mất mát. Nhãn hành vi tham chiếu được đối chiếu ở bước đánh giá, qua đó đo mức phù hợp giữa phân hoạch học được và cách phân lớp của bộ dữ liệu."
+  },
+  {
+    "n": 6,
+    "title": "Điều kiện đầu vào và phạm vi học không giám sát",
+    "lead": "Nhãn hành vi không tham gia ước lượng biểu diễn, đồ thị hoặc tham số mô hình.",
+    "kind": "columns",
+    "blocks": [
+      {
+        "heading": "Biết trước",
+        "body": "Ranh giới và chiều dài clip, dữ liệu tư thế và vật thể, quy tắc mã hóa, số cụm hoặc chủ đề K. Thực nghiệm đặt K theo 11 lớp tham chiếu."
+      },
+      {
+        "heading": "Học từ dữ liệu",
+        "body": "Từ vựng, IDF, đồ thị tương đồng, nhãn cụm của TSSC và các phân phối Θ, Φ của TriG-LDA."
+      },
+      {
+        "heading": "Dùng khi đánh giá",
+        "body": "Nhãn hành vi để chấm chất lượng và đối chiếu cấu hình. Tham số được khảo sát trên cùng tập quan sát. Ngữ cảnh gồm 14 tâm vật thể học tự động."
+      }
+    ],
+    "source": "Pre_final.docx · §1.2.2–1.2.3, §4.2",
+    "notes": "Tính không giám sát cần được đọc cùng các điều kiện đầu vào. Dữ liệu tư thế, vị trí robot và vật thể đã sẵn có trong hệ quy chiếu phù hợp. Clip đã được cắt và số cụm K được thiết lập theo số lớp tham chiếu. Trong các phép tính tạo từ vựng, IDF, đồ thị và cập nhật tham số, nhãn hành vi từng clip không được sử dụng. Sau khi học, nhãn được dùng để đo chất lượng và đối chiếu các cấu hình trong khảo sát. Do đó, lựa chọn cấu hình từ kết quả trên cùng tập là một điều kiện của nghiên cứu, cần xét khi diễn giải mức khái quát. Ngữ cảnh vật thể kế thừa 14 tâm cụm học tự động của dữ liệu nguồn. Kiểm chứng hiện tại là phân tích ngoại tuyến trong cùng một không gian sinh hoạt."
+  },
+  {
+    "n": 7,
+    "title": "Các đóng góp cần kiểm chứng",
+    "lead": "Giá trị của thiết kế được kiểm tra bằng khảo sát số đoạn, phân tích thành phần và đối chứng cùng giao thức.",
+    "kind": "columns",
+    "blocks": [
+      {
+        "heading": "TSSC · Phương pháp chính",
+        "body": "Kết hợp graphlet ba đoạn, TF-IDF và đồ thị thích nghi cục bộ để phân cụm clip. Câu hỏi đặt ra là vị trí thời gian giúp ích đến mức nào?"
+      },
+      {
+        "heading": "TriG-LDA · Mở rộng chủ đề",
+        "body": "Ghép số đếm toàn clip và ba đoạn, học Θ, Φ có điều chuẩn đồ thị. Cần xác định ảnh hưởng của khởi tạo và hệ số ρ."
+      },
+      {
+        "heading": "Đánh giá thực nghiệm",
+        "body": "Khảo sát một đến tám đoạn, đối chiếu Gibbs LDA tái lập trên cùng tập clip, đồng thời xem xét độ ổn định và phạm vi kết luận."
+      }
+    ],
+    "source": "Pre_final.docx · §1.2.4, §2.4.3",
+    "notes": "Ba đóng góp tương ứng với ba nhóm bằng chứng trong Chương 4. Thứ nhất là thiết kế phân cụm TSSC, nơi vị trí thời gian của graphword được đưa vào biểu diễn trước khi tạo đồ thị. Khảo sát số đoạn trong cùng nhánh Spectral giúp kiểm tra lựa chọn này. Thứ hai là TriG-LDA, cung cấp hai ma trận phân phối để phân tích cấu trúc chủ đề. Với nhánh này, bóc tách thành phần cần phân biệt tác dụng của biểu diễn ghép, khởi tạo phổ và điều chuẩn tiếp tục tác động trong quá trình học. Thứ ba là việc đối chứng trên cùng tập quan sát để định lượng toàn bộ phương pháp. Mốc trong tài liệu Duckworth được trình bày riêng với điều kiện chấp nhận clip của nguồn. Chúng ta sẽ trở lại các câu hỏi này sau phần kết quả."
+  },
+  {
+    "n": 8,
+    "title": "Nhận dạng, phân đoạn và phân cụm",
+    "lead": "Khóa luận tìm nhóm cho toàn clip đã cắt, vì vậy đơn vị đầu ra khác với các nghiên cứu gán trạng thái từng khung hình.",
+    "kind": "table",
+    "blocks": [
+      {
+        "heading": "Định vị nhiệm vụ",
+        "body": "TSSC trả phân hoạch cứng. Nhánh chủ đề được quy về nhóm bằng chủ đề có xác suất lớn nhất của mỗi clip."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Bài toán",
+        "Đầu vào → Đầu ra",
+        "Vấn đề trọng tâm"
+      ],
+      "rows": [
+        [
+          "Nhận dạng clip",
+          "Clip có ranh giới → lớp hành vi",
+          "Học sự khác biệt giữa các lớp"
+        ],
+        [
+          "Phân đoạn hành vi",
+          "Chuỗi dài → ranh giới và trạng thái",
+          "Tính nhất quán ngữ nghĩa và thời gian"
+        ],
+        [
+          "Phân cụm clip",
+          "Tập clip → nhóm hoặc phân phối chủ đề",
+          "Cấu trúc tương đồng khi học không dùng nhãn"
+        ]
+      ]
+    },
+    "source": "Pre_final.docx · §2.1, Bảng 2.1",
+    "notes": "Ba nhiệm vụ có thể sử dụng những cảm biến và biểu diễn gần nhau nhưng yêu cầu suy luận khác nhau. Nhận dạng giả định đoạn quan sát đã xác định và học một ánh xạ đến lớp hành vi. Phân đoạn cần tìm cả vị trí chuyển tiếp trong chuỗi dài và trạng thái tương ứng. Phân cụm nhận một tập clip và tìm các nhóm theo biểu diễn đã xây dựng. Trong khóa luận, ranh giới đã có nên thuật toán không phải giải bài toán phát hiện chuyển tiếp. TSSC đưa ra một mã cụm cho toàn clip. Để so sánh trong cùng giao thức, nhánh chủ đề dùng chủ đề xác suất lớn nhất làm mã nhóm. Các công trình phân đoạn vẫn cung cấp cơ sở thiết kế về thời gian, nhưng chất lượng phân đoạn khung hình không trực tiếp tương đương chất lượng phân cụm clip."
+  },
+  {
+    "n": 9,
+    "title": "Các cách khai thác thứ tự thời gian",
+    "lead": "Thời gian có thể tham gia đồ thị tương đồng, nhãn giả hoặc quan hệ giữa các mức biểu diễn.",
+    "kind": "table",
+    "blocks": [
+      {
+        "heading": "Liên hệ với TSSC",
+        "body": "TSSC đặt vị trí thời gian vào đặc trưng toàn clip. Các công trình dưới đây cung cấp cơ sở thiết kế cho bài toán này."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Nghiên cứu",
+        "Cơ chế chính",
+        "Liên hệ với thiết kế"
+      ],
+      "rows": [
+        [
+          "TW-FINCH · 2021 [3]",
+          "Láng giềng có trọng số thời gian",
+          "Vị trí quan sát góp phần tạo tương đồng"
+        ],
+        [
+          "Kumar và cs. · 2022 [4]",
+          "Học biểu diễn và nhãn giả theo thời gian",
+          "Cấu trúc hỗ trợ hướng dẫn học nhóm"
+        ],
+        [
+          "ASOT · 2024 [5]",
+          "Vận tải tối ưu không cân bằng",
+          "Xét khác biệt thời lượng và thành phần"
+        ],
+        [
+          "CLOT · 2025 [6]",
+          "Vòng học kết hợp khung hình và đoạn",
+          "Kết nối cấu trúc cục bộ với mức dài hơn"
+        ]
+      ]
+    },
+    "source": "Pre_final.docx · §2.2.1–2.2.4, Bảng 2.2 · [3–6]",
+    "notes": "TW-FINCH kết hợp đặc trưng và khoảng cách thời gian chuẩn hóa trong đồ thị láng giềng, sau đó tạo phân hoạch phân cấp. Kumar và cộng sự ghép việc tạo nhãn giả với cập nhật biểu diễn trong quá trình học. ASOT dùng vận tải tối ưu không cân bằng có nhất quán thời gian để xử lý tỷ trọng hành động khác nhau. CLOT nối biểu diễn khung hình với mức đoạn trong vòng cập nhật. Các phương pháp này đặt ra những cách khai thác thời gian cho thiết kế, còn thực nghiệm của khóa luận so sánh trực tiếp với Gibbs LDA tái lập. Tài liệu tham khảo theo bản cuối. [3] Sarfraz et al., Temporally-Weighted Hierarchical Clustering for Unsupervised Action Segmentation, CVPR 2021. [4] Kumar et al., Unsupervised Action Segmentation by Joint Representation Learning and Online Clustering, CVPR 2022. [5] Xu and Gould, Temporally Consistent Unbalanced Optimal Transport for Unsupervised Action Segmentation, CVPR 2024. [6] Bueno-Benito and Dimiccoli, CLOT, ICCV 2025."
+  },
+  {
+    "n": 10,
+    "title": "Biểu diễn vận động và học trong nhà thông minh",
+    "lead": "Chất lượng biểu diễn và khả năng cập nhật khi thói quen thay đổi là hai vấn đề bổ sung cho phân cụm clip.",
+    "kind": "columns",
+    "blocks": [
+      {
+        "heading": "ActCLR · Lin và cs., 2023 [7]",
+        "body": "Học tương phản từ chuỗi khớp chưa gán nhãn. Actionlet nhấn mạnh vùng chuyển động giàu thông tin. Ngữ nghĩa vật thể cần thêm nguồn quan sát."
+      },
+      {
+        "heading": "Chua và cs., 2022 [2]",
+        "body": "Học tăng dần với ngữ cảnh thời gian, địa điểm và hoạt động. Khả năng thích nghi dựa trên cơ chế cập nhật khi dữ liệu mới xuất hiện."
+      },
+      {
+        "heading": "Liên hệ với khóa luận",
+        "body": "QSR–graphlet bổ sung quan hệ người–vật thể. Thực nghiệm TSSC và TriG-LDA xem xét tập clip đã thu nhận trong cùng môi trường."
+      }
+    ],
+    "source": "Pre_final.docx · §2.2.5–2.2.7, Bảng 2.2 · [2,7]",
+    "notes": "ActCLR tập trung vào việc chọn thành phần chuyển động có ích trong chuỗi khớp để học biểu diễn. Cách này giúp xác định vùng thông tin quan trọng nhưng ngữ nghĩa tương tác còn phụ thuộc vật thể được sử dụng. QSR–graphlet bổ sung một nguồn thông tin tương ứng bằng quan hệ người–vật thể. Chua và cộng sự quan tâm trực tiếp đến dữ liệu mới xuất hiện theo thời gian trong nhà thông minh. Công trình này làm rõ rằng thích nghi khi thói quen thay đổi cần một cơ chế học tăng dần riêng. Khóa luận tập trung đánh giá cấu trúc nhóm trên tập clip đã có. Hai nghiên cứu được dùng để định vị vấn đề biểu diễn và cập nhật, không cung cấp số đối chứng trên tập Leeds này. [7] Lin, Zhang and Liu, Actionlet-Dependent Contrastive Learning for Unsupervised Skeleton-Based Action Recognition, CVPR 2023. [2] Chua, Foo, Guesgen and Marsland, Incremental Learning of Human Activities in Smart Homes, Sensors 22(21), 8458, 2022, doi 10.3390/s22218458."
+  },
+  {
+    "n": 11,
+    "title": "Từ quan hệ định tính đến graphword",
+    "lead": "QSR chuyển hình học thành quan hệ, sau đó cấu trúc quan hệ trở thành từ vựng chung cho các clip.",
+    "kind": "flow",
+    "blocks": [
+      {
+        "heading": "Quan hệ định tính",
+        "body": "Khoảng cách, chuyển động tương đối và cấu hình tư thế được lượng tử hóa. Các thời điểm giữ cùng quan hệ được gộp thành khoảng."
+      },
+      {
+        "heading": "Graphlet",
+        "body": "Quan hệ thời gian giữa các khoảng tạo đồ thị. Mỗi cấu trúc con biểu diễn một mẫu tương tác cục bộ."
+      },
+      {
+        "heading": "Graphword",
+        "body": "Các graphlet tương đương cấu trúc dùng chung định danh từ. Mỗi lần xuất hiện được đếm vào histogram của clip, cùng khoảng thời gian tương ứng."
+      }
+    ],
+    "source": "Pre_final.docx · §2.3.1, Thuật toán 2.1 · Duckworth [1]",
+    "notes": "Ta có thể theo một khoảng quan hệ giữa tay và vật thể. Đầu tiên, đại lượng hình học được chuyển sang giá trị định tính. Những thời điểm liên tiếp có cùng giá trị được gộp thành khoảng quan hệ. Các khoảng này có quan hệ trước–sau, chồng lấp hoặc những quan hệ thời gian khác theo cấu hình nguồn. Đồ thị tổ chức các quan hệ thành cấu trúc, và một graphlet là cấu trúc con được trích ra. Những graphlet tương đương về cấu trúc cùng mang một mã graphword. Một graphword có thể xuất hiện nhiều lần trong cùng clip. Histogram toàn clip chỉ cộng các lần đó theo mã từ. Thông tin khoảng xuất hiện còn cho phép bổ sung vị trí tương đối ở phương pháp TSSC. [1] P. Duckworth, Unsupervised Human Activity Analysis for Intelligent Mobile Robots, Ph.D. dissertation, University of Leeds, 2017, https://etheses.whiterose.ac.uk/id/eprint/18850/."
+  },
+  {
+    "n": 12,
+    "title": "Mô hình chủ đề cơ sở và suy luận Gibbs",
+    "lead": "Một clip là hỗn hợp chủ đề, còn mỗi chủ đề là một phân phối trên các graphword.",
+    "kind": "flow",
+    "blocks": [
+      {
+        "heading": "Histogram đầu vào",
+        "body": "Clip tương ứng tài liệu, graphword tương ứng từ. Số đếm nguyên ghi số lần mỗi mẫu xuất hiện trong clip."
+      },
+      {
+        "heading": "Lấy mẫu Gibbs",
+        "body": "Lần lượt cập nhật chủ đề của từng lần xuất hiện theo các bộ đếm còn lại. Tiên nghiệm Dirichlet làm trơn xác suất."
+      },
+      {
+        "heading": "Đầu ra chủ đề",
+        "body": "Θ cho phân phối clip–chủ đề, Φ cho phân phối chủ đề–từ. Chủ đề có xác suất lớn nhất tạo mã nhóm dùng khi đánh giá."
+      }
+    ],
+    "source": "Pre_final.docx · §2.3.2–2.3.3, Thuật toán 2.1 · [1,8]",
+    "notes": "LDA mô hình hóa cách các từ được sinh ra trong tài liệu. Với dữ liệu hành vi, một clip là tài liệu, các lần xuất hiện graphword tạo thành quan sát của tài liệu đó. Mỗi lần xuất hiện có chủ đề ẩn, nên những mẫu khác nhau trong một clip có thể thuộc nhiều chủ đề. Trong Gibbs thu gọn, Θ và Φ được tích phân loại khỏi bước lấy mẫu. Thuật toán bỏ phép gán hiện tại khỏi các bộ đếm, tính trọng số cho từng chủ đề, chuẩn hóa rồi lấy mẫu lại. Hai yếu tố chính là độ phổ biến của chủ đề trong clip và độ phổ biến của từ trong chủ đề. Sau suy luận, các bộ đếm làm trơn cho ước lượng Θ và Φ. [1] Duckworth, luận án tiến sĩ, University of Leeds, 2017. [8] Blei, Ng and Jordan, Latent Dirichlet Allocation, JMLR 3, 993–1022, 2003, https://jmlr.org/papers/v3/blei03a.html."
+  },
+  {
+    "n": 13,
+    "title": "Thông tin bị mất khi gộp số đếm toàn clip",
+    "lead": "Ví dụ minh họa giả định. Hai chuỗi có cùng histogram nhưng khác vị trí của các graphword.",
+    "kind": "table",
+    "blocks": [
+      {
+        "heading": "Histogram giống nhau",
+        "body": "Cả hai clip đều có số đếm A = 2, B = 2 và C = 2. Biểu diễn toàn clip x = (2, 2, 2) làm hai quan sát trùng nhau."
+      },
+      {
+        "heading": "Thông tin cần bổ sung",
+        "body": "Graphlet giữ quan hệ thời gian cục bộ. Vị trí của từng lần xuất hiện trong toàn clip cần được mã hóa thêm."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Clip giả định",
+        "Đoạn đầu",
+        "Đoạn giữa",
+        "Đoạn cuối"
+      ],
+      "rows": [
+        [
+          "Clip P",
+          "A A",
+          "B B",
+          "C C"
+        ],
+        [
+          "Clip Q",
+          "C C",
+          "B B",
+          "A A"
+        ]
+      ]
+    },
+    "source": "Pre_final.docx · §2.3.4, §2.4.1 · Ví dụ minh họa tự dựng",
+    "notes": "Ví dụ này chỉ dùng để làm rõ một tính chất của phép cộng số đếm, không mô tả một cặp clip thực nghiệm. Clip P có A ở phần đầu và C ở phần cuối. Clip Q hoán đổi vị trí hai mẫu nhưng giữ số lần của mọi từ. Khi cộng theo toàn clip, cả hai nhận cùng vector (2, 2, 2). Mô hình nhận vector này không thể khôi phục khác biệt vị trí đã bị loại khỏi đầu vào. Một graphword vẫn có thể mang cấu trúc trước–sau của những quan hệ bên trong nó. Phần cần bổ sung là thời điểm tương đối mà chính mẫu ấy xuất hiện trong hoạt động hoàn chỉnh. TSSC giải quyết ở mức tổng hợp từ–đoạn. Chọn số đoạn cần dựa vào khảo sát vì biểu diễn chi tiết hơn cũng tăng độ thưa."
+  },
+  {
+    "n": 14,
+    "title": "Hai câu hỏi dẫn đến thiết kế phương pháp",
+    "lead": "Thiết kế kết hợp vị trí của mẫu trong clip với cấu trúc tương đồng giữa các clip.",
+    "kind": "columns",
+    "blocks": [
+      {
+        "heading": "Mẫu xuất hiện ở phần nào?",
+        "body": "Gán lần xuất hiện graphword theo trung điểm vào đầu, giữa hoặc cuối clip. Histogram từ–đoạn giữ thêm vị trí tương đối."
+      },
+      {
+        "heading": "Clip nào có liên kết gần nhau?",
+        "body": "Đồ thị lân cận thích nghi cục bộ tổ chức các clip theo độ tương đồng của biểu diễn. Phân cụm phổ tạo đầu ra chính TSSC."
+      },
+      {
+        "heading": "Cấu trúc chủ đề có thể bổ sung gì?",
+        "body": "TriG-LDA dùng số đếm ghép, khởi tạo phổ và điều chuẩn đồ thị để ước lượng Θ, Φ. Chất lượng phụ thuộc biểu diễn và độ tin cậy của lân cận."
+      }
+    ],
+    "source": "Pre_final.docx · §2.4.1–2.5 · [9–13]",
+    "notes": "Câu hỏi thứ nhất dẫn đến cách mã hóa mỗi từ cùng vị trí tương đối của nó. Ý tưởng tổng hợp theo ô thời gian đã được sử dụng trong biểu diễn hành động. Khóa luận áp dụng cho các lần xuất hiện graphlet và kiểm tra số phần trong Chương 4. Câu hỏi thứ hai dẫn đến đồ thị clip. Trong TSSC, đồ thị quyết định phân hoạch thông qua phân cụm phổ. Khi mở rộng sang TriG-LDA, phân hoạch cung cấp khởi tạo và điều chuẩn khuyến khích clip liên kết mạnh có phân phối chủ đề gần nhau. Mức điều chuẩn cần khảo sát vì lân cận hình học có thể nối các hoạt động khác nhau. [9] Laptev et al., Learning Realistic Human Actions from Movies, CVPR 2008. [10] Cai et al., Modeling Hidden Topics on Document Manifold, CIKM 2008. [11] Mei et al., Topic Modeling with Network Regularization, WWW 2008. [12] Zelnik-Manor and Perona, Self-Tuning Spectral Clustering, NIPS 2004. [13] von Luxburg, A Tutorial on Spectral Clustering, Statistics and Computing 17, 395–416, 2007."
+  }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <version>LibreOffice v1</version>
+ <device>
+  <type>opencl</type>
+  <name>NVIDIA GeForce RTX 2050</name>
+  <driver>621.01</driver>
+  <time>47990</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>opencl</type>
+  <name>gfx1035</name>
+  <driver>3444.0 (PAL,LC)</driver>
+  <time>max</time>
+  <errors>true</errors>
+ </device>
+ <device>
+  <type>native</type>
+  <time>1692672</time>
+  <errors>false</errors>
+ </device>
+</profile>

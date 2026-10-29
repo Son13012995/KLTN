@@ -1,0 +1,85 @@
+{
+  "title": "Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người",
+  "school": "TRƯỜNG ĐẠI HỌC CÔNG NGHỆ",
+  "university": "ĐẠI HỌC QUỐC GIA HÀ NỘI",
+  "supervisor": "TS. Vũ Thị Hồng Nhạn",
+  "version": "",
+  "abstract": "Các dịch vụ nhà thông minh cần khai thác thói quen sinh hoạt mà không buộc người dùng định nghĩa trước từng kịch bản. Khi người sử dụng và cách thực hiện thay đổi, yêu cầu gán nhãn hành vi làm tăng công sức chuẩn bị và cập nhật dữ liệu. Khóa luận nghiên cứu phân nhóm các đoạn tương tác người–vật thể bằng học không giám sát để hỗ trợ tổng hợp hoạt động trong nhà. Đầu vào là các clip đã phân đoạn, có tư thế người và ngữ cảnh vật thể; số cụm được cho trước. Trên biểu diễn quan hệ không gian định tính, việc cộng graphlet trên toàn clip lược bỏ vị trí xuất hiện, hạn chế phân biệt các mẫu có tần suất gần nhau. Khóa luận phát triển phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC): mã hóa graphlet theo phần đầu, giữa, cuối, biến đổi số đếm bằng TF-IDF và phân cụm trên đồ thị tương đồng. Nhánh bổ sung TriG-LDA học phân phối chủ đề có điều chuẩn đồ thị để phân tích các nhóm quan sát. Thực nghiệm dùng tâm vật thể học tự động, không dùng SOMa chú giải thủ công. Trên 493 clip thuộc 11 lớp tham chiếu trong khu bếp của Đại học Leeds, TSSC đạt V-measure 0,71271 và ARI 0,51038; V tăng 0,09780 so với Gibbs LDA tái lập cùng điều kiện. TriG-LDA đạt V 0,70806. Đánh giá giới hạn ở phân cụm ngoại tuyến, chưa kiểm chứng khả năng tự thích nghi khi môi trường thay đổi. Kết quả cho thấy giá trị của vị trí thời gian đối với việc học nhóm không dùng nhãn hành vi.",
+  "keywords": "Nhà thông minh; phân tích hành vi; học không giám sát; TSSC; biểu diễn thời gian.",
+  "abbreviations": [
+    [
+      "TSSC",
+      "Temporal-Segment Spectral Clustering",
+      "Phân cụm phổ ba phân đoạn thời gian"
+    ],
+    [
+      "HAR",
+      "Human Activity Recognition",
+      "Nhận dạng hành vi con người"
+    ],
+    [
+      "RGB-D",
+      "Red Green Blue and Depth",
+      "Ảnh màu và thông tin độ sâu"
+    ],
+    [
+      "QSR",
+      "Qualitative Spatial Relations",
+      "Quan hệ không gian định tính"
+    ],
+    [
+      "LDA",
+      "Latent Dirichlet Allocation",
+      "Phân bổ Dirichlet tiềm ẩn"
+    ],
+    [
+      "MAP",
+      "Maximum A Posteriori",
+      "Ước lượng hậu nghiệm cực đại"
+    ],
+    [
+      "EM",
+      "Expectation Maximization",
+      "Cực đại hóa kỳ vọng"
+    ],
+    [
+      "TF-IDF",
+      "Term Frequency Inverse Document Frequency",
+      "Tần suất từ và nghịch đảo tần suất tài liệu"
+    ],
+    [
+      "ARI",
+      "Adjusted Rand Index",
+      "Chỉ số Rand hiệu chỉnh"
+    ],
+    [
+      "AMI",
+      "Adjusted Mutual Information",
+      "Thông tin tương hỗ hiệu chỉnh"
+    ],
+    [
+      "L2",
+      "Euclidean norm",
+      "Chuẩn Euclid"
+    ],
+    [
+      "TriG-LDA",
+      "Three-Segment Graph-Regularized Latent Dirichlet Allocation",
+      "LDA ba đoạn có điều chuẩn đồ thị"
+    ]
+  ],
+  "acknowledgments": [
+    "Tôi xin trân trọng cảm ơn TS. Vũ Thị Hồng Nhạn, giảng viên hướng dẫn đề tài “Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người”. Những định hướng và yêu cầu của cô là cơ sở để tôi xác định bài toán, tổ chức nội dung nghiên cứu và hoàn thiện khóa luận.",
+    "Tôi xin gửi lời cảm ơn tới các thầy cô của Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội. Những kiến thức được tiếp cận trong quá trình học tập là nền tảng để tôi tìm hiểu các phương pháp học máy và thực hiện nghiên cứu trong khóa luận này.",
+    "Tôi cũng xin cảm ơn gia đình và bạn bè. Sự quan tâm và động viên của mọi người có ý nghĩa đối với tôi trong quá trình học tập và hoàn thành khóa luận.",
+    "Tôi trân trọng những đóng góp của cộng đồng nghiên cứu thông qua các công trình, bộ dữ liệu và phần mềm được công bố. Những tài nguyên được sử dụng đã được dẫn nguồn trong các phần tương ứng của khóa luận.",
+    "Tôi mong nhận được những ý kiến góp ý của thầy cô và người đọc để tiếp tục hoàn thiện kiến thức cũng như phát triển hướng nghiên cứu này."
+  ],
+  "declaration": [
+    "Tôi xin chịu trách nhiệm về tính trung thực của nội dung và số liệu được trình bày trong khóa luận “Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người”, thực hiện dưới sự hướng dẫn của TS. Vũ Thị Hồng Nhạn.",
+    "Các công trình nghiên cứu, dữ liệu và phương pháp kế thừa được chỉ rõ nguồn tham khảo. Phần phương pháp đề xuất, thiết lập thực nghiệm và kết quả phân tích được trình bày với phạm vi áp dụng và các giả định tương ứng.",
+    "Tôi cam kết tôn trọng quyền tác giả, tuân thủ các quy định về trích dẫn và sử dụng tài liệu trong nghiên cứu học thuật. Tôi chịu trách nhiệm kiểm tra nội dung, các kết quả báo cáo và tính đầy đủ của nguồn trích dẫn trước khi nộp khóa luận."
+  ],
+  "signature_place": "Hà Nội, ngày      tháng      năm 2026",
+  "signature_label": "Sinh viên thực hiện"
+}

@@ -1,0 +1,371 @@
+FrontHeading	Tóm tắt
+
+	Các hệ thống nhà thông minh hiện đại sử dụng thiết bị điện tử và robot dịch vụ nhằm tự động hóa không gian sống. Để hỗ trợ người dùng chủ động mà không đòi hỏi thiết lập kịch bản hay cấu hình thủ công, hệ thống cần tự động phát hiện và phân nhóm các hành vi sinh hoạt thường ngày từ luồng dữ liệu quan sát. Trong môi trường thực tế mang tính động và biến đổi, học không giám sát kết hợp chuyển động cơ thể với ngữ cảnh tương tác người và vật thể giúp loại bỏ hoàn toàn chi phí gán nhãn dữ liệu. Biểu diễn quan hệ không gian định tính (QSR) kết hợp cấu trúc đồ thị con (graphlet) và mô hình chủ đề LDA cung cấp nền tảng phù hợp cho bài toán này. Tuy nhiên, việc cộng dồn graphlet thành biểu đồ tần suất toàn đoạn làm mất thông tin về trình tự thời gian tương đối (đầu, giữa, cuối), gây hạn chế khi phân biệt các hành vi có cùng tập thao tác nhưng khác thứ tự thực hiện. Khóa luận đề xuất khung phương pháp tích hợp biểu diễn ba phân đoạn thời gian tương đối với phân cụm phổ và mô hình chủ đề điều chuẩn đồ thị. Mỗi đoạn quan sát được mã hóa bằng tần suất graphlet toàn cục kết hợp ba phân đoạn thời gian xác định theo trung điểm khoảng xuất hiện. Nhánh phân cụm phổ ba phân đoạn (TSSC) khai thác đồ thị lân cận thích nghi cục bộ và trọng số TF-IDF phân đoạn để tối ưu hóa trực tiếp phép gán nhãn hành vi. Đồng thời, cấu trúc đồ thị được tích hợp vào mô hình chủ đề điều chuẩn Laplacian (TriG-LDA) thông qua ước lượng hậu nghiệm cực đại bằng thuật toán generalized EM nhằm trích xuất phân phối từ vựng giải thích ngữ nghĩa từng cụm. Thực nghiệm trên bộ dữ liệu hoạt động khu bếp của Đại học Leeds (493 đoạn quan sát, 11 lớp hành vi) cho thấy nhánh TSSC đạt V-measure 0,71271 (ARI 0,51038), vượt qua mốc LDA công bố trong nghiên cứu gốc (0,71) và mô hình Gibbs LDA cơ sở tái lập (0,61491). Nhánh mô hình chủ đề TriG-LDA đạt V-measure 0,70806, cải thiện rõ rệt so với mô hình cơ sở đồng thời cung cấp phân phối xác suất mềm để diễn giải chi tiết hành vi.
+
+	Từ khóa: Nhà thông minh; phân tích hành vi; học không giám sát; phân cụm phổ; mô hình chủ đề; biểu diễn thời gian.
+
+ContentsTitle	Mục lục
+
+	
+
+TOC1	Chương 1 Giới thiệu10
+
+TOC2	1.1 Đặt vấn đề10
+
+TOC3	1.1.1 Bối cảnh phân tích hành vi trong môi trường trong nhà10
+
+TOC3	1.1.2 Kịch bản dịch vụ trong không gian sinh hoạt chung10
+
+TOC3	1.1.3 Các thách thức kỹ thuật12
+
+TOC3	1.1.4 Học có giám sát và học không giám sát trong môi trường biến đổi12
+
+TOC3	1.1.5 Động cơ nghiên cứu và hướng tiếp cận13
+
+TOC2	1.2 Phát biểu bài toán và phạm vi nghiên cứu14
+
+TOC3	1.2.1 Đầu vào, đầu ra và mục tiêu14
+
+TOC3	1.2.2 Các giả định14
+
+TOC3	1.2.3 Phạm vi nghiên cứu14
+
+TOC3	1.2.4 Mục tiêu và đóng góp của khóa luận15
+
+TOC2	1.3 Cấu trúc khóa luận15
+
+TOC1	Chương 2 Các nghiên cứu liên quan16
+
+TOC2	2.1 Tổng quan phân tích hành vi trong nhà16
+
+TOC3	2.1.1 Bài toán và mức độ biểu diễn hành vi16
+
+TOC3	2.1.2 Các nguồn dữ liệu và ngữ cảnh tương tác17
+
+TOC3	2.1.3 Học có giám sát và học không giám sát theo thời gian17
+
+TOC2	2.2 Các nghiên cứu gần đây về cấu trúc thời gian và học biểu diễn18
+
+TOC3	2.2.1 Phân cụm phân cấp có trọng số thời gian TW-FINCH18
+
+TOC3	2.2.2 Học đồng thời biểu diễn và phân cụm trực tuyến18
+
+TOC3	2.2.3 Vận tải tối ưu không cân bằng có nhất quán thời gian ASOT18
+
+TOC3	2.2.4 Học vòng kín bằng vận tải tối ưu CLOT19
+
+TOC3	2.2.5 Học tương phản phụ thuộc actionlet ActCLR19
+
+TOC3	2.2.6 Học tăng dần hoạt động trong nhà thông minh20
+
+TOC3	2.2.7 Tổng hợp các hướng tiếp cận20
+
+TOC2	2.3 Phương pháp cơ sở QSR–LDA của Duckworth21
+
+TOC3	2.3.1 Từ quan sát hình học đến từ vựng graphlet21
+
+TOC3	2.3.2 Mô hình sinh LDA cho clip hành vi21
+
+TOC3	2.3.3 Suy luận bằng lấy mẫu Gibbs thu gọn22
+
+TOC3	2.3.4 Đặc điểm và giới hạn của phương pháp cơ sở23
+
+TOC2	2.4 Khoảng trống nghiên cứu và định hướng phát triển24
+
+TOC3	2.4.1 Vị trí tương đối trong toàn clip24
+
+TOC3	2.4.2 Cấu trúc tương đồng giữa các clip24
+
+TOC3	2.4.3 Định vị phương pháp TriG-LDA24
+
+TOC2	2.5 Tổng kết chương25
+
+TOC1	Chương 3 Phương pháp phân tích hành vi ba phân đoạn thời gian và mô hình chủ đề điều chuẩn đồ thị
+
+TOC2	3.1 Thiết kế tổng quan và ý tưởng kỹ thuật26
+
+TOC3	3.1.1 Luồng xử lý của phương pháp26
+
+TOC3	3.1.2 Cơ sở lựa chọn các thành phần28
+
+TOC3	3.1.3 Ký hiệu28
+
+TOC2	3.2 Dữ liệu đầu vào và mã hóa quan hệ29
+
+TOC3	3.2.1 Chuỗi quan sát và quan hệ định tính29
+
+TOC3	3.2.2 Graphword và lần xuất hiện29
+
+TOC3	3.2.3 Lọc từ vựng theo tần suất tài liệu
+
+TOC2	3.3 Phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC)
+
+TOC3	3.3.1 Ghép số đếm toàn cục với ba đoạn tương đối30
+
+TOC3	3.3.2 Biểu diễn TF-IDF phân đoạn và đồ thị thích nghi cục bộ
+
+TOC3	3.3.3 Thuật toán phân cụm phổ TSSC
+
+TOC2	3.4 Mô hình chủ đề điều chuẩn đồ thị TriG-LDA
+
+TOC3	3.4.1 Mô hình xác suất và mục tiêu MAP
+
+TOC3	3.4.2 Tối ưu bằng generalized EM
+
+TOC3	3.4.3 Cập nhật hàng phân phối chủ đề bằng chia đôi
+
+TOC2	3.5 Độ phức tạp tính toán và điều kiện hội tụ của mô hình37
+
+TOC3	3.5.1 Chi phí tính toán và bộ nhớ37
+
+TOC3	3.5.2 Điều kiện hội tụ38
+
+TOC2	3.6 Tổng kết chương38
+
+TOC1	Chương 4 Thực nghiệm và đánh giá39
+
+TOC2	4.1 Nền tảng môi trường thực nghiệm39
+
+TOC3	4.1.1 Phần cứng và phần mềm39
+
+TOC3	4.1.2 Tham số và giao thức thực nghiệm40
+
+TOC2	4.2 Bộ dữ liệu và tiền xử lý41
+
+TOC3	4.2.1 Nguồn dữ liệu và đặc điểm quan sát41
+
+TOC3	4.2.2 Áp dụng quy trình tiền xử lý42
+
+TOC2	4.3 Các tiêu chí đánh giá
+
+TOC3	4.3.1 Chất lượng phân cụm42
+
+TOC3	4.3.2 Độ ổn định của quá trình học
+
+TOC2	4.4 Kịch bản thực nghiệm và kết quả44
+
+TOC3	4.4.1 Đánh giá quá trình huấn luyện và ảnh hưởng của các thành phần44
+
+TOC3	4.4.2 Đối sánh với nghiên cứu cơ sở
+
+TOC2	4.5 Thảo luận kết quả và ý nghĩa ứng dụng51
+
+TOC2	4.6 Tổng kết chương52
+
+TOC1	Chương 5 Kết luận53
+
+TOC2	5.1 Tổng kết53
+
+TOC2	5.2 Định hướng phát triển53
+
+TOC1	Tài liệu tham khảo55
+
+TOC1	Phụ lục A Phân bố dữ liệu và kích thước biểu diễn57
+
+TOC1	Phụ lục B Kết quả thực nghiệm mở rộng58
+
+TOC2	B.1 Kết quả của các cấu hình chủ đề và đối chiếu bổ sung58
+
+TOC2	B.2 Trạng thái dừng và kiểm tra hội tụ của TriG-LDA
+
+	
+
+ContentsTitle	Danh sách hình vẽ
+
+	
+
+TOC1	Hình 1.1 Kịch bản dịch vụ phân tích hành vi trong không gian bếp và sinh hoạt chung11
+
+TOC1	Hình 3.1 Luồng xử lý của phương pháp phân cụm phổ TSSC và mô hình chủ đề TriG-LDA
+
+TOC1	Hình 3.2 Ghép số đếm toàn cục và ba đoạn theo trung điểm31
+
+TOC1	Hình 4.1 Phân bố số lượng clip theo 11 lớp hành vi tham chiếu
+
+TOC1	Hình 4.2 Diễn biến mục tiêu MAP của TriG-LDA trên toàn tập dữ liệu
+
+TOC1	Hình 4.3 Chất lượng phân nhóm khi thay đổi số phân đoạn ở nhánh TSSC
+
+TOC1	Hình 4.4 Đối sánh chất lượng phân nhóm giữa các phương pháp trên toàn tập dữ liệu
+
+	
+
+ContentsTitle	Danh sách bảng
+
+	
+
+TOC1	Bảng 1.1 So sánh học có giám sát và học không giám sát trong môi trường trong nhà13
+
+TOC1	Bảng 2.1 Các bài toán liên quan đến phân tích hành vi16
+
+TOC1	Bảng 2.2 Cơ chế chính và ý nghĩa đối với thiết kế phương pháp20
+
+TOC1	Bảng 3.1 Ký hiệu chính của phương pháp đề xuất
+
+TOC1	Bảng 3.2 Ví dụ mã hóa ba lần xuất hiện trong clip dài 12 bước31
+
+TOC1	Bảng 4.1 Cấu hình máy tính và môi trường thực nghiệm39
+
+TOC1	Bảng 4.2 Tham số học của các mô hình thực nghiệm
+
+TOC1	Bảng 4.4 Chất lượng phân nhóm khi thay đổi số phân đoạn thời gian ở nhánh TSSC
+
+TOC1	Bảng 4.5 Phân tích bóc tách các thành phần kỹ thuật của mô hình MAP
+
+TOC1	Bảng 4.6 Chất lượng phân nhóm của mô hình cơ sở và các phương pháp đề xuất
+
+TOC1	Bảng 4.7 Mốc LDA trong nghiên cứu của Duckworth với thiết lập gốc49
+
+TOC1	Bảng A.1 Phân bố lớp hành vi tham chiếu theo ngày57
+
+TOC1	Bảng A.2 Kích thước từ vựng và không gian biểu diễn thực nghiệm
+
+TOC1	Bảng B.1 Điểm V-measure và độ lệch chuẩn của các cấu hình trên toàn tập
+
+TOC1	Bảng B.2 Trạng thái hội tụ của TriG-LDA trên toàn tập dữ liệu
+
+	
+
+FrontHeading	Danh mục chữ viết tắt
+
+TABLE	Viết tắt | Tên đầy đủ tiếng Anh | Nghĩa tiếng Việt
+
+TABLE	TSSC | Temporal-Segment Spectral Clustering | Phân cụm phổ ba phân đoạn thời gian
+
+TABLE	HAR | Human Activity Recognition | Nhận dạng hành vi con người
+
+TABLE	RGB-D | Red Green Blue and Depth | Ảnh màu và thông tin độ sâu
+
+TABLE	QSR | Qualitative Spatial Relations | Quan hệ không gian định tính
+
+TABLE	LDA | Latent Dirichlet Allocation | Phân bổ Dirichlet tiềm ẩn
+
+TABLE	MAP | Maximum A Posteriori | Ước lượng hậu nghiệm cực đại
+
+TABLE	EM | Expectation Maximization | Cực đại hóa kỳ vọng
+
+TABLE	TF-IDF | Term Frequency Inverse Document Frequency | Tần suất từ và nghịch đảo tần suất tài liệu
+
+TABLE	PAM | Partitioning Around Medoids | Phân hoạch quanh các điểm đại diện
+
+TABLE	ARI | Adjusted Rand Index | Chỉ số Rand hiệu chỉnh
+
+TABLE	AMI | Adjusted Mutual Information | Thông tin tương hỗ hiệu chỉnh
+
+TABLE	L2 | Euclidean norm | Chuẩn Euclid
+
+TABLE	TriG-LDA | Three-Segment Graph-Regularized Latent Dirichlet Allocation | LDA ba đoạn có điều chuẩn đồ thị
+
+	
+
+Heading1	Chương 1 Giới thiệu
+
+Heading2	1.1 Đặt vấn đề
+
+Heading3	1.1.1 Bối cảnh phân tích hành vi trong môi trường trong nhà
+
+	Trong sự phát triển của công nghệ hỗ trợ cuộc sống thường ngày, các hệ thống nhà thông minh và robot dịch vụ đóng vai trò tự động hóa không gian sinh hoạt nhằm nâng cao chất lượng sống của con người. Để hỗ trợ người dùng một cách chủ động mà không đòi hỏi người dùng phải tự thiết lập kịch bản hay cấu hình thủ công phức tạp, hệ thống cần có khả năng tự động phát hiện, phân tích và hiểu được các hành vi sinh hoạt thường ngày từ dữ liệu quan sát. Một yêu cầu nền tảng của các ứng dụng này là chuyển dữ liệu quan sát thành thông tin có ý nghĩa: hoạt động nào thường xuất hiện, những đoạn quan sát nào thể hiện cùng một kiểu tương tác và cấu trúc các mẫu hoạt động diễn ra ra sao theo thời gian.
+
+	Cảm biến RGB-D cung cấp thông tin màu và độ sâu, hỗ trợ biểu diễn tư thế cơ thể cũng như vị trí tương đối giữa người với môi trường. Khi được kết hợp với robot di động, thông tin quan sát còn có thể gắn với các vị trí và vật thể trong không gian sinh hoạt. Từ đó, phân tích hành vi không chỉ dựa vào chuyển động của cơ thể mà còn xét đến ngữ cảnh tương tác, chẳng hạn người đưa tay về phía một thiết bị hoặc rời khỏi một khu vực sau khi hoàn thành thao tác. Hướng nghiên cứu của Duckworth khai thác chính mối liên hệ giữa quan sát robot, quan hệ định tính và cấu trúc hoạt động của con người [1].
+
+	Việc gán nhãn đầy đủ mọi tình huống gặp khó khăn khi cùng một công việc được thực hiện với tốc độ, trình tự và tư thế khác nhau. Nghiên cứu về học hoạt động trong nhà thông minh vì vậy quan tâm đến cách xử lý những mẫu xuất hiện theo thời gian [2]. Học không giám sát là một hướng tiếp cận phù hợp để khai thác cấu trúc lặp lại từ các quan sát chưa có nhãn, tạo nền tảng cho việc tự động tổ chức và diễn giải hành vi mà không phụ thuộc vào dữ liệu chú giải thủ công.
+
+Heading3	1.1.2 Kịch bản dịch vụ trong không gian sinh hoạt chung
+
+	Xét một khu bếp kết hợp không gian sinh hoạt chung trong tòa nhà. Người sử dụng thường xuyên thực hiện những hoạt động như lấy đồ trong tủ lạnh, rửa dụng cụ, sử dụng thiết bị và di chuyển qua các cửa. Một robot trợ lý được trang bị cảm biến chiều sâu quan sát tư thế người cùng vị trí các vật thể. Dịch vụ mong muốn là tổng hợp những mẫu tương tác thường gặp, giúp người quản lý hoặc người sử dụng hiểu cách các khu vực và thiết bị được sử dụng trong sinh hoạt hằng ngày.
+
+	Trong kịch bản này, dữ liệu cảm nhận được chuyển thành các quan hệ giữa người và vật thể theo thời gian. Hệ thống phân tích gom những đoạn tương tác có cấu trúc gần nhau, đồng thời cung cấp thông tin về các mẫu thao tác đặc trưng của từng nhóm. Các nhóm thu được có thể được trình bày bằng những quan sát đại diện và thống kê tần suất. Người sử dụng xem các mẫu tiêu biểu để diễn giải ý nghĩa của nhóm, qua đó giảm khối lượng dữ liệu cần xem xét thủ công khi xây dựng hồ sơ hoạt động cho không gian chung.
+
+	
+
+FigureCaption	Hình 1.1 Kịch bản dịch vụ phân tích hành vi trong không gian bếp và sinh hoạt chung
+
+	Hình 1.1 thể hiện luồng xử lý từ quan sát người–vật thể đến mã hóa quan hệ, học các nhóm hành vi và cung cấp thông tin tổng hợp. Khóa luận tập trung vào thành phần phân tích nằm giữa cảm nhận và ứng dụng, với đầu vào là các đoạn quan sát đã có ranh giới, thông tin tư thế và vật thể.
+
+Heading3	1.1.3 Các thách thức kỹ thuật
+
+	Thách thức đầu tiên là kết hợp chuyển động với ngữ cảnh tương tác. Hai thao tác đưa tay có thể gần nhau về tư thế nhưng hướng đến những vật thể khác nhau. Ngược lại, cùng một hoạt động có thể tạo ra các tọa độ khác nhau do vị trí đứng hoặc góc quan sát. Biểu diễn quan hệ không gian định tính giúp chuyển thông tin hình học thành các mẫu tương tác có mức khái quát phù hợp.
+
+	Thách thức tiếp theo liên quan đến tổ chức thời gian. Graphlet đã chứa quan hệ thời gian cục bộ giữa các thành phần. Tuy nhiên, khi các graphlet được cộng vào một biểu đồ tần suất chung, vị trí xuất hiện tương đối của chúng bị lược bỏ. Hai đoạn có cùng số lần xuất hiện của các mẫu quan hệ có thể vẫn khác nhau ở việc một mẫu tập trung ở phần đầu hay phần cuối. Bổ sung vị trí tương đối là hướng cải tiến trực tiếp đối với cách tổng hợp này.
+
+	Biểu diễn thời gian đồng thời đặt ra vấn đề về độ thưa. Chia đoạn thành nhiều phần làm tăng số chiều trong khi mỗi phần chứa ít quan sát hơn. Sự khác biệt về tốc độ thực hiện cũng có thể làm cùng một thao tác rơi vào các phần khác nhau. Thiết kế cần cân bằng khả năng giữ cấu trúc thời gian với độ ổn định của thống kê dùng để phân nhóm hành vi.
+
+	Cuối cùng, những thao tác dùng chung thiết bị hoặc cùng một khu vực không gian có thể tạo ra các biểu diễn hình học rất gần nhau. Mô hình cần khai thác cấu trúc tương đồng thích nghi cục bộ để phân biệt rõ rệt các nhóm thao tác khác nhau từ không gian đặc trưng thưa.
+
+Heading3	1.1.4 Học có giám sát và học không giám sát trong môi trường biến đổi
+
+	Học có giám sát xây dựng ánh xạ từ quan sát đến những lớp hành vi đã được định nghĩa. Ưu điểm của hướng này là đầu ra gắn trực tiếp với tên hoạt động và có thể được tối ưu theo nhiệm vụ nhận dạng cụ thể. Đổi lại, hệ thống cần dữ liệu gán nhãn đủ đại diện cho người sử dụng, vị trí và điều kiện quan sát. Khi xuất hiện cách thực hiện mới hoặc thay đổi môi trường, việc bổ sung nhãn và cập nhật tập huấn luyện trở thành một phần chi phí vận hành.
+
+	Học không giám sát khai thác độ tương đồng và cấu trúc ẩn của dữ liệu để hình thành các nhóm quan sát. Hướng này phù hợp với giai đoạn khám phá mẫu hành vi khi dữ liệu chưa được chú giải đầy đủ. Kết quả học là các cụm hoặc phân phối trên biến ẩn; ý nghĩa của từng nhóm được xác định thông qua quan sát đại diện và đối chiếu ngữ cảnh. Bảng 1.1 tóm tắt sự đánh đổi giữa hai hướng trong môi trường trong nhà.
+
+TableCaption	Bảng 1.1 So sánh học có giám sát và học không giám sát trong môi trường trong nhà
+
+TABLE	Khía cạnh | Học có giám sát | Học không giám sát
+
+TABLE	Dữ liệu dùng để học | Quan sát kèm nhãn hành vi | Quan sát và cấu trúc tương đồng
+
+TABLE	Đầu ra | Nhãn hoặc xác suất của các lớp đã định nghĩa | Cụm hoặc phân phối chủ đề ẩn
+
+TABLE	Chi phí chuẩn bị | Cần chú giải các lớp và tình huống đại diện | Tập trung vào biểu diễn và tổ chức dữ liệu
+
+TABLE	Khi hành vi thay đổi | Có thể cần bổ sung nhãn và huấn luyện lại | Tự động thích nghi từ quan sát mới
+
+TABLE	Vai trò phù hợp | Nhận dạng các hoạt động đã xác định | Khám phá và tổng hợp các mẫu tương tác
+
+	
+
+	Bảng 1.1 cho thấy sự đánh đổi trực tiếp giữa hai hướng tiếp cận. Do không sử dụng nhãn hành vi trong quá trình tối ưu hóa, các phương pháp tự học không giám sát thường đạt độ chính xác phân nhóm thấp hơn so với các mô hình học có giám sát được huấn luyện trên nhãn chuẩn. Đổi lại, học không giám sát phù hợp với môi trường sinh hoạt động (dynamic environments), nơi tốc độ thực hiện thao tác, trình tự thói quen hoặc cách bố trí vật thể thay đổi theo thời gian. Thay vì yêu cầu người dùng cấu hình lại hệ thống hoặc thu thập và gán nhãn lại tập huấn luyện, mô hình không giám sát tự động gom nhóm các mẫu tương tác từ dữ liệu quan sát mới.
+
+	Khóa luận lựa chọn học không giám sát để ước lượng tham số mà không đưa tên hành vi vào quá trình học. Nhãn tham chiếu chỉ được dùng ở bước đánh giá để đo mức phù hợp giữa các nhóm thu được và hoạt động do con người chú giải.
+
+Heading3	1.1.5 Động cơ nghiên cứu và hướng tiếp cận
+
+	Mô hình chủ đề LDA cung cấp một cách mô tả đoạn quan sát như hỗn hợp của những mẫu hoạt động tiềm ẩn. Khi kết hợp với graphlet, các từ trong mô hình mang thông tin về tương tác người–vật thể, còn phân phối chủ đề biểu diễn cấu trúc chung của đoạn. Khóa luận kế thừa nền tảng này và tập trung cải tiến cách tổ chức thông tin thời gian cũng như cách khai thác sự tương đồng giữa các đoạn quan sát.
+
+	Khóa luận đề xuất khung phương pháp kết hợp hai cơ chế đầu ra bổ trợ cho nhau:
+
+	• Phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC): Mỗi đoạn quan sát được chia thành ba phân đoạn tương đối (đầu, giữa, cuối) theo trung điểm khoảng thời gian xuất hiện của graphlet. Nhánh này sử dụng trọng số TF-IDF phân đoạn và đồ thị lân cận thích nghi cục bộ nhằm tối ưu trực tiếp bài toán phân cụm cứng, đạt hiệu năng phân nhóm cao nhất.
+
+	• Mô hình chủ đề điều chuẩn đồ thị (TriG-LDA): Tích hợp cấu trúc đồ thị từ biểu diễn ba phân đoạn vào hàm mục tiêu xác suất có ràng buộc Laplacian. Mô hình được tối ưu bằng thuật toán generalized EM nhằm thu được ma trận phân phối chủ đề Theta và ma trận phân phối từ vựng Phi, cung cấp khả năng diễn giải ngữ nghĩa chi tiết cho từng cụm hành vi.
+
+	Thiết kế kết hợp giữ ngữ cảnh toàn đoạn, bổ sung vị trí tương đối và duy trì khả năng giải thích cấu trúc hành vi. Các thành phần cốt lõi được đánh giá bằng phân tích loại bỏ thành phần và đối sánh với mô hình Gibbs LDA cơ sở.
+
+Heading2	1.2 Phát biểu bài toán và phạm vi nghiên cứu
+
+Heading3	1.2.1 Đầu vào, đầu ra và mục tiêu
+
+	Đầu vào là tập các đoạn quan sát, gọi là clip, có ranh giới và thứ tự thời gian xác định. Mỗi clip chứa thông tin tư thế người, vị trí robot và vật thể để mã hóa thành graphword cùng số lần và vị trí xuất hiện.
+
+	Đầu ra của hệ thống gồm hai cấp độ:
+
+	1. Nhãn phân cụm cứng  \\in \\{1, \\dots, K\\}$ cho mỗi clip, xác định nhóm hành vi tương ứng.
+
+	2. Ma trận Theta biểu diễn phân phối chủ đề của các clip và ma trận Phi biểu diễn phân phối từ của từng chủ đề. Phân phối Phi chỉ ra các graphword đặc trưng cấu thành từng chủ đề hành vi.
+
+	Mục tiêu là tối ưu hóa độ chính xác phân nhóm hành vi trên tập dữ liệu quan sát. Hiệu quả được đánh giá bằng chỉ số V-measure làm thước đo chính, kết hợp với tính đồng nhất (Homogeneity),tínhđầyđủ (Completeness), cùng các chỉ số Rand hiệu chỉnh (ARI) và thông tin tương hỗ hiệu chỉnh (AMI).
+
+Heading3	1.2.2 Các giả định
+
+	Nghiên cứu được xây dựng trên giả định hệ thống vận hành theo cơ chế tự học không giám sát hoàn toàn trong môi trường trong nhà có tính động. Toàn bộ quá trình trích chọn từ vựng, xây dựng đồ thị tương đồng và ước lượng tham số mô hình chỉ sử dụng chuỗi quan sát người và vật thể, không sử dụng nhãn hành vi. Vì không có tín hiệu giám sát định hướng ranh giới phân lớp, chất lượng phân cụm kỳ vọng được đặt dưới ngưỡng chặn trên của học có giám sát, ưu tiên khả năng tự khám phá cấu trúc hành vi mà không cần can thiệp cấu hình từ người sử dụng.
+
+	Khóa luận giả định dữ liệu tư thế và thông tin vật thể đã được cung cấp trong cùng hệ quy chiếu phù hợp. Ranh giới và chiều dài clip được biết trước, cho phép xác định ba phần thời gian tương đối. Các quy tắc mã hóa quan hệ và số chủ đề $ được thiết lập trước trong từng cấu hình. Bộ lọc từ vựng theo ngưỡng tần suất tài liệu và trọng số IDF được học thống nhất từ dữ liệu thực nghiệm.
+
+Heading3	1.2.3 Phạm vi nghiên cứu
+
+	Phạm vi đánh giá của khóa luận tập trung vào việc kiểm chứng hiệu quả của biểu diễn phân đoạn thời gian và cấu trúc đồ thị tương đồng trên tập dữ liệu các đoạn quan sát đã xác định ranh giới trong cùng một không gian sinh hoạt. Nội dung chính gồm xây dựng biểu diễn thời gian, học mô hình phân cụm phổ và mô hình chủ đề trên CPU, phân tích bóc tách các thành phần kỹ thuật. Thực nghiệm được thực hiện trên 493 clip thuộc bộ dữ liệu khu bếp của Đại học Leeds.
+
+	Các bài toán thu nhận ảnh thô từ cảm biến, tự động cắt ranh giới trực tuyến trên luồng video liên tục, tự động ước lượng số lượng cụm $ và điều khiển cơ học cho robot nằm ngoài phạm vi thực nghiệm của khóa luận.
+
+Heading3	1.2.4 Mục tiêu và đóng góp của khóa luận
+
+	Mục tiêu của khóa luận là phát triển phương pháp phân tích hành vi không giám sát có khả năng kết hợp vị trí thời gian và cấu trúc tương đồng của các đoạn tương tác người–vật thể. Các đóng góp chính gồm:
+
+	• Đề xuất biểu diễn ba phân đoạn thời gian và phương pháp phân cụm phổ TSSC: Mã hóa mỗi clip thành ba phân đoạn thời gian tương đối theo trung điểm xuất hiện của graphlet kết hợp trọng số TF-IDF phân đoạn và đồ thị lân cận thích nghi cục bộ. Phương pháp đạt V-measure 0,71271 (ARI 0,51038), vượt qua mốc LDA công bố của Duckworth (0,71) trên cùng bộ dữ liệu.
+
+	• Xây dựng mô hình chủ đề điều chuẩn đồ thị TriG-LDA: Tích hợp cấu trúc đồ thị từ biểu diễn ba phân đoạn vào hàm mục tiêu MAP với phạt Laplacian, tối ưu hóa bằng generalized EM. Mô hình đạt V-measure 0,70806, nâng cao chất lượng mô hình chủ đề thêm 15,15% so với Gibbs LDA cơ sở (0,61491), đồng thời cung cấp ma trận phân phối Phi để diễn giải ngữ nghĩa các thao tác đặc trưng của từng cụm hành vi.
+
+	• Thực hiện phân tích bóc tách thành phần toàn diện: Đánh giá chi tiết vai trò độc lập của từng kỹ thuật (số lượng phân đoạn thời gian, vai trò khởi tạo phổ, hệ số điều chuẩn đồ thị rho), làm rõ nguyên nhân cải thiện hiệu năng và sự đánh đổi giữa mô hình phân biệt và mô hình sinh xác suất.
+
+Heading2	1.3 Cấu trúc khóa luận
+
+	Khóa luận gồm năm chương. Chương 1 trình bày bối cảnh ứng dụng, bài toán và phạm vi nghiên cứu. Chương 2 khảo sát các hướng phân tích hành vi liên quan, phân tích nền tảng QSR, graphlet và mô hình chủ đề để xác định hướng cải tiến. Chương 3 trình bày thiết kế chi tiết của phương pháp phân cụm phổ ba phân đoạn TSSC và mô hình chủ đề TriG-LDA. Chương 4 mô tả dữ liệu, môi trường và giao thức thực nghiệm, sau đó phân tích kết quả của các phương pháp đề xuất cùng các đối chứng. Chương 5 tổng kết đóng góp và nêu những hướng phát triển tiếp theo.

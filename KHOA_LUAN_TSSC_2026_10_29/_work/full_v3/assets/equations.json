@@ -1,0 +1,182 @@
+[
+  {
+    "slide": 26,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-26-1.png",
+    "width_px": 1972,
+    "height_px": 139,
+    "aspect_ratio": 14.1871,
+    "latex": "$O_d=\\{(v_o,s_o,e_o)\\},\\qquad 0\\leq s_o\\leq e_o<T_d$",
+    "source_text": "O_d = {(v_o, s_o, e_o)},    0 ≤ s_o ≤ e_o < T_d"
+  },
+  {
+    "slide": 27,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-27-1.png",
+    "width_px": 608,
+    "height_px": 277,
+    "aspect_ratio": 2.1949,
+    "latex": "$t_o=\\dfrac{s_o+e_o}{2T_d}$",
+    "source_text": "t_o = (s_o + e_o)/(2T_d)"
+  },
+  {
+    "slide": 27,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-27-2.png",
+    "width_px": 1774,
+    "height_px": 139,
+    "aspect_ratio": 12.7626,
+    "latex": "$r_o=\\min\\{m-1,\\lfloor mt_o\\rfloor\\},\\qquad m=3$",
+    "source_text": "r_o = min{m − 1, ⌊mt_o⌋},    m = 3"
+  },
+  {
+    "slide": 29,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-29-1.png",
+    "width_px": 1347,
+    "height_px": 301,
+    "aspect_ratio": 4.4751,
+    "latex": "$g_{dj}=\\log(1+h_{dj})\\,\\log\\!\\left(\\dfrac{D}{\\mathrm{df}_j}\\right)$",
+    "source_text": "g_dj = log(1 + h_dj) · log(D/df_j)"
+  },
+  {
+    "slide": 29,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-29-2.png",
+    "width_px": 1285,
+    "height_px": 278,
+    "aspect_ratio": 4.6223,
+    "latex": "$\\widehat{g}_d=\\dfrac{g_d}{\\Vert g_d\\Vert_2},\\qquad \\Vert g_d\\Vert_2>0$",
+    "source_text": "ĝ_d = g_d / ‖g_d‖₂   nếu ‖g_d‖₂ > 0"
+  },
+  {
+    "slide": 30,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-30-1.png",
+    "width_px": 913,
+    "height_px": 347,
+    "aspect_ratio": 2.6311,
+    "latex": "$W_{ij}=\\exp\\!\\left[-\\dfrac{\\Delta_{ij}^{\\,2}}{\\sigma_i\\sigma_j}\\right]$",
+    "source_text": "W_ij = exp[−Δ²_ij/(σ_iσ_j)]   trên cạnh lân cận"
+  },
+  {
+    "slide": 30,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-30-2.png",
+    "width_px": 1300,
+    "height_px": 413,
+    "aspect_ratio": 3.1477,
+    "latex": "$W\\leftarrow\\dfrac{W}{D^{-1}\\!\\sum_{ij}W_{ij}},\\qquad W_{ii}=0$",
+    "source_text": "W ← W / [(1/D)∑_ij W_ij],    W_ii = 0"
+  },
+  {
+    "slide": 32,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-32-1.png",
+    "width_px": 1212,
+    "height_px": 180,
+    "aspect_ratio": 6.7333,
+    "latex": "$L_{\\mathrm{sym}}=I-D_{\\delta}^{-1/2}\\,W\\,D_{\\delta}^{-1/2}$",
+    "source_text": "L_sym = I − D_δ⁻¹ᐟ² W D_δ⁻¹ᐟ²"
+  },
+  {
+    "slide": 32,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-32-2.png",
+    "width_px": 1336,
+    "height_px": 302,
+    "aspect_ratio": 4.4238,
+    "latex": "$Y=D_{\\delta}^{-1/2}U,\\qquad y_{dk}=\\dfrac{u_{dk}}{\\sqrt{\\delta_d}}$",
+    "source_text": "Y = D_δ⁻¹ᐟ²U,    y_dk = u_dk/√δ_d"
+  },
+  {
+    "slide": 33,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-33-1.png",
+    "width_px": 2095,
+    "height_px": 172,
+    "aspect_ratio": 12.1802,
+    "latex": "$X\\in\\mathbb{N}_0^{D\\times4V},\\qquad\\Theta\\in\\mathbb{R}_{+}^{D\\times K},\\qquad\\Phi\\in\\mathbb{R}_{+}^{K\\times4V}$",
+    "source_text": "X ∈ ℕ₀^(D×4V),    Θ ∈ ℝ₊^(D×K),    Φ ∈ ℝ₊^(K×4V)"
+  },
+  {
+    "slide": 34,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-34-1.png",
+    "width_px": 1217,
+    "height_px": 248,
+    "aspect_ratio": 4.9073,
+    "latex": "$\\mathcal{J}=\\sum_{dw}x_{dw}\\log\\!\\left(\\sum_k\\theta_{dk}\\phi_{kw}\\right)$",
+    "source_text": "J = ∑_dw x_dw log(∑_k θ_dkφ_kw)"
+  },
+  {
+    "slide": 34,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-34-2.png",
+    "width_px": 2144,
+    "height_px": 248,
+    "aspect_ratio": 8.6452,
+    "latex": "$\\qquad+a\\sum_{dk}\\log\\theta_{dk}+b\\sum_{kw}\\log\\phi_{kw}-\\lambda\\,\\mathrm{tr}(\\Theta^{\\mathsf{T}}L\\Theta)$",
+    "source_text": "    + a∑_dk log θ_dk + b∑_kw log φ_kw − λ tr(ΘᵀLΘ)"
+  },
+  {
+    "slide": 35,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-35-1.png",
+    "width_px": 771,
+    "height_px": 401,
+    "aspect_ratio": 1.9227,
+    "latex": "$r_{dwk}=\\dfrac{\\theta_{dk}\\phi_{kw}}{\\sum_{\\ell}\\theta_{d\\ell}\\phi_{\\ell w}}$",
+    "source_text": "r_dwk = θ_dkφ_kw / ∑_ℓ θ_dℓφ_ℓw"
+  },
+  {
+    "slide": 35,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-35-2.png",
+    "width_px": 858,
+    "height_px": 386,
+    "aspect_ratio": 2.2228,
+    "latex": "$\\phi_{kw}\\leftarrow\\dfrac{n_{kw}+b}{\\sum_u n_{ku}+Fb}$",
+    "source_text": "φ_kw ← (n_kw + b)/(∑_u n_ku + Fb)"
+  },
+  {
+    "slide": 36,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-36-1.png",
+    "width_px": 1265,
+    "height_px": 173,
+    "aspect_ratio": 7.3121,
+    "latex": "$\\gamma\\theta_k^2+(\\nu-c_k)\\theta_k-A_k=0$",
+    "source_text": "γθ_k² + (ν − c_k)θ_k − A_k = 0"
+  },
+  {
+    "slide": 36,
+    "index": 2,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-36-2.png",
+    "width_px": 574,
+    "height_px": 247,
+    "aspect_ratio": 2.3239,
+    "latex": "$\\sum_k\\theta_k(\\nu)=1$",
+    "source_text": "∑_k θ_k(ν) = 1"
+  },
+  {
+    "slide": 36,
+    "index": 3,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-36-3.png",
+    "width_px": 1930,
+    "height_px": 247,
+    "aspect_ratio": 7.8138,
+    "latex": "$\\nu\\in\\left[\\min_k c_k-\\gamma-\\sum_k A_k,\\ \\max_k c_k+\\sum_k A_k\\right]$",
+    "source_text": "ν ∈ [min c − γ − ∑A, max c + ∑A]"
+  },
+  {
+    "slide": 38,
+    "index": 1,
+    "path": "C:\\KLTN\\KLTN\\KHOA_LUAN_TSSC_2026_10_29\\_work\\full_v3\\assets\\eq-38-1.png",
+    "width_px": 1484,
+    "height_px": 139,
+    "aspect_ratio": 10.6763,
+    "latex": "$\\mathcal{O}\\!\\left(I\\left[n_xK+KF+S(EK+DKB)\\right]\\right)$",
+    "source_text": "I vòng EM · O(I[n_xK + KF + S(EK + DKB)])"
+  }
+]

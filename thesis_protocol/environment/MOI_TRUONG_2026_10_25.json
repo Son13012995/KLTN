@@ -1,0 +1,31 @@
+{
+  "date_local": "2026-10-25",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\KLTN\\KLTN\\.venv-thesis\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tools": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "vscode": "1.141.2\n16507d91be0dc1ce4f94c04d4d0430210b8685d9\nx64",
+    "vscode_extensions": "ms-python.debugpy@2026.6.0\nms-python.python@2026.10.0\nms-python.vscode-pylance@2026.4.1\nms-python.vscode-python-envs@1.40.0"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.0",
+    "lda": "3.0.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "llvmlite": "0.50.0",
+    "cloudpickle": "3.1.2",
+    "narwhals": "2.26.0",
+    "igraph": "0.11.9",
+    "texttable": "1.7.0",
+    "PyYAML": "6.0.3"
+  },
+  "old_environment_preserved": true,
+  "venv": "C:/KLTN/KLTN/.venv-thesis",
+  "installation_method": "winget: Python.Python.3.12, OpenJS.NodeJS.LTS, Microsoft.VisualStudioCode; VS Code official Python extensions via code CLI; pip pinned local requirements",
+  "pip_check": "No broken requirements found."
+}

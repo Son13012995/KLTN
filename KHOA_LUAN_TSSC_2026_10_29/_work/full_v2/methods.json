@@ -1,0 +1,369 @@
+[
+  {
+    "n": 24,
+    "title": "Hai cải tiến trên biểu diễn của Duckworth",
+    "lead": "Từ cách mô tả tương tác của Duckworth, khóa luận mở rộng cách phân nhóm và diễn giải chủ đề.",
+    "blocks": [
+      {
+        "heading": "Kế thừa",
+        "body": "Graphword mô tả cấu trúc quan hệ người–vật thể; mỗi lần xuất hiện giữ một khoảng trong clip."
+      },
+      {
+        "heading": "TSSC · phân hoạch chính",
+        "body": "Ba đoạn → TF-IDF → đồ thị tương đồng W → phân cụm phổ → nhãn z của từng clip."
+      },
+      {
+        "heading": "TriG-LDA · mở rộng chủ đề",
+        "body": "Ghép số đếm toàn clip và ba đoạn. Dùng W và nhãn TSSC để khởi tạo, điều chuẩn và ước lượng Θ, Φ."
+      }
+    ],
+    "notes": "Sau khi xem phương án của Duckworth và giới hạn của histogram toàn clip, ta có thể đặt vị trí đóng góp của khóa luận. Hai nhánh kế thừa mẫu tương tác graphword và thời gian xuất hiện đã được chuẩn bị. Nhánh chính TSSC chia thời lượng clip thành ba phần tương đối, đưa các cặp từ–đoạn vào biểu diễn TF-IDF, dựng đồ thị tương đồng và phân cụm phổ. Nhánh TriG-LDA giữ cách nhìn theo chủ đề bằng cách ghép số đếm toàn clip với ba đoạn rồi điều chuẩn phân phối của các clip bằng chính đồ thị đó. Đầu ra chính là mã cụm TSSC. Các phân phối chủ đề là thông tin bổ sung để khảo sát những quan hệ đặc trưng. Cả hai nhánh cần ranh giới clip và số nhóm được cung cấp trước, còn nhãn hành vi chỉ dùng ở bước chấm sau học.",
+    "source": "Pre_final.docx §3.1, Hình 3.1, Bảng 3.1",
+    "kind": "flow"
+  },
+  {
+    "n": 25,
+    "title": "Dữ liệu đầu vào và điều kiện đã biết",
+    "lead": "Dữ liệu Leeds được chuẩn bị thành các clip có tư thế người và ngữ cảnh vật thể.",
+    "blocks": [
+      {
+        "heading": "Dữ liệu quan sát",
+        "body": "Robot RGB-D, vị trí robot, tư thế người và 14 tâm vật thể học tự động được kế thừa từ dữ liệu nguồn."
+      },
+      {
+        "heading": "Điều kiện có trước",
+        "body": "Ranh giới và chiều dài clip được cung cấp. Thực nghiệm đặt số cụm K = 11."
+      },
+      {
+        "heading": "Đầu vào sau mã hóa",
+        "body": "Mỗi lần xuất hiện graphword gồm mã từ v và khoảng [s, e] theo bước quan sát."
+      }
+    ],
+    "notes": "Sau khi giới thiệu hai nhánh và lý do sử dụng biểu diễn quan hệ, ta mới xét dữ liệu hiện thực của khóa luận. Các đoạn quan sát thuộc tập Leeds Activity được xác định ranh giới trước, có tư thế người, vị trí robot và thông tin vật thể trong cùng hệ quy chiếu phù hợp. Hạ tầng nguồn dùng robot có cảm biến RGB-D. Ngữ cảnh gồm 14 tâm cụm vật thể được học tự động từ đám mây điểm. Tập 12 vật thể chú giải thủ công của SOMa chỉ là một cấu hình khác trong tài liệu nguồn. Mỗi lần xuất hiện graphword lưu mã từ và khoảng bắt đầu–kết thúc. Số nhóm K bằng 11 là điều kiện được đặt từ trước theo số lớp tham chiếu. Nhãn hành vi từng clip không được đưa vào bước học đặc trưng, dựng đồ thị hay ước lượng tham số.",
+    "source": "Pre_final.docx §1.2.1–1.2.3, §3.2.1–3.2.2, §4.2",
+    "kind": "equation",
+    "equations": [
+      "O_d = {(v_o, s_o, e_o)},    0 ≤ s_o ≤ e_o < T_d"
+    ]
+  },
+  {
+    "n": 26,
+    "title": "Ba đoạn tương đối và ví dụ gán trung điểm",
+    "lead": "Vị trí tương đối giúp đối chiếu các clip có chiều dài khác nhau.",
+    "blocks": [
+      {
+        "heading": "Đầu · r = 0",
+        "body": "B trên [2, 5] → trung điểm 3,5 → t = 0,2917."
+      },
+      {
+        "heading": "Giữa · r = 1",
+        "body": "A trên [0, 11] → trung điểm 5,5 → t = 0,4583."
+      },
+      {
+        "heading": "Cuối · r = 2",
+        "body": "C trên [8, 8] → trung điểm 8 → t = 0,6667."
+      }
+    ],
+    "notes": "Phương pháp lấy trung điểm khoảng xuất hiện rồi chia cho chiều dài clip. Với m bằng ba, vị trí tương đối rơi vào một trong ba khoảng đầu, giữa hoặc cuối. Bảng 3.2 cho ba ví dụ trong cùng clip dài 12 bước. B có trung điểm 3,5 nên thuộc đoạn đầu. A trải dài toàn clip nhưng trung điểm 5,5 khiến nó được gán vào đoạn giữa. C chỉ xuất hiện ở bước 8 và nằm đúng đầu đoạn cuối. Mỗi lần xuất hiện chỉ đóng góp một đơn vị vào một đoạn. Đây là quy tắc gán cứng theo trung điểm, vì vậy không phân bổ số đếm theo độ dài phần giao giữa khoảng xuất hiện với từng đoạn. Phần kiểm chứng ảnh hưởng của số đoạn được trình bày ở Chương 4.",
+    "source": "Pre_final.docx §3.3.1, Bảng 3.2, Hình 3.2",
+    "kind": "timeline",
+    "equations": [
+      "t_o = (s_o + e_o)/(2T_d)",
+      "r_o = min{m − 1, ⌊mt_o⌋},    m = 3"
+    ]
+  },
+  {
+    "n": 27,
+    "title": "Mã nguồn tạo đặc trưng từ một clip",
+    "lead": "Mỗi lần xuất hiện được gán vào một cột từ–đoạn; TF-IDF chuyển số đếm thành đầu vào đồ thị.",
+    "blocks": [
+      {
+        "heading": "memberships → phase_row",
+        "body": "Khoảng [s, e] → chỉ số đoạn → cột rV₀ + v của hàng thưa. Mỗi lần xuất hiện gán cứng vào một đoạn."
+      },
+      {
+        "heading": "Encoder.fit → transform",
+        "body": "Encoder.fit lọc theo df và học IDF; transform áp log(1 + h) · IDF rồi chuẩn hóa L2."
+      }
+    ],
+    "notes": "Đoạn mã cho thấy phép tính trung điểm tương đối sử dụng tổng hai đầu mút chia hai rồi chia chiều dài clip. Nhân với số đoạn và lấy phần nguyên cho chỉ số đoạn. Mảng result lưu gán một nóng. Hàm phase_row lấy các vị trí khác không của mảng này để tạo hàng thưa. Cột được tính bằng chỉ số đoạn nhân số mã từ ban đầu, cộng chỉ số từ. Sau khi xếp các hàng thành ma trận, Encoder.fit học mặt nạ cột và IDF. Encoder.transform áp biến đổi logarit và chuẩn hóa. Các nhãn hành vi không xuất hiện trong giao diện tính đặc trưng này. Khi trình bày, có thể nối các dòng với ví dụ B ở đoạn đầu của slide 26 để người nghe theo được cùng một lần xuất hiện.",
+    "source": "final_temporal_study/core.py dòng 16–57, 66–87 · Pre_final.docx §3.3.1–3.3.2",
+    "kind": "code",
+    "code": "t = (start + end) / 2 / frames\nresult = np.zeros((len(t), bins))\nresult[np.arange(len(t)),\n       np.minimum((t*bins).astype(int), bins-1)] = 1\n# phase_row\nj*len(lookup) + words[i]\n# weighted\nx.data = np.log1p(x.data)\nx = x.multiply(idf).tocsr()\nreturn normalize(x, norm='l2').tocsr()"
+  },
+  {
+    "n": 27.1,
+    "title": "TF-IDF và lọc cột từ–đoạn",
+    "lead": "Mỗi chiều đặc trưng gắn đồng thời với một graphword và một đoạn thời gian.",
+    "blocks": [
+      {
+        "heading": "Tần suất dưới tuyến tính",
+        "body": "log(1 + h_dj) giảm ảnh hưởng của số lần xuất hiện rất lớn trong một clip."
+      },
+      {
+        "heading": "Trọng số IDF",
+        "body": "df_j là số clip chứa cột từ–đoạn j. Giữ cột khi df_j ≥ 6 và tính IDF = log(D/df_j)."
+      },
+      {
+        "heading": "Chuẩn hóa L2",
+        "body": "Đưa vector khác không về chuẩn một trước khi tính khoảng cách. Vector bằng không được giữ nguyên."
+      }
+    ],
+    "notes": "Sau khi lọc, một clip trở thành một hàng số đếm h_d trên P cột từ và đoạn. Hai phép biến đổi giải quyết hai nguồn chênh lệch. Logarit dưới tuyến tính làm giảm sự chi phối của những cột có số đếm rất lớn. IDF phản ánh độ đặc trưng của một cột trong toàn tập clip. Sau đó chuẩn hóa L2 đưa các hàng khác không về cùng thang độ lớn. Khoảng cách giữa các hàng tập trung hơn vào cấu trúc phân bố tương đối. Với vector bằng không, hiện thực giữ giá trị không để tránh chia cho không. Trọng số TF-IDF chỉ dùng cho xây đồ thị của TSSC. TriG-LDA vẫn nhận ma trận số đếm nguyên không âm, vì mục tiêu xác suất của mô hình được định nghĩa trên số đếm. TSSC lọc từng cột từ–đoạn riêng. Với nhánh chủ đề, tần suất tài liệu được tính theo graphword trên toàn clip, rồi cùng từ vựng đó được dùng cho bốn khối số đếm. Do đó số chiều của TSSC không được suy trực tiếp từ số chiều của nhánh chủ đề.",
+    "source": "Pre_final.docx §3.2.3, §3.3.2, (3.5), §4.2.2",
+    "kind": "equation",
+    "equations": [
+      "g_dj = log(1 + h_dj) · log(D/df_j)",
+      "ĝ_d = g_d / ‖g_d‖₂   nếu ‖g_d‖₂ > 0"
+    ]
+  },
+  {
+    "n": 28,
+    "title": "Đồ thị láng giềng giữa các clip",
+    "lead": "Thang đo cục bộ điều chỉnh trọng số cạnh theo mật độ lân cận của từng clip.",
+    "blocks": [
+      {
+        "heading": "Chọn láng giềng",
+        "body": "Khoảng cách Euclid trên TF-IDF chuẩn hóa. q = min{⌈√D⌉, D − 1}, loại chính clip đang xét."
+      },
+      {
+        "heading": "Tạo cạnh đối xứng",
+        "body": "Giữ cạnh nếu một trong hai clip chọn clip còn lại. σ_i là khoảng cách tới láng giềng thứ q."
+      },
+      {
+        "heading": "Cố định thang trọng số",
+        "body": "Đặt đường chéo bằng không và chia W cho bậc trung bình. Thay bán kính gần không bằng giá trị dương dự phòng."
+      }
+    ],
+    "notes": "Mỗi clip là một đỉnh của đồ thị. Với 493 clip, hiện thực chọn số láng giềng theo căn bậc hai của số clip. Hai clip được nối nếu ít nhất một bên chọn bên kia, tạo hỗ trợ đối xứng. Trọng số giảm theo bình phương khoảng cách, với mẫu số là tích hai bán kính cục bộ. Nhờ vậy, cùng một khoảng cách tuyệt đối có thể mang ý nghĩa khác nhau ở vùng dày và vùng thưa. Khi bán kính gần không, hiện thực thay bằng trung vị các bán kính dương để phép chia xác định. Nếu tất cả bằng không thì dùng một. Sau cùng W được chia theo bậc trung bình. Phép đổi thang dương này giữ nguyên Laplacian chuẩn hóa nhưng xác định thang phạt cho mô hình MAP.",
+    "source": "Pre_final.docx §3.3.2, (3.6)–(3.8), Thuật toán 3.1",
+    "kind": "equation",
+    "equations": [
+      "W_ij = exp[−Δ²_ij/(σ_iσ_j)]   trên cạnh lân cận",
+      "W ← W / [(1/D)∑_ij W_ij],    W_ii = 0"
+    ]
+  },
+  {
+    "n": 29,
+    "title": "Từ ma trận tương đồng đến nhãn cụm",
+    "lead": "Ma trận tương đồng đã tính được truyền trực tiếp vào bộ phân cụm phổ.",
+    "blocks": [
+      {
+        "heading": "spectral_geometry",
+        "body": "Gọi graph trên hàng đặc trưng với q = ⌈√D⌉. Đầu ra geometry là ma trận trọng số giữa các clip."
+      },
+      {
+        "heading": "cluster",
+        "body": "affinity = precomputed sử dụng geometry. K = 11, n_init = 20, gán nhãn bằng K-means."
+      },
+      {
+        "heading": "Tính ngẫu nhiên",
+        "body": "20 khởi tạo thuộc một lần chạy. Các seed 501–505 tạo các lượt đánh giá ổn định riêng."
+      }
+    ],
+    "notes": "Trong mã nguồn, spectral_geometry tái sử dụng hàm graph từ pipeline nghiên cứu trước để tạo cùng đồ thị lịch sử. Hàm graph tính khoảng cách Euclid, láng giềng đối xứng, thang đo cục bộ và chuẩn hóa trọng số. Bộ SpectralClustering nhận ma trận đó qua affinity precomputed, vì vậy nó không tự tính một kernel mới từ hàng TF-IDF. Cấu hình n_clusters và n_components đều bằng 11. Thuật toán gán nhãn cuối là K-means với 20 khởi tạo trong một lần gọi. random_state nhận seed của lượt chạy. Cần phân biệt số khởi tạo nội bộ với năm seed dùng để kiểm tra độ ổn định giữa các lượt. Giá trị K ở đây là điều kiện thực nghiệm được cung cấp. Trong khâu phổ, thuật toán xét Laplacian chuẩn hóa và xây tọa độ Y theo bậc của từng đỉnh. Công thức và ý nghĩa được mở rộng ở slide tiếp theo.",
+    "source": "final_temporal_study/core.py dòng 100–109 · v7_pre2018_validation/pipeline.py dòng 155–166",
+    "kind": "code",
+    "code": "estimator = SpectralClustering(\n    n_clusters=11, n_components=11,\n    affinity='precomputed',\n    assign_labels='kmeans', n_init=20,\n    eigen_solver='arpack', eigen_tol=0.,\n    random_state=seed)\npred = estimator.fit_predict(geometry)"
+  },
+  {
+    "n": 29.1,
+    "title": "Tọa độ phổ và phân hoạch TSSC",
+    "lead": "Cấu trúc đồ thị được chuyển thành tọa độ để K-means phân hoạch các clip.",
+    "blocks": [
+      {
+        "heading": "Laplacian chuẩn hóa",
+        "body": "Tính δ_i = ∑_j W_ij và D_δ = diag(δ). L_sym mô tả quan hệ cắt chuẩn hóa trên đồ thị."
+      },
+      {
+        "heading": "Không gian phổ",
+        "body": "Lấy K vector riêng nhỏ nhất, gồm vector đầu tiên, tạo U. Khôi phục tọa độ theo bậc Y = D_δ⁻¹ᐟ²U."
+      },
+      {
+        "heading": "Phân hoạch",
+        "body": "Chạy K-means trên hàng của Y với nhiều khởi tạo. Chọn nghiệm có tổng bình phương nội cụm nhỏ nhất."
+      }
+    ],
+    "notes": "TSSC sử dụng thư giãn phổ của bài toán cắt chuẩn hóa. L_sym là ma trận đối xứng chuẩn hóa theo bậc, từ đó lấy K vector riêng nhỏ nhất. Khóa luận giữ cả vector riêng đầu tiên, phù hợp với hiện thực thực nghiệm. Tọa độ đưa vào K-means là D_δ mũ trừ một phần hai nhân U. Vì vậy mỗi hàng được đổi thang theo bậc của đỉnh tương ứng. Công thức này cần được giữ đúng khi mô tả thuật toán, tránh thay bằng phép chuẩn hóa hàng U về chuẩn một. K-means tiếp tục chuyển tọa độ liên tục thành nhãn cụm rời rạc. Trong cấu hình thực nghiệm, K bằng 11 đã được cung cấp. Thư giãn phổ cùng nhiều khởi tạo K-means vẫn không bảo đảm nghiệm tối ưu toàn cục của bài toán phân hoạch.",
+    "source": "Pre_final.docx §3.3.3, (3.8)–(3.9), Thuật toán 3.1",
+    "kind": "equation",
+    "equations": [
+      "L_sym = I − D_δ⁻¹ᐟ² W D_δ⁻¹ᐟ²",
+      "Y = D_δ⁻¹ᐟ²U,    y_dk = u_dk/√δ_d"
+    ]
+  },
+  {
+    "n": 30,
+    "title": "TriG-LDA bổ sung cách diễn giải chủ đề",
+    "lead": "Ngoài mã cụm, người xem có thể khảo sát phân phối chủ đề của clip và các graphword đặc trưng.",
+    "blocks": [
+      {
+        "heading": "Số đếm ghép X",
+        "body": "X = [C, H₀, H₁, H₂], gồm bốn khối trên cùng từ vựng V. Mỗi lần xuất hiện đóng góp vào C và một H_r."
+      },
+      {
+        "heading": "Clip–chủ đề Θ",
+        "body": "Mỗi hàng θ_d cho biết tỷ trọng của K chủ đề trong clip d. Chủ đề trội là argmax_k θ_dk."
+      },
+      {
+        "heading": "Chủ đề–từ Φ",
+        "body": "Mỗi hàng φ_k cho biết graphword–khối đặc trưng của chủ đề k. Ý nghĩa hành vi cần được kiểm chứng sau học."
+      }
+    ],
+    "notes": "TriG-LDA nhận biểu diễn số đếm ghép bốn khối. Khối C gom các lần xuất hiện trên toàn clip, còn ba khối H giữ vị trí đầu, giữa và cuối. Khi từ điển chủ đề có V từ, ma trận có bốn V cột. Mỗi lần xuất hiện được giữ lại xuất hiện trong cả khối toàn cục và một khối thời gian. Vì vậy tổng hàng bằng hai lần số lần xuất hiện sau lọc, cần hiểu đây là hai cách mã hóa cùng quan sát. Mô hình sinh hai ma trận xác suất. Θ mô tả hỗn hợp chủ đề theo clip, Φ mô tả những từ đặc trưng theo chủ đề. Chỉ số chủ đề có thể dùng để gán nhóm bằng cực đại hàng Θ, nhưng tên hành vi cần được diễn giải và kiểm chứng sau bước học.",
+    "source": "Pre_final.docx §3.3.1, §3.4.1, Hình 3.2",
+    "kind": "columns",
+    "equations": [
+      "X ∈ ℕ₀^(D×4V),    Θ ∈ ℝ₊^(D×K),    Φ ∈ ℝ₊^(K×4V)"
+    ]
+  },
+  {
+    "n": 31,
+    "title": "Số đếm ghép và điều chuẩn đồ thị",
+    "lead": "Mô hình ghép số đếm toàn clip với ba đoạn và khuyến khích các clip lân cận có chủ đề gần nhau.",
+    "blocks": [
+      {
+        "heading": "Đầu vào X",
+        "body": "X = [C, H₀, H₁, H₂]. Mỗi lần xuất hiện đóng góp vào C và một khối H_r."
+      },
+      {
+        "heading": "Điều chuẩn Laplacian",
+        "body": "L = D_δ − W. Năng lượng tr(ΘᵀLΘ) = ½∑_ij W_ij‖θ_i − θ_j‖²."
+      },
+      {
+        "heading": "Mức điều chuẩn",
+        "body": "λ = ρ·(∑_dw x_dw/D). ρ so sánh ảnh hưởng đồ thị theo khối lượng số đếm trung bình. W được giữ cố định."
+      }
+    ],
+    "notes": "TriG-LDA nhận biểu diễn số đếm ghép bốn khối. Khối C gom các lần xuất hiện trên toàn clip, còn ba khối H giữ vị trí đầu, giữa và cuối. Khi từ điển chủ đề có V từ, ma trận có bốn V cột. Mỗi lần xuất hiện được giữ lại xuất hiện trong cả khối toàn cục và một khối thời gian. Vì vậy tổng hàng bằng hai lần số lần xuất hiện sau lọc, cần hiểu đây là hai cách mã hóa cùng quan sát. Mô hình sinh hai ma trận xác suất. Θ mô tả hỗn hợp chủ đề theo clip, Φ mô tả những từ đặc trưng theo chủ đề. Chỉ số chủ đề có thể dùng để gán nhóm bằng cực đại hàng Θ, nhưng tên hành vi cần được diễn giải và kiểm chứng sau bước học. Mục tiêu MAP gồm ba thành phần. Thành phần đầu đo khả năng giải thích số đếm trong biểu diễn ghép. Hai thành phần tiên nghiệm có hệ số dương a và b, làm các xác suất ở miền dương thuận lợi cho cập nhật. Thành phần cuối trừ năng lượng Laplacian. Khi hai clip có cạnh trọng số lớn, khoảng cách giữa hai phân phối chủ đề của chúng bị phạt mạnh hơn. Nhánh này sử dụng Laplacian chưa chuẩn hóa L. TSSC trước đó sử dụng L_sym cho phân rã phổ, vì hai bước có mục tiêu khác nhau. Hệ số λ được đặt bằng ρ nhân khối lượng số đếm trung bình mỗi clip. Đồ thị không thay đổi trong quá trình tối ưu. Tác động thực tế của ρ sẽ được kiểm chứng bằng bóc tách ở Chương 4.",
+    "source": "Pre_final.docx §3.4.1, (3.10)–(3.13)",
+    "kind": "equation",
+    "equations": [
+      "J = ∑_dw x_dw log(∑_k θ_dkφ_kw)",
+      "    + a∑_dk log θ_dk + b∑_kw log φ_kw − λ tr(ΘᵀLΘ)"
+    ]
+  },
+  {
+    "n": 32,
+    "title": "Một vòng ước lượng generalized EM",
+    "lead": "Từ số đếm, mỗi vòng ước lượng cập nhật phân phối chủ đề–từ và clip–chủ đề.",
+    "blocks": [
+      {
+        "heading": "Khởi tạo",
+        "body": "Θ làm trơn từ nhãn TSSC. Φ chuẩn hóa từ số đếm có trọng số Θ. Đặt b = b₀/4."
+      },
+      {
+        "heading": "Bước E",
+        "body": "Tính trách nhiệm r_dwk, rồi cộng thành số đếm kỳ vọng n_dk và n_kw."
+      },
+      {
+        "heading": "Bước M và dừng",
+        "body": "Chuẩn hóa n_kw + b để cập nhật Φ. Quét từng hàng Θ với láng giềng cố định, kiểm tra biến thiên mục tiêu và tham số."
+      }
+    ],
+    "notes": "Phân hoạch TSSC được chuyển thành Θ ban đầu bằng cách đặt xác suất lớn ở cụm tương ứng và làm trơn các thành phần khác để chúng đều dương. Φ ban đầu lấy từ số đếm được cân bởi Θ. Trong bước E, mỗi phần tử khác không x_dw được phân bổ cho các chủ đề theo tỷ lệ θ_dkφ_kw. Từ đó có số đếm kỳ vọng theo clip và theo từ. Φ có cập nhật giải tích bằng chuẩn hóa hàng n_kw cộng phần dư tiên nghiệm. Θ chịu liên kết đồ thị nên được cập nhật tuần tự theo hàng bằng Gauss–Seidel. Đây là generalized EM vì các lượt quét làm tăng hàm phụ mà không cần tối đa hóa đồng thời toàn bộ Θ. Thuật toán theo dõi cả thay đổi mục tiêu và thay đổi lớn nhất của Θ để quyết định dừng.",
+    "source": "Pre_final.docx §3.4.2, (3.14)–(3.15), Thuật toán 3.3",
+    "kind": "flow",
+    "equations": [
+      "r_dwk = θ_dkφ_kw / ∑_ℓ θ_dℓφ_ℓw",
+      "φ_kw ← (n_kw + b)/(∑_u n_ku + Fb)"
+    ]
+  },
+  {
+    "n": 32.1,
+    "title": "Vì sao cập nhật hàng Θ bằng chia đôi?",
+    "lead": "Giữ các hàng láng giềng cố định biến cập nhật thành bài toán lõm nghiêm ngặt trên simplex.",
+    "blocks": [
+      {
+        "heading": "Bài toán theo hàng",
+        "body": "A_k = n_dk + a > 0. S_k = ∑_j W_djθ_jk. Tối đa hóa ∑_k A_k log θ_k − λδ_d‖θ‖² + 2λSᵀθ."
+      },
+      {
+        "heading": "Nhân tử ν",
+        "body": "Đặt γ = 2λδ_d, c_k = 2λS_k. Nghiệm dương θ_k(ν) có tổng giảm theo ν."
+      },
+      {
+        "heading": "Chia đôi",
+        "body": "Nếu tổng > 1 thì tăng cận dưới, ngược lại giảm cận trên. Khi λδ_d = 0, θ = A/∑A."
+      }
+    ],
+    "notes": "Cập nhật một hàng giải một bài toán có nghiệm duy nhất khi các hàng còn lại cố định và A_k dương. Ràng buộc tổng xác suất bằng một được đưa vào bằng nhân tử Lagrange ν. Với mỗi giá trị ν, từng thành phần θ_k có nghiệm dương từ phương trình bậc hai. Tổng các thành phần giảm theo ν, nên có thể dùng chia đôi để tìm tổng bằng một. Trong hiện thực, hai dạng nghiệm tương đương được chọn theo dấu của ν trừ c_k nhằm tránh triệt tiêu số học. Sau số bước chia đôi hữu hạn, hàng được chuẩn hóa lại. Khi mức phạt nhân bậc bằng không, bài toán trở về chuẩn hóa A. Lượt quét tiếp tục cập nhật các tổng láng giềng để các hàng sau dùng giá trị Θ mới nhất.",
+    "source": "Pre_final.docx §3.4.3, (3.16)–(3.17), Thuật toán 3.2",
+    "kind": "equation",
+    "equations": [
+      "γθ_k² + (ν − c_k)θ_k − A_k = 0",
+      "∑_k θ_k(ν) = 1",
+      "ν ∈ [min c − γ − ∑A, max c + ∑A]"
+    ]
+  },
+  {
+    "n": 33,
+    "title": "Mã nguồn nối các bước tối ưu như thế nào?",
+    "lead": "fit_map nối bước kỳ vọng, cập nhật Φ, cập nhật Θ và theo dõi mục tiêu MAP.",
+    "blocks": [
+      {
+        "heading": "expectations",
+        "body": "Đầu vào X thưa, Θ, Φ. Đầu ra nd, nw là số đếm kỳ vọng theo clip và theo từ."
+      },
+      {
+        "heading": "graph_theta",
+        "body": "Dùng nd + a và đồ thị W. Mỗi hàng gọi quadratic_row với 55 bước chia đôi."
+      },
+      {
+        "heading": "objective",
+        "body": "Tính log-likelihood, tiên nghiệm và năng lượng đồ thị. Bộ lặp kiểm tra cả thay đổi mục tiêu và Θ."
+      }
+    ],
+    "notes": "Trong fit_map, các tham số tiên nghiệm và hệ số phạt được thiết lập trước vòng lặp. Hàm expectations đi qua các phần tử khác không của X để cộng số đếm kỳ vọng. Ma trận newphi nhận nw cộng b rồi chuẩn hóa từng hàng. Hàm graph_theta nhận nd cộng a, Θ hiện tại và cấu trúc CSR của W. Bên trong, mỗi hàng gọi quadratic_row và cập nhật tổng láng giềng theo thay đổi của hàng. Hàm objective đánh giá cùng mục tiêu đã đăng ký. Nếu mục tiêu giảm vượt dung sai, hiện thực phát lỗi. Điều kiện ổn định kết hợp biến thiên tương đối của mục tiêu với biến thiên lớn nhất của Θ, duy trì qua nhiều vòng trước khi kết thúc. Thông tin iterations và converged được lưu cùng mô hình để kiểm tra sau chạy.",
+    "source": "graph_topic_duration_study/gt_core.py dòng 40–130 · Pre_final.docx Thuật toán 3.2–3.3",
+    "kind": "code",
+    "code": "nd, nw, _ = expectations(\n    x.indptr, x.indices, x.data, theta, phi)\nnewphi = nw + b\nnewphi /= newphi.sum(1, keepdims=True)\nnewtheta = graph_theta(\n    nd+a, theta, w.indptr, w.indices,\n    w.data, lam, cfg['theta_sweeps'])\nvalue = objective(x, newtheta, newphi,\n                  w, lam, a, b)"
+  },
+  {
+    "n": 34,
+    "title": "Chi phí tính toán và điều kiện hội tụ",
+    "lead": "Chi phí dựng đồ thị đầy đủ vẫn giới hạn khả năng mở rộng của toàn quy trình.",
+    "blocks": [
+      {
+        "heading": "TSSC",
+        "body": "Khoảng cách mọi cặp O(D²P), bộ nhớ O(D²). K-means trên tọa độ K chiều tốn O(RJDK²)."
+      },
+      {
+        "heading": "TriG-LDA",
+        "body": "Một vòng EM gồm O(n_xK + KF) và cập nhật hàng O(S(EK + DKB)). Tối ưu dùng số đếm và cạnh lưu thưa."
+      },
+      {
+        "heading": "Phạm vi hội tụ",
+        "body": "Với đồ thị cố định và cập nhật đủ chính xác, mục tiêu MAP không giảm và bị chặn trên. Giá trị hội tụ không chứng minh tối ưu toàn cục."
+      }
+    ],
+    "notes": "Ký hiệu P là số cột TF-IDF, n_x là số phần tử khác không của X và E là số cạnh vô hướng. Việc lập histogram tuyến tính theo số lần xuất hiện, nhưng tính khoảng cách đầy đủ tăng bậc hai theo số clip. Phân rã phổ phụ thuộc bộ giải, cấu trúc đồ thị và dung sai. Cận phân rã đầy đủ là bậc ba. Trong phần MAP, một vòng E tận dụng ma trận thưa để đạt chi phí theo n_x nhân K. Các lượt cập nhật Θ còn phụ thuộc số cạnh, số lượt quét S và số bước chia đôi B. Mặc dù bước tối ưu dùng lưu trữ thưa, toàn quy trình vẫn có thành phần bộ nhớ bậc hai khi dựng đồ thị. Về hội tụ, chỉ dãy giá trị mục tiêu được bảo đảm đơn điệu dưới các điều kiện đã nêu, trong khi bài toán đồng thời theo Θ và Φ vẫn không lồi.",
+    "source": "Pre_final.docx §3.5.1–3.5.2, (3.18)",
+    "kind": "columns",
+    "equations": [
+      "I vòng EM · O(I[n_xK + KF + S(EK + DKB)])"
+    ]
+  },
+  {
+    "n": 35,
+    "title": "Từ lựa chọn thiết kế đến phép kiểm chứng",
+    "lead": "Ba nhóm thực nghiệm gắn trực tiếp với ba lựa chọn kỹ thuật đã trình bày.",
+    "blocks": [
+      {
+        "heading": "Vị trí tương đối",
+        "body": "Khảo sát số đoạn S = 1–8 trong cùng nhánh TSSC để xem ảnh hưởng của biểu diễn."
+      },
+      {
+        "heading": "Phân nhóm clip",
+        "body": "Đối chiếu TSSC với Gibbs LDA tái lập theo cùng giao thức trên 493 clip."
+      },
+      {
+        "heading": "Mô hình chủ đề",
+        "body": "Bóc tách biểu diễn ghép, khởi tạo phổ và cường độ điều chuẩn đồ thị của TriG-LDA."
+      }
+    ],
+    "notes": "Trước khi đọc kết quả, ta kết nối từng câu hỏi với phép thử tương ứng. So sánh từ một đến tám đoạn thay đổi cấu hình thời gian trong cùng nhánh phổ, qua đó xem vị trí tương đối đóng góp thế nào trên tập quan sát. Đối chứng Gibbs LDA được tái lập trên cùng 493 clip và cùng quy trình chấm, nên dùng để so chất lượng toàn phương pháp. Với nhánh TriG-LDA, các cấu hình bóc tách thay đổi biểu diễn, cách khởi tạo và hệ số điều chuẩn để làm rõ đóng góp của các thành phần. Phép chọn cấu hình và đánh giá cùng sử dụng toàn tập, vì vậy kết quả cần được hiểu trong điều kiện đó. Mốc 0,63 của Duckworth dùng tập clip và điều kiện chấp nhận khác, có vai trò tham khảo tài liệu.",
+    "source": "Pre_final.docx §3.6, §4.3–4.4",
+    "kind": "columns"
+  }
+]

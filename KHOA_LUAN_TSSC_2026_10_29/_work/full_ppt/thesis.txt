@@ -1,0 +1,511 @@
+ĐẠI HỌC QUỐC GIA HÀ NỘI
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ
+NGHIÊN CỨU KỸ THUẬT TỰ HỌCKHÔNG GIÁM SÁT ĐỂ PHÂN TÍCHHÀNH VI CON NGƯỜI
+KHÓA LUẬN TỐT NGHIỆP CHÍNH QUY
+Sinh viên:
+Mã sinh viên:
+Ngành:
+Lớp:
+Cán bộ hướng dẫn: TS. Vũ Thị Hồng Nhạn
+HÀ NỘI 2026
+Lời cảm ơn
+Tôi xin trân trọng cảm ơn TS. Vũ Thị Hồng Nhạn, giảng viên hướng dẫn đề tài “Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người”. Những định hướng và yêu cầu của cô là cơ sở để tôi xác định bài toán, tổ chức nội dung nghiên cứu và hoàn thiện khóa luận.
+Tôi xin gửi lời cảm ơn tới các thầy cô của Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội. Những kiến thức được tiếp cận trong quá trình học tập là nền tảng để tôi tìm hiểu các phương pháp học máy và thực hiện nghiên cứu trong khóa luận này.
+Tôi cũng xin cảm ơn gia đình và bạn bè. Sự quan tâm và động viên của mọi người có ý nghĩa đối với tôi trong quá trình học tập và hoàn thành khóa luận.
+Tôi trân trọng những đóng góp của cộng đồng nghiên cứu thông qua các công trình, bộ dữ liệu và phần mềm được công bố. Những tài nguyên được sử dụng đã được dẫn nguồn trong các phần tương ứng của khóa luận.
+Tôi mong nhận được những ý kiến góp ý của thầy cô và người đọc để tiếp tục hoàn thiện kiến thức cũng như phát triển hướng nghiên cứu này.
+Hà Nội, ngày      tháng      năm 2026
+Sinh viên thực hiện
+Lời cam đoan
+Tôi xin chịu trách nhiệm về tính trung thực của nội dung và số liệu được trình bày trong khóa luận “Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người”, thực hiện dưới sự hướng dẫn của TS. Vũ Thị Hồng Nhạn.
+Các công trình nghiên cứu, dữ liệu và phương pháp kế thừa được chỉ rõ nguồn tham khảo. Phần phương pháp đề xuất, thiết lập thực nghiệm và kết quả phân tích được trình bày với phạm vi áp dụng và các giả định tương ứng.
+Tôi cam kết tôn trọng quyền tác giả, tuân thủ các quy định về trích dẫn và sử dụng tài liệu trong nghiên cứu học thuật. Tôi chịu trách nhiệm kiểm tra nội dung, các kết quả báo cáo và tính đầy đủ của nguồn trích dẫn trước khi nộp khóa luận.
+Hà Nội, ngày      tháng      năm 2026
+Sinh viên thực hiện
+Tóm tắt
+Các hệ thống nhà thông minh, thiết bị gia dụng và robot dịch vụ được phát triển nhằm hỗ trợ sinh hoạt và nâng cao chất lượng cuộc sống. Để tự động hóa không gian sống theo thói quen của người sử dụng, hệ thống cần khai thác các mẫu hành vi từ dữ liệu quan sát được, giảm sự phụ thuộc vào việc định nghĩa trước từng kịch bản để giải quyết vấn đề khi người sử dụng, thói quen hoặc cách thực hiện hoạt động thay đổi, việc chuẩn bị và gán nhãn lại dữ liệu làm tăng công sức duy trì hệ thống. Khóa luận nghiên cứu và cải tiến các phương pháp học không giám sát nhằm nâng cao chất lượng phân nhóm tương tác người–vật thể trong nhà. Đầu vào là các đoạn quan sát đã xác định ranh giới, kèm thông tin tư thế người và ngữ cảnh vật thể được trích xuất từ dữ liệu cảm biến. Mục tiêu của khóa luận là nghiên cứu, cải tiến một số phương pháp sẵn có nhằm cải thiện hiệu suất cho các hệ thống tự học không giám sát về hành vi con người, hỗ trợ xây dựng các dịch vụ khai thác thói quen sinh hoạt, từng bước giảm yêu cầu cấu hình kịch bản thủ công.Từ khóa: Nhà thông minh; phân tích hành vi; học không giám sát; TSSC; biểu diễn thời gian.
+Mục lục
+Chương 1 Giới thiệu10
+1.1 Đặt vấn đề10
+1.1.1 Bối cảnh phân tích hành vi trong môi trường trong nhà10
+1.1.2 Kịch bản dịch vụ trong không gian sinh hoạt chung10
+1.1.3 Các thách thức kỹ thuật11
+1.1.4 Học có giám sát và học không giám sát trong môi trường biến đổi12
+1.1.5 Động cơ nghiên cứu và hướng tiếp cận13
+1.2 Phát biểu bài toán và phạm vi nghiên cứu14
+1.2.1 Đầu vào, đầu ra và mục tiêu14
+1.2.2 Các giả định15
+1.2.3 Phạm vi nghiên cứu15
+1.2.4 Mục tiêu và đóng góp của khóa luận16
+1.3 Cấu trúc khóa luận16
+Chương 2 Các nghiên cứu liên quan17
+2.1 Tổng quan phân tích hành vi trong nhà17
+2.1.1 Bài toán và mức độ biểu diễn hành vi17
+2.1.2 Các nguồn dữ liệu và ngữ cảnh tương tác18
+2.1.3 Học có giám sát và học không giám sát theo thời gian18
+2.2 Các nghiên cứu gần đây về cấu trúc thời gian và học biểu diễn19
+2.2.1 Phân cụm phân cấp có trọng số thời gian TW-FINCH19
+2.2.2 Học đồng thời biểu diễn và phân cụm trực tuyến19
+2.2.3 Vận tải tối ưu không cân bằng có nhất quán thời gian ASOT19
+2.2.4 Học vòng kín bằng vận tải tối ưu CLOT20
+2.2.5 Học tương phản phụ thuộc actionlet ActCLR20
+2.2.6 Học tăng dần hoạt động trong nhà thông minh21
+2.2.7 Tổng hợp các hướng tiếp cận21
+2.3 Phương pháp cơ sở QSR–LDA của Duckworth22
+2.3.1 Từ quan sát hình học đến từ vựng graphlet22
+2.3.2 Mô hình sinh LDA cho clip hành vi22
+2.3.3 Suy luận bằng lấy mẫu Gibbs thu gọn23
+2.3.4 Đặc điểm và giới hạn của phương pháp cơ sở24
+2.4 Khoảng trống nghiên cứu và định hướng phát triển25
+2.4.1 Vị trí tương đối trong toàn clip25
+2.4.2 Cấu trúc tương đồng giữa các clip25
+2.4.3 Định vị phương pháp TSSC và TriG-LDA25
+2.5 Tổng kết chương26
+Chương 3 Phương pháp TSSC và mở rộng TriG-LDA27
+3.1 Thiết kế tổng quan và ý tưởng kỹ thuật27
+3.1.1 Luồng xử lý của phương pháp27
+3.1.2 Cơ sở lựa chọn các thành phần28
+3.1.3 Ký hiệu29
+3.2 Dữ liệu đầu vào và mã hóa quan hệ30
+3.2.1 Chuỗi quan sát và quan hệ định tính30
+3.2.2 Graphword và lần xuất hiện30
+3.2.3 Lọc từ vựng theo tần suất tài liệu30
+3.3 Phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC)31
+3.3.1 Mã hóa vị trí tương đối bằng ba phân đoạn31
+3.3.2 Biểu diễn TF-IDF phân đoạn và đồ thị thích nghi cục bộ32
+3.3.3 Thuật toán phân cụm phổ TSSC33
+3.4 Mô hình chủ đề điều chuẩn đồ thị TriG-LDA34
+3.4.1 Mô hình xác suất và mục tiêu MAP34
+3.4.2 Tối ưu bằng generalized EM35
+3.4.3 Cập nhật hàng phân phối chủ đề bằng chia đôi35
+3.5 Độ phức tạp tính toán và điều kiện hội tụ của mô hình37
+3.5.1 Chi phí tính toán và bộ nhớ37
+3.5.2 Điều kiện hội tụ37
+3.6 Tổng kết chương38
+Chương 4 Thực nghiệm và đánh giá39
+4.1 Nền tảng môi trường thực nghiệm39
+4.1.1 Phần cứng và phần mềm39
+4.1.2 Tham số và giao thức thực nghiệm39
+4.2 Bộ dữ liệu và tiền xử lý40
+4.2.1 Nguồn dữ liệu và đặc điểm quan sát40
+4.2.2 Áp dụng quy trình tiền xử lý42
+4.3 Các tiêu chí đánh giá42
+4.3.1 Chất lượng phân cụm42
+4.3.2 Độ ổn định của quá trình học43
+4.4 Kịch bản thực nghiệm và kết quả43
+4.4.1 Ảnh hưởng của số đoạn và các thành phần mô hình43
+4.4.2 Đối sánh với nghiên cứu cơ sở46
+4.5 Thảo luận kết quả và ý nghĩa ứng dụng48
+4.6 Tổng kết chương49
+Chương 5 Kết luận50
+5.1 Tổng kết50
+5.2 Định hướng phát triển50
+Tài liệu tham khảo52
+Phụ lục A Phân bố lớp hành vi tham chiếu54
+Phụ lục B Kết quả thực nghiệm mở rộng55
+B.1 Kết quả của các cấu hình chủ đề và đối chiếu bổ sung55
+B.2 Trạng thái dừng và kiểm tra hội tụ của TriG-LDA56
+Danh sách hình vẽ
+Hình 1.1 Kịch bản dịch vụ phân tích hành vi trong không gian bếp và sinh hoạt chung11
+Hình 3.1 Luồng xử lý của phương pháp phân cụm phổ TSSC và mô hình chủ đề TriG-LDA28
+Hình 3.2 Ghép số đếm toàn cục và ba đoạn theo trung điểm32
+Hình 4.1 Phân bố số lượng clip theo 11 lớp hành vi tham chiếu41
+Hình 4.2 Chất lượng phân nhóm khi thay đổi số phân đoạn ở nhánh TSSC44
+Hình 4.3 Diễn biến mục tiêu MAP của TriG-LDA trên toàn tập dữ liệu45
+Hình 4.4 Đối sánh chất lượng phân nhóm giữa các phương pháp trên toàn tập dữ liệu47
+Danh sách bảng
+Bảng 1.1 So sánh học có giám sát và học không giám sát trong môi trường trong nhà13
+Bảng 2.1 Các bài toán liên quan đến phân tích hành vi17
+Bảng 2.2 Cơ chế chính và ý nghĩa đối với thiết kế phương pháp21
+Bảng 3.1 Ký hiệu chính của phương pháp đề xuất29
+Bảng 3.2 Ví dụ mã hóa ba lần xuất hiện trong clip dài 12 bước32
+Bảng 4.1 Cấu hình máy tính và môi trường thực nghiệm39
+Bảng 4.2 Tham số học của các mô hình thực nghiệm40
+Bảng 4.3 Quy mô dữ liệu và kích thước biểu diễn trên toàn tập41
+Bảng 4.4 Chất lượng phân nhóm khi thay đổi số phân đoạn thời gian ở nhánh TSSC44
+Bảng 4.5 Phân tích bóc tách các thành phần kỹ thuật của mô hình MAP45
+Bảng 4.6 Chất lượng phân nhóm của mô hình cơ sở và các phương pháp đề xuất46
+Bảng 4.7 Mốc LDA của Duckworth theo nguồn thông tin vật thể47
+Bảng A.1 Phân bố lớp hành vi tham chiếu theo ngày54
+Bảng B.1 Điểm V-measure và độ lệch chuẩn của các cấu hình trên toàn tập55
+Bảng B.2 Trạng thái hội tụ của TriG-LDA trên toàn tập dữ liệu56
+Danh mục chữ viết tắt
+Viết tắtTên đầy đủ tiếng AnhNghĩa tiếng ViệtTSSCTemporal-Segment Spectral ClusteringPhân cụm phổ ba phân đoạn thời gianHARHuman Activity RecognitionNhận dạng hành vi con ngườiRGB-DRed Green Blue and DepthẢnh màu và thông tin độ sâuQSRQualitative Spatial RelationsQuan hệ không gian định tínhLDALatent Dirichlet AllocationPhân bổ Dirichlet tiềm ẩnMAPMaximum A PosterioriƯớc lượng hậu nghiệm cực đạiEMExpectation MaximizationCực đại hóa kỳ vọngTF-IDFTerm Frequency Inverse Document FrequencyTần suất từ và nghịch đảo tần suất tài liệuARIAdjusted Rand IndexChỉ số Rand hiệu chỉnhAMIAdjusted Mutual InformationThông tin tương hỗ hiệu chỉnhL2Euclidean normChuẩn EuclidTriG-LDAThree-Segment Graph-Regularized Latent Dirichlet AllocationLDA ba đoạn có điều chuẩn đồ thị
+Chương 1 Giới thiệu
+1.1 Đặt vấn đề
+1.1.1 Bối cảnh phân tích hành vi trong môi trường trong nhà
+Nhà thông minh hướng đến các dịch vụ hỗ trợ sinh hoạt dựa trên cách con người sử dụng không gian và thiết bị. Cảm biến, thiết bị kết nối và robot dịch vụ cung cấp dữ liệu quan sát cho mục đích này. Tuy nhiên, dữ liệu cảm biến chưa trực tiếp cho biết những mẫu hoạt động nào đang diễn ra. Để xây dựng dịch vụ dựa trên thói quen, hệ thống cần tổ chức các quan sát thành những kiểu tương tác có thể xem xét và diễn giải.
+Một cách xây dựng dịch vụ là yêu cầu người thiết kế định nghĩa trước các tình huống cùng luật xử lý tương ứng. Cách này phù hợp khi các tình huống cần hỗ trợ đã được biết rõ. Trong không gian sinh hoạt, người sử dụng, tốc độ thao tác và cách bố trí vật thể có thể thay đổi. Việc liệt kê trước mọi cách thực hiện hoặc gán nhãn lại các quan sát vì thế làm tăng công sức chuẩn bị và duy trì hệ thống. Nhu cầu đặt ra là khai thác các mẫu hành vi lặp lại từ dữ liệu, giảm sự phụ thuộc vào việc người dùng mô tả thủ công từng kịch bản. Đây là động cơ ứng dụng của hướng tự học không giám sát trong khóa luận.
+Khóa luận xét hạ tầng quan sát bằng cảm biến ảnh màu và độ sâu (RGB-D) trên robot di động. Tư thế người, vị trí robot và thông tin vật thể cho phép biểu diễn các tương tác như đưa tay về phía thiết bị hoặc rời khỏi một khu vực. Nghiên cứu của Duckworth sử dụng quan hệ định tính và mô hình chủ đề để học cấu trúc hoạt động từ loại quan sát này [1]. Các nghiên cứu về học hoạt động trong nhà thông minh cũng xem xét việc xử lý những mẫu xuất hiện theo thời gian [2]. Trên nền tảng đó, khóa luận tập trung vào thành phần học nhóm hành vi từ các đoạn quan sát đã được chuẩn bị, làm cơ sở cho dịch vụ tổng hợp hoạt động trong nhà.
+1.1.2 Kịch bản dịch vụ trong không gian sinh hoạt chung
+Xét dịch vụ tổng hợp thói quen sử dụng một khu bếp và không gian sinh hoạt chung. Robot trợ lý quan sát người lấy đồ trong tủ lạnh, rửa dụng cụ, dùng thiết bị hoặc di chuyển qua cửa. Người quản lý muốn biết những kiểu tương tác nào thường xuất hiện và xem các đoạn tiêu biểu, thay vì duyệt toàn bộ bản ghi. Kịch bản này đặt ra nhu cầu học các nhóm tương tác từ quan sát mà không yêu cầu người dùng đặt tên và định nghĩa trước mọi cách thực hiện.
+Trong luồng xử lý dự kiến, thành phần cảm nhận cung cấp tư thế người và ngữ cảnh vật thể. Thành phần phân tích mã hóa quan hệ người–vật thể, gom các đoạn có cấu trúc tương tác gần nhau và cung cấp các mẫu đại diện để xem xét. Người sử dụng có thể dựa vào những mẫu này để diễn giải ý nghĩa của nhóm và xây dựng hồ sơ hoạt động cho không gian chung. Việc phân nhóm là bước trung gian hỗ trợ dịch vụ; tên hành vi và quyết định tác động đến thiết bị cần thêm thông tin từ ứng dụng.
+Hình 1.1 Kịch bản dịch vụ phân tích hành vi trong không gian bếp và sinh hoạt chung
+Hình 1.1 minh họa vai trò của thành phần phân tích giữa cảm nhận và dịch vụ. Phần được hiện thực và đánh giá trong khóa luận nhận các đoạn quan sát đã có ranh giới, tư thế và thông tin vật thể, rồi học cấu trúc nhóm hành vi. Dịch vụ tổng hợp thói quen là kịch bản định hướng ứng dụng; khóa luận chưa triển khai một hệ thống nhà thông minh vận hành trực tuyến.
+1.1.3 Các thách thức kỹ thuật
+Thách thức đầu tiên là kết hợp chuyển động với ngữ cảnh tương tác. Hai thao tác đưa tay có thể gần nhau về tư thế nhưng hướng đến những vật thể khác nhau. Ngược lại, cùng một hoạt động có thể tạo ra các tọa độ khác nhau do vị trí đứng hoặc góc quan sát. Biểu diễn quan hệ không gian định tính giúp chuyển thông tin hình học thành các mẫu tương tác có mức khái quát phù hợp.
+Thách thức tiếp theo liên quan đến tổ chức thời gian. Graphlet đã chứa quan hệ thời gian cục bộ giữa các thành phần. Tuy nhiên, khi các graphlet được cộng vào một biểu đồ tần suất chung, vị trí xuất hiện tương đối của chúng bị lược bỏ. Hai đoạn có cùng số lần xuất hiện của các mẫu quan hệ có thể vẫn khác nhau ở việc một mẫu tập trung ở phần đầu hay phần cuối. Bổ sung vị trí tương đối là hướng cải tiến trực tiếp đối với cách tổng hợp này.
+Biểu diễn thời gian đồng thời đặt ra vấn đề về độ thưa. Chia đoạn thành nhiều phần làm tăng số chiều trong khi mỗi phần chứa ít quan sát hơn. Sự khác biệt về tốc độ thực hiện cũng có thể làm cùng một thao tác rơi vào các phần khác nhau. Thiết kế cần cân bằng khả năng giữ cấu trúc thời gian với độ ổn định của thống kê dùng để phân nhóm hành vi.
+Cuối cùng, những thao tác dùng chung thiết bị hoặc cùng một khu vực không gian có thể tạo ra các biểu diễn hình học gần nhau. Cấu trúc lân cận giữa các clip cung cấp thêm thông tin cho phân nhóm, nhưng cũng có thể nối những hoạt động khác nhau khi biểu diễn chưa giữ được khác biệt thao tác. Vì vậy, chất lượng đồ thị tương đồng cần được xem xét cùng cách mã hóa dữ liệu.
+1.1.4 Học có giám sát và học không giám sát trong môi trường biến đổi
+Học có giám sát sử dụng quan sát kèm nhãn để học ánh xạ đến các lớp hành vi đã được định nghĩa. Đầu ra gắn trực tiếp với tên hoạt động, và hàm mục tiêu có thể tối ưu theo nhiệm vụ nhận dạng. Hiệu quả phụ thuộc vào mức đại diện của dữ liệu gán nhãn đối với người sử dụng và điều kiện quan sát. Khi thói quen, cách thao tác hoặc bố trí môi trường thay đổi, có thể cần bổ sung dữ liệu, kiểm tra nhãn và huấn luyện lại.
+Học không giám sát tìm cấu trúc từ độ tương đồng giữa các quan sát mà không cần nhãn hành vi cho bước học. Hướng này phù hợp với nhu cầu khám phá mẫu tương tác khi chưa có danh mục hành vi được chú giải đầy đủ. Đổi lại, các nhóm học được không tự mang tên hoạt động và có thể gộp hoặc chia khác với cách con người phân lớp. Giảm yêu cầu gán nhãn vì thế đi cùng yêu cầu kiểm tra mức phù hợp và khả năng diễn giải của kết quả.
+Bảng 1.1 So sánh học có giám sát và học không giám sát trong môi trường trong nhà
+Khía cạnhHọc có giám sátHọc không giám sátThông tin dùng để họcQuan sát và nhãn hành viQuan sát và cấu trúc tương đồngĐầu raNhãn hoặc xác suất của các lớp đã định nghĩaCụm hoặc phân phối chủ đề ẩnKhi thói quen thay đổiCó thể cần bổ sung nhãn và huấn luyện lạiCó thể học lại nhóm từ quan sát, không cần nhãn hành vi cho bước họcMức phù hợp với tên hành viĐược định hướng bởi nhãn trong mục tiêu họcCần đối chiếu sau khi học, có thể khác cách phân lớp tham chiếuVai trò trong dịch vụNhận dạng hoạt động đã xác địnhKhám phá và tổng hợp các mẫu tương tác
+Sự đánh đổi ở đây nằm giữa thông tin giám sát và công sức chú giải. Mô hình không giám sát thiếu tín hiệu nhãn để định hướng ranh giới giữa các lớp, nên việc khớp các nhóm với tên hành vi là một thách thức cần đánh giá. Giảm yêu cầu nhãn không bảo đảm đạt chất lượng nhận dạng của bộ phân loại được tối ưu trực tiếp theo lớp. Trong khóa luận, đối sánh định lượng được thực hiện giữa các phương pháp không giám sát trong cùng điều kiện.
+Trong khóa luận, tính biến đổi của môi trường là lý do lựa chọn cách học ít phụ thuộc vào nhãn hành vi. Phương pháp được học và đánh giá ngoại tuyến trên tập clip đã chuẩn bị. Việc tự phát hiện thay đổi, cập nhật liên tục hoặc duy trì chất lượng khi chuyển sang một không gian khác chưa được kiểm chứng trong thực nghiệm này.
+1.1.5 Động cơ nghiên cứu và hướng tiếp cận
+Hướng tiếp cận của Duckworth chuyển tương tác người–vật thể thành quan hệ không gian định tính (QSR), mã hóa các mẫu quan hệ thành đồ thị con, gọi là graphlet, rồi học mô hình chủ đề LDA [1]. Cách biểu diễn này gắn chuyển động với ngữ cảnh vật thể. Tuy nhiên, khi số lần xuất hiện graphlet được cộng trên toàn clip, vị trí tương đối của mỗi lần xuất hiện bị lược bỏ. Thông tin thời gian cục bộ bên trong graphlet vẫn còn, nhưng mô hình không phân biệt được mẫu đó tập trung ở đầu, giữa hay cuối clip chỉ từ biểu đồ tần suất chung.
+Câu hỏi kỹ thuật của khóa luận là liệu bổ sung vị trí thời gian tương đối vào biểu diễn graphlet có cải thiện việc phân nhóm các đoạn tương tác hay không. Việc chia nhiều đoạn có thể giữ thêm chi tiết, đồng thời làm tăng số chiều và độ thưa. Do đó, số đoạn cần được khảo sát thay vì coi chia càng nhỏ là càng tốt. Cấu trúc tương đồng giữa các clip cũng cần được xét cùng biểu diễn, vì những hoạt động dùng chung vật thể có thể tạo ra các mẫu quan hệ gần nhau.
+Phương pháp chính là phân cụm phổ ba phân đoạn thời gian, TSSC (Temporal-Segment Spectral Clustering). Mỗi lần xuất hiện graphlet được gán vào phần đầu, giữa hoặc cuối clip theo trung điểm khoảng xuất hiện. Số đếm theo đoạn được biến đổi bằng TF-IDF, sau đó dùng để dựng đồ thị lân cận thích nghi cục bộ và tìm phân hoạch bằng phân cụm phổ. Thiết kế này đưa vị trí thời gian vào đầu vào của bước học nhóm.
+TriG-LDA được giữ như nhánh mô hình chủ đề bổ sung. Nhánh này ghép số đếm toàn clip với ba đoạn và dùng điều chuẩn đồ thị khi học các phân phối chủ đề. Vai trò của LDA là mô tả mức tham gia của clip vào các chủ đề và các graphword đặc trưng của từng chủ đề. TSSC cung cấp đầu ra phân nhóm chính; TriG-LDA cung cấp thêm cấu trúc xác suất trên cùng tập clip. Khảo sát số đoạn trong cùng nhánh Spectral kiểm tra tác dụng của vị trí thời gian, còn đối chứng với Gibbs LDA đánh giá toàn phương pháp. Phân tích thành phần của TriG-LDA xem xét vai trò của khởi tạo và điều chuẩn trong nhánh bổ sung.
+1.2 Phát biểu bài toán và phạm vi nghiên cứu
+1.2.1 Đầu vào, đầu ra và mục tiêu
+Bài toán được xét là phân nhóm các đoạn tương tác người–vật thể trong nhà từ dữ liệu quan sát, không sử dụng nhãn hành vi để học phân hoạch. Các nhóm thu được phục vụ việc tổ chức và xem xét những mẫu hoạt động lặp lại trong kịch bản ở Mục 1.1.2.
+Đầu vào là tập các đoạn quan sát, gọi là clip, có ranh giới và thứ tự thời gian xác định. Mỗi clip chứa thông tin tư thế người, vị trí robot và ngữ cảnh vật thể. Các quan hệ được mã hóa thành graphword cùng số lần và khoảng xuất hiện trong clip. Số cụm K là tham số được cung cấp trước.
+Đầu ra chính là nhãn phân cụm zd∈{1,…,K} cho mỗi clip d. Nhánh bổ sung trả ma trận Θ mô tả phân phối clip–chủ đề và ma trận Φ mô tả phân phối chủ đề–từ. Mã cụm hoặc chủ đề là định danh do mô hình học được; ý nghĩa hành vi cần được xem xét từ các clip và graphword đại diện.
+Mục tiêu học của TSSC là tìm các nhóm có liên kết mạnh bên trong và liên kết yếu giữa các nhóm trên đồ thị tương đồng. Phương pháp sử dụng phép nới lỏng phổ của bài toán cắt chuẩn hóa rồi phân cụm trong không gian nhúng. TriG-LDA tối ưu mục tiêu hậu nghiệm cực đại có điều chuẩn để ước lượng các phân phối chủ đề. Hai nhánh không dùng V-measure làm hàm mất mát trong quá trình ước lượng tham số.
+Mục tiêu đánh giá là xác định mức phù hợp giữa các nhóm học được và các lớp hành vi tham chiếu. V-measure là thước đo chính, kết hợp tính đồng nhất h (Homogeneity), tính đầy đủ c (Completeness), chỉ số Rand hiệu chỉnh (ARI) và thông tin tương hỗ hiệu chỉnh (AMI). Việc học nhóm và việc đối chiếu nhãn để đánh giá được phân biệt trong giao thức thực nghiệm.
+1.2.2 Các giả định
+Dữ liệu tư thế, vị trí robot và thông tin vật thể được giả định đã có trong một hệ quy chiếu phù hợp. Ranh giới và chiều dài mỗi clip được cung cấp trước để xác định vị trí thời gian tương đối. Khóa luận kế thừa đầu ra cảm nhận này, không học lại bộ ước lượng tư thế hoặc bộ phát hiện vật thể từ ảnh thô.
+Quy tắc mã hóa quan hệ, ngưỡng lọc từ và số cụm hoặc chủ đề K được thiết lập cho từng cấu hình. Trong thực nghiệm, K được đặt theo số lớp tham chiếu; phương pháp không tự suy ra số loại hành vi. Từ vựng, trọng số IDF, đồ thị và tham số mô hình được xác định từ tập clip đưa vào học, không dùng nhãn hành vi của từng clip trong các phép tính này.
+Nhãn tham chiếu được dùng để tính thước đo và đối chiếu các cấu hình đã khảo sát. Cách chọn cấu hình dựa trên kết quả của cùng tập quan sát là một điều kiện của nghiên cứu này, cần được phân biệt với kiểm chứng độc lập. Tính không giám sát vì thế được xác định ở bước học biểu diễn và học nhóm, với các điều kiện đầu vào và cấu hình nêu trên.
+Ngữ cảnh vật thể trong thực nghiệm được kế thừa từ các tâm cụm học tự động của dữ liệu nguồn. Bộ vị trí vật thể SOMa chú giải thủ công không được sử dụng. Nguồn dữ liệu và cấu hình vật thể cụ thể được trình bày ở Chương 4.
+1.2.3 Phạm vi nghiên cứu
+Khóa luận tập trung vào thành phần phân tích hành vi trên dữ liệu quan sát RGB-D và vị trí robot đã được xử lý. Công việc gồm mã hóa quan hệ người–vật thể, bổ sung vị trí thời gian của graphlet, học phân hoạch bằng TSSC và học phân phối chủ đề bằng TriG-LDA. Đây là thiết kế phù hợp với hạ tầng dữ liệu đang có; thực nghiệm hiện thực và đánh giá các phương pháp trên CPU, không đòi hỏi xây dựng thêm một hệ thống học sâu từ ảnh.
+Phạm vi kiểm chứng là phân nhóm ngoại tuyến các clip đã xác định ranh giới trong cùng một không gian sinh hoạt. Đánh giá trên toàn tập và đối sánh trong cùng điều kiện cho phép kiểm tra ảnh hưởng của biểu diễn, số đoạn và các thành phần mô hình. Kết quả chưa xác lập khả năng khái quát sang người sử dụng, bố trí phòng hoặc môi trường quan sát khác. Dữ liệu và điều kiện đối sánh được mô tả cụ thể ở Chương 4.
+Việc thu nhận ảnh trực tiếp, phát hiện người và vật thể từ ảnh thô, tự phân đoạn hành vi trên luồng liên tục và tự ước lượng số cụm K nằm ngoài phần được thực nghiệm. Khóa luận cũng chưa đánh giá cơ chế tự thích nghi trực tuyến, gán tên ngữ nghĩa tự động cho cụm hay điều khiển robot và thiết bị. Những chức năng đó thuộc các thành phần tiếp theo khi phát triển dịch vụ từ kết quả phân nhóm.
+1.2.4 Mục tiêu và đóng góp của khóa luận
+Mục tiêu nghiên cứu là kiểm tra giá trị của vị trí thời gian tương đối đối với phân nhóm tương tác người–vật thể trên nền biểu diễn quan hệ đã có. Khóa luận có ba đóng góp chính:
+• Phát triển TSSC: Kết hợp biểu diễn graphlet ba đoạn, TF-IDF và đồ thị lân cận thích nghi cục bộ để tạo đầu ra phân nhóm clip.
+• Xây dựng TriG-LDA: Học các phân phối Θ,Φ từ số đếm ghép và điều chuẩn Laplacian, cung cấp nhánh phân tích chủ đề bổ sung trên cùng tập clip.
+• Đánh giá thực nghiệm: Khảo sát số đoạn, khởi tạo và hệ số điều chuẩn ρ; đối sánh với Gibbs LDA trên cùng tập quan sát để xác định mức cải thiện và giới hạn của từng nhánh.
+1.3 Cấu trúc khóa luận
+Khóa luận gồm năm chương. Chương 1 giới thiệu bài toán và phạm vi; Chương 2 khảo sát các nghiên cứu liên quan. Chương 3 trình bày TSSC và phần mở rộng TriG-LDA. Chương 4 mô tả dữ liệu, thiết lập và kết quả thực nghiệm. Chương 5 tổng kết đóng góp và hướng phát triển.
+Chương 2 Các nghiên cứu liên quan
+Phân tích hành vi trong môi trường trong nhà cần kết hợp chuyển động của con người với ngữ cảnh tương tác và diễn biến theo thời gian. Chương này khảo sát các hướng biểu diễn và học từ dữ liệu chưa gán nhãn, tập trung vào sáu công trình giai đoạn 2021–2025. Trên cơ sở đó, chương trình bày phương pháp QSR–LDA của Duckworth và xác định vấn đề vị trí tương đối của mẫu quan hệ trong toàn clip, làm cơ sở phát triển TSSC và TriG-LDA.
+2.1 Tổng quan phân tích hành vi trong nhà
+2.1.1 Bài toán và mức độ biểu diễn hành vi
+Một hành vi trong nhà thường gồm nhiều thao tác diễn ra quanh các đồ vật. Động tác đưa tay về phía trước có thể xuất hiện khi lấy cốc, mở tủ hoặc sử dụng thiết bị. Chỉ quan sát chuyển động cơ thể có thể chưa đủ để phân biệt ý nghĩa của thao tác; vật thể, vị trí và những diễn biến trước hoặc sau cũng cung cấp thông tin. Vì vậy, cách biểu diễn quan sát quyết định loại quy luật mà mô hình có thể học.
+Ba bài toán gần nhau là nhận dạng clip, phân đoạn chuỗi và phân cụm clip. Nhận dạng gán một lớp hành vi cho đoạn quan sát; phân đoạn đồng thời xác định ranh giới và trạng thái trong chuỗi dài; phân cụm tìm những nhóm clip tương đồng. Trong phân cụm, số hiệu nhóm chưa có tên ngữ nghĩa cố định. Việc giải thích nhóm cần dựa thêm vào đặc trưng tiêu biểu và quan sát thực tế.
+Bảng 2.1 Các bài toán liên quan đến phân tích hành vi
+Bài toánĐầu vào và đầu raVấn đề trọng tâmNhận dạng clipClip có ranh giới → lớp hành viHọc đặc trưng phân biệt giữa các lớpPhân đoạn hành viChuỗi quan sát dài → ranh giới và trạng tháiKết hợp tính nhất quán ngữ nghĩa với diễn biến thời gianPhân cụm clipTập clip → nhóm hoặc phân phối chủ đềPhát hiện cấu trúc tương đồng khi chưa có nhãn học
+Khóa luận tập trung vào phân cụm clip đã có ranh giới. TSSC trả phân hoạch cứng; nhánh mô hình chủ đề cung cấp phân phối của mỗi clip trên các chủ đề ẩn và được đánh giá bằng chủ đề có xác suất lớn nhất. Những nghiên cứu phân đoạn vẫn có giá trị tham khảo vì chỉ ra cách khai thác thời gian, nhưng cần phân biệt mục tiêu gán trạng thái cho từng khung hình với mục tiêu phân nhóm toàn clip.
+2.1.2 Các nguồn dữ liệu và ngữ cảnh tương tác
+Ảnh RGB thể hiện hình dáng và bối cảnh, trong khi độ sâu bổ sung cấu trúc hình học. Chuỗi khớp cơ thể cô đọng tư thế và chuyển động, thuận lợi cho việc phân tích quan hệ giữa các bộ phận. Tuy nhiên, các thao tác có tư thế gần nhau có thể mang ý nghĩa khác khi tương tác với những đồ vật khác nhau. Kết hợp người với vật thể giúp mô hình tiếp cận mức hoạt động có ngữ cảnh, như cách Duckworth sử dụng quan hệ định tính trong quan sát của robot [1].
+Cảm biến môi trường cung cấp một hướng bổ sung: sự kiện được gắn với địa điểm hoặc thiết bị trong nhà. Cách tiếp cận này phù hợp với việc học quy luật sinh hoạt và cập nhật thói quen, nhưng độ chi tiết phụ thuộc vị trí đặt cảm biến. Công trình của Chua và cộng sự cho thấy vai trò của thời gian và địa điểm khi học hoạt động tăng dần [2]. Như vậy, biểu diễn hành vi cần phù hợp với thông tin mà hệ cảm nhận thực sự cung cấp.
+Biểu diễn định tính chuyển các đại lượng hình học thành quan hệ, chẳng hạn gần, xa hoặc chuyển động tương đối. Ưu điểm là gắn được mẫu học với tương tác có thể giải thích; hạn chế là ngưỡng lượng tử hóa có thể làm mất khác biệt nhỏ và tạo biến đổi rời rạc khi đo đạc nhiễu. Đặc trưng học sâu có khả năng thích nghi biểu diễn từ dữ liệu, nhưng chất lượng phụ thuộc tín hiệu học và phân bố quan sát. Lựa chọn giữa hai hướng cần xét đồng thời khả năng phân biệt, dữ liệu sẵn có và yêu cầu diễn giải.
+2.1.3 Học có giám sát và học không giám sát theo thời gian
+Học có giám sát dùng các lớp đã biết để định hướng biểu diễn. Cách học này phù hợp khi nhãn đủ nhất quán, nhưng tập nhãn có thể không bao quát những hoạt động mới hoặc những cách thực hiện khác nhau. Trong học không giám sát, cấu trúc được tìm từ quan hệ giữa quan sát, tính lặp lại hoặc tính liên tục theo thời gian. Mô hình vì vậy có thể khám phá mẫu chưa đặt tên, đồng thời phải xử lý nguy cơ gom nhóm theo người, địa điểm hoặc điều kiện ghi nhận thay vì theo hành vi.
+Thời gian có thể tham gia ở nhiều mức: thứ tự trong chuỗi, khoảng cách giữa khung hình, sự liên tục của phân đoạn, hoặc vị trí của một mẫu trong toàn hoạt động. Các nghiên cứu tiếp theo được lựa chọn để làm rõ những cơ chế này. Chúng cung cấp cơ sở thiết kế cho biểu diễn và mô hình học, đồng thời cho thấy việc đưa thời gian vào hệ thống cần gắn với đúng đơn vị đầu ra.
+2.2 Các nghiên cứu gần đây về cấu trúc thời gian và học biểu diễn
+2.2.1 Phân cụm phân cấp có trọng số thời gian TW-FINCH
+Sarfraz và cộng sự đề xuất TW-FINCH cho phân đoạn hành vi không giám sát. Phương pháp xây dựng đồ thị láng giềng gần nhất từ đặc trưng khung hình, trong đó độ gần kết hợp thông tin biểu diễn với khoảng cách thời gian đã chuẩn hóa theo chiều dài video. Các thành phần liên thông tạo thành phân hoạch và tiếp tục được tổng hợp theo phân cấp [3].
+Ưu điểm của TW-FINCH là khai thác trực tiếp cấu trúc thời gian mà không cần huấn luyện thêm một mô hình phân đoạn trên video đích. Tuy nhiên, chất lượng vẫn phụ thuộc đặc trưng đầu vào; những khung hình gần nhau về thời gian chưa chắc thuộc cùng một thao tác, nhất là quanh ranh giới. Công trình gợi ý rằng quan hệ tương đồng cần kết hợp vị trí quan sát. Với phân cụm clip, ý tưởng này dẫn đến việc xét một mẫu xuất hiện ở phần nào của hoạt động, thay vì chỉ đếm số lần xuất hiện.
+2.2.2 Học đồng thời biểu diễn và phân cụm trực tuyến
+Kumar và cộng sự kết hợp học biểu diễn với phân cụm trực tuyến cho phân đoạn hành vi. Các biểu diễn hiện tại được dùng để tạo nhãn giả; nhãn giả lại hướng dẫn bước cập nhật biểu diễn. Phương pháp sử dụng vận tải tối ưu có ràng buộc thời gian để tạo phép gán phù hợp với cấu trúc diễn tiến trong video [4].
+Cơ chế tương tác giữa hai bước giúp biểu diễn thích nghi với mục tiêu phân nhóm, thay vì giữ nguyên đặc trưng trong suốt quá trình. Đổi lại, nhãn giả không chính xác có thể ảnh hưởng trở lại không gian biểu diễn, và kết quả chịu tác động của các giả định thời gian. Thuật ngữ trực tuyến ở đây gắn với cập nhật phân cụm trong quá trình học theo lô nhỏ. Đối với khóa luận, điểm đáng chú ý là vai trò của một cấu trúc hỗ trợ việc học nhóm; cấu trúc đó cần phản ánh tương đồng hành vi và không đồng nhất với nhãn đã biết.
+2.2.3 Vận tải tối ưu không cân bằng có nhất quán thời gian ASOT
+Xu và Gould đề xuất ASOT để phân đoạn hành vi không giám sát bằng vận tải tối ưu không cân bằng có xét tính nhất quán thời gian. Phương pháp kết hợp chi phí gán khung hình với cấu trúc quan hệ thời gian trong bài toán vận tải tối ưu, từ đó tạo nhãn giả cho quá trình học. Cơ chế không cân bằng cho phép xử lý sự khác biệt về tỷ trọng xuất hiện của các hành động [5].
+ASOT phù hợp với tình huống thời lượng và thành phần hành động không phân bố đều; phương pháp cũng không đòi hỏi cung cấp trước một thứ tự hành động cố định. Tuy nhiên, sự hợp lý của phép gán vẫn phụ thuộc đặc trưng và giả định nhất quán thời gian. Bài học thiết kế là không nên ép mọi mẫu vào một cấu trúc đồng đều chỉ vì thuận tiện tối ưu. Với biểu diễn theo ba phần clip, cần xem các phần là tọa độ thời gian tương đối, tránh diễn giải chúng thành ba giai đoạn ngữ nghĩa có thời lượng bằng nhau.
+2.2.4 Học vòng kín bằng vận tải tối ưu CLOT
+CLOT của Bueno-Benito và Dimiccoli mở rộng hướng phân đoạn không giám sát bằng một vòng học kết hợp biểu diễn và nhãn giả. Phương pháp sử dụng vận tải tối ưu ở nhiều mức, kết nối đặc trưng khung hình với biểu diễn đoạn và cơ chế chú ý chéo. Thông tin ở mức đoạn hỗ trợ việc tinh chỉnh biểu diễn, sau đó biểu diễn mới tiếp tục cải thiện phân đoạn [6].
+Điểm mạnh là kết hợp bằng chứng cục bộ với cấu trúc dài hơn, giảm sự phụ thuộc vào từng khung hình riêng lẻ. Mặt khác, sai lệch của các đoạn ước lượng có thể lan truyền qua vòng học, nên chất lượng của cơ chế ghép và cập nhật có vai trò quan trọng. Công trình cho thấy sự cần thiết của nhiều mức thời gian. Trong phạm vi mô hình chủ đề, điều này gợi ý kết hợp mẫu quan hệ cục bộ với thông tin phân bố của chúng trong toàn clip.
+2.2.5 Học tương phản phụ thuộc actionlet ActCLR
+Lin và cộng sự đề xuất ActCLR cho học biểu diễn hành động từ chuỗi khớp cơ thể chưa gán nhãn. Phương pháp chú trọng các vùng chuyển động mang thông tin hành động, gọi là actionlet, và sử dụng chúng trong thiết kế biến đổi dữ liệu cùng tổng hợp biểu diễn cho học tương phản. Đặc trưng học được được đánh giá thông qua các giao thức nhận dạng sau tiền huấn luyện [7].
+ActCLR cho thấy việc lựa chọn thành phần chuyển động có ý nghĩa có thể cải thiện biểu diễn, thay vì coi mọi khớp và mọi thời điểm quan trọng như nhau. Hạn chế đối với bài toán tương tác trong nhà là tư thế cơ thể chưa trực tiếp mô tả ngữ nghĩa của vật thể được sử dụng. Công trình bổ sung góc nhìn về chất lượng đặc trưng đầu vào; QSR–graphlet tiếp cận một khía cạnh khác bằng cách đưa quan hệ người–vật thể vào từ vựng. Hai hướng nhấn mạnh những nguồn thông tin khác nhau và có thể bổ sung cho nhau trong các hệ thống mở rộng.
+2.2.6 Học tăng dần hoạt động trong nhà thông minh
+Chua và cộng sự nghiên cứu học tăng dần hoạt động trong nhà thông minh bằng mô hình dự đoán theo khớp từng phần, kết hợp ngữ cảnh thời gian, địa điểm và hoạt động. Nghiên cứu sử dụng các bộ dữ liệu nhà thông minh để xem xét khả năng học và thích nghi khi quan sát được bổ sung theo thời gian [2].
+Ưu điểm của hướng này là chú ý trực tiếp đến sự thay đổi trong sinh hoạt, thay vì giả định tập dữ liệu ban đầu luôn đại diện cho các điều kiện về sau. Tuy nhiên, thiết lập sử dụng thông tin hoạt động và loại cảm biến riêng, nên khác với khám phá cấu trúc nhóm từ quan hệ hình học chưa gán nhãn. Công trình cho thấy khả năng cập nhật khi thói quen thay đổi cần một cơ chế học tăng dần riêng. Khóa luận tập trung vào biểu diễn và phân cụm một tập clip đã thu nhận.
+2.2.7 Tổng hợp các hướng tiếp cận
+Bảng 2.2 Cơ chế chính và ý nghĩa đối với thiết kế phương pháp
+Nghiên cứuCơ chế nổi bậtÝ nghĩa đối với phân tích clipTW-FINCH, 2021Đồ thị láng giềng có trọng số thời gianVị trí thời gian góp phần xác định tương đồngKumar và cộng sự, 2022Học biểu diễn kết hợp nhãn giả theo thời gianCấu trúc hỗ trợ có thể hướng dẫn quá trình học nhómASOT, 2024Vận tải tối ưu không cân bằng, nhất quán thời gianCần xét sự khác nhau về thời lượng và thành phần hoạt độngCLOT, 2025Kết hợp mức khung hình và mức đoạn trong vòng họcCấu trúc cục bộ và toàn cục cung cấp thông tin bổ sungActCLR, 2023Học tương phản tập trung vào actionletThành phần chuyển động quan trọng cần được làm nổi bậtChua và cộng sự, 2022Học tăng dần có ngữ cảnhSự biến đổi của thói quen cần cơ chế cập nhật riêng
+Các hướng trên cho thấy thời gian có thể tác động vào biểu diễn, quan hệ tương đồng hoặc hàm mục tiêu. Chi phí và dữ liệu cần thiết phụ thuộc từng thiết kế; riêng TW-FINCH minh họa một cách khai thác thời gian không đòi hỏi học lại bộ phân đoạn. Đối với dữ liệu quan hệ của khóa luận, vấn đề được xem xét là bổ sung vị trí thời gian vào biểu diễn graphlet, rồi khai thác cấu trúc tương đồng để phân nhóm clip.
+2.3 Phương pháp cơ sở QSR–LDA của Duckworth
+2.3.1 Từ quan sát hình học đến từ vựng graphlet
+Duckworth nghiên cứu phân tích hành vi không giám sát từ quan sát của robot di động. Phương pháp sử dụng lập luận không gian định tính, gọi tắt là QSR, để biểu diễn tương tác, sau đó trích các cấu trúc quan hệ làm từ vựng cho mô hình chủ đề [1]. Đây là hướng cơ sở gần với khóa luận vì cùng khai thác quan hệ người–vật thể và cùng mô tả clip bằng hỗn hợp những mẫu hoạt động.
+Trong quá trình mã hóa, khoảng cách, chuyển động tương đối hoặc cấu hình tư thế được chuyển thành các giá trị định tính. Các thời điểm liên tiếp có cùng quan hệ được gộp thành một khoảng quan hệ. Tiếp theo, quan hệ thời gian giữa các khoảng, như xảy ra trước hoặc chồng lấp, được đưa vào cấu trúc đồ thị. Một graphlet là cấu trúc con được chọn từ đồ thị này; những graphlet tương đương về cấu trúc dùng chung một định danh từ, gọi là graphword.
+Mỗi lần một graphword xuất hiện được gọi là một lần xuất hiện. Với clip d, gọi Od là tập các lần xuất hiện và vo là định danh từ của lần xuất hiện o. Histogram toàn clip có dạng:
+xdv=o∈Od1(vo=v),v=1,…,V.(2.1)
+Ở đây, V là kích thước từ vựng và 1(·) là hàm chỉ báo. Histogram cho biết những cấu trúc quan hệ nào xuất hiện và tần suất của chúng. Do graphlet đã mã hóa quan hệ giữa các khoảng, biểu diễn nguồn chứa thông tin thời gian cục bộ. Tuy nhiên, phép cộng trên toàn clip không giữ vị trí tương đối của từng lần xuất hiện. Phân biệt hai mức thông tin này là cơ sở xác định hướng bổ sung của khóa luận.
+2.3.2 Mô hình sinh LDA cho clip hành vi
+LDA xem mỗi tài liệu là hỗn hợp chủ đề và mỗi chủ đề là một phân phối trên từ vựng [8]. Trong bài toán hành vi, clip tương ứng với tài liệu; graphword tương ứng với từ; các lần xuất hiện tạo thành chuỗi quan sát của tài liệu. Gọi D là số clip, K là số chủ đề và Nd=vxdv là số lần xuất hiện trong clip d. Ma trận Θ chứa phân phối clip–chủ đề, còn Φ chứa phân phối chủ đề–từ.
+Với hai siêu tham số đối xứng α>0 và β>0, mô hình đặt prior Dirichlet như sau:
+θd~Dir(α1K),ϕk~Dir(β1V).(2.2)
+Đối với lần xuất hiện thứ i trong clip d, mô hình chọn chủ đề ẩn zdi rồi sinh từ quan sát wdi:
+zdi~Cat(θd),wdi~Cat(ϕzdi).(2.3)
+Do đó, xác suất quan sát một từ trong clip là tổng đóng góp của các chủ đề:
+p(wdi=v|θd,Φ)=k=1Kθdkϕkv.(2.4)
+Cách biểu diễn hỗn hợp phù hợp khi một clip chứa nhiều thành phần tương tác. Chẳng hạn, một hoạt động có thể đồng thời chứa mẫu tiếp cận đồ vật, thao tác và rời khỏi vị trí. Mô hình không bắt buộc mọi từ trong clip thuộc cùng một chủ đề. Ý nghĩa của chủ đề được phân tích thông qua các graphword có xác suất cao và các clip tiêu biểu.
+2.3.3 Suy luận bằng lấy mẫu Gibbs thu gọn
+Trong nhánh mô hình chủ đề cơ sở, Duckworth sử dụng lấy mẫu Gibbs thu gọn để suy luận biến gán chủ đề. Phương pháp lấy tích phân loại Θ và Φ, sau đó lần lượt lấy mẫu chủ đề của từng lần xuất hiện theo các phép gán còn lại. Cơ chế này được trình bày ở Chương 5 của luận án nguồn [1].
+Gọi ndk là số lần xuất hiện trong clip d được gán vào chủ đề k, nkv là số lần từ v được gán vào chủ đề k trên toàn tập, và nk·=vnkv. Chỉ số trên −di biểu thị bộ đếm đã loại lần xuất hiện đang xét. Khi wdi=v, phân phối điều kiện là:
+p(zdi=k|z−di,w,α,β)∝ndk−di+αNd−1+Kαnkv−di+βnk·−di+Vβ.(2.5)
+Thừa số thứ nhất ưu tiên chủ đề đang phổ biến trong clip; thừa số thứ hai ưu tiên chủ đề thường sinh ra từ đang quan sát. Các hạng Kα và Vβ xuất phát từ tổng tham số của prior đối xứng. Sau khi tính trọng số cho K chủ đề, thuật toán chuẩn hóa tổng bằng một rồi lấy mẫu một chủ đề mới.
+Từ một trạng thái gán chủ đề được giữ lại, trung bình hậu nghiệm có điều kiện của hai phân phối được ước lượng bằng bộ đếm làm trơn:
+θ^dk=ndk+αNd+Kα,ϕ^kv=nkv+βnk·+Vβ.(2.6)
+Có thể tổng hợp các ước lượng từ nhiều trạng thái sau giai đoạn bỏ đầu để giảm phụ thuộc vào một mẫu đơn lẻ. Các bộ đếm trong quy trình này là số nguyên của những lần xuất hiện. Khi xây dựng một biến thể sử dụng trọng số liên tục, cần xác lập riêng mô hình và phương pháp tối ưu tương ứng.
+Thuật toán 2.1 Xây dựng histogram QSR–graphlet và học LDA bằng Gibbs
+Đầu vào: Các clip quan sát; cấu hình quan hệ và graphlet; số chủ đề K; prior α,β; số vòng lấy mẫu S.
+Đầu ra: Histogram X; phân phối clip–chủ đề Θ^ và chủ đề–từ Φ^.
+1: Mã hóa chuỗi quan sát của từng clip thành các quan hệ định tính.
+2: Gộp quan hệ không đổi thành khoảng; xây dựng cấu trúc quan hệ thời gian giữa các khoảng.
+3: Trích graphlet, lập từ vựng chung và đếm các lần xuất hiện để tạo xdv.
+4: Khởi tạo ngẫu nhiên zdi cho mỗi lần xuất hiện; lập các bộ đếm ndk,nkv,nk·.
+5: Với mỗi vòng s=1,…,S, duyệt lần lượt các clip và các lần xuất hiện trong clip.
+6: Loại phép gán hiện tại khỏi ba bộ đếm; tính phân phối điều kiện cho k=1,…,K.
+7: Chuẩn hóa, lấy mẫu chủ đề mới và cập nhật các bộ đếm tương ứng.
+8: Sau các vòng lấy mẫu, tính Θ^,Φ^ bằng các công thức hậu nghiệm làm trơn.
+9: Trả về X,Θ^,Φ^ để phân tích chủ đề và phân nhóm clip.
+2.3.4 Đặc điểm và giới hạn của phương pháp cơ sở
+QSR–LDA kết nối biểu diễn tương tác với mô hình xác suất có khả năng diễn giải. Các từ xác suất cao giúp nhận biết mẫu quan hệ đặc trưng của chủ đề; phân phối của clip cho thấy mức độ pha trộn thay vì chỉ một nhãn cứng. Tuy vậy, chủ đề thống kê không tự động tương ứng một–một với tên hành vi: một chủ đề có thể phản ánh thao tác chung cho nhiều hoạt động, hoặc một hoạt động được biểu diễn bởi nhiều chủ đề.
+Khả năng phân biệt còn phụ thuộc từ vựng, số chủ đề và suy luận. Từ vựng lớn có thể tạo histogram thưa; các cấu trúc quan hệ phổ biến xuất hiện trong nhiều hoạt động có thể gây nhập nhằng. Lấy mẫu Gibbs có tính ngẫu nhiên nên việc đánh giá cần xét biến thiên giữa những lần khởi tạo. Đặc biệt, histogram toàn clip không thể phân biệt hai quan sát có cùng số đếm graphword nhưng khác phân bố vị trí của các lần xuất hiện.
+2.4 Khoảng trống nghiên cứu và định hướng phát triển
+2.4.1 Vị trí tương đối trong toàn clip
+Khoảng trống được xem xét là thông tin vị trí tương đối bị mất khi tổng hợp các graphword thành histogram. Một graphlet vẫn có thể phân biệt hai quan hệ cục bộ diễn ra trước–sau hoặc chồng lấp; nhưng khi cùng graphlet xuất hiện ở đầu hoặc cuối clip, histogram toàn clip nhận cùng một đơn vị đếm. Đây là hai cấp thời gian khác nhau: cấu trúc bên trong mẫu và phân bố của mẫu trong hoạt động hoàn chỉnh.
+Chẳng hạn, hai clip có cùng số lần xuất hiện của các từ A, B, C có thể khác nhau ở việc A chủ yếu nằm đầu hay cuối clip. Nếu khác biệt đó gắn với cách thực hiện hành vi, bổ sung vị trí sẽ tăng thông tin cho phân cụm. Việc chia histogram thành các ô thời gian đã có tiền lệ trong biểu diễn hành động [9]. Khóa luận kế thừa ý tưởng tổng hợp theo vùng thời gian và áp dụng vào các lần xuất hiện graphlet, với ba phần tương đối của clip. Số phần là lựa chọn cần được đánh giá thực nghiệm.
+2.4.2 Cấu trúc tương đồng giữa các clip
+Histogram thời gian làm tăng số chiều và có thể làm dữ liệu thưa hơn. Bên cạnh mô hình hóa từng clip qua chủ đề, có thể khai thác quan hệ giữa những clip có biểu diễn gần nhau. Cai và cộng sự đưa cấu trúc đa tạp tài liệu vào mô hình chủ đề thông qua điều chuẩn đồ thị; Mei và cộng sự nghiên cứu mô hình chủ đề có điều chuẩn mạng [10, 11]. Các hướng này cung cấp cơ sở cho giả thiết rằng những quan sát liên kết mạnh nên có biểu diễn chủ đề tương thích.
+Trong thiết kế đề xuất, đồ thị tương đồng trước hết xác định phân hoạch của TSSC qua phân cụm phổ. Khi mở rộng sang TriG-LDA, phân hoạch này cung cấp khởi tạo, còn các trọng số cạnh khuyến khích những clip lân cận có phân phối chủ đề gần nhau trong quá trình tối ưu. Khởi tạo xác định điểm bắt đầu; điều chuẩn tiếp tục tác động lên nghiệm khi học. Lợi ích phụ thuộc chất lượng lân cận: nếu những clip khác hoạt động có biểu diễn gần nhau, điều chuẩn quá mạnh có thể làm giảm khả năng phân biệt. Vì vậy, cường độ điều chuẩn cần được phân tích cùng chất lượng phân cụm.
+2.4.3 Định vị phương pháp TSSC và TriG-LDA
+TSSC là phương pháp phân cụm chính của khóa luận, phát triển trên biểu diễn quan hệ người–vật thể. Phương pháp giữ các graphlet cục bộ, bổ sung vị trí của chúng trong ba phần clip và sử dụng đồ thị tương đồng để tìm phân hoạch. Thay đổi so với histogram toàn clip nằm ở cách tổng hợp theo vị trí và cách khai thác quan hệ giữa các clip.
+TriG-LDA mở rộng biểu diễn này sang mô hình chủ đề, kết hợp số đếm ghép với điều chuẩn đồ thị để ước lượng các phân phối Θ,Φ. Nhánh này bổ sung thông tin về graphword đặc trưng và mức tham gia chủ đề của từng clip. Chương 3 trình bày hai nhánh theo cùng luồng biểu diễn; Chương 4 đánh giá chất lượng phân nhóm và ảnh hưởng của từng thành phần.
+2.5 Tổng kết chương
+Các nghiên cứu gần đây khai thác cấu trúc thời gian trong đồ thị tương đồng, nhãn giả, vận tải tối ưu và học biểu diễn. QSR–graphlet cung cấp nền tảng để mã hóa tương tác người–vật thể, còn LDA cho một cách phân tích các mẫu quan hệ theo chủ đề. Khóa luận bổ sung vị trí tương đối của graphword để xây dựng phương pháp phân cụm phổ TSSC và nhánh chủ đề TriG-LDA trong chương tiếp theo.
+Chương 3 Phương pháp TSSC và mở rộng TriG-LDA
+Chương này trình bày phương pháp phân cụm phổ ba phân đoạn thời gian TSSC và phần mở rộng xác suất TriG-LDA. TSSC là phương pháp phân nhóm chính: vị trí tương đối của graphlet được mã hóa vào biểu diễn TF-IDF, từ đó xây dựng đồ thị tương đồng và phân cụm phổ. TriG-LDA sử dụng phân hoạch này để khởi tạo mô hình chủ đề, sau đó ước lượng phân phối clip–chủ đề và chủ đề–từ bằng generalized EM. Hai đầu ra được phân biệt trong thiết kế và đánh giá: nhãn cụm của TSSC mô tả phân hoạch quan sát; các phân phối của TriG-LDA hỗ trợ xem xét từ vựng và mức tham gia vào chủ đề.
+3.1 Thiết kế tổng quan và ý tưởng kỹ thuật
+3.1.1 Luồng xử lý của phương pháp
+Đầu vào là các đoạn quan sát (clip) chứa chuỗi quan sát tư thế người và vị trí vật thể. Phương pháp kế thừa quy trình chuyển quan sát thành quan hệ không gian định tính (QSR), sau đó trích các cấu trúc đồ thị con (graphlet) [1]. Mỗi cấu trúc tương ứng với một graphword trong từ điển. Khác với cách cộng dồn toàn cục truyền thống, phương pháp chia mỗi clip thành ba phân đoạn thời gian tương đối theo trung điểm xuất hiện của graphlet.
+Hình 3.1 Luồng xử lý của phương pháp phân cụm phổ TSSC và mô hình chủ đề TriG-LDA
+TSSC biến đổi số đếm ba đoạn bằng TF-IDF, tính khoảng cách giữa các clip và xây dựng đồ thị lân cận thích nghi cục bộ. Phân cụm phổ trên đồ thị cho nhãn zd∈{1,…,K} của mỗi clip. Phân hoạch này là đầu ra chính của phương pháp.
+Ở phần mở rộng, TriG-LDA nhận ma trận số đếm ghép gồm toàn clip và ba đoạn. Đồ thị từ TSSC vừa cung cấp khởi tạo, vừa tham gia mục tiêu MAP thông qua điều chuẩn Laplacian. Thuật toán generalized EM cập nhật ma trận phân phối clip–chủ đề Θ và chủ đề–từ Φ. Từ vựng và tham số được học từ tập clip đang phân tích; nhãn hành vi tham chiếu không tham gia các bước cập nhật này. Số cụm K và ranh giới clip là các điều kiện đầu vào.
+3.1.2 Cơ sở lựa chọn các thành phần
+Graphlet mô tả quan hệ thời gian cục bộ giữa các episode. Tuy nhiên, khi cộng các lần xuất hiện vào một histogram toàn clip, vị trí sớm hay muộn của mỗi mẫu không còn được phân biệt. Ba đoạn tương đối bổ sung thông tin này với số chiều hữu hạn, đồng thời cho phép so sánh các clip có chiều dài khác nhau. Khối toàn cục giữ lại mức phổ biến của mẫu khi thời điểm thực hiện thay đổi.
+TSSC phân nhóm dựa trên quan hệ lân cận trong biểu diễn TF-IDF, thay vì chỉ xét số đếm graphword toàn clip. TriG-LDA biểu diễn mỗi clip bằng một phân phối trên các chủ đề ẩn [8]; ma trận Φ cho biết các graphword đặc trưng của mỗi chủ đề. Việc kết hợp mô hình chủ đề và điều chuẩn đồ thị có cơ sở từ các nghiên cứu về cấu trúc manifold và mạng tài liệu [10, 11]. Chủ đề ẩn cần được diễn giải sau khi học, không tự mang tên hành vi do con người đặt.
+3.1.3 Ký hiệu
+Bảng 3.1 Ký hiệu chính của phương pháp đề xuất
+Ký hiệuÝ nghĩaD,dSố clip quan sát và chỉ số clipTdChiều dài clip theo bước quan sátV0,V,vSố graphword ban đầu, số graphword giữ ở nhánh chủ đề và chỉ số từm,rSố đoạn thời gian và chỉ số đoạn; m=3F,wSố chiều biểu diễn ghép và chỉ số từ biểu diễn; F=4VK,kSố cụm hoặc số chủ đề được cung cấp và chỉ số cụm hoặc chủ đềso,eoBước bắt đầu và kết thúc của lần xuất hiện oC,H,XSố đếm toàn cục, số đếm theo đoạn và ma trận ghépΘ,ΦPhân phối clip–chủ đề và chủ đề–từτdfNgưỡng tần suất tài liệu dùng khi lọc từ hoặc cột từ–đoạnPSố cột từ–đoạn được giữ ở nhánh TF-IDFW,δi,DδMa trận trọng số cạnh, bậc có trọng số và ma trận đường chéo bậcL,LsymLaplacian chưa chuẩn hóa dùng trong MAP và Laplacian đối xứng chuẩn hóa dùng trong TSSCU,YMa trận vector riêng và tọa độ phổ đưa vào K-meansa,bPhần dư tham số tiên nghiệm: a=α−1, b=β−1ρ,λHệ số điều chuẩn tương đối và hệ số phạt trong mục tiêu
+3.2 Dữ liệu đầu vào và mã hóa quan hệ
+3.2.1 Chuỗi quan sát và quan hệ định tính
+Mỗi clip gồm các quan sát có thứ tự, chứa thông tin khớp cơ thể, vị trí người, robot và vật thể. Từ tọa độ không gian, bộ mã hóa QSR xác định các quan hệ định tính (khoảng cách, hướng chuyển động). Các bước liên tiếp có cùng quan hệ tạo thành một episode. Quan hệ thời gian giữa các episode cùng quan hệ không gian tạo thành cấu trúc graphlet. Đầu vào của bài toán là tập hợp các graphlet đã được trích xuất từ dữ liệu cảm biến.
+Thiết kế giả định ranh giới clip đã xác định, các tọa độ cần thiết có cùng hệ tham chiếu, và số cụm được cung cấp với 1≤K<D. Bộ lọc phải giữ được ít nhất một cột đặc trưng. Tập clip được phân tích như một tập quan sát hoàn chỉnh; việc tự tìm ranh giới hoạt động và tự xác định K thuộc hướng mở rộng.
+3.2.2 Graphword và lần xuất hiện
+Một graphword định danh cấu trúc của graphlet, còn một lần xuất hiện xác định vị trí của cấu trúc đó trong clip. Với clip d, tập lần xuất hiện được ký hiệu:
+Od={(vo,so,eo)},0≤so≤eo<Td.(3.1)
+Khoảng bao [so,eo] gồm các episode thuộc graphlet, với hai đầu mút đều được tính theo bước quan sát. Để xác định vị trí tương đối của một lần xuất hiện, phương pháp dùng trung điểm (so+eo)/2. Độ dài khoảng bao không nhất thiết bằng thời gian liên tục của một hành vi vật lý vì các episode có thể chỉ chiếm một phần khoảng này.
+3.2.3 Lọc từ vựng theo tần suất tài liệu
+Tần suất tài liệu của graphword là số clip chứa ít nhất một lần xuất hiện của từ đó. Ở nhánh chủ đề, từ được giữ khi tần suất đạt ngưỡng τdf. Bộ lọc tạo từ vựng có kích thước V và được áp dụng thống nhất cho khối toàn clip cùng cả ba khối thời gian.
+TSSC có bộ lọc riêng trên từng cột từ–đoạn trong không gian ban đầu gồm mV0 cột. Một graphword có thể xuất hiện trong nhiều clip nhưng chỉ hiếm khi nằm ở một đoạn cụ thể; vì vậy số cột TF-IDF được giữ, ký hiệu P, không nhất thiết bằng mV. Hai phép lọc có cùng nguyên tắc tần suất tài liệu nhưng khác đơn vị đếm cột. Ngưỡng sử dụng trong thực nghiệm được nêu ở Chương 4.
+3.3 Phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC)
+3.3.1 Mã hóa vị trí tương đối bằng ba phân đoạn
+Với lần xuất hiện o trong clip d, trung điểm tương đối và đoạn thời gian tương ứng được xác định:
+to=so+eo2Td,ro=min{m−1,floor(mto)},m=3.(3.2)
+Các chỉ số ro∈{0,1,2} tương ứng với phân đoạn đầu, giữa và cuối clip. Số đếm toàn cục Cdv và số đếm theo đoạn Hdrv được xác định bởi:
+Cdv=o∈Od1(vo=v),Hdrv=o∈Od1(vo=v)1(ro=r).(3.3)
+TSSC sử dụng các số đếm theo đoạn H sau bộ lọc cột từ–đoạn. Nhánh TriG-LDA dùng bộ lọc graphword để tạo biểu diễn ghép:
+xd=[Cd,Hd0,Hd1,Hd2]∈ℕ04V.(3.4)
+Mỗi lần xuất hiện được giữ đóng góp một đơn vị vào khối toàn clip và một đơn vị vào một khối thời gian. Tổng hàng của X vì vậy bằng 2Nd, với Nd là số lần xuất hiện còn lại sau bộ lọc chủ đề. Hai khối là hai cách mã hóa cùng quan sát, không phải hai tập quan sát độc lập.
+Hình 3.2 Ghép số đếm toàn cục và ba đoạn theo trung điểm
+Bảng 3.2 Ví dụ mã hóa ba lần xuất hiện trong clip dài 12 bước
+GraphwordKhoảng xuất hiệnTrung điểm theo bướcTrung điểm tương đốiĐoạn được chọnA[0, 11]5,50,4583Giữa, r=1B[2, 5]3,50,2917Đầu, r=0C[8, 8]80,6667Cuối, r=2
+Theo thứ tự từ A, B, C, khối toàn cục là (1,1,1); ba khối thời gian lần lượt là (0,1,0), (1,0,0) và (0,0,1). Vector ghép có 12 chiều và tổng bằng 6.
+3.3.2 Biểu diễn TF-IDF phân đoạn và đồ thị thích nghi cục bộ
+Gọi hdj là số đếm ở cột từ–đoạn j, và dfj là số clip chứa từ–đoạn đó. Trọng số sublinear TF-IDF và vector chuẩn hóa L2 được tính bằng:
+gdj=log(1+hdj)logDdfj,gd=gd‖gd‖2.(3.5)
+Vector có chuẩn bằng không được giữ bằng không. Phép log giảm ảnh hưởng của số đếm lớn; IDF giảm trọng số của cột phổ biến trên nhiều clip. Trọng số này chỉ áp dụng ở nhánh đồ thị; X trong mô hình chủ đề vẫn là số đếm nguyên không âm.
+Khoảng cách giữa hai clip i và j là Δij=‖gi−gj‖2. Mỗi clip chọn q=min{ceil(D),D−1} láng giềng gần nhất, loại chính nó. Gọi σi là khoảng cách từ clip i tới láng giềng thứ q. Bán kính gần không được thay bằng trung vị các bán kính dương; nếu mọi bán kính bằng không thì dùng giá trị thay thế bằng một. Theo cơ chế tỷ lệ cục bộ của Zelnik-Manor và Perona [12], ma trận tương đồng được xác định bởi:
+Wij=exp−Δij2σiσj,j∈Nq(i) hoặc i∈Nq(j),0,ngược lại.(3.6)
+Đặt Wii=0 và chuẩn hóa ma trận tương đồng theo bậc có trọng số trung bình:
+W=WD−1i,jWij,δi=jWij,Dδ=diag(δ).(3.7)
+Từ cùng W, hai dạng Laplacian được dùng cho hai mục đích khác nhau:
+L=Dδ−W,Lsym=I−Dδ−1/2WDδ−1/2.(3.8)
+Lsym xác định không gian phổ của TSSC; L tạo số hạng phạt trong TriG-LDA. Đồ thị phải có các bậc dương để phép nghịch đảo căn bậc hai được xác định. Việc chia W cho một hằng số dương không thay đổi Lsym, nhưng xác định thang đo của mức điều chuẩn ở nhánh MAP.
+3.3.3 Thuật toán phân cụm phổ TSSC
+Phân cụm phổ giải bài toán thư giãn của phép cắt chuẩn hóa [13]. Với các cụm A1,…,AK, chi phí cắt chuẩn hóa là tổng tỷ lệ trọng số cạnh đi ra khỏi cụm trên tổng bậc trong cụm. TSSC tìm K vector riêng ứng với K giá trị riêng nhỏ nhất của Lsym, kể cả vector riêng đầu tiên, tạo ma trận U∈ℝD×K.
+Tọa độ đưa vào K-means được khôi phục theo bậc của đồ thị:
+Y=Dδ−1/2U,ydk=udkδd.(3.9)
+Áp dụng K-means trên các hàng của Y cho nhãn zd∈{1,…,K}. Đây là phép đổi thang theo bậc, phù hợp với tọa độ phổ được sử dụng trong hiện thực thực nghiệm. Không có bước chuẩn hóa từng hàng U về chuẩn một. K-means được chạy với nhiều khởi tạo và chọn nghiệm có tổng bình phương khoảng cách nội cụm nhỏ nhất. Phép thư giãn phổ và K-means không bảo đảm nghiệm tối ưu toàn cục cho bài toán phân hoạch rời rạc.
+Thuật toán 3.1 Phân cụm phổ ba phân đoạn thời gian TSSC
+Đầu vào: Các clip và lần xuất hiện graphlet; số cụm K; ngưỡng τdf; số khởi tạo K-means R.
+Đầu ra: Nhãn cụm zd của mỗi clip; ma trận trọng số cạnh W.
+1: Gán mỗi lần xuất hiện vào một trong m=3 đoạn bằng trung điểm tương đối; lập H.
+2: Lọc các cột từ–đoạn theo τdf; tính TF-IDF và chuẩn hóa các vector gd.
+3: Tính khoảng cách; chọn lân cận, bán kính cục bộ và các cạnh đối xứng; tạo W.
+4: Tính Dδ và Lsym; lấy K vector riêng nhỏ nhất thành U.
+5: Tạo Y=Dδ−1/2U; chạy K-means trên các hàng của Y với R khởi tạo.
+6: Trả nhãn của nghiệm có tổng bình phương khoảng cách nội cụm nhỏ nhất và W.
+3.4 Mô hình chủ đề điều chuẩn đồ thị TriG-LDA
+3.4.1 Mô hình xác suất và mục tiêu MAP
+Để cung cấp phân phối chủ đề Θ và từ vựng đặc trưng Φ, TriG-LDA kết hợp số đếm ghép X với đồ thị W. Mỗi hàng của Θ và Φ là một phân phối xác suất; xác suất từ w trong clip d là p(w|d)=kθdkϕkw. Với tiên nghiệm Dirichlet đối xứng có α=1+a, β=1+b và a,b>0, mục tiêu MAP sau khi bỏ hằng số là:
+J(Θ,Φ)=d,wxdwlogkθdkϕkw
++ad,klogθdk+bk,wlogϕkw−λtr(Θ⊤LΘ).(3.10)
+Thành phần phạt dùng Laplacian chưa chuẩn hóa:
+tr(Θ⊤LΘ)=12i,jWij‖θi−θj‖22.(3.11)
+Cạnh mạnh tạo mức phạt lớn khi hai clip có phân phối chủ đề khác nhau. Hệ số λ=ρD−1d,wxdw đặt mức phạt theo khối lượng số đếm trung bình; b=b0/(m+1) là phần dư tiên nghiệm từ vựng sau khi chia cho số khối biểu diễn. Đồ thị được giữ cố định trong quá trình tối ưu.
+Phân hoạch TSSC xác định khởi tạo Θ. Với 0<ε<1, xác suất ban đầu được làm trơn để mọi thành phần dương:
+θdk(0)=(1−ε)1(zd=k)+εK.(3.12)
+Phân phối từ ban đầu được tính từ số đếm có trọng số:
+ϕkw(0)=dθdk(0)xdw+budθdk(0)xdu+Fb.(3.13)
+3.4.2 Tối ưu bằng generalized EM
+Ở bước E, trách nhiệm của chủ đề k đối với từ w trong clip d được tính toán:
+rdwk=θdkϕkwℓθdℓϕℓw,ndk=wxdwrdwk,nkw=dxdwrdwk.(3.14)
+Ở bước M, phân phối từ vựng Φ được cập nhật giải tích:
+ϕkwnew=nkw+bunku+Fb.(3.15)
+Các hàng của Θ được tối ưu tuần tự theo phương pháp Gauss–Seidel thông qua giải thuật chia đôi.
+3.4.3 Cập nhật hàng phân phối chủ đề bằng chia đôi
+Với mỗi clip d, đặt Ak=ndk+a>0 và Sk=jWdjθjk. Khi các hàng còn lại cố định, mục tiêu theo hàng là:
+maxθ>0,kθk=1kAklogθk−λδdkθk2+2λkSkθk.(3.16)
+Điều kiện Lagrange với nhân tử ν đưa mỗi thành phần về phương trình bậc hai. Đặt γ=2λδd, ck=2λSk và uk=ν−ck. Khi γ>0, nghiệm dương được tính theo hai dạng tương đương để giảm triệt tiêu số học:
+θk(ν)=2Akuk2+4γAk+uk,uk≥0,uk2+4γAk−uk2γ,uk<0.(3.17)
+Tổng kθk(ν) giảm theo ν. Nhân tử làm tổng bằng một được tìm bằng chia đôi trên khoảng [minkck−γ−kAk,maxkck+kAk]. Khi λδd=0, nghiệm là θk=Ak/ℓAℓ.
+Thuật toán 3.2 Cập nhật hàng bằng chia đôi
+Đầu vào: Vector dương A; tổng láng giềng S; bậc δ; hệ số λ; số bước chia đôi B.
+Đầu ra: Hàng phân phối θ khi các láng giềng cố định.
+1: Nếu λδ=0, trả về A/kAk.
+2: Đặt γ=2λδ và ck=2λSk.
+3: Đặt νlo=minkck−γ−kAk và νhi=maxkck+kAk.
+4: Lặp B bước: lấy ν=(νlo+νhi)/2.
+5: Với mỗi chủ đề, đặt uk=ν−ck và tính nghiệm dương ổn định θk(ν).
+6: Nếu kθk>1, đặt νlo=ν; ngược lại đặt νhi=ν.
+7: Chuẩn hóa hàng vừa tính để tổng bằng một và trả về θ.
+Thuật toán 3.3 Ước lượng mô hình chủ đề TriG-LDA
+Đầu vào: Các clip quan sát; K,m=3,ρ,a,b0,ε,τdf; số lượt quét S và điều kiện dừng.
+Đầu ra: Phân phối clip–chủ đề Θ và phân phối chủ đề–từ Φ.
+1: Dùng Thuật toán 3.1 để thu được phân hoạch TSSC và ma trận W.
+2: Lọc graphword toàn clip theo τdf; tạo X=[C,H0,H1,H2] trên từ vựng chủ đề.
+3: Đặt b=b0/4, λ=ρD−1d,wxdw; khởi tạo Θ từ nhãn TSSC và Φ từ số đếm có trọng số.
+4: Lặp theo số vòng EM: tính trách nhiệm rdwk, các số đếm kỳ vọng ndk và nkw.
+5: Cập nhật Φ bằng cách chuẩn hóa từng hàng nkw+b.
+6: Đặt Adk=ndk+a; tính Sd=jWdjθj và δd=jWdj.
+7: Trong mỗi lượt quét, cập nhật lần lượt hàng θd bằng Thuật toán 3.2.
+8: Với độ thay đổi hàng u, cộng Wjdu vào Sj của mỗi láng giềng j.
+9: Tính biến thiên tương đối của mục tiêu và biến thiên lớn nhất của Θ; dừng khi đạt ngưỡng hoặc giới hạn vòng lặp.
+10: Trả về Θ và Φ; chủ đề trội của clip là argmaxkθdk.
+3.5 Độ phức tạp tính toán và điều kiện hội tụ của mô hình
+3.5.1 Chi phí tính toán và bộ nhớ
+Gọi nx là số phần tử khác không của X, E là số cạnh vô hướng và P là số chiều nhánh đồ thị. Sau khi trích graphlet, việc lập histogram tuyến tính theo số lần xuất hiện. Tính trực tiếp khoảng cách mọi cặp clip cần O(D2P) phép toán và O(D2) bộ nhớ; sắp xếp từng hàng để chọn lân cận tốn O(D2logD).
+Chi phí tìm vector riêng phụ thuộc bộ giải, số vector cần tìm và cấu trúc của đồ thị. Phân rã ma trận đầy đủ có cận O(D3); bộ giải lặp có thể khai thác một phần phổ nhưng chi phí còn phụ thuộc dung sai và số vòng lặp. Với R khởi tạo và J vòng cập nhật, K-means trên D vector K chiều có chi phí O(RJDK2). Các chi phí này xác định giai đoạn phân nhóm chính TSSC.
+Trong một vòng EM của TriG-LDA, tính trách nhiệm tốn O(nxK); cập nhật Φ tốn O(KF). Với S lượt quét và B bước chia đôi mỗi hàng, cập nhật Θ tốn O(S(EK+DKB)). Tổng chi phí tối ưu qua I vòng EM là:
+OInxK+KF+S(EK+DKB).(3.18)
+Bộ nhớ của bước tối ưu MAP là O(nx+DK+KF+E) khi số đếm và cạnh được lưu thưa. Hiện thực dựng đồ thị sử dụng ma trận khoảng cách đầy đủ nên toàn quy trình vẫn có thành phần bộ nhớ O(D2). Nhánh TriG-LDA bổ sung chi phí tối ưu xác suất sau khi TSSC đã tạo phân hoạch; nó được dùng khi cần các phân phối chủ đề và từ vựng đặc trưng.
+3.5.2 Điều kiện hội tụ
+Với Ak>0, ma trận Hessian của mục tiêu theo từng hàng có các phần tử đường chéo −Ak/θk2−2λδd<0, do đó bài toán tối ưu từng hàng là lõm nghiêm ngặt và có nghiệm duy nhất trong miền xác suất dương.
+Trong số học chính xác, bước E xây dựng hàm phụ của EM, cập nhật Φ tối đa hóa phần tương ứng và các lượt quét theo hàng làm tăng phần theo Θ. Khi đồ thị cố định và mỗi cập nhật được giải đủ chính xác, mục tiêu MAP không giảm. Các xác suất không vượt quá một nên các hạng log không dương; năng lượng Laplacian không âm và λ≥0. Mục tiêu được chặn trên, do đó dãy giá trị mục tiêu đơn điệu hội tụ.
+Hội tụ của giá trị mục tiêu không bảo đảm nghiệm tối ưu toàn cục hoặc một phân hoạch có điểm đánh giá cao nhất. Bài toán đồng thời theo Θ và Φ không lồi. Trong tính toán hữu hạn, tiêu chí dừng theo dõi cả biến thiên mục tiêu và biến thiên tham số; giới hạn vòng lặp là điều kiện kết thúc bổ sung. Các tiêu chí này thuộc bước MAP, khác với việc giải vector riêng và dừng K-means ở TSSC.
+3.6 Tổng kết chương
+TSSC xác định phân hoạch trên đồ thị tương đồng từ biểu diễn graphlet ba đoạn. TriG-LDA mở rộng biểu diễn này sang mô hình chủ đề, ước lượng Θ và Φ bằng generalized EM với Laplacian chưa chuẩn hóa. Chương 4 đánh giá TSSC như phương pháp phân nhóm chính và xem xét vai trò bổ sung của mô hình chủ đề.
+Chương 4 Thực nghiệm và đánh giá
+Chương này đánh giá hiệu năng phân nhóm hành vi con người của phương pháp phân cụm phổ ba phân đoạn thời gian (TSSC) và mô hình chủ đề điều chuẩn đồ thị (TriG-LDA) trên bộ dữ liệu hoạt động trong khu bếp của Đại học Leeds. TSSC là phương pháp phân cụm chính; TriG-LDA được khảo sát như một mở rộng cung cấp phân phối chủ đề. Thực nghiệm xem xét ảnh hưởng của số phân đoạn, đối sánh chất lượng phân nhóm trên cùng tập clip và phân tích sự khác nhau giữa đầu ra phân hoạch với đầu ra xác suất.
+4.1 Nền tảng môi trường thực nghiệm
+4.1.1 Phần cứng và phần mềm
+Các mô hình được thực thi trên máy tính cá nhân có cấu hình trình bày tại Bảng 4.1. Toàn bộ tính toán được thực hiện trên CPU; thư viện Numba hỗ trợ tăng tốc các vòng lặp cập nhật số học. Bước phân cụm và học chủ đề không sử dụng GPU.
+Bảng 4.1 Cấu hình máy tính và môi trường thực nghiệm
+Thành phầnCấu hình hoặc phiên bảnBộ xử lýAMD Ryzen 5 6600H with Radeon Graphics; 6 nhân, 12 luồng logicBộ nhớ16 GB RAM lắp đặtHệ điều hànhWindows 11 Home 64 bit, build 26300Python3.12.10, 64 bitNumPy; SciPy2.3.5; 1.18.1scikit-learn1.9.1Numba0.68.0Thư viện Gibbs LDAlda 3.0.2
+Đầu vào thực nghiệm là các cấu trúc graphlet và khoảng xuất hiện đã được trích từ dữ liệu quan sát. Toàn bộ quá trình đánh giá, đối chứng và khảo sát tham số được thực hiện trong khoảng 4 giờ 10 phút trên cấu hình này.
+4.1.2 Tham số và giao thức thực nghiệm
+Mô hình thiết lập số chủ đề K=11 tương ứng với 11 lớp hành vi tham chiếu và chia mỗi clip thành ba phân đoạn thời gian tương đối (m=3). Từ vựng chủ đề giữ lại những graphword xuất hiện trong ít nhất sáu clip quan sát (df≥6). Tham số điều chuẩn đồ thị khảo sát trong tập ρ∈{0;0,1;1;10}, với ρ=1 là cấu hình mặc định của TriG-LDA.
+Bảng 4.2 Tham số học của các mô hình thực nghiệm
+Thành phầnThiết lậpBiểu diễn TSSCBa phân đoạn theo trung điểm; TF-IDF và chuẩn hóa L2Biểu diễn TriG-LDASố đếm toàn clip ghép ba phân đoạn (4V chiều)Phân cụm phổLaplacian chuẩn hóa, bộ giải ARPACK; K-means với 20 khởi tạoKhởi tạo phân phối chủ đề90% khối lượng theo cụm TSSC, 10% phân bố đềuTiên nghiệm MAP (TriG-LDA)α=1,5; β=1+0,03/4 đối với biểu diễn ghépHệ số đồ thị khảo sátρ∈{0;0,1;1;10}Số vòng lặp MAPTối thiểu 40, tối đa 600 vòngTiêu chí dừng MAPBiến thiên tương đối J<10−7 và biến thiên lớn nhất của Θ<10−4 (3 vòng liên tiếp)Cập nhật ΘBa lượt quét hàng Gauss–Seidel trong mỗi bước MTiên nghiệm Gibbs LDAα=0,5; η=0,03/số kênh biểu diễnLấy mẫu Gibbs1.000 lượt quét lấy mẫu
+Mỗi cấu hình được chạy với năm hạt giống ngẫu nhiên 501–505 trên cùng 493 clip. Các điểm báo cáo là trung bình trên năm lần chạy; độ lệch chuẩn mô tả biến thiên theo hạt giống. Toàn bộ clip tham gia xây dựng biểu diễn và phân cụm, sau đó được chấm với nhãn tham chiếu. Đây là đánh giá phân cụm trên toàn tập quan sát, không phải độ chính xác của một bộ phân loại được huấn luyện bằng nhãn.
+4.2 Bộ dữ liệu và tiền xử lý
+4.2.1 Nguồn dữ liệu và đặc điểm quan sát
+Bộ dữ liệu Mobile robot observing kitchen activities của Đại học Leeds [14] được thu nhận bởi robot di động tuần tra trong khu bếp và không gian sinh hoạt chung. Dữ liệu cung cấp chuỗi tọa độ khớp xương người ước lượng, vị trí robot, tọa độ vật thể và các đoạn hoạt động đã được gán nhãn tham chiếu. Nguồn truy cập trực tiếp là https://doi.org/10.5518/86. Tập dữ liệu gồm 493 clip thuộc 11 lớp hành vi (rửa đồ, lấy đồ từ tủ lạnh, dùng ấm nước, bỏ rác, lấy khăn giấy, thao tác máy in, lấy bản in, lấy túi trà, dùng máy nước, hâm thức ăn, mở cửa đôi).
+Bộ vật thể sử dụng 14 tâm cụm được học tự động từ đám mây điểm và các định danh vật thể được chọn theo mã nguồn của Duckworth. Thực nghiệm không sử dụng bộ 12 vật thể SOMa chú giải thủ công. Nhãn hành vi không đi vào các bước lọc từ, tính TF-IDF, dựng đồ thị hoặc ước lượng phân hoạch. Ranh giới clip và số cụm vẫn được cung cấp trước, nên tính không giám sát được xác định ở bước học nhóm hành vi từ biểu diễn quan hệ đã có.
+Bảng 4.3 Quy mô dữ liệu và kích thước biểu diễn trên toàn tập
+Đại lượngGiá trịClip; bản ghi nguồn; đợt thu thập493; 210; 5Lớp hành vi tham chiếu; cụm được thiết lập11; 11Vật thể ngữ cảnh14 tâm cụm học từ đám mây điểmTừ vựng graphword ban đầu20.647Từ giữ lại ở nhánh chủ đề (df≥6)2.875Chiều biểu diễn ghép của TriG-LDA11.500
+Hình 4.1 Phân bố số lượng clip theo 11 lớp hành vi tham chiếu
+Từ 20.647 graphword ban đầu được trích xuất từ chuỗi quan hệ không gian định tính, bộ lọc tần suất tài liệu df≥6 giữ lại V=2.875 từ vựng đặc trưng. Khi ghép một kênh toàn cục với ba kênh thời gian tương đối, mỗi đoạn quan sát được biểu diễn bằng một vector 11.500 chiều.
+4.2.2 Áp dụng quy trình tiền xử lý
+Các quan hệ không gian định tính (khoảng cách, hướng di chuyển) giữa các bộ phận cơ thể và vật thể được xác định theo quy trình cơ sở, tạo thành các episode và graphlet. Mỗi lần xuất hiện graphlet mang khoảng thời gian [so,eo]. Phương pháp xác định trung điểm tương đối to=(so+eo)/(2Td) để gán vào một trong ba phân đoạn thời gian (đầu, giữa, cuối).
+Nhánh phân cụm phổ áp dụng trọng số sublinear TF-IDF riêng trên từng phân đoạn để giảm ảnh hưởng của số đếm lớn và các quan hệ phổ biến. Đồ thị lân cận thích nghi cục bộ được xây dựng với q=ceil(D)=23 láng giềng gần nhất. TSSC sử dụng Laplacian chuẩn hóa để tìm biểu diễn phổ. TriG-LDA dùng Laplacian chưa chuẩn hóa của cùng đồ thị trong số hạng phạt; hai ma trận có vai trò khác nhau như đã định nghĩa ở Chương 3.
+4.3 Các tiêu chí đánh giá
+4.3.1 Chất lượng phân cụm
+V-measure (V) được chọn làm thước đo chính vì kết hợp hai khía cạnh bổ sung: tính đồng nhất h (Homogeneity) của từng cụm và tính đầy đủ c (Completeness) của từng lớp hành vi tham chiếu [15]. Gọi Y là tập nhãn tham chiếu, Z là tập mã cụm dự đoán và H là entropy:
+h=1−H(Y|Z)H(Y),c=1−H(Z|Y)H(Z).(4.1)
+V-measure là trung bình điều hòa của hai thành phần:
+V=2hch+c.(4.2)
+Chỉ số Rand hiệu chỉnh (ARI) đo mức độ phù hợp giữa các cặp clip, có hiệu chỉnh mức phù hợp ngẫu nhiên [16]. Với bảng giao nij giữa lớp i và cụm j, gọi ai,bj là tổng hàng, tổng cột và n là số clip. Đặt:
+P=i,jnij2,A=iai2,B=jbj2,M=n2.(4.3)
+Khi đó:
+ARI=P−AB/M(A+B)/2−AB/M.(4.4)
+Thông tin tương hỗ hiệu chỉnh (AMI) bổ sung góc nhìn dựa trên lượng thông tin chung giữa hai phân hoạch, hiệu chỉnh theo kỳ vọng ngẫu nhiên [17]:
+AMI=I(Y;Z)−E[I(Y;Z)][H(Y)+H(Z)]/2−E[I(Y;Z)].(4.5)
+V nằm trong khoảng từ 0 đến 1; ARI và AMI có thể âm khi mức phù hợp thấp hơn kỳ vọng ngẫu nhiên. Các chỉ số đều bất biến khi hoán vị tên cụm và có giá trị tối đa là 1. Với entropy ở mẫu số bằng không, thành phần h hoặc c tương ứng được quy ước bằng một; khi h+c=0, quy ước V=0.
+4.3.2 Độ ổn định của quá trình học
+Độ ổn định của mô hình được đánh giá thông qua độ lệch chuẩn (SD) của các chỉ số trên năm hạt giống ngẫu nhiên 501–505. Đối với mục tiêu MAP, quá trình hội tụ được theo dõi qua hàm mục tiêu J và độ thay đổi lớn nhất của ma trận phân phối chủ đề Θ. Quá trình học kết thúc khi đồng thời đạt hai ngưỡng trong Bảng 4.2 hoặc khi hết số vòng cho phép. Điểm phân cụm được đánh giá bằng nhãn tham chiếu, độc lập với mục tiêu MAP.
+4.4 Kịch bản thực nghiệm và kết quả
+4.4.1 Ảnh hưởng của số đoạn và các thành phần mô hình
+Ảnh hưởng của số lượng phân đoạn thời gian. Bảng 4.4 và Hình 4.2 khảo sát chất lượng phân nhóm khi thay đổi số phân đoạn thời gian m từ 1 đến 8 trong cùng quy trình phân cụm phổ TSSC.
+Bảng 4.4 Chất lượng phân nhóm khi thay đổi số phân đoạn thời gian ở nhánh TSSC
+Số phân đoạn mV-measure1 (Toàn clip)0,6811220,680243 (Ba phân đoạn)0,7127140,6823950,6970660,6792470,6666980,65847
+Hình 4.2 Chất lượng phân nhóm khi thay đổi số phân đoạn ở nhánh TSSC
+Trong dải khảo sát, ba phân đoạn đạt V-measure cao nhất, tăng 0,03160 so với một phân đoạn. Điểm số không tăng đều theo số đoạn: từ 0,68239 ở bốn đoạn lên 0,69706 ở năm đoạn, rồi giảm còn 0,65847 ở tám đoạn. Việc thêm phân đoạn làm tăng số cột tiềm năng và chia số lần xuất hiện vào nhiều ô hơn. Kết quả cung cấp căn cứ thực nghiệm để chọn ba đoạn cho tập dữ liệu này; chưa xác lập một số đoạn tối ưu cho mọi tập quan sát.
+Quá trình hội tụ của mục tiêu MAP. Trên toàn bộ 493 clip, TriG-LDA học ma trận Θ kích thước 493×11 và ma trận Φ kích thước 11×11.500. Cả 11 chủ đề đều xuất hiện trong kết quả gán chủ đề trội.
+Hình 4.3 Diễn biến mục tiêu MAP của TriG-LDA trên toàn tập dữ liệu
+Tại hạt giống 501, hàm mục tiêu J tăng từ −2.328.508,37 lên −2.225.412,39. Khoảng 96,09% tổng mức tăng đạt được trong 50 vòng đầu và 98,07% đạt được ở vòng 200. Cả năm lần huấn luyện toàn tập đạt tiêu chí dừng định lượng ở vòng 580, đáp ứng hai ngưỡng đã công bố trong ngân sách 600 vòng. Mốc 150–200 trên đường cong chỉ cho thấy mức thay đổi nhỏ trên thang hiển thị; tiêu chí dừng được thỏa ở vòng 580.
+Vai trò của biểu diễn, khởi tạo và điều chuẩn đồ thị. Bảng 4.5 bóc tách vai trò của từng thành phần trong mô hình MAP.
+Bảng 4.5 Phân tích bóc tách các thành phần kỹ thuật của mô hình MAP
+Biểu diễnKhởi tạoρV-measureToàn clipNgẫu nhiên00,61198Ba đoạnNgẫu nhiên00,62899Ba đoạnPhổ00,65425GhépNgẫu nhiên00,62180GhépNgẫu nhiên10,70282GhépPhổ00,65920GhépPhổ0,10,66940GhépPhổ1 (TriG-LDA)0,70806GhépPhổ100,62504
+Khi khởi tạo ngẫu nhiên và bỏ phạt đồ thị, chuyển từ toàn clip sang ba đoạn làm V tăng từ 0,61198 lên 0,62899. Với biểu diễn ghép, khởi tạo phổ nâng V từ 0,62180 lên 0,65920. Thêm phạt đồ thị ở ρ=1 đưa điểm lên 0,70806; tăng tiếp lên ρ=10 làm điểm giảm còn 0,62504. Các cặp đối chiếu cho thấy lợi ích phụ thuộc cách kết hợp biểu diễn, khởi tạo và mức điều chuẩn, thay vì tăng theo từng thành phần một cách độc lập.
+4.4.2 Đối sánh với nghiên cứu cơ sở
+Bảng 4.6 trình bày kết quả đối sánh giữa mô hình Gibbs LDA cơ sở tái lập và các phương pháp đề xuất trên toàn bộ 493 clip.
+Bảng 4.6 Chất lượng phân nhóm của mô hình cơ sở và các phương pháp đề xuất
+Phương phápHomogeneity hCompleteness cV-measure VARIAMIGibbs LDA cơ sở0,607480,622610,614910,418290,59463Gibbs ba đoạn, ngẫu nhiên0,611560,639260,625090,465510,60511Gibbs ba đoạn, khởi tạo phổ0,631630,619550,625530,413730,60608Gibbs ghép, ngẫu nhiên0,624480,653250,638430,487460,61920Gibbs ghép, khởi tạo phổ0,636140,657200,646490,474710,62761TSSC (phân cụm phổ)0,726820,699140,712710,510380,69795TriG-LDA (ρ=1)0,666090,755670,708060,472280,69255TriG-LDA (ρ=0)0,662530,655900,659200,464640,64149
+Hình 4.4 Đối sánh chất lượng phân nhóm giữa các phương pháp trên toàn tập dữ liệu
+TSSC đạt V-measure 0,71271, tăng 0,09780 so với Gibbs LDA cơ sở 0,61491, tương đương 15,91% tính theo điểm cơ sở. Trong các phương pháp ở Bảng 4.6, TSSC cũng đạt h, ARI và AMI cao nhất. Độ lệch chuẩn V qua năm hạt giống là 0,00000; kiểm tra quan hệ cùng cụm cho thấy phân hoạch không đổi giữa năm lần chạy, dù số hiệu cụm có thể bị hoán vị. Kết quả này mô tả độ ổn định trong năm khởi tạo được khảo sát.
+TriG-LDA với ρ=1 đạt V 0,70806 và có tính đầy đủ cao nhất trong bảng, c=0,75567. So với TSSC, tính đồng nhất giảm từ 0,72682 xuống 0,66609, còn tính đầy đủ tăng từ 0,69914 lên 0,75567. Do đó, TSSC được chọn làm đầu ra phân nhóm chính; TriG-LDA bổ sung phân phối clip–chủ đề Θ và chủ đề–từ Φ để xem xét cấu trúc quan hệ của từng chủ đề.
+Bảng 4.7 Mốc LDA của Duckworth theo nguồn thông tin vật thể
+Thiết lập tài liệu gốcClip được phân loạiV-measure14 vật thể học tự động, Hình 6.13(a)4870,6312 vật thể SOMa chú giải thủ công, Hình 6.13(b)4860,71
+Mốc 0,63 là tham chiếu chính từ luận án Duckworth vì cùng hướng sử dụng vật thể học tự động [1]. Khóa luận giữ nguồn vật thể này và không bổ sung chú giải SOMa vào bước học. TSSC đạt 0,71271 trên 493 clip, còn nghiên cứu gốc báo cáo 0,63 trên 487 clip được chấp nhận sau ngưỡng xác suất chủ đề 0,3. Sự khác nhau về số clip và quy tắc chấp nhận khiến hai điểm này là đối chiếu tài liệu, không phải mức tăng được đo trong cùng giao thức. Mức cải thiện trực tiếp được tính với Gibbs LDA tái lập trên cùng 493 clip ở Bảng 4.6. Mốc SOMa được ghi để phân biệt thiết lập vật thể, không dùng làm đối chứng chính.
+4.5 Thảo luận kết quả và ý nghĩa ứng dụng
+Biểu diễn ba đoạn bổ sung vị trí tương đối ở mức toàn clip cho các graphword, trong khi mỗi graphlet đã mang quan hệ thời gian cục bộ. Khảo sát một đến tám đoạn cho thấy cách phân chia đầu, giữa và cuối phù hợp nhất trong phạm vi dữ liệu đã đánh giá. Tuy vậy, các lần xuất hiện trong cùng một đoạn vẫn được cộng gộp, nên biểu diễn chưa giữ đầy đủ thứ tự chi tiết. Tần suất và vị trí quan hệ là cơ sở phân nhóm; tên hành vi được đối chiếu sau khi học.
+TSSC và TriG-LDA sử dụng hai mục tiêu khác nhau. TSSC phân nhóm từ không gian phổ của đồ thị TF-IDF, còn TriG-LDA tối ưu mức phù hợp của số đếm với mô hình chủ đề, tiên nghiệm và phạt Laplacian. Sau bước MAP, ARI giữa phân hoạch chủ đề cuối và phân hoạch TSSC ban đầu là 0,52276, cho thấy mô hình xác suất đã thay đổi phép gán nhóm. Sự tăng tính đầy đủ đi cùng giảm tính đồng nhất phù hợp với sự khác nhau này. Các thí nghiệm hiện tại chưa tách riêng ảnh hưởng của tiên nghiệm khỏi thay đổi biểu diễn và mục tiêu, nên không thể quy toàn bộ chênh lệch cho riêng tác động làm trơn Dirichlet.
+Trong kịch bản dịch vụ ở Chương 1, TSSC cung cấp các nhóm clip để tổng hợp và xem lại những mẫu tương tác lặp lại; Φ của TriG-LDA cung cấp các graphword đặc trưng để người phân tích diễn giải chủ đề. Khả năng truy xuất từ vựng chưa đồng nghĩa với một đánh giá định lượng về chất lượng diễn giải ngữ nghĩa. Bước kiểm chứng tiếp theo cần đối chiếu graphword, clip đại diện và nhận xét của người sử dụng.
+Phạm vi kết luận là phân cụm không dùng nhãn hành vi trên 493 clip trong cùng một không gian, với số cụm và ranh giới clip có trước. Việc sử dụng vật thể học tự động giúp giữ nhánh đầu vào tương ứng mốc 0,63 của Duckworth; nó không loại bỏ các điều kiện đầu vào này. Số đoạn được chọn từ khảo sát trên cùng tập quan sát. Để đánh giá khả năng áp dụng rộng hơn, cần cố định thiết lập rồi kiểm tra trên dữ liệu thu thập độc lập, có cách bố trí vật thể và phân bố hoạt động khác.
+4.6 Tổng kết chương
+TSSC đạt V-measure 0,71271 và cải thiện 0,09780 so với Gibbs LDA tái lập trong cùng giao thức. Khảo sát số đoạn hỗ trợ lựa chọn ba phần thời gian cho đầu ra phân cụm chính. TriG-LDA đạt V 0,70806, đồng thời cung cấp các phân phối chủ đề để phân tích từ vựng quan hệ. Đối chiếu với luận án Duckworth được đặt ở mốc vật thể học tự động 0,63, có nêu rõ khác biệt về số clip được chấp nhận.
+Chương 5 Kết luận
+5.1 Tổng kết
+Khóa luận nghiên cứu phân nhóm hành vi trong nhà từ quan sát người–vật thể, với bước học không sử dụng nhãn hành vi. Đóng góp chính là phương pháp phân cụm phổ ba phân đoạn thời gian TSSC: gán vị trí tương đối cho mỗi lần xuất hiện graphlet, biến đổi số đếm theo đoạn bằng TF-IDF và tìm phân hoạch trên đồ thị lân cận thích nghi cục bộ. Nhánh bổ sung TriG-LDA ghép số đếm toàn clip với ba đoạn và ước lượng phân phối chủ đề có điều chuẩn đồ thị. Hai đầu ra hỗ trợ tổ chức các đoạn quan sát thành nhóm và xem xét những mẫu quan hệ đặc trưng của từng nhóm.
+Trên 493 clip thuộc 11 lớp hành vi của bộ dữ liệu khu bếp Leeds, TSSC đạt V-measure 0,71271, ARI 0,51038 và AMI 0,69795. So với Gibbs LDA cơ sở tái lập trên cùng tập clip, V-measure tăng 0,09780 điểm. Ba đoạn đạt V cao nhất trong dải số đoạn từ 1 đến 8 đã khảo sát. TriG-LDA đạt V-measure 0,70806 và tính đầy đủ 0,75567, đồng thời cung cấp các phân phối Θ,Φ cho phân tích chủ đề. Ngữ cảnh vật thể trong thực nghiệm kế thừa các tâm cụm học tự động của dữ liệu nguồn, không dùng bộ vị trí SOMa chú giải thủ công. Mốc LDA 0,63 của nhánh vật thể tự động trong nghiên cứu Duckworth là tham chiếu tài liệu; so sánh trong cùng điều kiện được thực hiện với Gibbs LDA tái lập vì tập clip được chấm và quy tắc chấp nhận của tài liệu gốc khác thiết lập hiện tại.
+Các kết quả hỗ trợ việc bổ sung vị trí thời gian vào biểu diễn graphlet trong phạm vi tập quan sát đã xét. Phân cụm không cần nhãn hành vi trong bước học, nhưng ranh giới clip, số cụm K và thông tin vật thể vẫn là những điều kiện đầu vào. Dữ liệu hiện thuộc một không gian; các thao tác dùng chung vật thể có thể tạo biểu diễn gần nhau. Do đó, khả năng áp dụng sang những không gian và thói quen khác cần được kiểm chứng thêm, đồng thời ý nghĩa của cụm cần được đối chiếu với các quan sát đại diện.
+5.2 Định hướng phát triển
+Từ các kết quả đạt được, khóa luận xác định các hướng nghiên cứu mở rộng tiếp theo:
+• Kiểm chứng trên nhiều không gian và người sử dụng: Bổ sung các tập quan sát khác về bố trí phòng, thiết bị và cách thực hiện hành vi. Giữ riêng các môi trường dùng để chọn cấu hình và các môi trường đánh giá để xác định mức phụ thuộc của biểu diễn vào bối cảnh vật thể.
+• Điều chỉnh phân đoạn theo cấu trúc hoạt động: Đối chiếu ba đoạn cố định với cách chia theo điểm chuyển tiếp của quan hệ. Phép thử này giúp xác định khi nào vị trí tương đối đủ phân biệt và khi nào cần giữ chi tiết thứ tự trong từng clip.
+• Giảm phụ thuộc vào số cụm cho trước: Khảo sát các tiêu chí cấu trúc đồ thị và độ ổn định của phân hoạch để lựa chọn K mà không dựa vào số lớp tham chiếu. Kết quả cần được đánh giá đồng thời theo chất lượng phân cụm và khả năng giữ các nhóm hoạt động ít gặp.
+• Liên hệ chủ đề với quan sát để hỗ trợ diễn giải: Truy ngược các graphword có xác suất cao trong Φ về quan hệ người–vật thể và các clip đại diện. Bản mô tả nhóm cần được kiểm tra bằng quan sát thực tế trước khi sử dụng trong dịch vụ tổng hợp hoạt động.
+Tài liệu tham khảo
+[1] P. Duckworth, ‘Unsupervised Human Activity Analysis for Intelligent Mobile Robots,’ Ph.D. dissertation, University of Leeds, Leeds, U.K., 2017. https://etheses.whiterose.ac.uk/id/eprint/18850/
+[2] S.-L. Chua, L. K. Foo, H. W. Guesgen, and S. Marsland, ‘Incremental Learning of Human Activities in Smart Homes,’ Sensors, vol. 22, no. 21, art. 8458, 2022, doi: 10.3390/s22218458. https://doi.org/10.3390/s22218458
+[3] S. Sarfraz, N. Murray, V. Sharma, A. Diba, L. Van Gool, and R. Stiefelhagen, ‘Temporally-Weighted Hierarchical Clustering for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2021, pp. 11225–11234. https://openaccess.thecvf.com/content/CVPR2021/html/Sarfraz_Temporally-Weighted_Hierarchical_Clustering_for_Unsupervised_Action_Segmentation_CVPR_2021_paper.html
+[4] S. Kumar, S. Haresh, A. Ahmed, A. Konin, M. Z. Zia, and Q.-H. Tran, ‘Unsupervised Action Segmentation by Joint Representation Learning and Online Clustering,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2022, pp. 20174–20185. https://openaccess.thecvf.com/content/CVPR2022/html/Kumar_Unsupervised_Action_Segmentation_by_Joint_Representation_Learning_and_Online_Clustering_CVPR_2022_paper.html
+[5] M. Xu and S. Gould, ‘Temporally Consistent Unbalanced Optimal Transport for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2024, pp. 14618–14627. https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Temporally_Consistent_Unbalanced_Optimal_Transport_for_Unsupervised_Action_Segmentation_CVPR_2024_paper.html
+[6] E. Bueno-Benito and M. Dimiccoli, ‘CLOT: Closed Loop Optimal Transport for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Int. Conf. Computer Vision (ICCV), 2025, pp. 10719–10729. https://openaccess.thecvf.com/content/ICCV2025/html/Bueno-Benito_CLOT_Closed_Loop_Optimal_Transport_for_Unsupervised_Action_Segmentation_ICCV_2025_paper.html
+[7] L. Lin, J. Zhang, and J. Liu, ‘Actionlet-Dependent Contrastive Learning for Unsupervised Skeleton-Based Action Recognition,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2023, pp. 2363–2372. https://openaccess.thecvf.com/content/CVPR2023/html/Lin_Actionlet-Dependent_Contrastive_Learning_for_Unsupervised_Skeleton-Based_Action_Recognition_CVPR_2023_paper.html
+[8] D. M. Blei, A. Y. Ng, and M. I. Jordan, ‘Latent Dirichlet Allocation,’ Journal of Machine Learning Research, vol. 3, pp. 993–1022, 2003. https://jmlr.org/papers/v3/blei03a.html
+[9] I. Laptev, M. Marszałek, C. Schmid, and B. Rozenfeld, ‘Learning Realistic Human Actions from Movies,’ in Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR), 2008. https://www.di.ens.fr/~laptev/actions/
+[10] D. Cai, Q. Mei, J. Han, and C. Zhai, ‘Modeling Hidden Topics on Document Manifold,’ in Proc. 17th ACM Conf. Information and Knowledge Management (CIKM), 2008, pp. 911–920, doi: 10.1145/1458082.1458202. https://doi.org/10.1145/1458082.1458202
+[11] Q. Mei, D. Cai, D. Zhang, and C. Zhai, ‘Topic Modeling with Network Regularization,’ in Proc. 17th Int. Conf. World Wide Web (WWW), 2008, pp. 101–110, doi: 10.1145/1367497.1367512. https://doi.org/10.1145/1367497.1367512
+[12] L. Zelnik-Manor and P. Perona, “Self-Tuning Spectral Clustering,” Advances in Neural Information Processing Systems 17, NIPS 2004. https://proceedings.neurips.cc/paper_files/paper/2004/hash/40173ea48d9567f1f393b20c855bb40b-Abstract.html
+[13] U. von Luxburg, “A tutorial on spectral clustering,” Statistics and Computing, vol. 17, no. 4, pp. 395–416, 2007, doi: 10.1007/s11222-007-9033-z. https://doi.org/10.1007/s11222-007-9033-z
+[14] P. Duckworth, M. Alomari, and A. G. Cohn, ‘Mobile robot observing kitchen activities – University of Leeds,’ University of Leeds, dataset, 2016, doi: 10.5518/86. https://archive.researchdata.leeds.ac.uk/235/
+[15] A. Rosenberg and J. Hirschberg, ‘V-Measure: A Conditional Entropy-Based External Cluster Evaluation Measure,’ in Proc. EMNLP-CoNLL, 2007, pp. 410–420. https://aclanthology.org/D07-1043/
+[16] L. Hubert and P. Arabie, ‘Comparing Partitions,’ Journal of Classification, vol. 2, pp. 193–218, 1985, doi: 10.1007/BF01908075. https://doi.org/10.1007/BF01908075
+[17] N. X. Vinh, J. Epps, and J. Bailey, ‘Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance,’ Journal of Machine Learning Research, vol. 11, pp. 2837–2854, 2010. https://jmlr.org/papers/v11/vinh10a.html
+Phụ lục A Phân bố lớp hành vi tham chiếu
+Bảng A.1 mô tả phân bố của 11 lớp tham chiếu theo các ngày quan sát trong bộ dữ liệu Leeds Kitchen. Những nhãn này được sử dụng để đánh giá sự phù hợp của các cụm hành vi. Tên hoạt động được chuyển sang tiếng Việt để thuận tiện trình bày.
+Bảng A.1 Phân bố lớp hành vi tham chiếu theo ngày
+Hoạt động05/0406/0407/0408/0411/04TổngThao tác giao diện máy in011915035Dùng máy nước37130326Hâm thức ăn21070019Lấy bản in010410024Lấy túi trà131030935Dùng ấm nước3225001370Lấy khăn giấy1319001345Bỏ rác2223002065Lấy đồ từ tủ lạnh3520002681Rửa đồ2635002182Mở cửa đôi0506011Tổng1461753631105493
+Phụ lục B Kết quả thực nghiệm mở rộng
+B.1 Kết quả của các cấu hình chủ đề và đối chiếu bổ sung
+Bảng B.1 trình bày điểm V-measure trung bình và độ lệch chuẩn (SD) trên năm hạt giống 501–505 của toàn bộ các cấu hình được khảo sát trên 493 clip. “Ghép” là nối số đếm toàn clip với biểu diễn ba đoạn; “phổ” là khởi tạo từ phân hoạch TSSC.
+Bảng B.1 Điểm V-measure và độ lệch chuẩn của các cấu hình trên toàn tập
+Cấu hìnhV-measureĐộ lệch chuẩn (SD)Gibbs LDA cơ sở0,614910,00570Gibbs ba đoạn, ngẫu nhiên0,625090,01300Gibbs ba đoạn, phổ0,625530,00648Gibbs ghép, ngẫu nhiên0,638430,01702Gibbs ghép, phổ0,646490,01052MAP toàn clip, ngẫu nhiên0,611980,02075MAP ba đoạn, ngẫu nhiên0,628990,00772MAP ba đoạn, phổ0,654250,00000MAP ghép, ngẫu nhiên, ρ = 00,621800,01036MAP ghép, ngẫu nhiên, ρ = 10,702820,01549TriG-LDA, ρ = 00,659200,00000TriG-LDA, ρ = 0,10,669400,00000TriG-LDA, ρ = 10,708060,00000TriG-LDA, ρ = 100,625040,00000MAP ghép phần giao, phổ, ρ = 00,654220,00000MAP ghép phần giao, phổ, ρ = 10,698560,00000MAP ghép độ dài, phổ, ρ = 00,631280,00000MAP ghép độ dài, phổ, ρ = 10,698020,00000MAP ghép căn độ dài, phổ, ρ = 10,695510,00000MAP phần giao hoán đổi, phổ, ρ = 10,702040,00000MAP độ dài hoán đổi, phổ, ρ = 10,697390,00000TSSC (Spectral ba đoạn)0,712710,00000
+Biến thể phần giao phân bổ một lần xuất hiện theo tỷ lệ giao với từng đoạn. Biến thể độ dài sử dụng độ dài khoảng bao của các quan hệ cấu thành graphlet; biến thể căn độ dài giảm ảnh hưởng tương đối của những khoảng dài. Các trọng số độ dài được chuẩn hóa theo clip sau lọc từ để giữ tổng khối lượng biểu diễn ghép bằng hai lần số đếm toàn clip. Biến thể hoán đổi xáo trộn khoảng giữa những lần xuất hiện trong cùng clip ở nhánh chủ đề; nhánh đồ thị giữ biểu diễn ba đoạn ban đầu.
+B.2 Trạng thái dừng và kiểm tra hội tụ của TriG-LDA
+Bảng B.2 tổng kết trạng thái dừng của mô hình TriG-LDA trên toàn bộ 493 clip qua năm hạt giống ngẫu nhiên. Một lần huấn luyện được xem là đạt tiêu chí dừng định lượng khi biến thiên tương đối của mục tiêu MAP nhỏ hơn 10⁻⁷ và biến thiên lớn nhất của ma trận Θ nhỏ hơn 10⁻⁴ trong ba vòng liên tiếp.
+Bảng B.2 Trạng thái hội tụ của TriG-LDA trên toàn tập dữ liệu
+Tập thực nghiệmSố lần đạt tiêu chí dừngSố vòng lặp thực hiệnToàn tập (493 clip)5/5580
+Cả năm lần huấn luyện trên toàn tập 493 clip đều đạt hai tiêu chí dừng định lượng ở vòng lặp 580, trước giới hạn 600 vòng. Các tiêu chí này mô tả trạng thái dừng của mục tiêu và tham số; chất lượng phân nhóm được đánh giá riêng bằng các chỉ số ở Chương 4.
