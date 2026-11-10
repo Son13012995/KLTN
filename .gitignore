@@ -39,6 +39,11 @@ duckworth_reproduction/raw/text/*/skeleton/
 **/_work/render_*/
 **/_work/smoke_render/
 **/_work/temp/
+**/lo-v6/
+**/lo-deck-*/
+.~lock.*
+**/.~lock.*
+~$*
 .chart-data-*/
 **/.chart-data-*/
 .report_validation_*/
@@ -48,9 +53,21 @@ _tmp_docx_render/
 part1/*.pdf
 part2/*.pdf
 Part 3/*.pdf
+Part 3/*.pptx
 
 # 7. Dau vet AI & cong cu tro ly (tranh gay nghi ngo hoc thuat)
 GEMINI.md
+**/gemini.md
+CLAUDE.md
+AGENTS.md
+Skills_Aca.md
 .agents/
 **/.openai/
 **/report-app/src/components/icons/dashboard-icon-chatgpt.tsx
+
+# 8. Cau hinh bien moi truong cuc bo (giu lai .env_example tren Git)
+.env
+.env.local
+.env.*.local
+!.env_example
+!.env.example
