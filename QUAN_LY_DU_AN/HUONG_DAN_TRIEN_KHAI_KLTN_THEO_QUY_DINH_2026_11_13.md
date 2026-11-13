@@ -1,5 +1,7 @@
 # Hướng dẫn triển khai KLTN từ hiện trạng đến hồ sơ nộp và bảo vệ
 
+**Cập nhật triển khai:** các việc đã làm và điểm còn vướng được ghi tại [trạng thái hiện hành](../docs/KE_HOACH_NOP_KLTN.md). Các nhận xét hiện trạng bên dưới ghi nhận trước khi triển khai.
+
 **Đề tài:** Nghiên cứu kỹ thuật tự học không giám sát để phân tích hành vi con người
 **Ngày rà soát:** 13/11/2026
 **Thư mục làm việc:** `C:\KLTN\KLTN`

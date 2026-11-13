@@ -1,0 +1,55 @@
+{
+  "started_local": "2026-11-13T20:38:05.415219",
+  "mode": "replay",
+  "arguments": {
+    "section": "quick",
+    "check": true,
+    "fresh": false,
+    "family": "topic",
+    "profiles": "map_joint_spectral_r1",
+    "split": "full",
+    "seeds": "501",
+    "query_day": "2016-04-08",
+    "bootstrap": false,
+    "bootstrap_cohort": "initial",
+    "bootstrap_repetitions": 5000
+  },
+  "output": "C:\\KLTN\\KLTN_KIEM_THU_SACH_20261113\\thesis_protocol\\results\\replay_20261113_203805_414218",
+  "historical_outputs_overwritten": false,
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "numba": "0.68.0",
+      "lda": "3.0.2",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0",
+      "llvmlite": "0.50.0",
+      "cloudpickle": "3.1.2",
+      "narwhals": "2.26.0",
+      "igraph": "0.11.9",
+      "texttable": "1.7.0",
+      "PyYAML": "6.0.3"
+    },
+    "missing": [],
+    "version_differences": [],
+    "historical_python": "3.12.14",
+    "expected_python_minor": "3.12",
+    "independent_venv_exists": false
+  },
+  "status": "failed",
+  "error": "ValueError: Tệp nguồn khác bản đã khóa: C:\\KLTN\\KLTN_KIEM_THU_SACH_20261113\\graph_topic_duration_study\\gt_common.py. Không ghi đè registration để bỏ qua kiểm tra.",
+  "sections": [],
+  "sources": {
+    "CHAY_THUC_NGHIEM.py": "88539d71f27b50b36acd7333274ed65d2830b6e0f94fb8d5e51d976ec87bd16e",
+    "thesis_protocol\\runner.py": "1f51ecd52b189c16dcf5351675e130b12cd380dbfaeb9230449629c19673366c",
+    "thesis_protocol\\requirements.txt": "871551bcca209f23ce90eca74b6103687d7567f681a617ab5032242545d72c0d",
+    "thesis_protocol\\__init__.py": "7cebe76bc2327f13fe1417379df19ec416945a41b22a5ae2dccb7203fb562e3f"
+  },
+  "loaded_module_paths": {},
+  "seconds": 0.9012412000001859
+}

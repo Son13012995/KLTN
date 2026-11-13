@@ -22,3 +22,7 @@ Các kiểm tra học mới dùng đặc trưng đã chuẩn bị. Một seed đ
 ## Điều kiện tái lập từ Git
 
 Manifest có 104 artifact ngoài Git. Đã chuẩn bị gói cục bộ theo `LOCAL_ARTIFACT_BUNDLE.json`; chưa có URL phân phối công khai được xác nhận. Kiểm tra clone và môi trường mới được ghi bổ sung bằng chứng riêng khi hoàn tất, không suy ra từ máy đã có môi trường.
+
+## Clone độc lập và môi trường mới
+
+Đã clone commit `207b3c6d` sang `C:/KLTN/KLTN_KIEM_THU_SACH_20261113`, áp dụng bản sửa `.gitattributes`, nạp 104 artifact từ gói cục bộ và cài mới 13 dependency vào `C:/KLTN/.venv-delivery-clean-20261113`. `pip check` qua. Lượt đầu ghi nhận lỗi hash do Git đổi xuống dòng; không sửa hash đăng ký. Sau cấu hình EOL và tái checkout, 375 lượt hash qua, `check` qua, replay 600 dòng qua và fit mới TriG-LDA đạt V=0,7080577147, hội tụ 580 vòng. Manifest và CSV lưu trong `evidence/clean_clone/`. Đây là clone từ Git cục bộ với dữ liệu bổ sung cục bộ, chưa phải kiểm tra người khác tải artifact từ Internet.

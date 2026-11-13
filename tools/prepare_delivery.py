@@ -94,6 +94,7 @@ def main():
     for i in range(1,6):
         source=BASE/f'chuong{i}.md'; text=source.read_text(encoding='utf-8-sig')
         text=re.sub(r'^(#{1,6})\s+(?:Chương\s+\d+\s+|\d+(?:\.\d+)*\s+)',r'\1 ',text,flags=re.M)
+        text='\n'.join(line.rstrip() for line in text.splitlines())+'\n'
         used.update(re.findall(r'@([A-Za-z0-9_-]+)',text))
         # Convert existing figure markers to actual assets, retaining original captions.
         def figure(match):
@@ -107,7 +108,7 @@ def main():
         md=ROOT/'report/content/markdown'/source.name;md.parent.mkdir(parents=True,exist_ok=True);md.write_text(text,encoding='utf-8')
         target=ROOT/'report/content/chapters'/f'chuong{i}.tex';target.parent.mkdir(parents=True,exist_ok=True)
         subprocess.run([args.pandoc,str(md),'-f','markdown+tex_math_dollars','-t','latex',
-                        '--natbib','--listings','--top-level-division=chapter','-o',str(target)],check=True)
+                        '--natbib','--syntax-highlighting=idiomatic','--top-level-division=chapter','-o',str(target)],check=True)
         converted.append(target.name)
         provenance.append(dict(source=str(source.relative_to(ROOT)),sha256=digest(source),output=str(target.relative_to(ROOT))))
     write('report/content/conversion_manifest.json',json.dumps(dict(chapters=provenance,

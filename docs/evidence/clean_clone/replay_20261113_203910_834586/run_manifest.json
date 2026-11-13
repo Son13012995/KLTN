@@ -1,0 +1,74 @@
+{
+  "started_local": "2026-11-13T20:39:10.834586",
+  "mode": "replay",
+  "arguments": {
+    "section": "quick",
+    "check": true,
+    "fresh": false,
+    "family": "topic",
+    "profiles": "map_joint_spectral_r1",
+    "split": "full",
+    "seeds": "501",
+    "query_day": "2016-04-08",
+    "bootstrap": false,
+    "bootstrap_cohort": "initial",
+    "bootstrap_repetitions": 5000
+  },
+  "output": "C:\\KLTN\\KLTN_KIEM_THU_SACH_20261113\\thesis_protocol\\results\\replay_20261113_203910_834586",
+  "historical_outputs_overwritten": false,
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "numba": "0.68.0",
+      "lda": "3.0.2",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0",
+      "llvmlite": "0.50.0",
+      "cloudpickle": "3.1.2",
+      "narwhals": "2.26.0",
+      "igraph": "0.11.9",
+      "texttable": "1.7.0",
+      "PyYAML": "6.0.3"
+    },
+    "missing": [],
+    "version_differences": [],
+    "historical_python": "3.12.14",
+    "expected_python_minor": "3.12",
+    "independent_venv_exists": false
+  },
+  "status": "passed",
+  "new_benchmark_fits": 0,
+  "optimized_historical_checkpoints": 0,
+  "sections": [
+    {
+      "section": "integrity",
+      "deep": false,
+      "checked_registration_prepared_cache_groups": 11,
+      "status": "passed"
+    }
+  ],
+  "sources": {
+    "CHAY_THUC_NGHIEM.py": "2f3d3b3ecb07a89837a14537c194b34bce921da39f9eb5adf8939579db03a96a",
+    "thesis_protocol\\runner.py": "1e880fc62de9313befccf6a583e0d1fd8bb512bef9f228c649584135f0bebaf1",
+    "thesis_protocol\\requirements.txt": "392397b5e91212a94b13ee01eaefdd08f52c82a3a391afda4434339f363eac83",
+    "thesis_protocol\\__init__.py": "a412f8579b9f147b9afb6f25fe32bda8c9a922d559a25033be15ce01b9780368",
+    "graph_topic_duration_study\\gt_common.py": "a885d055beca2fa9e88bb438275918e022ab835f1e4d728be22e9cf4bde189ec",
+    "graph_topic_duration_study\\gt_core.py": "a5205dad9608e3689f780bb4433c36b8c31ba38047da64fbe27c95ff2161f816",
+    "graph_topic_duration_study\\gt_run.py": "79370c2605df604a475506de90e3f4989ad163ad40f1caf0067244dd57775c3e",
+    "graph_topic_duration_study\\gt_prepare.py": "1b4087fc5a68bfe347ee3def992e35a094e56c9a14066842f1c1db18067312e5",
+    "final_temporal_study\\core.py": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+    "final_temporal_study\\common.py": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+    "final_temporal_study\\outputs\\v1\\prepared.joblib": "80654eebef582fc7335db4289cf9a2ae6a52b139da7f4b2ebc5deff9ec3a2afc",
+    "final_temporal_study\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "duckworth_reproduction\\temporal\\encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3",
+    "v7_pre2018_validation\\pipeline.py": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93",
+    "graph_topic_duration_study\\outputs\\v1\\prepared.joblib": "30733069cb538c90b8f621268ff8e96bd21847a5878d38783496960ac293d397"
+  },
+  "loaded_module_paths": {},
+  "seconds": 0.9829435000001467
+}

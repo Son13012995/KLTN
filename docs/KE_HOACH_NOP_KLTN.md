@@ -11,7 +11,7 @@
 | Kiểm thử lõi | Đã qua | 9/9; log trong `evidence/replay_20261113_202230_817479/` |
 | Học mới đại diện | Đã qua | 3 đối chứng + 1 TriG-LDA, toàn tập seed 501 |
 | Tái lập dữ liệu | Đã kiểm kê | 375 tệp dùng trong các lượt đã chạy, 104 tệp chưa track; chưa có nơi phân phối ngoài máy được xác nhận |
-| Clone sạch, cài môi trường mới | Chờ dữ liệu/phân phối | Không coi kết quả trên môi trường hiện có là kiểm tra cài mới |
+| Clone độc lập, môi trường mới | Đã qua với artifact cục bộ | Clone từ Git cục bộ + venv mới; kiểm tra hash, scores và fit TriG-LDA qua; xem `evidence/clean_clone/` |
 | LaTeX | Đã chuyển 5 chương thành fragment | `report/content/`; đủ 19 khóa BibTeX được dùng; chưa compile/QA PDF |
 | Template | Đã đọc trên trình duyệt, chưa tải được source | Đúng link người dùng; download treo, HTTP 403 ở URL ZIP; cần ZIP nguồn gốc |
 | Đóng góp cá nhân | Có bảng để đối chiếu | Sinh viên xác nhận lịch sử làm thực tế; không suy ra quyền tác giả từ sự hiện diện của code |
@@ -27,3 +27,7 @@
 5. Chạy DoiT theo quy trình Khoa và hoàn tất hồ sơ theo lịch chính thức.
 
 Không thay đổi ngày commit để đáp ứng yêu cầu thời gian. Thứ tự ngày của hai commit đầu vẫn cần giải thích bằng bằng chứng thật.
+
+## Kết quả kiểm tra bổ sung
+
+Clone trên Windows ban đầu có 61 lượt kiểm hash lỗi do 60 tệp khác kiểu xuống dòng (requirements xuất hiện hai lần trong manifest). Đã bổ sung `.gitattributes` giữ đúng byte gốc theo từng tệp; không sửa thuật toán hoặc registration. Sau tái checkout, 375 lượt kiểm hash đều qua. Môi trường mới cài từ requirements, không dùng lại venv cũ. Replay và fit mới TriG-LDA toàn tập qua; việc phân phối artifact cho người chấm vẫn cần chốt.

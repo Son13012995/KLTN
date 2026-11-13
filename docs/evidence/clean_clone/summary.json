@@ -1,0 +1,35 @@
+{
+  "source_commit": "207b3c6d",
+  "patch": "byte-preserving .gitattributes",
+  "artifact_bundle": "KLTN_ARTIFACTS_2026_11_13.zip",
+  "runs": [
+    {
+      "run": "replay_20261113_203805_414218",
+      "status": "failed",
+      "interpreter": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+      "new_fits": null,
+      "seconds": 0.9012412000001859
+    },
+    {
+      "run": "replay_20261113_203910_834586",
+      "status": "passed",
+      "interpreter": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+      "new_fits": 0,
+      "seconds": 0.9829435000001467
+    },
+    {
+      "run": "replay_20261113_203912_460651",
+      "status": "passed",
+      "interpreter": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+      "new_fits": 0,
+      "seconds": 61.0170334000004
+    },
+    {
+      "run": "fresh_20261113_204014_324389",
+      "status": "passed",
+      "interpreter": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+      "new_fits": 1,
+      "seconds": 29.466115700000046
+    }
+  ]
+}
