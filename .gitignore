@@ -55,7 +55,7 @@ part2/*.pdf
 Part 3/*.pdf
 Part 3/*.pptx
 
-# 7. Dau vet AI & cong cu tro ly (tranh gay nghi ngo hoc thuat)
+# 7. Cau hinh cong cu cuc bo; khai bao AI duoc luu rieng trong docs/
 GEMINI.md
 **/gemini.md
 CLAUDE.md
@@ -71,3 +71,13 @@ Skills_Aca.md
 .env.*.local
 !.env_example
 !.env.example
+
+# Local reading copies; verify redistribution rights before publishing
+/references/*.pdf
+# LaTeX build outputs (retain submitted PDF deliberately)
+/report/**/*.aux
+/report/**/*.log
+/report/**/*.out
+/report/**/*.toc
+/report/**/*.fls
+/report/**/*.fdb_latexmk

@@ -1,0 +1,114 @@
+{
+  "leeds2016": {
+    "text": "P. Duckworth, M. Alomari, and A. G. Cohn, ‘Mobile robot observing kitchen activities – University of Leeds,’ University of Leeds, dataset, 2016, doi: 10.5518/86.",
+    "url": "https://archive.researchdata.leeds.ac.uk/235/",
+    "pages": "Hồ sơ dữ liệu và readme; không dùng số mẫu mô tả nguồn để thay cohort 493 clip của dự án.",
+    "verified": "Tên tác giả, năm, DOI được xác nhận ở hồ sơ Research Data Leeds; hồ sơ cập nhật segmented data và vị trí vật thể năm 2017."
+  },
+  "duckworth2017": {
+    "text": "P. Duckworth, ‘Unsupervised Human Activity Analysis for Intelligent Mobile Robots,’ Ph.D. dissertation, University of Leeds, Leeds, U.K., 2017.",
+    "url": "https://etheses.whiterose.ac.uk/id/eprint/18850/",
+    "pages": "Luận án nguồn và phần biểu diễn quan hệ định tính, graphlet, mô hình chủ đề; nhánh được sử dụng đối chiếu thêm mã nguồn dự án.",
+    "verified": "Kho luận án chính thức xác nhận tác giả, tên, năm và trường. Không gán toàn bộ chức năng học online trong luận án nguồn cho TriG-LDA."
+  },
+  "twfinch2021": {
+    "text": "S. Sarfraz, N. Murray, V. Sharma, A. Diba, L. Van Gool, and R. Stiefelhagen, ‘Temporally-Weighted Hierarchical Clustering for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2021, pp. 11225–11234.",
+    "url": "https://openaccess.thecvf.com/content/CVPR2021/html/Sarfraz_Temporally-Weighted_Hierarchical_Clustering_for_Unsupervised_Action_Segmentation_CVPR_2021_paper.html",
+    "pages": "Mục phương pháp về 1-nearest-neighbor graph và temporal weighting; bản tác giả arXiv:2103.11264.",
+    "verified": "CVF xác nhận metadata và trang; bản tác giả xác nhận phân đoạn không cần huấn luyện bộ phân đoạn, nhận đặc trưng frame."
+  },
+  "kumar2022": {
+    "text": "S. Kumar, S. Haresh, A. Ahmed, A. Konin, M. Z. Zia, and Q.-H. Tran, ‘Unsupervised Action Segmentation by Joint Representation Learning and Online Clustering,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2022, pp. 20174–20185.",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Kumar_Unsupervised_Action_Segmentation_by_Joint_Representation_Learning_and_Online_Clustering_CVPR_2022_paper.html",
+    "pages": "Abstract và mục phương pháp temporal optimal transport; bản tác giả arXiv:2105.13353.",
+    "verified": "Năm hội nghị là 2022 dù preprint đầu 2021. Online chỉ xử lý mini-batch, không phải chứng cứ suy luận nhân quả."
+  },
+  "chua2022": {
+    "text": "S.-L. Chua, L. K. Foo, H. W. Guesgen, and S. Marsland, ‘Incremental Learning of Human Activities in Smart Homes,’ Sensors, vol. 22, no. 21, art. 8458, 2022, doi: 10.3390/s22218458.",
+    "url": "https://doi.org/10.3390/s22218458",
+    "pages": "Mục 5 Data Source và 6 Experiments and Evaluation Method xác nhận Aruba, MIT PlaceLab, van Kasteren; các dự đoán time→location, location→activity, (time,location)→activity; train/validation/test.",
+    "verified": "PDF nhà xuất bản, mục lục Sensors và toàn văn PMC9656698 xác nhận metadata và thiết lập. Khảo sát tách cơ chế cập nhật với việc giữ tham số cố định ở TriG-LDA."
+  },
+  "actclr2023": {
+    "text": "L. Lin, J. Zhang, and J. Liu, ‘Actionlet-Dependent Contrastive Learning for Unsupervised Skeleton-Based Action Recognition,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2023, pp. 2363–2372.",
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Lin_Actionlet-Dependent_Contrastive_Learning_for_Unsupervised_Skeleton-Based_Action_Recognition_CVPR_2023_paper.html",
+    "pages": "Mục 3.1–3.2 về actionlet và transformation; mục 4.2 về linear evaluation với encoder cố định; bản tác giả arXiv:2303.10904v2.",
+    "verified": "CVF xác nhận metadata; toàn văn tác giả xác nhận actionlet, augmentation và đánh giá tuyến tính."
+  },
+  "asot2024": {
+    "text": "M. Xu and S. Gould, ‘Temporally Consistent Unbalanced Optimal Transport for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2024, pp. 14618–14627.",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Temporally_Consistent_Unbalanced_Optimal_Transport_for_Unsupervised_Action_Segmentation_CVPR_2024_paper.html",
+    "pages": "Mục 3.4, 4.1–4.4 và 5; bản tác giả arXiv:2404.01518v1.",
+    "verified": "Fused unbalanced Gromov–Wasserstein, temporal consistency, pseudo-label self-training. Không yêu cầu thứ tự hành vi biết trước không có nghĩa bỏ toàn bộ temporal prior."
+  },
+  "clot2025": {
+    "text": "E. Bueno-Benito and M. Dimiccoli, ‘CLOT: Closed Loop Optimal Transport for Unsupervised Action Segmentation,’ in Proc. IEEE/CVF Int. Conf. Computer Vision (ICCV), 2025, pp. 10719–10729.",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Bueno-Benito_CLOT_Closed_Loop_Optimal_Transport_for_Unsupervised_Action_Segmentation_ICCV_2025_paper.html",
+    "pages": "Hình 1 và mô tả phương pháp encoder-decoder, frame/segment embeddings, cross-attention; bản tác giả arXiv:2507.03539v2.",
+    "verified": "Bài ICCV chính thức, không phải chỉ preprint; ba bài toán OT trong vòng frame–segment."
+  },
+  "blei2003": {
+    "text": "D. M. Blei, A. Y. Ng, and M. I. Jordan, ‘Latent Dirichlet Allocation,’ Journal of Machine Learning Research, vol. 3, pp. 993–1022, 2003.",
+    "url": "https://jmlr.org/papers/v3/blei03a.html",
+    "pages": "Mô hình LDA với các phân phối chủ đề và prior Dirichlet; không phải nguồn cho bộ giải MAP có đồ thị của dự án.",
+    "verified": "JMLR xác nhận tác giả, tên, tập, trang và năm."
+  },
+  "cai2008": {
+    "text": "D. Cai, Q. Mei, J. Han, and C. Zhai, ‘Modeling Hidden Topics on Document Manifold,’ in Proc. 17th ACM Conf. Information and Knowledge Management (CIKM), 2008, pp. 911–920, doi: 10.1145/1458082.1458202.",
+    "url": "https://doi.org/10.1145/1458082.1458202",
+    "pages": "Mô hình LapPLSI và điều chuẩn manifold; tên thuật toán không phải LapLDA.",
+    "verified": "Bản bài báo trên trang Q. Mei xác nhận LapPLSI và bốn tác giả Cai, Mei, Han, Zhai; hồ sơ Illinois Experts và kỷ yếu ACM SIGMOD xác nhận CIKM 2008, trang 911–920, DOI. Không nhầm với technical report tháng 1 có danh sách tác giả khác."
+  },
+  "mei2008": {
+    "text": "Q. Mei, D. Cai, D. Zhang, and C. Zhai, ‘Topic Modeling with Network Regularization,’ in Proc. 17th Int. Conf. World Wide Web (WWW), 2008, pp. 101–110, doi: 10.1145/1367497.1367512.",
+    "url": "https://doi.org/10.1145/1367497.1367512",
+    "pages": "Mục 3.2 và các phương trình (3)–(5) của PDF tác giả; mô hình minh họa NetPLSA.",
+    "verified": "PDF tác giả University of Michigan và hồ sơ Illinois Experts xác nhận metadata cùng harmonic regularizer."
+  },
+  "laptev2008": {
+    "text": "I. Laptev, M. Marszałek, C. Schmid, and B. Rozenfeld, ‘Learning Realistic Human Actions from Movies,’ in Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR), 2008.",
+    "url": "https://www.di.ens.fr/~laptev/actions/",
+    "pages": "Phần Video representation trên trang tác giả; histogram visual words theo các ô không gian–thời gian.",
+    "verified": "Trang tác giả xác nhận bốn tác giả, CVPR 2008 và biểu diễn temporal bins. Không suy từ nguồn này rằng ba đoạn tối ưu trên Leeds."
+  },
+  "ye2009": {
+    "text": "Y. Ye, Y. Zheng, Y. Chen, J. Feng, and X. Xie, ‘Mining Individual Life Pattern Based on Location History,’ in Proc. Int. Conf. Mobile Data Management (MDM), 2009.",
+    "url": "https://www.microsoft.com/en-us/research/publication/mining-individual-life-pattern-based-on-location-history/",
+    "pages": "Trang 1 PDF được cung cấp trong part2 và hồ sơ Microsoft Research; LP-Mine dùng raw individual GPS data.",
+    "verified": "Danh sách đủ năm tác giả được đọc từ PDF gốc, không suy từ danh sách hai nhân sự Microsoft trên trang giới thiệu. Không tự điền số trang kỷ yếu."
+  },
+  "rashidi2007": {
+    "text": "P. Rashidi, ‘Smart Home Adaptation Based on Explicit and Implicit User Feedback,’ M.S. thesis, Washington State University, Pullman, WA, USA, Dec. 2007.",
+    "url": "https://hdl.handle.net/2376/102995",
+    "pages": "Trang bìa và abstract trang iv của PDF gốc p_rashidi_120707.pdf; FPAM, HAM, AAM và phản hồi người dùng.",
+    "verified": "PDF được cung cấp và kho WSU xác nhận luận văn M.S., tên tác giả, tên tài liệu và năm."
+  },
+  "vmeasure2007": {
+    "text": "A. Rosenberg and J. Hirschberg, ‘V-Measure: A Conditional Entropy-Based External Cluster Evaluation Measure,’ in Proc. EMNLP-CoNLL, 2007, pp. 410–420.",
+    "url": "https://aclanthology.org/D07-1043/",
+    "pages": "Định nghĩa homogeneity, completeness và trung bình điều hòa V-measure.",
+    "verified": "ACL Anthology xác nhận tác giả, năm, tên và trang. V là thước đo phân cụm ngoài, không phải accuracy."
+  },
+  "ari1985": {
+    "text": "L. Hubert and P. Arabie, ‘Comparing Partitions,’ Journal of Classification, vol. 2, pp. 193–218, 1985, doi: 10.1007/BF01908075.",
+    "url": "https://doi.org/10.1007/BF01908075",
+    "pages": "Nguồn nền tảng hiệu chỉnh chỉ số so sánh phân hoạch theo mức ngẫu nhiên; metadata từ nhà xuất bản.",
+    "verified": "Springer xác nhận tác giả, tên, tập, trang, năm, DOI."
+  },
+  "ami2010": {
+    "text": "N. X. Vinh, J. Epps, and J. Bailey, ‘Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance,’ Journal of Machine Learning Research, vol. 11, pp. 2837–2854, 2010.",
+    "url": "https://jmlr.org/papers/v11/vinh10a.html",
+    "pages": "Các thước đo thông tin, chuẩn hóa và hiệu chỉnh kỳ vọng ngẫu nhiên khi so sánh phân cụm.",
+    "verified": "JMLR xác nhận metadata. Biến thể AMI trong thực nghiệm cần theo hàm sklearn được dùng, không chỉ theo tên chung."
+  },
+  "luxburg2007": {
+    "text": "U. von Luxburg, “A tutorial on spectral clustering,” Statistics and Computing, vol. 17, no. 4, pp. 395–416, 2007, doi: 10.1007/s11222-007-9033-z.",
+    "url": "https://doi.org/10.1007/s11222-007-9033-z",
+    "verification": "Author institution publication record https://is.mpg.de/de/publications/4488 and original paper verified 2026-10-28."
+  },
+  "zelnik2004": {
+    "text": "L. Zelnik-Manor and P. Perona, “Self-Tuning Spectral Clustering,” Advances in Neural Information Processing Systems 17, NIPS 2004.",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2004/hash/40173ea48d9567f1f393b20c855bb40b-Abstract.html",
+    "verification": "Official NeurIPS proceedings record and original paper verified 2026-10-28."
+  }
+}

@@ -1,0 +1,14 @@
+test_deterministic_reuse_requires_same_partition (__main__.CoreTests.test_deterministic_reuse_requires_same_partition) ... ok
+test_duration_encoder_train_mask_and_mass (__main__.CoreTests.test_duration_encoder_train_mask_and_mass) ... ok
+test_duration_is_different_from_unit_overlap (__main__.CoreTests.test_duration_is_different_from_unit_overlap) ... ok
+test_gibbs_initial_integer_margins (__main__.CoreTests.test_gibbs_initial_integer_margins) ... ok
+test_graph_gem_objective_and_probabilities (__main__.CoreTests.test_graph_gem_objective_and_probabilities) ... ok
+test_inclusive_overlap_and_mass (__main__.CoreTests.test_inclusive_overlap_and_mass) ... ok
+test_no_graph_closed_form (__main__.CoreTests.test_no_graph_closed_form) ... ok
+test_quadratic_simplex_solver (__main__.CoreTests.test_quadratic_simplex_solver) ... ok
+test_query_batch_independence (__main__.CoreTests.test_query_batch_independence) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.217s
+
+OK
