@@ -109,7 +109,7 @@ Lệnh report từ chối ghi đè tệp đã có và không xuất cột tách 
 .\.venv-thesis\Scripts\python.exe CHAY_THUC_NGHIEM.py --section all
 ```
 
-`--section all` đối chiếu các phần lịch sử, có cả nhánh tách ngày/nested, **không học lại benchmark**. Dùng `--fresh` để học mới; xem [protocol đầy đủ](PROTOCOL_THUC_NGHIEM.md). Fit mới ở các lệnh trên khởi tạo/học lại mô hình từ đặc trưng đã chuẩn bị.
+`--section all` đối chiếu các phần lịch sử, có cả nhánh tách ngày/nested, **không học lại benchmark**. Dùng `--fresh` để học mới; xem `python CHAY_THUC_NGHIEM.py --help`. Fit mới ở các lệnh trên khởi tạo/học lại mô hình từ đặc trưng đã chuẩn bị.
 ## 4. Kết quả đã xác minh
 
 Toàn tập 493 clip, nhóm initial seed 501–505, chấm lại từ dự đoán lưu ngày 13/11/2026:
@@ -138,13 +138,11 @@ V-measure là độ đo phân cụm, không phải accuracy. Mốc Duckworth kho
 
 Biến đổi TF trong đường thực thi dùng `log1p(count)` = `ln(1+count)`, không phải `1+ln(count)`. Khởi tạo Theta dùng nền `(1-mass)/K` rồi cộng `mass` vào cụm được chọn; với `mass=0.9`, K=11, giá trị tương ứng khoảng 0,90909 và 0,00909.
 
-## 6. Kiểm thử, đóng góp và liêm chính
+## 6. Bằng chứng kiểm thử
 
-- [Hướng dẫn triển khai chi tiết](archive/project-notes/2026-11-02/HUONG_DAN_TRIEN_KHAI_KLTN_THEO_QUY_DINH_2026_11_13.md).
 
 
 Kiểm tra ngày 13/11/2026: clone độc lập từ Git cục bộ, bổ sung gói artifact và cài môi trường Python mới đã chạy qua hash, replay điểm và fit mới TriG-LDA. Xem [bằng chứng clone](docs/evidence/clean_clone/summary.json).
-> Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Xem `docs/RA_SOAT_QUY_DINH_KLTN_2026_11_14.md` (tính từ gốc repository). Hồ sơ chưa được xác nhận đủ điều kiện nộp.
 
 Bổ sung ngày 15/11: bộ cài qua 7 kiểm thử, CLI qua 4 kiểm thử; cài 140 mô hình vào thư mục độc lập, kiểm 375 hash, check/scores và query qua. [Biên bản](docs/evidence/artifact_delivery/RESULT.json).
 ## Gói mô hình bàn giao
