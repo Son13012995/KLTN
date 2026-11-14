@@ -19,8 +19,8 @@ def main():
     args = parser.parse_args()
     destination = ROOT / "_audit" / args.phase
     destination.mkdir(parents=True, exist_ok=True)
-    duck = ROOT / "research/2026-09-07_duckworth-reproduction"
-    lp = ROOT / "research/2026-09-18_lp-mine-reproduction"
+    duck = ROOT / "research/duckworth-reproduction"
+    lp = ROOT / "research/lp-mine-reproduction"
     python = duck / ".venv" / "Scripts" / "python.exe"
     background = duck / ".venv-background" / "Scripts" / "python.exe"
     if args.group == "duckworth":

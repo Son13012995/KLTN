@@ -11,7 +11,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak,KeepTogether
 
 ROOT=Path(__file__).resolve().parents[1]
-STUDY=ROOT/'research/2026-10-25_leeds-representation'
+STUDY=ROOT/'research/leeds-representation'
 OUT=ROOT/'archive/progress-reports'
 S=json.loads((STUDY/'outputs/benchmark_v1/summary.json').read_text(encoding='utf-8'))
 V=json.loads((STUDY/'outputs/benchmark_v1/verification.json').read_text())
@@ -19,7 +19,7 @@ R=json.loads((STUDY/'outputs/benchmark_v1/results.json').read_text())
 B=json.loads((STUDY/'outputs/original_rebuild/audit.json').read_text())
 N=json.loads((STUDY/'outputs/remote_source_check.json').read_text())
 OLD=json.loads((ROOT/'_audit/research_20261011/fresh_replay/results.json').read_text())
-V7=json.loads((ROOT/'research/2026-09-07_duckworth-reproduction/outputs/graphlet_manifold_confirmation_v7/results.json').read_text())
+V7=json.loads((ROOT/'research/duckworth-reproduction/outputs/graphlet_manifold_confirmation_v7/results.json').read_text())
 assert V['all_125_run_metrics_independently_recomputed'] and B['all_counts_exact'] and len(N['checks'])==15
 def f(x,d=5):return f'{x:.{d}f}'.replace('.',',')
 def ms(x,d=5):return f(x['mean'],d)+' ± '+f(x['sd'],d)
@@ -56,7 +56,7 @@ table(a,['Điều kiện','Số clip chấm','V-measure','H / C'],[
  ['Cùng LDA nhưng chấm tất cả','493',f(OLD['baseline_all_493']['v_measure']),'0,60954 / 0,62589'],
  ['V7 chạy lại','493',f(OLD['improved_all_493']['v_measure']),'0,71725 / 0,67965']],[.44,.14,.17,.25])
 p(a,'Nguồn: luận văn Duckworth, trang PDF 155 / trang in 131, Hình 6.13a [S2]. Ngưỡng topic > 0,3 giải thích việc chỉ chấm một phần clip. Không trừ 0,69794 của 493 clip cho 0,63 của 487 clip để trình bày như một so sánh có kiểm soát.')
-p(a,'Cấu hình LDA: 11 topic, 1.000 vòng Gibbs, alpha = 0,5, eta = 0,03, df ≥ 6, seed chính 1. Tiền xử lý nguồn dùng 14 vật thể; median pose 11 frame và median QSR 5 frame. Mã nguồn và cấu hình đầy đủ được giữ trong research/2026-09-07_duckworth-reproduction/configs.')
+p(a,'Cấu hình LDA: 11 topic, 1.000 vòng Gibbs, alpha = 0,5, eta = 0,03, df ≥ 6, seed chính 1. Tiền xử lý nguồn dùng 14 vật thể; median pose 11 frame và median QSR 5 frame. Mã nguồn và cấu hình đầy đủ được giữ trong research/duckworth-reproduction/configs.')
 p(a,'Đây là tái lập gần đúng điều kiện mã công khai, không phải tái lập từng bit của tác giả. Từ vựng còn lệch so với nguồn: 20.647 thay cho 20.637 từ thô; 2.875 thay cho 2.876 từ lọc. Python 2/ROS nguyên bản chưa được dựng lại. LSA cũ có trung bình V khoảng 0,6895 nhưng chỉ chấm 432 đến 434 clip; chẩn đoán chấm toàn bộ đạt 0,64295. Vì khác độ phủ nên chưa tuyên bố tái lập LSA thành công.')
 h(a,'Giữ lại cả kết quả âm')
 table(a,['Phiên bản','Kết quả chính trên cohort gốc','Kết luận'],[
@@ -165,12 +165,12 @@ h(a,'Các phép kiểm chứng trong đợt này')
 p(a,'Tính lại độc lập V-measure từ entropy bảng chéo, ARI từ số cặp và F1 từ TP/FP/FN cho toàn bộ 125 lượt. Tái dự đoán từ 125 model k-means và 300 probe; kiểm tra forward của 65 checkpoint neural; xác minh vocabulary, IDF và scaler chỉ fit train. 1.035 file đầu ra có SHA-256. Bốn test mới qua; 12 test manifold nguồn qua khi chạy trong thư mục dự án đúng. Lần gọi test ban đầu từ thư mục cha bị lỗi import và đã được giữ log; không tính là lỗi mô hình.')
 h(a,'Hồ sơ có thể kiểm tra trực tiếp trong dự án')
 table(a,['Mã','Tệp hoặc thư mục và vai trò'],[
- ['E1','research/2026-09-07_duckworth-reproduction/RESULTS.md; EXTENSION.md; BACKGROUND_EXTENSION.md; TEMPORAL_EXTENSION.md; MANIFOLD_EXTENSION.md: toàn bộ V1 đến V7'],
+ ['E1','research/duckworth-reproduction/RESULTS.md; EXTENSION.md; BACKGROUND_EXTENSION.md; TEMPORAL_EXTENSION.md; MANIFOLD_EXTENSION.md: toàn bộ V1 đến V7'],
  ['E2','_audit/research_20261011/fresh_replay/results.json: fit mới LDA và V7, số đo thời gian'],
- ['E3','research/2026-10-25_leeds-representation/outputs/original_rebuild/audit.json và features.npz: rebuild từ dữ liệu thật'],
- ['E4','research/2026-10-25_leeds-representation/outputs/remote_source_check.json: dữ liệu tải mới từ kho gốc'],
- ['E5','research/2026-10-25_leeds-representation/outputs/benchmark_v1/: plan, splits, all_runs.csv, summary, verification, artifact_hashes và model từng lượt'],
- ['E6','research/2026-10-25_leeds-representation/README.md; protocol.json; requirements.lock; run_study.py; verify_and_summarize.py: cấu hình và lệnh tái chạy']],[.09,.91])
+ ['E3','research/leeds-representation/outputs/original_rebuild/audit.json và features.npz: rebuild từ dữ liệu thật'],
+ ['E4','research/leeds-representation/outputs/remote_source_check.json: dữ liệu tải mới từ kho gốc'],
+ ['E5','research/leeds-representation/outputs/benchmark_v1/: plan, splits, all_runs.csv, summary, verification, artifact_hashes và model từng lượt'],
+ ['E6','research/leeds-representation/README.md; protocol.json; requirements.lock; run_study.py; verify_and_summarize.py: cấu hình và lệnh tái chạy']],[.09,.91])
 p(a,'Các đường dẫn trên tính từ D:\\KLTN. Bản Markdown đi kèm chứa bảng và liên kết thuận tiện để tra cứu. Gói benchmark mới cần thư mục dữ liệu/code Duckworth bên cạnh. Môi trường mới tham chiếu dependency khoa học nguồn qua .pth; không tuyên bố chạy độc lập khi thiếu dependency hoặc dữ liệu này.')
 h(a,'Nguồn chính')
 p(a,'[S1] University of Leeds, Mobile robot observing kitchen activities, DOI 10.5518/86. https://archive.researchdata.leeds.ac.uk/235/ (đối chiếu ngày 11/10/2026).')
@@ -192,12 +192,12 @@ for i,blocks in enumerate(pages):
             md.append('| '+' | '.join(heads)+' |\n| '+' | '.join('---' for _ in heads)+' |\n'+
                       '\n'.join('| '+' | '.join(str(c).replace('|','/') for c in row)+' |' for row in rows))
 md.extend(['## Tra cứu nhanh',
- '[Kết quả từng lượt](../research/2026-10-25_leeds-representation/outputs/benchmark_v1/all_runs.csv)',
- '[Tóm tắt máy đọc được](../research/2026-10-25_leeds-representation/outputs/benchmark_v1/summary.json)',
- '[Biên bản kiểm chứng](../research/2026-10-25_leeds-representation/outputs/benchmark_v1/verification.json)',
- '[Mã và hướng dẫn tái chạy](../research/2026-10-25_leeds-representation/README.md)',
- '[Kết quả LP-Mine lịch sử](../research/2026-09-18_lp-mine-reproduction/RESULTS.md)',
- '[So sánh Duckworth LP-Mine Rashidi trước đây](../research/2026-09-07_duckworth-reproduction/TOM_TAT_CHO_CO.md)',
+ '[Kết quả từng lượt](../research/leeds-representation/outputs/benchmark_v1/all_runs.csv)',
+ '[Tóm tắt máy đọc được](../research/leeds-representation/outputs/benchmark_v1/summary.json)',
+ '[Biên bản kiểm chứng](../research/leeds-representation/outputs/benchmark_v1/verification.json)',
+ '[Mã và hướng dẫn tái chạy](../research/leeds-representation/README.md)',
+ '[Kết quả LP-Mine lịch sử](../research/lp-mine-reproduction/RESULTS.md)',
+ '[So sánh Duckworth LP-Mine Rashidi trước đây](../research/duckworth-reproduction/TOM_TAT_CHO_CO.md)',
  'LP-Mine chưa tái lập Hình 8 đúng nguồn: GeoLife 1.3 chưa xác nhận cùng cohort 2009; predictability có thời gian 0,2541 ở support 0,1 không thể thay bằng score chỉ ký hiệu 0,7419 để nhận là khớp 0,73. Rashidi mới phân tích và demo chu kỳ; chưa tái lập FPAM/HAM/AAM. Hai nhánh này không được tính vào benchmark robot mới và không được xếp hạng trực tiếp bằng V-measure.'])
 OUT.mkdir(exist_ok=True)
 stem=OUT/'06_BAO_CAO_SO_BO_2026_10_11'

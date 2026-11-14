@@ -12,15 +12,14 @@ import test_install_delivery_artifacts as fixtures
 
 
 class LayoutTests(unittest.TestCase):
-    def test_dates_and_targets_are_unique_and_stay_inside_repository(self):
+    def test_targets_are_unique_and_stay_inside_repository(self):
         targets = [row['new'] for row in layout()['directories']]
         self.assertEqual(len(targets), len(set(targets)))
         for target in targets:
             self.assertTrue((ROOT / target).resolve().is_relative_to(ROOT))
         for row in layout()['directories']:
             if row['new'].startswith('research/'):
-                self.assertIn(row['date'], row['new'])
-                self.assertEqual(len(row['first_commit']), 40)
+                self.assertTrue((ROOT / row['new']).is_dir())
 
     def test_translate_windows_and_posix_paths_but_not_similar_names(self):
         new = next(r['new'] for r in layout()['directories'] if r['old'] == 'final_temporal_study')

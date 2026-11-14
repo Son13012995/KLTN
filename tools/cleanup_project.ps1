@@ -51,8 +51,8 @@ $plan = @(
     @('references/notes/2026-09-18_part2/analysis/rendered', 'duplicate'),
     @('references/notes/2026-09-18_part2/analysis/p_rashidi_120707', 'duplicate'),
     @('references/notes/2026-09-18_part2/analysis/Mining20Individual20Life20Pattern20Based20on20Location20History', 'duplicate'),
-    @('research/2026-09-18_lp-mine-reproduction/RESULTS_2026_10_05_HISTORICAL.md', 'superseded'),
-    @('research/2026-09-18_lp-mine-reproduction/COMPARISON_AND_DECISION.md', 'out_of_scope'),
+    @('research/lp-mine-reproduction/RESULTS_2026_10_05_HISTORICAL.md', 'superseded'),
+    @('research/lp-mine-reproduction/COMPARISON_AND_DECISION.md', 'out_of_scope'),
     @('_audit/before_cleanup/document_text', 'duplicate'),
     @('_audit/presentation_build/candidate.pptx', 'duplicate'),
     @('_audit/presentation_build/candidate.pptx.inspect.ndjson', 'duplicate'),
@@ -61,7 +61,7 @@ $plan = @(
     @('.chart-data-VkDVMr', 'duplicate')
 )
 $protected = @(
-    'research/2026-09-07_duckworth-reproduction', 'research/2026-09-18_lp-mine-reproduction/src', 'research/2026-09-18_lp-mine-reproduction/raw',
+    'research/duckworth-reproduction', 'research/lp-mine-reproduction/src', 'research/lp-mine-reproduction/raw',
     'archive/progress-reports', 'src/demos', 'references/notes/2026-09-18_part1/reference',
     'references/notes/2026-09-18_part1/20217 Unsupervised Human Activity Analysis for Intelligent mobile robots.pdf',
     'references/notes/2026-09-18_part2/p_rashidi_120707.pdf',
@@ -136,7 +136,7 @@ $report = @(
     '# Project cleanup record', '', 'Reviewed cleanup executed on 2026-10-07.', '',
     "Removed $($records.Count) reviewed file/directory targets, $count files, $bytes bytes.", '',
     'Retained: the three supplied PDFs; full source text; author references; Duckworth code, original data, frozen models and V1-V7 results; LP-Mine experiments including negative controls; teaching demos; one consolidated report deck and script.', '',
-    'Reading notes and reusable teaching assets were moved before deletion; see staged_moves.json. Temporary relocation logs remain under research/2026-09-07_duckworth-reproduction/outputs. Historical paths in these logs are provenance, not live dependencies.', '',
+    'Reading notes and reusable teaching assets were moved before deletion; see staged_moves.json. Temporary relocation logs remain under research/duckworth-reproduction/outputs. Historical paths in these logs are provenance, not live dependencies.', '',
     'The full pre-cleanup inventory and document hashes remain under before_cleanup. Incorrect old document contents were not kept as another competing report. No successful-reproduction claim was manufactured for Rashidi or LP-Mine.', '',
     'This is not a claim of formal verification of every dependency. Owned-code syntax, runnable checks, artifact hashes, replay and presentation checks are recorded separately.', '',
     '| Removed path | Files | Reason |', '| --- | ---: | --- |'

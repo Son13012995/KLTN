@@ -14,13 +14,13 @@ python test_demo.py
 Yêu cầu Python 3 và NumPy. Nếu Python cá nhân chưa có NumPy, cài bằng `python -m pip install numpy`. Trên máy hiện tại, có thể dùng runtime đã kiểm tra sẵn, không cần cài thêm:
 
 ```powershell
-& 'D:\KLTN\research/2026-09-07_duckworth-reproduction\.venv\Scripts\python.exe' 'D:\KLTN\src/demos\duckworth\demo_thesis.py' --section all
-& 'D:\KLTN\research/2026-09-07_duckworth-reproduction\.venv\Scripts\python.exe' 'D:\KLTN\src/demos\duckworth\test_demo.py'
+& 'D:\KLTN\research/duckworth-reproduction\.venv\Scripts\python.exe' 'D:\KLTN\src/demos\duckworth\demo_thesis.py' --section all
+& 'D:\KLTN\research/duckworth-reproduction\.venv\Scripts\python.exe' 'D:\KLTN\src/demos\duckworth\test_demo.py'
 ```
 
 Code không đọc dữ liệu cá nhân, không tải mạng, chỉ ghi đè các kết quả minh họa trong `src/demos/duckworth/outputs/`. Đường dẫn output không phụ thuộc thư mục đang đứng.
 
-Dùng tên hàm và tên output để tra cứu, không dùng số slide của bộ cũ. Code minh họa được giữ nguyên; các nghiên cứu B1 thực tế nằm trong `research/2026-09-07_duckworth-reproduction`.
+Dùng tên hàm và tên output để tra cứu, không dùng số slide của bộ cũ. Code minh họa được giữ nguyên; các nghiên cứu B1 thực tế nằm trong `research/duckworth-reproduction`.
 
 ## Khi cô hỏi, mở phần nào?
 

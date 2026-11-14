@@ -11,7 +11,7 @@ import numpy as np
 
 
 WORKSPACE = Path(__file__).resolve().parents[1]
-PROJECT = WORKSPACE / "research/2026-09-07_duckworth-reproduction"
+PROJECT = WORKSPACE / "research/duckworth-reproduction"
 sys.path[:0] = [str(PROJECT), str(PROJECT / "src")]
 from duckworth.learning import score_clusters, source_tfidf
 from manifold.model import cluster_graph, word_graph

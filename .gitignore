@@ -28,12 +28,12 @@ __pycache__/
 **/outputs/v2/development/
 *.pkl
 *.joblib
-!research/2026-10-05_trig-lda/outputs/v1/prepared.joblib
+!research/trig-lda/outputs/v1/prepared.joblib
 
 # 4. Du lieu tho qua tai so luong tep (135.000 frame sensor text) & file nen lon (>100MB)
 *.zip
-research/2026-09-07_duckworth-reproduction/raw/text/*/robot/
-research/2026-09-07_duckworth-reproduction/raw/text/*/skeleton/
+research/duckworth-reproduction/raw/text/*/robot/
+research/duckworth-reproduction/raw/text/*/skeleton/
 
 # 5. Tep render ban dung tam, scratch data & cache cong cu
 **/_work/render_*/
@@ -135,7 +135,7 @@ Skills_Aca.md
 !/report/content/markdown/*.md
 !/archive/thesis-drafts/2026-10-29_pre-final/_work/chuong*.md
 # Research validity notice must accompany these historical outputs
-!/research/2026-09-07_duckworth-reproduction/outputs/sequence_study_v1/INVALID_FOR_RESEARCH_CONCLUSIONS.md
+!/research/duckworth-reproduction/outputs/sequence_study_v1/INVALID_FOR_RESEARCH_CONCLUSIONS.md
 
 # Keep only the active LaTeX source tree; intermediate TeX is generated
 *.tex

@@ -9,7 +9,7 @@ Mã thực nghiệm phân cụm hành vi từ quan sát khung xương/vật th�
 ## 1. Cấu trúc và quá trình nghiên cứu
 
 ```text
-research/         Các hướng nghiên cứu: YYYY-MM-DD_ten-huong
+research/         Các hướng nghiên cứu
 src/              Lệnh chạy demo và điều phối
 thesis_protocol/  Giao thức thí nghiệm, môi trường và kết quả chạy mới
 report/           Nguồn LaTeX và đầu vào của bản báo cáo hiện hành
@@ -20,24 +20,24 @@ tools/            Công cụ build, kiểm tra và cài mô hình
 docs/             Manifest và bằng chứng máy đọc được
 ```
 
-Ngày trong tên hướng là ngày xuất hiện đầu tiên của thư mục trong lịch sử Git hiện có; không mặc định là ngày hoàn tất thí nghiệm. Các mốc bên trong README, protocol và kết quả của từng hướng được giữ để tra cứu. Tên hướng dùng chữ thường, không dấu, nối bằng dấu gạch ngang.
+Tên thư mục hướng nghiên cứu dùng chữ thường, không dấu, nối bằng dấu gạch ngang.
 
-| Mốc trong Git | Hướng nghiên cứu | Mã nguồn và kết quả |
+| STT | Hướng nghiên cứu | Mã nguồn và kết quả |
 |---|---|---|
-| 2026-09-07 | duckworth-reproduction | [research/2026-09-07_duckworth-reproduction](research/2026-09-07_duckworth-reproduction/) |
-| 2026-09-12 | classical-sequence | [research/2026-09-12_classical-sequence](research/2026-09-12_classical-sequence/) |
-| 2026-09-18 | lp-mine-reproduction | [research/2026-09-18_lp-mine-reproduction](research/2026-09-18_lp-mine-reproduction/) |
-| 2026-09-23 | tssc | [research/2026-09-23_tssc](research/2026-09-23_tssc/) |
-| 2026-09-28 | spectral-validation | [research/2026-09-28_spectral-validation](research/2026-09-28_spectral-validation/) |
-| 2026-10-05 | trig-lda | [research/2026-10-05_trig-lda](research/2026-10-05_trig-lda/) |
-| 2026-10-11 | soft-gaussian-centroid | [research/2026-10-11_soft-gaussian-centroid](research/2026-10-11_soft-gaussian-centroid/) |
-| 2026-10-11 | spectral-soft-transfer | [research/2026-10-11_spectral-soft-transfer](research/2026-10-11_spectral-soft-transfer/) |
-| 2026-10-11 | hybrid-phase3 | [research/2026-10-11_hybrid-phase3](research/2026-10-11_hybrid-phase3/) |
-| 2026-10-17 | adaptive-graphlet | [research/2026-10-17_adaptive-graphlet](research/2026-10-17_adaptive-graphlet/) |
-| 2026-10-17 | cross-day-generalization | [research/2026-10-17_cross-day-generalization](research/2026-10-17_cross-day-generalization/) |
-| 2026-10-17 | history-transition | [research/2026-10-17_history-transition](research/2026-10-17_history-transition/) |
-| 2026-10-25 | leeds-representation | [research/2026-10-25_leeds-representation](research/2026-10-25_leeds-representation/) |
-| 2026-10-26 | predictive-structure | [research/2026-10-26_predictive-structure](research/2026-10-26_predictive-structure/) |
+| 01 | duckworth-reproduction | [research/duckworth-reproduction](research/duckworth-reproduction/) |
+| 02 | classical-sequence | [research/classical-sequence](research/classical-sequence/) |
+| 03 | lp-mine-reproduction | [research/lp-mine-reproduction](research/lp-mine-reproduction/) |
+| 04 | tssc | [research/tssc](research/tssc/) |
+| 05 | spectral-validation | [research/spectral-validation](research/spectral-validation/) |
+| 06 | trig-lda | [research/trig-lda](research/trig-lda/) |
+| 07 | soft-gaussian-centroid | [research/soft-gaussian-centroid](research/soft-gaussian-centroid/) |
+| 08 | spectral-soft-transfer | [research/spectral-soft-transfer](research/spectral-soft-transfer/) |
+| 09 | hybrid-phase3 | [research/hybrid-phase3](research/hybrid-phase3/) |
+| 10 | adaptive-graphlet | [research/adaptive-graphlet](research/adaptive-graphlet/) |
+| 11 | cross-day-generalization | [research/cross-day-generalization](research/cross-day-generalization/) |
+| 12 | history-transition | [research/history-transition](research/history-transition/) |
+| 13 | leeds-representation | [research/leeds-representation](research/leeds-representation/) |
+| 14 | predictive-structure | [research/predictive-structure](research/predictive-structure/) |
 
 Các bản thảo và báo cáo tiến độ cũ được gom cục bộ trong `archive/thesis-drafts/`, `archive/progress-reports/` và `archive/project-notes/`; không tiếp tục đưa cache bản thảo, trình chiếu và ghi chú riêng lên Git. Bản Pre_final 29/10 dùng để dựng báo cáo được giữ tại `report/source/2026-10-29_pre-final/`. `chatgpt.md` chỉ lưu cục bộ.
 
@@ -128,11 +128,11 @@ V-measure là độ đo phân cụm, không phải accuracy. Mốc Duckworth kho
 
 | Thành phần | Tệp và hàm thật |
 |---|---|
-| Chia phân đoạn thời gian | `research/2026-09-23_tssc/core.py`: `memberships`, `phase_row` |
+| Chia phân đoạn thời gian | `research/tssc/core.py`: `memberships`, `phase_row` |
 | IDF và biến đổi biểu diễn | Cùng tệp: `fit_idf`, `weighted`, `Encoder` |
-| Đồ thị tự hiệu chỉnh | `spectral_geometry` gọi `research/2026-09-28_spectral-validation/pipeline.py:graph` |
-| TSSC | `research/2026-09-23_tssc/core.py:cluster`, nhánh SpectralClustering |
-| Biểu diễn ghép chủ đề | `research/2026-10-05_trig-lda/gt_core.py:TopicEncoder` |
+| Đồ thị tự hiệu chỉnh | `spectral_geometry` gọi `research/spectral-validation/pipeline.py:graph` |
+| TSSC | `research/tssc/core.py:cluster`, nhánh SpectralClustering |
+| Biểu diễn ghép chủ đề | `research/trig-lda/gt_core.py:TopicEncoder` |
 | Khởi tạo, EM và tối ưu ràng buộc | Cùng tệp: `initialize`, `expectations`, `quadratic_row`, `graph_theta`, `fit_map` |
 | API mô hình chủ đề | Cùng tệp: `GraphTemporalLDA.fit`, `fit_group` |
 
@@ -152,6 +152,6 @@ Bộ cài kiểm hash gói và từng tệp trước khi ghi; giữ tệp cùng 
 
 Dữ liệu nền: Duckworth, Alomari và Cohn, *Mobile robot observing kitchen activities – University of Leeds*, DOI https://doi.org/10.5518/86 (CC BY 4.0). Gói không chứa video thô. Danh mục và bằng chứng máy đọc được nằm trong `docs/`.
 
-Gói Release giữ đường dẫn trước refactor để bảo toàn hash ZIP. Bộ cài hiện hành tự đặt 140 mô hình vào các thư mục `research/YYYY-MM-DD_...`; hãy dùng bộ cài thay vì giải nén thủ công ZIP vào gốc repo.
+Gói Release giữ đường dẫn trước refactor để bảo toàn hash ZIP. Bộ cài hiện hành tự đặt 140 mô hình vào các thư mục `research/...`; hãy dùng bộ cài thay vì giải nén thủ công ZIP vào gốc repo.
 
 Kiểm tra sau refactor: 375 tệp qua kiểm hash; bản mã sạch cài đủ 140 mô hình, chạy check/scores/query và 15 kiểm thử; huấn luyện mới seed 501 cho Gibbs, TSSC, PAM và TriG-LDA thành công. [Bằng chứng](docs/evidence/refactor/RESULT.json).

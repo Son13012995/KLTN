@@ -23,9 +23,9 @@ def main():
     with (ROOT/'docs/DATA_MANIFEST.csv').open(encoding='utf-8-sig',newline='') as stream:
         rows=[r for r in csv.DictReader(stream) if r['tracked']=='False']
     records={r['path'].replace('\\','/'):dict(path=r['path'].replace('\\','/'),bytes=int(r['bytes']),sha256=r['sha256'],tracked='False',role='registered model') for r in rows}
-    exported=json.loads((ROOT/'research/2026-10-05_trig-lda/outputs/export/manifest.json').read_text(encoding='utf-8-sig'))
+    exported=json.loads((ROOT/'research/trig-lda/outputs/export/manifest.json').read_text(encoding='utf-8-sig'))
     for item in exported['models']:
-        name='research/2026-10-05_trig-lda/'+item['path'].replace('\\','/')
+        name='research/trig-lda/'+item['path'].replace('\\','/')
         records[name]=dict(path=name,bytes=(ROOT/name).stat().st_size,sha256=item['sha256'],tracked='False',role='registered exported query model')
     for name,item in records.items():
         if sha(ROOT/relocate(name))!=item['sha256']:

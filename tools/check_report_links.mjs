@@ -11,7 +11,7 @@ const runtime = process.env.RESEARCH_RUNTIME ?? '';
 const require = createRequire(path.join(runtime, 'node/package.json'));
 const { marked } = await import(pathToFileURL(require.resolve('marked')).href);
 const files = [path.join(root, 'README.md')];
-for (const folder of ['archive/progress-reports', 'research/2026-09-07_duckworth-reproduction', 'research/2026-09-18_lp-mine-reproduction', 'src/demos', 'src/demos/duckworth']) {
+for (const folder of ['archive/progress-reports', 'research/duckworth-reproduction', 'research/lp-mine-reproduction', 'src/demos', 'src/demos/duckworth']) {
   for (const entry of await fs.readdir(path.join(root, folder), { withFileTypes: true })) {
     if (entry.isFile() && entry.name.endsWith('.md')) files.push(path.join(root, folder, entry.name));
   }
