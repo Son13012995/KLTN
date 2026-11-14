@@ -1,0 +1,75 @@
+{
+  "started_local": "2026-11-15T02:28:07.237089",
+  "mode": "replay",
+  "arguments": {
+    "section": "quick",
+    "check": true,
+    "fresh": false,
+    "family": "topic",
+    "profiles": "map_joint_spectral_r1",
+    "split": "full",
+    "seeds": "501",
+    "query_day": "2016-04-08",
+    "bootstrap": false,
+    "bootstrap_cohort": "initial",
+    "bootstrap_repetitions": 5000
+  },
+  "output": "C:\\KLTN\\KLTN_REFACTOR_CHECK_20261115\\thesis_protocol\\results\\replay_20261115_022807_236060",
+  "historical_outputs_overwritten": false,
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "numba": "0.68.0",
+      "lda": "3.0.2",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0",
+      "llvmlite": "0.50.0",
+      "cloudpickle": "3.1.2",
+      "narwhals": "2.26.0",
+      "igraph": "0.11.9",
+      "texttable": "1.7.0",
+      "PyYAML": "6.0.3"
+    },
+    "missing": [],
+    "version_differences": [],
+    "historical_python": "3.12.14",
+    "expected_python_minor": "3.12",
+    "independent_venv_exists": false
+  },
+  "status": "passed",
+  "new_benchmark_fits": 0,
+  "optimized_historical_checkpoints": 0,
+  "sections": [
+    {
+      "section": "integrity",
+      "deep": false,
+      "checked_registration_prepared_cache_groups": 11,
+      "status": "passed"
+    }
+  ],
+  "sources": {
+    "CHAY_THUC_NGHIEM.py": "2f3d3b3ecb07a89837a14537c194b34bce921da39f9eb5adf8939579db03a96a",
+    "thesis_protocol\\runner.py": "6caf2dafe1f98dfd982c2ee02cb0535d4369e0e863af03f0abc3bff3bdbf1cc7",
+    "thesis_protocol\\requirements.txt": "392397b5e91212a94b13ee01eaefdd08f52c82a3a391afda4434339f363eac83",
+    "thesis_protocol\\__init__.py": "a412f8579b9f147b9afb6f25fe32bda8c9a922d559a25033be15ce01b9780368",
+    "project_layout.py": "6bc6aef0ba68ff05b61b39dc7a84064aea5e0e32b1cbb627525644bf43187d61",
+    "research\\2026-10-05_trig-lda\\gt_common.py": "e7a993dd523144868ec1580db46b467a73361261143e050b6951df525ab04008",
+    "research\\2026-10-05_trig-lda\\gt_core.py": "a5205dad9608e3689f780bb4433c36b8c31ba38047da64fbe27c95ff2161f816",
+    "research\\2026-10-05_trig-lda\\gt_run.py": "79370c2605df604a475506de90e3f4989ad163ad40f1caf0067244dd57775c3e",
+    "research\\2026-10-05_trig-lda\\gt_prepare.py": "7c92d6b7e05661b545468268e5a314005fa3733ae724994260b9a2dbd735b7cd",
+    "research\\2026-09-23_tssc\\core.py": "142a11a10cf4f4c1ba3fb28bbd611d82a09ccaad7d047ba7b6ee9ed8d2fef506",
+    "research\\2026-09-23_tssc\\common.py": "d3488537a4f86d339c6ace3298e792510065b5e523f391db101a7c14de982ccb",
+    "research\\2026-09-23_tssc\\outputs\\v1\\prepared.joblib": "80654eebef582fc7335db4289cf9a2ae6a52b139da7f4b2ebc5deff9ec3a2afc",
+    "research\\2026-09-23_tssc\\outputs\\v1\\splits.json": "bb6f26d5a0128c3c679310bbd2c56dcf511054c611461d19bd3566c81de54710",
+    "research\\2026-09-07_duckworth-reproduction\\temporal\\encoding.py": "62972fa3b2c78f188d03e63530dea081ebaad1f3e2fe1db0f4abffacf290ffa3",
+    "research\\2026-09-28_spectral-validation\\pipeline.py": "e5b83e34fb1f3bf2571d4f9799298c34fd3f5669409c46442d638b5e7c112875",
+    "research\\2026-10-05_trig-lda\\outputs\\v1\\prepared.joblib": "30733069cb538c90b8f621268ff8e96bd21847a5878d38783496960ac293d397"
+  },
+  "loaded_module_paths": {},
+  "seconds": 1.4054752000001827
+}

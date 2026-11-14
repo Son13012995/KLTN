@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "date": "2026-11-15",
+  "branch": "refactor",
+  "research_directories": 14,
+  "canonical_snapshot": "C:\\KLTN\\KLTN_REFACTOR_CHECK_20261115",
+  "snapshot_method": "git checkout-index with checkout line-ending rules; independent existing Python environment",
+  "models_installed": 140,
+  "pinned_release_archive_unchanged": true,
+  "data_manifest_checks": 375,
+  "unit_tests": 15,
+  "core_tests_in_working_tree": 9,
+  "working_tree_query": "passed",
+  "snapshot_runs": [
+    {
+      "run": "replay_20261115_022807_236060",
+      "status": "passed",
+      "new_fits": 0
+    },
+    {
+      "run": "replay_20261115_022836_959675",
+      "status": "passed",
+      "new_fits": 0
+    },
+    {
+      "run": "replay_20261115_022835_245388",
+      "status": "passed",
+      "new_fits": 0
+    },
+    {
+      "run": "fresh_20261115_022837_286329",
+      "status": "passed",
+      "new_fits": 3
+    },
+    {
+      "run": "fresh_20261115_022836_642903",
+      "status": "passed",
+      "new_fits": 1
+    }
+  ],
+  "latex": {
+    "pages": 60,
+    "build_phases": 4,
+    "identical_text_and_pixels_to_delivered_pdf": true
+  },
+  "limitations": [
+    "No new full raw-video Duckworth pipeline run",
+    "No specific reviewer account access test"
+  ],
+  "duckworth_observation_learning_tests": 10,
+  "algorithm_ast_checks": 120,
+  "all_research_files_retained": true,
+  "identical_research_git_blobs": 13215
+}

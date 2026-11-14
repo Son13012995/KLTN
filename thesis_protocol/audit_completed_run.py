@@ -91,17 +91,17 @@ def audit(run):
     def historical(key, family):
         split, method, seed = key
         if family == 'topic':
-            folder = ROOT / 'graph_topic_duration_study/outputs/v1/models' / split / method / '501'
+            folder = ROOT / 'research/2026-10-05_trig-lda/outputs/v1/models' / split / method / '501'
             field, member = 'test_clusters', seed-501
         elif family == 'segments':
-            folder = ROOT / 'final_temporal_study/outputs/v1/models' / split / method
+            folder = ROOT / 'research/2026-09-23_tssc/outputs/v1/models' / split / method
             field, member = 'test_clusters', seed-501
         elif method == 'source_gibbs':
-            folder = ROOT / 'classical_sequence_study/outputs/v1/models' / split / f'lda_{seed}'
+            folder = ROOT / 'research/2026-09-12_classical-sequence/outputs/v1/models' / split / f'lda_{seed}'
             field, member = 'test_clusters', None
         else:
             profile = 'linear_mix_medoids' if method == 'pam_l2' else 'hard_legacy_spectral'
-            folder = ROOT / 'soft_gaussian_centroid_study/outputs/v1/models' / split / profile
+            folder = ROOT / 'research/2026-10-11_soft-gaussian-centroid/outputs/v1/models' / split / profile
             field, member = ('feature_l2' if method == 'pam_l2' else 'native'), seed-501
         cachekey = str(folder)
         if cachekey not in hist_cache:

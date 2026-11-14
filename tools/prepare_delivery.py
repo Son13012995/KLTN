@@ -13,7 +13,8 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / 'KHOA_LUAN_TSSC_2026_10_29/_work'
+BASE = ROOT / 'report/content/markdown'
+METADATA = ROOT / 'report/source/2026-10-29_pre-final'
 RUNS = ['replay_20261113_193336_050429', 'replay_20261113_202230_817479',
         'fresh_20261113_202230_954667', 'fresh_20261113_202230_767931']
 
@@ -71,7 +72,7 @@ def main():
     write('docs/evidence/verification_summary.json',json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
     references = {}
     for filename in ['bibliography_review.json','bibliography_additions.json']:
-        data = json.loads((BASE/filename).read_text(encoding='utf-8-sig'))
+        data = json.loads((METADATA/filename).read_text(encoding='utf-8-sig'))
         if isinstance(data,dict):
             references.update({k:v for k,v in data.items() if isinstance(v,dict) and 'text' in v})
     write('references/catalogue.json',json.dumps(references,ensure_ascii=False,indent=2)+'\n')
@@ -99,10 +100,10 @@ def main():
         # Convert existing figure markers to actual assets, retaining original captions.
         def figure(match):
             key=match.group(1);caption=match.group(2)
-            image=BASE/'figures'/f'{key}.png'
+            image=ROOT/'report/content/figures'/f'{key}.png'
             if not image.exists():
                 raise FileNotFoundError(image)
-            target=ROOT/'report/content/figures'/image.name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(image,target)
+            target=ROOT/'report/content/figures'/image.name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(image,target) if image.resolve()!=target.resolve() else None
             return f'![{caption}](figures/{image.name}){{#fig:{key}}}'
         text=re.sub(r'\[FIG:([\w-]+)\]\s*\n\s*(Hình[^\n]+)',figure,text)
         md=ROOT/'report/content/markdown'/source.name;md.parent.mkdir(parents=True,exist_ok=True);md.write_text(text,encoding='utf-8')

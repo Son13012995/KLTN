@@ -1,4 +1,10 @@
 """Read-only historical replay and isolated fresh experiment execution."""
+
+import sys as _layout_sys
+from pathlib import Path as _LayoutPath
+_layout_root = next(p for p in _LayoutPath(__file__).resolve().parents if (p / "project_layout.py").is_file())
+if str(_layout_root) not in _layout_sys.path: _layout_sys.path.insert(0, str(_layout_root))
+from project_layout import historical_json as _layout_json
 from pathlib import Path
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -22,7 +28,7 @@ SECTIONS = ["quick", "all", "scores", "topic", "ablation", "days", "failure", "s
 
 
 def read(path):
-    return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    return _layout_json.loads(Path(path).read_text(encoding="utf-8-sig"))
 
 
 def sha(path):
@@ -61,7 +67,7 @@ def save_csv(path, rows):
 class Protocol:
     def __init__(self, root, output):
         self.root = root
-        self.study = root / "graph_topic_duration_study"
+        self.study = root / "research/2026-10-05_trig-lda"
         self.historic = self.study / "outputs/v1"
         self.output = output
         self.events = []
@@ -139,7 +145,7 @@ class Protocol:
             path = self.source(self.historic / "prepared.joblib", preparation["sha256"])
             self._data = self.joblib.load(path)
             self.meta = self._data["metadata"]
-            self.labels = self.np.array([(self.root / "duckworth_reproduction/raw/text" / item["clip_id"] / "label.txt").read_text(encoding="utf-8-sig").splitlines()[1].strip() for item in self.meta])
+            self.labels = self.np.array([(self.root / "research/2026-09-07_duckworth-reproduction/raw/text" / item["clip_id"] / "label.txt").read_text(encoding="utf-8-sig").splitlines()[1].strip() for item in self.meta])
             self.splits = read(self.historic / "splits.json")
         return self._data
 
@@ -162,7 +168,7 @@ class Protocol:
         checked = 11
         if deep:
             for clip, digest in preparation["cache_hashes"].items():
-                self.source(self.root / "duckworth_reproduction/outputs/global_temporal_graphlets_v4/cache" / f"{clip}.json", digest)
+                self.source(self.root / "research/2026-09-07_duckworth-reproduction/outputs/global_temporal_graphlets_v4/cache" / f"{clip}.json", digest)
                 checked += 1
             for filename in ["training_complete.json", "robustness_complete.json"]:
                 for rel, digest in read(self.historic / filename)["fit_hashes"].items():
@@ -178,7 +184,7 @@ class Protocol:
         if method == "source_gibbs":
             predictions = []
             for seed in range(501, 506):
-                directory = self.root / "classical_sequence_study/outputs/v1/models" / name / f"lda_{seed}"
+                directory = self.root / "research/2026-09-12_classical-sequence/outputs/v1/models" / name / f"lda_{seed}"
                 self.verify_fit(directory)
                 z = self.np.load(directory / "assignments.npz")
                 self.np.testing.assert_array_equal(z["test_indices"], split["test"])
@@ -186,7 +192,7 @@ class Protocol:
             return self.np.array(predictions)
         if method in ["spectral_native", "spectral_global_mean", "pam_l2"]:
             profile = "linear_mix_medoids" if method == "pam_l2" else "hard_legacy_spectral"
-            directory = self.root / "soft_gaussian_centroid_study/outputs" / ("v1" if block == 501 else "robustness") / "models" / name / profile
+            directory = self.root / "research/2026-10-11_soft-gaussian-centroid/outputs" / ("v1" if block == 501 else "robustness") / "models" / name / profile
             if block != 501:
                 directory /= str(block)
             self.verify_fit(directory)
@@ -316,7 +322,7 @@ class Protocol:
 
     def segments(self):
         self.data()
-        base = self.root / "final_temporal_study/outputs/v1"
+        base = self.root / "research/2026-09-23_tssc/outputs/v1"
         source_rows = read_csv(self.source(base / "runs.csv"))
         rows = []
         for m in range(1, 9):
@@ -473,11 +479,11 @@ class Protocol:
         self.data()
         import sg_common
         from sg_model import SoftCentroidModel
-        sg_path = self.root / "soft_gaussian_centroid_study/outputs/v1/prepared.joblib"
+        sg_path = self.root / "research/2026-10-11_soft-gaussian-centroid/outputs/v1/prepared.joblib"
         sg_data = self.joblib.load(self.source(sg_path, read(sg_path.with_name("preparation.json"))["sha256"]))
         self.np.testing.assert_array_equal([m["clip_id"] for m in sg_data["metadata"]], [m["clip_id"] for m in self.meta])
         legacy = self.c.t.legacy()
-        baseline = read(self.source(self.root / "classical_sequence_study/protocol.json"))["baseline"]
+        baseline = read(self.source(self.root / "research/2026-09-12_classical-sequence/protocol.json"))["baseline"]
         counts = self._data["counts"].toarray()
         rows = read_csv(self.output / "fresh_runs.csv") if (self.output / "fresh_runs.csv").is_file() else []
         count = 0
@@ -618,7 +624,7 @@ class Protocol:
 
     def bootstrap(self, cohort="initial", repetitions=5000, fresh=False):
         self.data()
-        source = self.source(self.root/"classical_sequence_study/evaluate.py")
+        source = self.source(self.root/"research/2026-09-12_classical-sequence/evaluate.py")
         spec = importlib.util.spec_from_file_location("thesis_bootstrap_evaluation", source)
         evaluation = importlib.util.module_from_spec(spec)
         sys.modules[spec.name] = evaluation
@@ -682,7 +688,7 @@ class Protocol:
         self.events.append({"section":"bootstrap", "recomputed":True,"repetitions":repetitions,"comparisons":len(comparisons),"fresh_predictions":fresh})
 
     def fresh_segments(self, splits, seeds):
-        path = self.root / "final_temporal_study/outputs/v1/prepared.joblib"
+        path = self.root / "research/2026-09-23_tssc/outputs/v1/prepared.joblib"
         prep = read(path.with_name("preparation.json"))
         data = self.joblib.load(self.source(path, prep["sha256"]))
         rows = []

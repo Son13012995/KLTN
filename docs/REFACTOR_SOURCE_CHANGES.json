@@ -1,0 +1,915 @@
+{
+  "base_commit": "717fcc4baeee86a8ee218a7632d6eea3bcc1fec9",
+  "changes": [
+    {
+      "old_path": "adaptive_graphlet_study/adaptive_common.py",
+      "new_path": "research/2026-10-17_adaptive-graphlet/adaptive_common.py",
+      "before_sha256": "86574b05b29d21ac93d38bd048389798b0271c1516c88edf89e8ec4fc9458ebf",
+      "after_sha256": "45307f307217b5b85a577f710c643ea74e5555105bb78eb487c3ead03fb931d1",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "classical_sequence_study/common.py",
+      "new_path": "research/2026-09-12_classical-sequence/common.py",
+      "before_sha256": "7fe523817ca11ca7d4e848bcb25990467846df32721f287b9fcdc03934736792",
+      "after_sha256": "f882df9a60da699fbef657a9e2e3fe3e3b7d2102e6ee96e3b4a8e9079ad55684",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "classical_sequence_study/verify.py",
+      "new_path": "research/2026-09-12_classical-sequence/verify.py",
+      "before_sha256": "b649d5fab54ee518edbd7d73f22f339d212571bb0415e422b5ae61e3d4ef2c35",
+      "after_sha256": "95363c619b9d06fa92591af5deb4534b62c11bb1b8029a848d8a044f78214eba",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "cross_day_generalization/cd_common.py",
+      "new_path": "research/2026-10-17_cross-day-generalization/cd_common.py",
+      "before_sha256": "d6c679dffd5a98cb05285d1ef0a660586662b41c916171c4c78e8cf492d50b79",
+      "after_sha256": "153346b94591a45c863117bfbfffd4d75a24fb8d6986013c23050347e6dfa4b7",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "cross_day_generalization/evaluate.py",
+      "new_path": "research/2026-10-17_cross-day-generalization/evaluate.py",
+      "before_sha256": "c782d477bd4daa2b2949236f63f109cd913f7e0c6cd8a29690bc9f1073f4d8b2",
+      "after_sha256": "b545898dbd02b193aefaa2380089d7cf6b7fe9211eb3d37b85789973bb750204",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "cross_day_generalization/run.py",
+      "new_path": "research/2026-10-17_cross-day-generalization/run.py",
+      "before_sha256": "95a369384efd44b957ba01d9b239453d830cc812e87023bec9c6f62c72826e19",
+      "after_sha256": "e1af7090bc07ba3d617e726d83f4f9bc418ecf25376f96d6a233dfe71b18aa68",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "cross_day_generalization/verify.py",
+      "new_path": "research/2026-10-17_cross-day-generalization/verify.py",
+      "before_sha256": "1b28d32f4c49eb55748f8789b68d265ac54717dcc9c9dbca0ab85e0b36615edf",
+      "after_sha256": "3aad389d394d2fe25da98735b7ba3b84be34ff820b439e23514a04df416173d6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "demonstrations/pattern_concepts.py",
+      "new_path": "src/demos/pattern_concepts.py",
+      "before_sha256": "9e0c0e06b397165e4b8134099f97eed996a0f5820061051aa81f49e154405454",
+      "after_sha256": "62d40454d43f3ca35cdd599f6e5e8388bf494744b8793fa34eb61dd17520e3b0",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/analyze_temporal_consensus.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/analyze_temporal_consensus.py",
+      "before_sha256": "6b97f0015c06a3ebf2dd9b95eaf6d4e62ecffad9e504385517498e5c08b6197f",
+      "after_sha256": "ff3dd1413cb51d18e07fb124b00b1e439d33e5a047aa39c4cb65a7f262c0ced6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_background.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_background.py",
+      "before_sha256": "49ab5f5a31dc6c071ffe1ec8e1b78bad9daa320ad991953d4621f8572525e835",
+      "after_sha256": "724f848507723a3cc6364de5759e8ba6ba4f7081f1c7aeedde12aa0fb240b7b2",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_background_portability.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_background_portability.py",
+      "before_sha256": "f64e40decf140697b5adc71a79d23c0f7ed42ac7a822ddd30ef5bcd920958fcc",
+      "after_sha256": "475543e4775f9b334493658fb80b1b3c6aea33e68412748f2027b4a895467792",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_baseline.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_baseline.py",
+      "before_sha256": "8f9e51ce94a0aff59e078fe65c462d472a3a88c4fe7eaa094ce5ed9ba0dec9fd",
+      "after_sha256": "9d184f457a8ea8e4cbff60190942d85f2d38466e259ef3565cee256f0296c3e9",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_consensus_confirmation.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_consensus_confirmation.py",
+      "before_sha256": "e3dcb127d75fc8d957937c7459bf417ae09308944633eb96f158f43cda477944",
+      "after_sha256": "289195cf46b9df03a17bacb3a7f94a31d31787027fc65e95507b9c41470a0afb",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_extension.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_extension.py",
+      "before_sha256": "4f73aa5553b7a25481bad5f2b58cb12d816968fa9c11ee6516ba1a3f3e648a33",
+      "after_sha256": "02d35107b9a4248571542e81347bd5be8d64e097678548e7d8fad37764ac7dfb",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_lda_control.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_lda_control.py",
+      "before_sha256": "e6045655dbc2708f553a9aae51dc080cc94139526368c44e54f4aa235e3e8ab2",
+      "after_sha256": "8a9bb0fa74682dc626eb436e25e0d692a9f4aed4616a3f7e3f7b2fad9cca8d35",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_manifold.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_manifold.py",
+      "before_sha256": "8adeac05df9bd8906a0ad2ae002ea6d2bfa9b8c6deadfce970c7848952b4f2e2",
+      "after_sha256": "e57cb86a31e9596249a6980974d1d5cda1d0c52fb20075529922a22d1cfd2ad8",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_manifold_confirmation.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_manifold_confirmation.py",
+      "before_sha256": "43783a79e75ceb01797388d11a97f9ba78c2d7d5a8a9260b231949163db358ec",
+      "after_sha256": "e4f57d173a9f65e25f9a5b0e02757f0d0625485cee51544ff26bade8d5b6838c",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_manifold_portability.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_manifold_portability.py",
+      "before_sha256": "7a267e41989ca4c19bea9f77ac521d51ac5489c7967527a0107d3ff6fb91b4e8",
+      "after_sha256": "f4285f63b548aef4ecb245de98305d4799d974d6d6e02d03c9fbecbb8b779f13",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_pipeline.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_pipeline.py",
+      "before_sha256": "6916b17e91bc064a1e3eab62566097e4d5a2f99bfeb9fc85f2ba55fa080788d8",
+      "after_sha256": "49a0860ff997dc3703e8192f015397f455858959bb776fecbaaba3fa20f0bf03",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_portability_check.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_portability_check.py",
+      "before_sha256": "250f285537e400e363f1c8ff5c28c5088a63a576ec7e1b263934ecac3f999e17",
+      "after_sha256": "557665fcbd4d0a26ecd82a10a80ea0e69635febd792666624a30acdaa787a223",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_sequence_study.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_sequence_study.py",
+      "before_sha256": "d392078f8faa5389f13b128d72af60c47a4797761192b8ffbe50b470e2d2275c",
+      "after_sha256": "5592fd9b04b25f7dd793152fab5260273dccdb5439be22caff5fe6ef57e5513c",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_temporal.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_temporal.py",
+      "before_sha256": "4f4e9c63961423510165935a965bdd0e582a35913bcf2059ed3667f336a57128",
+      "after_sha256": "16e4521b8bb514fb33d241702275f88c83aa528b244fc230f3a5fc5458568309",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_temporal_confirmation.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_temporal_confirmation.py",
+      "before_sha256": "9f05c923e2c5853a8394749d5b2206c73bb467051fdf993286671395f90ef536",
+      "after_sha256": "e1c757585f02c47ae23af301cbd5967dc285c52a06a0d73dee2a77449df051db",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/run_temporal_portability.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/run_temporal_portability.py",
+      "before_sha256": "005a2c775f2b6d002a130a31dba789501179910636554c5bd63fad7273307d83",
+      "after_sha256": "e52341907ba6a36cfcb02efa98d6f5fcfce21b7bf49f8a6efdb909ee234a8a8e",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_author_history.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_author_history.py",
+      "before_sha256": "6e434e228af9460cd06ac34c2c4b580750aa4a92f59f604d13635b6deede8266",
+      "after_sha256": "4f6d35011a9c2c541e4a962690a4915381a1666912d4ecef71ddf0ff91d8a365",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_background.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_background.py",
+      "before_sha256": "b7ea8cf4c50c86f4ef46d4ef81cdb9f180e1df1c6d9d8e389dd1cb0e146c8909",
+      "after_sha256": "6b5e2ae82d078e1b976f1464d80469d6b3307e914aeaf5b299bda4446719521e",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_current_inputs.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_current_inputs.py",
+      "before_sha256": "ea181b86f365b473ad9c9c6e0fc43a87e4b49544c33b8f36d9fad591e61ea7ce",
+      "after_sha256": "b5e5d9231dcf28464e2bc14f744bc196092347a77200c59dff8d742752d87aa2",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_lda_contract.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_lda_contract.py",
+      "before_sha256": "9e973a8add563c9d338f1fd2efd8f280eaf1458f48e704d1059489c97396361b",
+      "after_sha256": "24ddb8ad193bb49d0df094157eb8262e238e03bb4ec8476b9a41130bfb9f4fdf",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_manifold.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_manifold.py",
+      "before_sha256": "3990c6ac4ecfb74ada6272dc1d97432224c2ce0040b770bf308e64772ae5e4be",
+      "after_sha256": "29572f082b66aa4b45f37c121f233f5da2f8f886a7d33c3365739b58f692d7d9",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_manifold_confirmation.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_manifold_confirmation.py",
+      "before_sha256": "ae2af158cce7534bd5cd7ce9dce18961b563fb6e980efb07b376de26d32224d1",
+      "after_sha256": "100d25f863fb287efe5cad89d38f21408f99953eda7756c11e01300114a2ff34",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_preprocessing.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_preprocessing.py",
+      "before_sha256": "b99f543fdb2a662bb9e4e99735fdb36728d507882d4460da81b6eebb5ff95ea8",
+      "after_sha256": "225803680ab452aebccf7a39ca05729cc9eaf2896788462c8837f02b2e31537a",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_qsr_contract.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_qsr_contract.py",
+      "before_sha256": "10b265bedeb89d0460f354193b459a344615bb8f1f91aab297197d1ae94cca5b",
+      "after_sha256": "3da3a039ad504b71db0b7bb31534389037fb8cac9740079c3e10ec8ab75ad104",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_reproduction.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_reproduction.py",
+      "before_sha256": "d0da695c2f3a1ae44cb4b9d81ec53130bd84c4fbb09bc73ac283581d7a8c7713",
+      "after_sha256": "b811867575722968f91846b58e6f04abd2a4fb8dc04bb7f7ab5660a3ae479836",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_source_metrics.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_source_metrics.py",
+      "before_sha256": "c98e7f9816bfd6f7ab388e49d6649f221eff0005556449d3e2d24e97433f55d8",
+      "after_sha256": "3bdf8f08c06eea44bbdc39284a4f061ebd51239bfa7ba21ee73d7896b318007f",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_svd_versions.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_svd_versions.py",
+      "before_sha256": "c35cae6ce63c8a18c7f2f88ce5efeab92993ad390cf5c35306de2f0947242104",
+      "after_sha256": "b5432be0268fd768010b30e431fbe453e505869b04a3c935d3227899d1930315",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_temporal_confirmation.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_temporal_confirmation.py",
+      "before_sha256": "f4734020a3bc70771217a7052fa7428d941f076dd86698fb126879b1b8d40c73",
+      "after_sha256": "c7da6b7d6da602e1ab41450c3cb262f5d4006870c23242dc9b8e7c8225826b9f",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_temporal_features.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_temporal_features.py",
+      "before_sha256": "8492fcf6e2e1766059aa20ae74539c60f590045b6a2c0be397379aa689ef38a3",
+      "after_sha256": "fd0b29f3653094b1e0a6b91951a6385c042671bb09241f4659aadee5a4317823",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/audit_temporal_models.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/audit_temporal_models.py",
+      "before_sha256": "d85b1a986d6f37fc82c3f105f5cf9297dfc5864bcb7c0cc2800daf7813f1725e",
+      "after_sha256": "72d1f718dfda8f22047152072cc0d6742e08ef08b53d80bcea253cbd3ef283ec",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/download_objects.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/download_objects.py",
+      "before_sha256": "ff421c768011c58919b9d33c78e530ca3c86b1386240bf303c47649b1d4e7913",
+      "after_sha256": "277e9451fe5d472b32f5f0bac6cb72360517d3cdbce7aa0ca7836b76b8c81264",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/download_observations.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/download_observations.py",
+      "before_sha256": "a2d8b9cc3b14ec90cea75a66a772ee25dc3cc49d83428ebcc3b00523426cad9c",
+      "after_sha256": "bd3c8e03e8805fa6d6a47fef0784539a00be25cc504038203f2e97e3c0dfb237",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/export_background_graphwords.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/export_background_graphwords.py",
+      "before_sha256": "9a6eb7870ad98adb0935ba75daf54e4ff6f6f621f4d8b6487ce3dec3cff023c0",
+      "after_sha256": "1516d035942866418bdadead2d5e9925bb088e120778dd22106d0c6a2d64871b",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/export_manifold_patterns.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/export_manifold_patterns.py",
+      "before_sha256": "f3edc41ec375d9b010bc283dc0ca7d1c571741f96f06f29fee603436a108760e",
+      "after_sha256": "7d03664f841f798520db1e82a51d70f5b802ebfe5607bc4891633c738df28472",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/record_vendor.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/record_vendor.py",
+      "before_sha256": "7c05a76b0064f4fe42b7ea8936fe251a0176c864be30f36c6ab1b7659e6cf39e",
+      "after_sha256": "89e94a880e21bc001da1ffb4a615ebe6fa52000c9f8fb790face936a9fa9ad60",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/review_lda_reproduction.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/review_lda_reproduction.py",
+      "before_sha256": "71d9b2e2ded6875c1aeff69a57edcb0964017ef03708770a60a0e4adb1b9c0d8",
+      "after_sha256": "25b5bcc6edd986250d204933822334abb6551efb3c0a1b71679634ebaa4101d8",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/review_manifold_improvement.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/review_manifold_improvement.py",
+      "before_sha256": "a5ca282f85266534e451e14ab7df1f7e98d4c6d9cf26c5a25b2f330793d89743",
+      "after_sha256": "4524aaecc78d9a23b2d3023610dbbbcd39b9de87876a64842553467957e593a0",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/scripts/verify_leeds_cohort.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/scripts/verify_leeds_cohort.py",
+      "before_sha256": "a5243a686dddb9c01d41d5944f388e60d69c740b9d77498f6508193182a8ea83",
+      "after_sha256": "094d672ad6fe21f729f888d2c803d3efd3954c4b25597d57626cdd7543a00852",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/tests/test_legacy_svd.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/tests/test_legacy_svd.py",
+      "before_sha256": "620c322af0a46ef4a211847eae6c0b21f2bd8d4354661cc35afb2286cada817f",
+      "after_sha256": "02ce299586b522e422c9ea409ca200f2f8311c07153f603ad562b3a0cf8ad97a",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/tests/test_qsrlib_source.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/tests/test_qsrlib_source.py",
+      "before_sha256": "3da452acb3f27fbbe02d295be51b0e1a012f3437d402c14682524d8a9d4cec3a",
+      "after_sha256": "1ffaa044c47c6827d8e857b70b6a85352ef126533f3527ce730adf1dddea78c1",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/tests/test_ros_dependency.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/tests/test_ros_dependency.py",
+      "before_sha256": "339db361a38953d5a9653182ae797d5add619aab577d7622a14bfe5d26863228",
+      "after_sha256": "c2cb1d14d60baa9f0373a4b422cb0fb233e812e19da88452a4fb89ce312172ee",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/vendor/qsrlib/original_tests/qtc_tester.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/vendor/qsrlib/original_tests/qtc_tester.py",
+      "before_sha256": "f4624d747edcaa1f39ffe7881a6afd87a06caa0240273ee39a0f72f579d7f827",
+      "after_sha256": "0d3766f1a559bda3ffbfce7f378ac67e994d071777ba878010ccd9f921736d0c",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "duckworth_reproduction/vendor/qsrlib/original_tests/unittests_utils.py",
+      "new_path": "research/2026-09-07_duckworth-reproduction/vendor/qsrlib/original_tests/unittests_utils.py",
+      "before_sha256": "37854c779a82147dacec4eadc3092180b97e50860fd7c7ebda070f0b0ac1cdd6",
+      "after_sha256": "26b8a73acb346c99a694dc77c2ab1d45410484fd2c445259c47621cd63af99ad",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/build_report.py",
+      "new_path": "research/2026-09-23_tssc/build_report.py",
+      "before_sha256": "86178a454a7e2830c5c62fcec3c8c0bd39f43d6be49b3fff50dfa1d330858475",
+      "after_sha256": "ca66645ea989404a4d9303c0e4e7b0814717a972c643c1867b603a9ee874ab09",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/common.py",
+      "new_path": "research/2026-09-23_tssc/common.py",
+      "before_sha256": "b4f1c65f11678c8a9982f3a0140d57fccde8312caff6e8ed176a66b5d2fa1903",
+      "after_sha256": "d3488537a4f86d339c6ace3298e792510065b5e523f391db101a7c14de982ccb",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/core.py",
+      "new_path": "research/2026-09-23_tssc/core.py",
+      "before_sha256": "c71f4b3fc8fa615fafd0bf5b787bd1b86a7be029deb1ab9beeaf7d2c67319e4d",
+      "after_sha256": "142a11a10cf4f4c1ba3fb28bbd611d82a09ccaad7d047ba7b6ee9ed8d2fef506",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/diagnose_geometry.py",
+      "new_path": "research/2026-09-23_tssc/diagnose_geometry.py",
+      "before_sha256": "c1996e39e28362e6b89b6c03e0a028b28effa0892d5ad3a4f02a3685a17379d4",
+      "after_sha256": "4a03dc4f8c5513c35ca83bafb6423b69b8dddb0d847ef7b88380ef2cd3a1b2f6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/evaluate.py",
+      "new_path": "research/2026-09-23_tssc/evaluate.py",
+      "before_sha256": "e794139e6a4f56da066323b8de8c843c88fef1c907da7521e4f9c61fdcce605e",
+      "after_sha256": "c2102ffc377995ca77111d02f46434cc2f430604f1ceced1192cd55c588b7adf",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/run.py",
+      "new_path": "research/2026-09-23_tssc/run.py",
+      "before_sha256": "939de75e187f7202bdca36eb1834d830073e0b78d5076b153484f2f9d8f7a555",
+      "after_sha256": "d6177da70a7ab8f612985c727998a0dbc64411fc721caab6f6fb12a28a15bc66",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/verify.py",
+      "new_path": "research/2026-09-23_tssc/verify.py",
+      "before_sha256": "6ba6491c61c508fd34768a22b89c25b09fba709e23a435f5f5995d83408392c9",
+      "after_sha256": "b47091453803e80c00e94e9b77eec766cf1a9c9f7f102b0316a2a39047d42351",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "final_temporal_study/verify_delivery.py",
+      "new_path": "research/2026-09-23_tssc/verify_delivery.py",
+      "before_sha256": "e9e123981c78d171c870bd0be5c612a8535a40ed0aad146c9b9a305c5e90a265",
+      "after_sha256": "ea268c55b44c5aaa8efba83be2eb0d25487afc9d3511beb4fc55b23a4a14c9b6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_common.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_common.py",
+      "before_sha256": "a885d055beca2fa9e88bb438275918e022ab835f1e4d728be22e9cf4bde189ec",
+      "after_sha256": "e7a993dd523144868ec1580db46b467a73361261143e050b6951df525ab04008",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_delivery.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_delivery.py",
+      "before_sha256": "d8eeabfc7fe103e67830a0bbdc3adda0972a75ab438d01b858d36367eeaa7057",
+      "after_sha256": "1d7b8222379cd6a8ed6bfd244038d6c35e4efd49773158046c35f90e48f8d4bb",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_evaluate.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_evaluate.py",
+      "before_sha256": "d48ced9ea83e32bf5b098471aa8a9548b2732c6c260b6064ee23b5aece4c481f",
+      "after_sha256": "bf33c8282bb7f3f3b45f94dc32c16e06c6cc31303f9d70a986739c748ff6b361",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_integrity.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_integrity.py",
+      "before_sha256": "5700dd9b6f0c8f1838019176dbcb5ffea5a45877978ae75c67b92027ee7b924b",
+      "after_sha256": "d74b538572fe54608ee0bf9eb1a9c0b2fecc6cd44014a9e8e0bb4c06e59899c4",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_prepare.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_prepare.py",
+      "before_sha256": "1b4087fc5a68bfe347ee3def992e35a094e56c9a14066842f1c1db18067312e5",
+      "after_sha256": "7c92d6b7e05661b545468268e5a314005fa3733ae724994260b9a2dbd735b7cd",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_report.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_report.py",
+      "before_sha256": "62554480b409da4c459c69e3e99d22902e33e1456b29d4f9e55b650b55e7afbc",
+      "after_sha256": "3597680e4ba87b2d9064862bba252cd08e2c57e329299465cbf3f02c828ffefd",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "graph_topic_duration_study/gt_verify.py",
+      "new_path": "research/2026-10-05_trig-lda/gt_verify.py",
+      "before_sha256": "cdccb01bb0087f5bb134ebbf7b1237ceaa8c9c3a81e8536c9a760e76ed1d677f",
+      "after_sha256": "3c2649080a23414feec6c7228bc5969df30866cc96a5e51a4992691672bc84f3",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/audit_time_encoding.py",
+      "new_path": "research/2026-10-17_history-transition/audit_time_encoding.py",
+      "before_sha256": "f29cccf42fe912e5987555b311a0457e65c0c518084bd5521a284e68fb855346",
+      "after_sha256": "4f75fa00d26b09adaa2e987a070f65cad1da5eb8fcf579586eef0b205a4855b6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/build_followup_report.py",
+      "new_path": "research/2026-10-17_history-transition/build_followup_report.py",
+      "before_sha256": "386bfbe1e15e470052f5d72eadbae537e8d62d84f4b47d70c5ce41a1a37498db",
+      "after_sha256": "052161d094decb574b914c23213419c54486c8af198998d3cd09cc31d83ca7e5",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/evaluate.py",
+      "new_path": "research/2026-10-17_history-transition/evaluate.py",
+      "before_sha256": "f839108ec6cc48497b274070b7e7ebf299f18a1c26bb4ef83030f0a11af14372",
+      "after_sha256": "9d2b895f9da64ce0a39c37405c2b85e9ac8b3d11703f9366ace953727a8695bb",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/finalize_delivery.py",
+      "new_path": "research/2026-10-17_history-transition/finalize_delivery.py",
+      "before_sha256": "a090206a41747c601816c9ffb630bc49878ca28d613828df55677789d07faf76",
+      "after_sha256": "1ab63bfebd545fa605e7d22a21005a7fbffa3063493670a39eb4ea689e6a1f7d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/study.py",
+      "new_path": "research/2026-10-17_history-transition/study.py",
+      "before_sha256": "4feacddc0addcb8339d6eff94529ccedac482dd45ec22273fb3b26174a64365e",
+      "after_sha256": "41833ebf5d7470a8ca81eaf461357a2d5796b7251080531d009a123cd5bcc4ba",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/v7_update_ablation.py",
+      "new_path": "research/2026-10-17_history-transition/v7_update_ablation.py",
+      "before_sha256": "5ac9bfad1a1edd076426c032939b35f63617a2ee02813cfcff386c09203085c6",
+      "after_sha256": "5ddb36aca4d89f96130a237d8d801c89bb2a9577c7e54da63fa08c77f39c5d26",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "history_transition_study/verify_saved_models.py",
+      "new_path": "research/2026-10-17_history-transition/verify_saved_models.py",
+      "before_sha256": "3e1bb9d7e85ef85561107a3c0e5bd7ed551376627828c4d0e97c688965b3b507",
+      "after_sha256": "f84bcf926ef62d9ac39025fe86cb2e36df1c51765e2938ea3337bbacf7f018fc",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/build_report.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/build_report.py",
+      "before_sha256": "fe6c716bba8bbc899acf6e2dac703d208c1cf18dae3bfe40bd86614cdb5b4363",
+      "after_sha256": "0996d8c5160d01a6b1443e1fb64099c09ab9aa656ad3508b1628c3106f6c1e47",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/evaluate.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/evaluate.py",
+      "before_sha256": "78c1c046574c9b685bed1e1cf4abdd6861442541ba82d0dd14551b52af658eba",
+      "after_sha256": "0a37a0edf4a34635f63bdbc60a6e7c550e25a8fa396732f83438a6ac10c15728",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/evaluate_ensemble.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/evaluate_ensemble.py",
+      "before_sha256": "7121f4f842c80e63d877faa47e3f4140c22dcff3c3376c3cb3f3f848ef659699",
+      "after_sha256": "c14b5e01b23770a2613d44133416a4b13d7f80e869b5714170f6e1482f4d8fcd",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/hybrid_common.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/hybrid_common.py",
+      "before_sha256": "b81a4aa65c9033d0859821e107ca1b433fce0feb86fae25dbdf46317decdf1b0",
+      "after_sha256": "c2b3bbedf95f6e5838568d1ffe8de607140f2933c9982b0edce301e8eda51bf4",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/run.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/run.py",
+      "before_sha256": "944cab16b54d02e0a2d13b3422e17bc88ee3db6bb29e742c0f2ac42ad1546243",
+      "after_sha256": "13f991d628d6a9b0efbff04d5043e801d99d70ebc4506551e5c3446026b7134e",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/verify.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/verify.py",
+      "before_sha256": "4334d4d729d04ad4dc7e40ea3a232a3027ebcbc7b79ac35a05329e25c870c8fe",
+      "after_sha256": "eafaa4f71291bad66a323e14ff8c4ddcb72e3251a2060f975d3ec78d852ba99d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/verify_delivery.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/verify_delivery.py",
+      "before_sha256": "74e8a7c16fa682b276754cd6e406c78930bdbfbe1e1a98579c33ffc4785a8e01",
+      "after_sha256": "f3690c4b97e339920d94c72b8bb8cd6ac955b8fd8e5ad7a09438043d2af0439b",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "hybrid_phase3_study/verify_ensemble.py",
+      "new_path": "research/2026-10-11_hybrid-phase3/verify_ensemble.py",
+      "before_sha256": "0801016703fdc8e281cef60acaf734564aa31f87db15600d29633c7e3221c8cb",
+      "after_sha256": "e2b885966b353fe10de6c67748dd55e5a1bb1e1592c73716d2815dd8d1be58ce",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "leeds_representation_study/rebuild_original.py",
+      "new_path": "research/2026-10-25_leeds-representation/rebuild_original.py",
+      "before_sha256": "a3fec8cfa89ebdf619cb05083bfba52e3cb90be764219a931b0fb0d1d2d0cd00",
+      "after_sha256": "ba9535ade50f69b79f3f9982dcad78035d6b28fd72e07145751f1e1261812d24",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "leeds_representation_study/replay_neural.py",
+      "new_path": "research/2026-10-25_leeds-representation/replay_neural.py",
+      "before_sha256": "0b16d86aca804959f53874df824a36105b6061cdbcc276684563368c90c2746e",
+      "after_sha256": "3d09f3a323ec5e42721f9e7f2b06af72a4eed8676ff142018d4cd81d4bf6a89f",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "leeds_representation_study/run_study.py",
+      "new_path": "research/2026-10-25_leeds-representation/run_study.py",
+      "before_sha256": "dc37eabd86deb2dad134d1a77c570be4d25e2dfdbe6ee488ce857af24b703b2f",
+      "after_sha256": "223e9c2e258cc89fc35edfbb413da2b48c8ae9514cb348a70d83e13d9a3ecf2c",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "leeds_representation_study/verify_and_summarize.py",
+      "new_path": "research/2026-10-25_leeds-representation/verify_and_summarize.py",
+      "before_sha256": "f6b59511fc37f773a63a24eae41077d8baf4afa733ed74381f75aa17f10b62d7",
+      "after_sha256": "64a2aded29e2f1cb32526b78350a96ae12537198f3323ce195d83f0d089f443b",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "leeds_representation_study/verify_remote_source.py",
+      "new_path": "research/2026-10-25_leeds-representation/verify_remote_source.py",
+      "before_sha256": "297b75e8259702995dddaefad54ee445a477565b14cd151af790ffd701ec62e0",
+      "after_sha256": "6b00e371d2b3c802e78a168ac08b7af8cc7122ceb011f431cad2a30f4399f2e0",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/audit_selection.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/audit_selection.py",
+      "before_sha256": "4291ba107ec2343345306525b4fabd1b85526dd95d88b5ff3ef5ef50f45167ba",
+      "after_sha256": "c74f5a117b4151cac325537855e6d282741e90f3f6e0f9689fddb39bbaf73d71",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/run_coreset_sensitivity.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/run_coreset_sensitivity.py",
+      "before_sha256": "b6c6b41e549338a2921f10ef6d875af5b2240c9161de23324da28767306f1bbf",
+      "after_sha256": "d804169931187372ba24245881ddb93e80b7e9f2dfd95014a11f3c4e9ff5895b",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/run_experiment.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/run_experiment.py",
+      "before_sha256": "0624fcb365d2977548f166d44abd6eda858e2a400b35a0cf41bafccdc237b3cc",
+      "after_sha256": "1c0711cb5c1d7eb3f4f7d2b3f78b32e4842e7e96328812c01231d75c4ab4246d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/src/lpmine/preprocessing.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/src/lpmine/preprocessing.py",
+      "before_sha256": "77018d8b05f30709405f8eef1a8192b5e169ebabf9f920998447e0d5df9bb4c0",
+      "after_sha256": "3a76783503aad455da796799282f74b70af7dd0e746401554db26938e2c24505",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/verify_coreset_sensitivity.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/verify_coreset_sensitivity.py",
+      "before_sha256": "b6d8585dd0c1614eb4fc57036a3750aeb50df092016ca78f1ea6f2d8dd9b2925",
+      "after_sha256": "a8461a171235bed5b3396336e531c2917298f2479a8dfcedf2f4a5e979fee9ac",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "lp_mine_reproduction/verify_reference.py",
+      "new_path": "research/2026-09-18_lp-mine-reproduction/verify_reference.py",
+      "before_sha256": "5d93608394ac8bb6cc521a3591ee27a7b2852a34a3c7472180b3418ec374c84a",
+      "after_sha256": "84a11968e10ac85a89a5534177aa265631bfd58b58f8c8c88551b2f48ae75fcf",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/build_report.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/build_report.py",
+      "before_sha256": "287b2d097499f992ae474254ea1c2c93c820232e2648a0465272c46939c8f3f1",
+      "after_sha256": "a251283ea8dbf94cbb56ec513c06a1abcefd01c3db751a3a3a3d0a81448057e8",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/evaluate.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/evaluate.py",
+      "before_sha256": "138dd3fb4980737c4d254555fd67ede97a91c00041175ac3015963f1abb6fcca",
+      "after_sha256": "9785b97a4956b7bb98b4e8ddcb4c248c008b52b646e0b83fba230da1cf2b3828",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/run.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/run.py",
+      "before_sha256": "8742fe942cfefc4b565cd4ccfc07c957bbfa4e08f8cff231a74e210f10608350",
+      "after_sha256": "23d88fd72d9f1b5a614547e8c9839ba33a3da0cad68e5ba3cb3af37e76648606",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/sg_common.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/sg_common.py",
+      "before_sha256": "9a81f727d310578ee2a68f6b93549bc30c6552b0fb27d5e1586dbfa2da19cfde",
+      "after_sha256": "6d683fba236e9ba31b7bcc679ec63f74c03c101ecea485fa195af20221a40ffd",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/verify.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/verify.py",
+      "before_sha256": "a9a4d5ee2a20b40f30d29a73f063b709d35979dc6a78f8acc969f190a6670aed",
+      "after_sha256": "803092484326a60fb7b213105ddd38aed04c5a816f880639c0bcb696f4a84ef2",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/verify_delivery.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/verify_delivery.py",
+      "before_sha256": "950b3195670d96c4aff89469e41f6d9c38c4e12c2842a48de46e6caddc307738",
+      "after_sha256": "5716eb5e62f89c4ab6d3f40006561e9e7d8498ec70044d7cdef1607779eeac82",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "soft_gaussian_centroid_study/verify_robustness.py",
+      "new_path": "research/2026-10-11_soft-gaussian-centroid/verify_robustness.py",
+      "before_sha256": "66c3e2d77c56ee9decff951f93bd2a098c6dc1297debdbdc0d57de1acf001863",
+      "after_sha256": "efef5ff0c33b14b23c9583900a20d73489a28cd83837c64c1279203846fa510e",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_common.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_common.py",
+      "before_sha256": "0da2a175a06f00433bff66668fe5d0c2845701f373f0bb812cc5996123b1799d",
+      "after_sha256": "8388a2f7ecaba881f4f00c01cbaad6d2126f24a95f2ebf1ac3340c3f9b6e7bf3",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_delivery.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_delivery.py",
+      "before_sha256": "ebef8bb3da6bf65d1b74d68ed4f545f5a470b9747338eee9377f16b617dacee2",
+      "after_sha256": "e3c5ff0e667c210db7d0c63292beac2ed748fd1c478d4f17f07dc4c0bb93b9b6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_diagnostics.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_diagnostics.py",
+      "before_sha256": "3eaed91051a302587267245c3f31e5c3dacca374f0dae744b994414cb7cb3103",
+      "after_sha256": "f343e61f9e575c626eb1965fbf0463fd6a8df48dc9dd34adac5ad781d5fdb79d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_evaluate.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_evaluate.py",
+      "before_sha256": "9057e828d28f5b683ddc9a70271f42c4053e3b0ef46693f8d634a5e7bf28ef5d",
+      "after_sha256": "c376624bc57acc0cab6ab9e88c7d8c8777ed12fe33be756b1fc754db1681e772",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_report.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_report.py",
+      "before_sha256": "2e6fb420898ba852de151403efefaba4b06089c180ec2955850329b27360f6b5",
+      "after_sha256": "28ac68da171dfda8154dbd87d1c2b94a8405083b54903c959513281eb39c04ab",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_test.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_test.py",
+      "before_sha256": "ce7612e55f0ef10c05f5cac5a3dd72ecf7ea203638d9447004875902dc2dfcfb",
+      "after_sha256": "451b166cda682e8b84d04b518903fa269cebecc2fcc26c8c159c48acfeb7bb0d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "spectral_soft_transfer_study/st_verify.py",
+      "new_path": "research/2026-10-11_spectral-soft-transfer/st_verify.py",
+      "before_sha256": "ff2bc6537459fab911ffb810f2591c1f6a99afa99bb9abdfbe1413a978ebc9a5",
+      "after_sha256": "603c88f9a419060fe6e1af411a48d5b10aa75a19c654031e665ae63405e381ee",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "thesis_protocol/audit_completed_run.py",
+      "new_path": "thesis_protocol/audit_completed_run.py",
+      "before_sha256": "9479e7994ff675268d7d5303572374d1738f766686256c4144c6dfd30d8b4e48",
+      "after_sha256": "845e6737625148490b3764b63ed0fdf7a726ee66c47256b1a78db06bb05a1e9e",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "thesis_protocol/runner.py",
+      "new_path": "thesis_protocol/runner.py",
+      "before_sha256": "1e880fc62de9313befccf6a583e0d1fd8bb512bef9f228c649584135f0bebaf1",
+      "after_sha256": "6caf2dafe1f98dfd982c2ee02cb0535d4369e0e863af03f0abc3bff3bdbf1cc7",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/assemble_thesis_latex.py",
+      "new_path": "tools/assemble_thesis_latex.py",
+      "before_sha256": "a7d40790de67b461a0110e2b7f498b67a9423b8094e4f454e1a30efa9f696cdc",
+      "after_sha256": "0a4c95fd694fe5846f4d69ca4b7e26fb151126e3bc21df84dc62e0e3cbd2e019",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/build_artifact_bundle.py",
+      "new_path": "tools/build_artifact_bundle.py",
+      "before_sha256": "dc00363c593aa1b9cd291dfedefb1c9b807903566719de98269c3fef308e8293",
+      "after_sha256": "2f1f8c008bd158e01ff046886902687cd06367391558e6edd2d0276f9f3a9905",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/build_research_report_20261011.py",
+      "new_path": "tools/build_research_report_20261011.py",
+      "before_sha256": "705ca7737e31d7c10c25e5813e6112abbfc71da49c053b6352c0201509959a4a",
+      "after_sha256": "cd667fd5836235abfcb57fa394ad5e6722d576905e3319dc61157fa0b0f0f362",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/catalogue_reference_pdfs.py",
+      "new_path": "tools/catalogue_reference_pdfs.py",
+      "before_sha256": "3d64b354be8b67ca5ae3b4bcdaa0230f8302d1a7d675cf8436df282e847b9761",
+      "after_sha256": "3ccde592b0079faa00817585233127c5813c3a19c82438d129937a7d2cbcd310",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/prepare_delivery.py",
+      "new_path": "tools/prepare_delivery.py",
+      "before_sha256": "1dd031943e930632ec3efbf7be38bf72f3985ab768dd5f974b776c94e6fbcaf1",
+      "after_sha256": "e0e81101454f775079f484a83e0232eb8095e876272a338d3993b4dce0d5dad6",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/replay_baseline_and_improvement.py",
+      "new_path": "tools/replay_baseline_and_improvement.py",
+      "before_sha256": "99bf1ca84a695adf6b2c5c56c5fdf80c09a53a0fe4097cc057fa8d77ca6e69b2",
+      "after_sha256": "d32381163138b94e5e90184f370876f6e52b383a5f232337501ddb485fd9debd",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "tools/verify_project.py",
+      "new_path": "tools/verify_project.py",
+      "before_sha256": "c746a4ebd10a5710716e05623d92feabf4f1cd3bd514eb06da94e001369d3529",
+      "after_sha256": "443904ba57ed46745908a79cdc4d181b969b3a50a8d168e8fc4bfe0f5d247215",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v7_pre2018_validation/build_demo.py",
+      "new_path": "research/2026-09-28_spectral-validation/build_demo.py",
+      "before_sha256": "3e2018def1c1be6fde512bd37abe8baed805fd50c19eac0ae229262314a080de",
+      "after_sha256": "d0f5e4804c79bc10ea16d6954d95d90b3d2f8704a3b05ed8d68fbb7a44d89c08",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v7_pre2018_validation/build_report.py",
+      "new_path": "research/2026-09-28_spectral-validation/build_report.py",
+      "before_sha256": "fa9c565f5e1859bebe25d79d976c0402eba4d8386d65fdecc333ba935c6d9a8f",
+      "after_sha256": "de3891de25947fc8dc84948028f92bf18a414ed23eb8bc65fa4d5feca1a7d441",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v7_pre2018_validation/package_delivery.py",
+      "new_path": "research/2026-09-28_spectral-validation/package_delivery.py",
+      "before_sha256": "dcd761af72359e21695100fcbf7464ffb1470832f22b805ff05efc572c50d3e7",
+      "after_sha256": "29ece36300f4e76d1516b14341085adc1f48498a198c00fddd3bc232064861da",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v7_pre2018_validation/pipeline.py",
+      "new_path": "research/2026-09-28_spectral-validation/pipeline.py",
+      "before_sha256": "5226be78ff50baa856e07e6ba63d04b8f3d6176d50a789d3328439d70c836e93",
+      "after_sha256": "e5b83e34fb1f3bf2571d4f9799298c34fd3f5669409c46442d638b5e7c112875",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/build_report.py",
+      "new_path": "research/2026-10-26_predictive-structure/build_report.py",
+      "before_sha256": "7e27c9f66e1c1920c3942e5ab4a6a840bc14cc221e6670d218870ea0cac02212",
+      "after_sha256": "594217cb81f2dee35f7871ffc4d919cb3383c7bf6d0f9355136be2d7391450e9",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/cad120_followup_20261012.py",
+      "new_path": "research/2026-10-26_predictive-structure/cad120_followup_20261012.py",
+      "before_sha256": "85b14538e9f82455e764039f9e31f12fa1fe687c51ffeea2df61b0d4644a1ca6",
+      "after_sha256": "9b7477bc5a7f55c31377ea5d18d75cfee78d5a5f9a89ee3f153e07936c7db591",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/clip_clustering.py",
+      "new_path": "research/2026-10-26_predictive-structure/clip_clustering.py",
+      "before_sha256": "ec6e7a2d77d5b8b01bcee831a43b6df17b46044d983bba296251953c1e550cef",
+      "after_sha256": "3adc444177532262a2a8953a715e266c454ab1419d7626afe4d47d9e0a59e6bf",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/common.py",
+      "new_path": "research/2026-10-26_predictive-structure/common.py",
+      "before_sha256": "99fe5f6e245bb1fe2f610702320c2d18ea3925c010b5fb2c761810c7ab9a5fed",
+      "after_sha256": "ce7271db8aa3a3673045bf0e76bd5c609f273a837310afb794ee121b7cab3be8",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/data.py",
+      "new_path": "research/2026-10-26_predictive-structure/data.py",
+      "before_sha256": "0375a8b10cbeab796799b6c97cf99771a82908597a8800d8b2314c643143f744",
+      "after_sha256": "b49814538c499a016f2e4bf18671a73b4220f837dc2d3a850340a544c8b0dcee",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/evaluate.py",
+      "new_path": "research/2026-10-26_predictive-structure/evaluate.py",
+      "before_sha256": "7b0a87eedaafd13cc7fcb45a781c00975f53e35bb3bc0aa79c1f436f96c9740f",
+      "after_sha256": "184ad59bf8e25d4426ecae61db856871f940c766f2459ecd7ffb06cbfaa54c41",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/explain_brier_20261013.py",
+      "new_path": "research/2026-10-26_predictive-structure/explain_brier_20261013.py",
+      "before_sha256": "1f53bca40df43a6ae248745d30f4e39a455541644f19e0a6da1a1194d2661b21",
+      "after_sha256": "b3234d7bd7b7ed07b930585f162476bd160fd5bb24561e8a2f5c26f7a591e78d",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/explain_v8_evidence.py",
+      "new_path": "research/2026-10-26_predictive-structure/explain_v8_evidence.py",
+      "before_sha256": "580a559f16407883f0d5a1651c73d692c5278baa360234edaff1a83c46193408",
+      "after_sha256": "aa5eda3c19465da812c70abd9baab446ded4007f57d877e03e96fa223daaae4f",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/finalize.py",
+      "new_path": "research/2026-10-26_predictive-structure/finalize.py",
+      "before_sha256": "bbfa889544637de909d614a849f66b116aabac72af1242e29c8f03244b57c372",
+      "after_sha256": "6a5ca60c2e7e91a1d34f0015fa89298ba7fff6441f3d735160fa6ba1552accb9",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/graphlets.py",
+      "new_path": "research/2026-10-26_predictive-structure/graphlets.py",
+      "before_sha256": "90b5c83dff2d77a906bc977d945f309f6f4497a86198400d169519c5b6b10222",
+      "after_sha256": "fa3b622327692231daabcc35bfc051c5d02666db9a2889ecc62ad2dcc12333de",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    },
+    {
+      "old_path": "v8_predictive_structure/validate_explanation_20261012.py",
+      "new_path": "research/2026-10-26_predictive-structure/validate_explanation_20261012.py",
+      "before_sha256": "81e1c8a016d2db224c044837e003ca4294b5d4e4d81bc419106c32bf9fff94db",
+      "after_sha256": "638008c9da3c00e50c8629f77799fce05efb5130c9dd486ac502d064b2e4e3c0",
+      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+    }
+  ]
+}

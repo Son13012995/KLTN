@@ -191,10 +191,10 @@ Bảng~\ref{tab:software-checks} mô tả các đường thực thi đã đượ
     english=cover.index('VIETNAM NATIONAL UNIVERSITY')
     cover=cover[:cover.rfind(r'\begin{center}',0,english)]
     write('cover.tex',cover)
-    front=json.loads((ROOT/'KHOA_LUAN_TSSC_2026_10_29/_work/front_matter.json').read_text(encoding='utf-8-sig'))
+    front=json.loads((ROOT/'report/source/2026-10-29_pre-final/front_matter.json').read_text(encoding='utf-8-sig'))
     # The author edited the DOCX after the _work JSON; DOCX is authoritative.
     import zipfile, xml.etree.ElementTree as ET
-    docx_path=ROOT/'KHOA_LUAN_TSSC_2026_10_29/Pre_final.docx'
+    docx_path=ROOT/'report/source/2026-10-29_pre-final/Pre_final.docx'
     with zipfile.ZipFile(docx_path) as z:
         document=ET.fromstring(z.read('word/document.xml'))
     ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}

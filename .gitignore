@@ -28,12 +28,12 @@ __pycache__/
 **/outputs/v2/development/
 *.pkl
 *.joblib
-!graph_topic_duration_study/outputs/v1/prepared.joblib
+!research/2026-10-05_trig-lda/outputs/v1/prepared.joblib
 
 # 4. Du lieu tho qua tai so luong tep (135.000 frame sensor text) & file nen lon (>100MB)
 *.zip
-duckworth_reproduction/raw/text/*/robot/
-duckworth_reproduction/raw/text/*/skeleton/
+research/2026-09-07_duckworth-reproduction/raw/text/*/robot/
+research/2026-09-07_duckworth-reproduction/raw/text/*/skeleton/
 
 # 5. Tep render ban dung tam, scratch data & cache cong cu
 **/_work/render_*/
@@ -50,10 +50,10 @@ duckworth_reproduction/raw/text/*/skeleton/
 _tmp_docx_render/
 
 # 6. Luan van mau cua nguoi khac & bai bao ngoai (tranh ban quyen)
-part1/*.pdf
-part2/*.pdf
-Part 3/*.pdf
-Part 3/*.pptx
+references/notes/2026-09-18_part1/*.pdf
+references/notes/2026-09-18_part2/*.pdf
+references/notes/2026-09-18_part3/*.pdf
+references/notes/2026-09-18_part3/*.pptx
 
 # 7. Cau hinh cong cu cuc bo; khai bao AI duoc luu rieng trong docs/
 GEMINI.md
@@ -133,11 +133,15 @@ Skills_Aca.md
 !/report/content/ai-disclosure.md
 !/report/content/contribution-statement.md
 !/report/content/markdown/*.md
-!/KHOA_LUAN_TSSC_2026_10_29/_work/chuong*.md
+!/archive/thesis-drafts/2026-10-29_pre-final/_work/chuong*.md
 # Research validity notice must accompany these historical outputs
-!/duckworth_reproduction/outputs/sequence_study_v1/INVALID_FOR_RESEARCH_CONCLUSIONS.md
+!/research/2026-09-07_duckworth-reproduction/outputs/sequence_study_v1/INVALID_FOR_RESEARCH_CONCLUSIONS.md
 
 # Keep only the active LaTeX source tree; intermediate TeX is generated
 *.tex
 !/report/latex/**/*.tex
 !/report/latex/*.tex
+
+/archive/
+/references/notes/
+/refactor-check/

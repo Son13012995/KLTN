@@ -18,8 +18,8 @@ def main():
     sys.path.insert(0, 'C:/KLTN/.pdf-tools')
     import pymupdf
     catalogue = json.loads((ROOT/'references/catalogue.json').read_text(encoding='utf-8'))
-    for key, source in {'ye2009':'part2/Mining20Individual20Life20Pattern20Based20on20Location20History.pdf',
-                        'rashidi2007':'part2/p_rashidi_120707.pdf'}.items():
+    for key, source in {'ye2009':'references/notes/2026-09-18_part2/Mining20Individual20Life20Pattern20Based20on20Location20History.pdf',
+                        'rashidi2007':'references/notes/2026-09-18_part2/p_rashidi_120707.pdf'}.items():
         if (ROOT/source).exists() and not (ROOT/'references'/f'{key}.pdf').exists():
             shutil.copy2(ROOT/source, ROOT/'references'/f'{key}.pdf')
     cited = set(re.findall(r'\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}', (ROOT/'report/latex/thesis.bbl').read_text(encoding='utf-8')))

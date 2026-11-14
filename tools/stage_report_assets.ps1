@@ -19,9 +19,9 @@ function Move-ReviewedItem([string]$relativeSource, [string]$relativeDestination
 }
 
 $moves = @()
-$moves += Move-ReviewedItem 'part1\presentation\code' 'demonstrations\duckworth'
+$moves += Move-ReviewedItem 'references/notes/2026-09-18_part1\presentation\code' 'src/demos\duckworth'
 foreach ($name in @('robot.png', 'qdc.png', 'qtc.png', 'tpcc.png', 'graph.png', 'leeds.png')) {
-    $moves += Move-ReviewedItem (Join-Path 'part1\presentation\assets' $name) (Join-Path 'BAO_CAO_CHO_CO\assets' $name)
+    $moves += Move-ReviewedItem (Join-Path 'references/notes/2026-09-18_part1\presentation\assets' $name) (Join-Path 'archive/progress-reports\assets' $name)
 }
 $audit = Join-Path $workspace '_audit\staged_moves.json'
 $moves | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath $audit -Encoding UTF8

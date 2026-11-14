@@ -19,8 +19,8 @@ def main():
     args = parser.parse_args()
     destination = ROOT / "_audit" / args.phase
     destination.mkdir(parents=True, exist_ok=True)
-    duck = ROOT / "duckworth_reproduction"
-    lp = ROOT / "lp_mine_reproduction"
+    duck = ROOT / "research/2026-09-07_duckworth-reproduction"
+    lp = ROOT / "research/2026-09-18_lp-mine-reproduction"
     python = duck / ".venv" / "Scripts" / "python.exe"
     background = duck / ".venv-background" / "Scripts" / "python.exe"
     if args.group == "duckworth":
@@ -35,10 +35,10 @@ def main():
                     ("temporal_reference", [str(lp_python), "verify_reference.py"], lp),
                     ("coreset_sensitivity", [str(lp_python), "verify_coreset_sensitivity.py"], lp)]
     else:
-        demo = ROOT / "demonstrations" / "duckworth"
+        demo = ROOT / "src/demos" / "duckworth"
         commands = [("duckworth_demo", [str(python), "demo_thesis.py", "--section", "all"], demo),
                     ("duckworth_demo_tests", [str(python), "test_demo.py"], demo),
-                    ("pattern_concepts", [str(python), str(ROOT / "demonstrations" / "pattern_concepts.py")], ROOT)]
+                    ("pattern_concepts", [str(python), str(ROOT / "src/demos" / "pattern_concepts.py")], ROOT)]
     results = []
     for name, command, cwd in commands:
         started = time.monotonic()

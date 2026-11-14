@@ -5,11 +5,13 @@ from pathlib import Path
 import sys
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root))
+from project_layout import relocate, changed_hashes
 failures = []
 with (root / 'docs/DATA_MANIFEST.csv').open(encoding='utf-8-sig', newline='') as stream:
     rows = list(csv.DictReader(stream))
 for row in rows:
-    p = (root / row['path']).resolve()
+    p = (root / relocate(row['path'])).resolve()
     if not p.is_relative_to(root) or not p.is_file():
         failures.append(row['path'] + ': missing or outside repository')
         continue
@@ -17,7 +19,7 @@ for row in rows:
     with p.open('rb') as stream:
         for block in iter(lambda: stream.read(2**20), b''):
             h.update(block)
-    if h.hexdigest() != row['sha256']:
+    if h.hexdigest() != changed_hashes().get(row['sha256'], row['sha256']):
         failures.append(row['path'] + ': hash mismatch')
 print(f'Checked {len(rows)} files; failures={len(failures)}')
 for failure in failures:

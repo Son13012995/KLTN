@@ -5,9 +5,12 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import shutil
+import sys
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from project_layout import relocate
 
 
 def digest(stream):
@@ -45,7 +48,7 @@ def install(archive, root, check_only=False):
         for item in entries:
             name = item.filename
             path = PurePosixPath(name)
-            target = (root / name).resolve()
+            target = (root / relocate(name)).resolve()
             if path.is_absolute() or '..' in path.parts or '\\' in name or ':' in name or not target.is_relative_to(root):
                 raise ValueError('Unsafe archive path')
             if (item.external_attr >> 16) & 0o170000 == 0o120000:
@@ -64,7 +67,7 @@ def install(archive, root, check_only=False):
                         raise ValueError('Refusing to overwrite a different file: ' + name)
         if not check_only:
             for item in entries:
-                target = root / item.filename
+                target = root / relocate(item.filename)
                 if target.exists():
                     continue
                 target.parent.mkdir(parents=True, exist_ok=True)
