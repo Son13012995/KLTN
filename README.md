@@ -4,7 +4,7 @@ Nhánh triển khai: `thesis-delivery-2026-11-13`; chưa hợp nhất vào `main
 
 Mã thực nghiệm phân cụm hành vi từ quan sát khung xương/vật thể trong dữ liệu Leeds/QSR. **TSSC là phương pháp phân cụm chính; TriG-LDA là mở rộng chủ đề**. Học không dùng nhãn hành vi; ranh giới clip và số cụm `K=11` được cho trước. Dữ liệu dùng 14 tâm vật thể học tự động.
 
-Đã dựng [PDF LaTeX 60 trang](submission/KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf) theo template chính thức, kèm [ZIP nguồn tự chứa](submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip). Bản build qua kiểm tra trình bày; thông tin cá nhân, xác nhận nội dung/AI và DoiT vẫn cần hoàn tất trước khi nộp. Xem [trạng thái](docs/KE_HOACH_NOP_KLTN.md) và [hướng dẫn build](report/README.md).
+Đã dựng [PDF LaTeX 60 trang](submission/KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf) theo template chính thức, kèm [ZIP nguồn tự chứa](submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip). Bản build qua kiểm tra trình bày; thông tin cá nhân, xác nhận nội dung/AI và DoiT vẫn cần hoàn tất trước khi nộp. Xem [hướng dẫn build](report/README.md).
 
 ## 1. Cấu trúc
 
@@ -37,7 +37,7 @@ py -3.12 -m venv .venv-thesis
 .\.venv-thesis\Scripts\python.exe -m pip check
 ```
 
-**Cần cài thêm gói mô hình sau khi clone.** [Hướng dẫn bàn giao](docs/BAN_GIAO_ARTIFACT.md) mô tả gói ngày 15/11 gồm 140 mô hình: 104 tệp kiểm kê ban đầu và 36 mô hình xuất để chạy query. Gói hiện được chuẩn bị cục bộ, chưa đăng lên Release. Nhận ZIP từ chủ dự án, chạy bộ cài có kiểm hash rồi kiểm tra nguồn. [ARTIFACT_MANIFEST.csv](docs/ARTIFACT_MANIFEST.csv) ghi từng mô hình; [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) giữ kiểm kê gốc 375 dòng.
+**Cần cài thêm gói mô hình sau khi clone.** Phần cài đặt này sử dụng gói ngày 15/11 gồm 140 mô hình: 104 tệp kiểm kê ban đầu và 36 mô hình xuất để chạy query. Gói hiện được chuẩn bị cục bộ, chưa đăng lên Release. Nhận ZIP từ chủ dự án, chạy bộ cài có kiểm hash rồi kiểm tra nguồn. [ARTIFACT_MANIFEST.csv](docs/ARTIFACT_MANIFEST.csv) ghi từng mô hình; [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) giữ kiểm kê gốc 375 dòng.
 
 ```powershell
 .\.venv-thesis\Scripts\python.exe tools/install_delivery_artifacts.py --archive "C:/DUONG_DAN/KLTN_ARTIFACTS_2026_11_15.zip"
@@ -105,7 +105,7 @@ Toàn tập 493 clip, nhóm initial seed 501–505, chấm lại từ dự đoá
 | TriG-LDA — `map_joint_spectral_r1` | 0,70806 | 0,00000 |
 | MAP ghép không đồ thị — `map_joint_spectral` | 0,65920 | 0,00000 |
 
-[Bảng đầy đủ](docs/KET_QUA_TOAN_TAP.md), [bằng chứng](docs/evidence/verification_summary.json). SD bằng 0 ở nhóm seed này không bảo đảm độ ổn định trên dữ liệu khác; MAP có cơ chế dùng lại tối ưu xác định khi phân hoạch khởi tạo trùng nhau.
+[bằng chứng](docs/evidence/verification_summary.json). SD bằng 0 ở nhóm seed này không bảo đảm độ ổn định trên dữ liệu khác; MAP có cơ chế dùng lại tối ưu xác định khi phân hoạch khởi tạo trùng nhau.
 
 V-measure là độ đo phân cụm, không phải accuracy. Mốc Duckworth khoảng 0,63 thuộc tài liệu trên 487 clip có ngưỡng chấp nhận, khác đối chứng Gibbs tái lập trên cùng 493 clip. Báo cáo hiện hành chỉ trình bày đánh giá toàn tập; không suy ra tổng quát hóa sang ngày/người/môi trường mới.
 
@@ -125,10 +125,6 @@ Biến đổi TF trong đường thực thi dùng `log1p(count)` = `ln(1+count)`
 
 ## 6. Kiểm thử, đóng góp và liêm chính
 
-- [Biên bản kiểm thử](docs/TEST_REPORT.md): kết quả đã chạy và các mục chưa đạt.
-- [Đóng góp cá nhân](docs/DONG_GOP_CA_NHAN.md): phân biệt kế thừa/cài đặt, chờ sinh viên xác nhận lịch sử thực tế.
-- [Nhật ký và dự thảo khai báo AI](docs/NHAT_KY_HO_TRO_AI.md).
-- [Kịch bản demo/vấn đáp](docs/DEMO_VA_VAN_DAP.md).
 - [Hướng dẫn triển khai chi tiết](QUAN_LY_DU_AN/HUONG_DAN_TRIEN_KHAI_KLTN_THEO_QUY_DINH_2026_11_13.md).
 
 Mã lõi và dữ liệu đóng băng được giữ nguyên trong đợt chuẩn bị này. Đã có PDF LaTeX để rà soát và bộ nguồn kiểm chứng được. Chưa có kết quả DoiT hoặc xác nhận GVHD/HĐ; thông tin cá nhân vẫn để trống. Các DOCX/PDF slide là tài liệu đối chiếu.
@@ -138,3 +134,11 @@ Kiểm tra ngày 13/11/2026: clone độc lập từ Git cục bộ, bổ sung g
 > Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Xem `docs/RA_SOAT_QUY_DINH_KLTN_2026_11_14.md` (tính từ gốc repository). Hồ sơ chưa được xác nhận đủ điều kiện nộp.
 
 Bổ sung ngày 15/11: bộ cài qua 7 kiểm thử, CLI qua 4 kiểm thử; cài 140 mô hình vào thư mục độc lập, kiểm 375 hash, check/scores và query qua. [Biên bản](docs/evidence/artifact_delivery/RESULT.json). Đây là kiểm tra gói cục bộ, chưa kiểm tra quyền tải của người chấm. DoiT tạm bỏ qua theo yêu cầu tác giả; cấu trúc và phạm vi giữ nguyên.
+
+## Gói mô hình bàn giao
+
+Gói `KLTN_ARTIFACTS_2026_11_15.zip` chứa 140 mô hình, kích thước 413220607 byte. SHA-256: `362ec4209973553ac642eeb8960b3113905e84709e0d6e24a64c24a43248384f`. Chưa có Release được xuất bản. Repo private yêu cầu người nhận có quyền đọc.
+
+Bộ cài kiểm hash gói và từng tệp trước khi ghi; giữ tệp cùng hash và dừng khi gặp nội dung khác. Gói cũ 104 mô hình thiếu 36 mô hình export cần cho query. Các kiểm tra từ thư mục độc lập đã chạy qua check, scores và query; chưa kiểm chứng tải qua tài khoản người chấm. Phạm vi đã kiểm tra bắt đầu từ đặc trưng chuẩn bị sẵn, chưa chứng minh toàn bộ pipeline Duckworth từ video/quan sát thô.
+
+Dữ liệu nền: Duckworth, Alomari và Cohn, *Mobile robot observing kitchen activities – University of Leeds*, DOI https://doi.org/10.5518/86 (CC BY 4.0). Gói không chứa video thô. Danh mục và bằng chứng máy đọc được nằm trong `docs/`; các ghi chú làm việc và trình chiếu được giữ cục bộ.

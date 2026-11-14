@@ -115,3 +115,29 @@ Skills_Aca.md
 
 # Private local conversation handoff
 /chatgpt.md
+
+# Presentations and local presentation workspaces
+*.pptx
+*.ppt
+*.odp
+/Trinh_chieu*/
+/Thesis___Template/
+/Thesis___Template.pdf
+**/Trinh_chieu/
+
+# Working notes and supplementary guides; keep README entry points
+*.md
+!README.md
+!**/README.md
+# Manuscript inputs required by the existing assembly tools
+!/report/content/ai-disclosure.md
+!/report/content/contribution-statement.md
+!/report/content/markdown/*.md
+!/KHOA_LUAN_TSSC_2026_10_29/_work/chuong*.md
+# Research validity notice must accompany these historical outputs
+!/duckworth_reproduction/outputs/sequence_study_v1/INVALID_FOR_RESEARCH_CONCLUSIONS.md
+
+# Keep only the active LaTeX source tree; intermediate TeX is generated
+*.tex
+!/report/latex/**/*.tex
+!/report/latex/*.tex
