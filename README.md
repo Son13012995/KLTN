@@ -37,7 +37,7 @@ py -3.12 -m venv .venv-thesis
 .\.venv-thesis\Scripts\python.exe -m pip check
 ```
 
-**Cần cài thêm gói mô hình sau khi clone.** Phần cài đặt này sử dụng gói ngày 15/11 gồm 140 mô hình: 104 tệp kiểm kê ban đầu và 36 mô hình xuất để chạy query. Gói hiện được chuẩn bị cục bộ, chưa đăng lên Release. Nhận ZIP từ chủ dự án, chạy bộ cài có kiểm hash rồi kiểm tra nguồn. [ARTIFACT_MANIFEST.csv](docs/ARTIFACT_MANIFEST.csv) ghi từng mô hình; [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) giữ kiểm kê gốc 375 dòng.
+**Cần cài thêm gói mô hình sau khi clone.** Phần cài đặt này sử dụng gói ngày 15/11 gồm 140 mô hình: 104 tệp kiểm kê ban đầu và 36 mô hình xuất để chạy query. Gói đã có trên [GitHub Release](https://github.com/Son13012995/KLTN/releases/tag/thesis-artifacts-2026-11-15). Tải ZIP tại đó, chạy bộ cài có kiểm hash rồi kiểm tra nguồn. [ARTIFACT_MANIFEST.csv](docs/ARTIFACT_MANIFEST.csv) ghi từng mô hình; [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) giữ kiểm kê gốc 375 dòng.
 
 ```powershell
 .\.venv-thesis\Scripts\python.exe tools/install_delivery_artifacts.py --archive "C:/DUONG_DAN/KLTN_ARTIFACTS_2026_11_15.zip"
@@ -137,7 +137,7 @@ Bổ sung ngày 15/11: bộ cài qua 7 kiểm thử, CLI qua 4 kiểm thử; cà
 
 ## Gói mô hình bàn giao
 
-Gói `KLTN_ARTIFACTS_2026_11_15.zip` chứa 140 mô hình, kích thước 413220607 byte. SHA-256: `362ec4209973553ac642eeb8960b3113905e84709e0d6e24a64c24a43248384f`. Chưa có Release được xuất bản. Repo private yêu cầu người nhận có quyền đọc.
+Gói `KLTN_ARTIFACTS_2026_11_15.zip` chứa 140 mô hình, kích thước 413220607 byte. SHA-256: `362ec4209973553ac642eeb8960b3113905e84709e0d6e24a64c24a43248384f`. Đã xuất bản trên [GitHub Release](https://github.com/Son13012995/KLTN/releases/tag/thesis-artifacts-2026-11-15); kích thước và SHA-256 phía GitHub khớp gói cục bộ. Repo private yêu cầu người nhận có quyền đọc.
 
 Bộ cài kiểm hash gói và từng tệp trước khi ghi; giữ tệp cùng hash và dừng khi gặp nội dung khác. Gói cũ 104 mô hình thiếu 36 mô hình export cần cho query. Các kiểm tra từ thư mục độc lập đã chạy qua check, scores và query; chưa kiểm chứng tải qua tài khoản người chấm. Phạm vi đã kiểm tra bắt đầu từ đặc trưng chuẩn bị sẵn, chưa chứng minh toàn bộ pipeline Duckworth từ video/quan sát thô.
 
