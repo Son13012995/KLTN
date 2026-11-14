@@ -4,7 +4,7 @@ Nhánh triển khai: `thesis-delivery-2026-11-13`; chưa hợp nhất vào `main
 
 Mã thực nghiệm phân cụm hành vi từ quan sát khung xương/vật thể trong dữ liệu Leeds/QSR. **TSSC là phương pháp phân cụm chính; TriG-LDA là mở rộng chủ đề**. Học không dùng nhãn hành vi; ranh giới clip và số cụm `K=11` được cho trước. Dữ liệu dùng 14 tâm vật thể học tự động.
 
-Báo cáo đang được chuyển sang LaTeX theo [template chính thức](https://www.overleaf.com/read/bdhkzjskdjqt#af8b28). Các DOCX hiện có là bản nguồn đối chiếu. Chưa có PDF LaTeX đủ điều kiện nộp; xem [trạng thái triển khai](docs/KE_HOACH_NOP_KLTN.md) và [hướng dẫn báo cáo](report/README.md).
+Đã dựng [PDF LaTeX 60 trang](submission/KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf) theo template chính thức, kèm [ZIP nguồn tự chứa](submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip). Bản build qua kiểm tra trình bày; thông tin cá nhân, xác nhận nội dung/AI và DoiT vẫn cần hoàn tất trước khi nộp. Xem [trạng thái](docs/KE_HOACH_NOP_KLTN.md) và [hướng dẫn build](report/README.md).
 
 ## 1. Cấu trúc
 
@@ -17,8 +17,9 @@ Báo cáo đang được chuyển sang LaTeX theo [template chính thức](https
 | `graph_topic_duration_study/` | Bộ học chủ đề TriG-LDA, cấu hình và kết quả lịch sử |
 | `duckworth_reproduction/` | Pipeline QSR/graphword và Gibbs nguồn tái lập |
 | `thesis_protocol/` | Điều phối replay, fit mới, kiểm tra hash và môi trường |
-| `references/` | Danh mục bài báo/URL; PDF đọc cục bộ theo quyền sử dụng |
-| `report/content/` | Các chương LaTeX, ảnh và BibTeX chưa ghép template/compile |
+| `references/` | Danh mục nguồn, PDF có giấy phép chia sẻ và bản đọc cục bộ |
+| `report/latex/` | Bộ nguồn báo cáo đã ghép template, biên dịch pdfLaTeX/BibTeX |
+| `report/content/` | Fragment và Markdown trung gian từ Pre_final 29/10 |
 | `docs/` | Manifest dữ liệu, bằng chứng kiểm tra, đóng góp và nhật ký AI |
 | `CHAY_THUC_NGHIEM.py` | Điểm vào protocol trước đây, tiếp tục được hỗ trợ |
 
@@ -36,18 +37,15 @@ py -3.12 -m venv .venv-thesis
 .\.venv-thesis\Scripts\python.exe -m pip check
 ```
 
-**Clone Git hiện chưa đủ dữ liệu cho mọi chế độ.** [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) kiểm kê 375 tệp đã được dùng trong các lượt kiểm tra đại diện: SHA-256, dung lượng và trạng thái track. Có 104 tệp chỉ tồn tại cục bộ, gồm artifact cần cho một số đường chạy. Gói artifact cục bộ được ghi ở [LOCAL_ARTIFACT_BUNDLE.json](docs/LOCAL_ARTIFACT_BUNDLE.json); chưa có URL tải công khai được xác nhận. Cần nhận bản cung cấp hợp lệ từ chủ dự án, đặt tệp theo cột `path` rồi xác thực:
+**Cần cài thêm gói mô hình sau khi clone.** [Hướng dẫn bàn giao](docs/BAN_GIAO_ARTIFACT.md) mô tả gói ngày 15/11 gồm 140 mô hình: 104 tệp kiểm kê ban đầu và 36 mô hình xuất để chạy query. Gói hiện được chuẩn bị cục bộ, chưa đăng lên Release. Nhận ZIP từ chủ dự án, chạy bộ cài có kiểm hash rồi kiểm tra nguồn. [ARTIFACT_MANIFEST.csv](docs/ARTIFACT_MANIFEST.csv) ghi từng mô hình; [DATA_MANIFEST.csv](docs/DATA_MANIFEST.csv) giữ kiểm kê gốc 375 dòng.
+
+```powershell
+.\.venv-thesis\Scripts\python.exe tools/install_delivery_artifacts.py --archive "C:/DUONG_DAN/KLTN_ARTIFACTS_2026_11_15.zip"
+```
 
 ```powershell
 .\.venv-thesis\Scripts\python.exe tools/verify_delivery_data.py
 .\.venv-thesis\Scripts\python.exe src/run_thesis.py check
-```
-
-Nếu dùng gói cục bộ do lượt triển khai này tạo, đối chiếu SHA-256 với `docs/LOCAL_ARTIFACT_BUNDLE.json`, rồi giải nén tại gốc bản clone:
-
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath C:\KLTN\KLTN_ARTIFACTS_2026_11_13.zip
-Expand-Archive -LiteralPath C:\KLTN\KLTN_ARTIFACTS_2026_11_13.zip -DestinationPath . -Force
 ```
 
 Manifest này mô tả đường chạy đại diện, không phải toàn bộ 135.000 tệp quan sát thô hay mọi nghiên cứu lịch sử. Khi thiếu tệp, chương trình phải báo lỗi; không sửa registration để bỏ qua kiểm tra. Chỉ nạp model joblib từ nguồn tin cậy của dự án. Không tự tải và thực thi pickle/model không rõ nguồn.
@@ -133,6 +131,10 @@ Biến đổi TF trong đường thực thi dùng `log1p(count)` = `ln(1+count)`
 - [Kịch bản demo/vấn đáp](docs/DEMO_VA_VAN_DAP.md).
 - [Hướng dẫn triển khai chi tiết](QUAN_LY_DU_AN/HUONG_DAN_TRIEN_KHAI_KLTN_THEO_QUY_DINH_2026_11_13.md).
 
-Mã lõi và dữ liệu đóng băng được giữ nguyên trong đợt chuẩn bị này. Chưa có kết quả DoiT, xác nhận GVHD/HĐ hoặc PDF LaTeX cuối; không coi các bản DOCX/PDF slide là báo cáo nộp đúng quy định.
+Mã lõi và dữ liệu đóng băng được giữ nguyên trong đợt chuẩn bị này. Đã có PDF LaTeX để rà soát và bộ nguồn kiểm chứng được. Chưa có kết quả DoiT hoặc xác nhận GVHD/HĐ; thông tin cá nhân vẫn để trống. Các DOCX/PDF slide là tài liệu đối chiếu.
 
 Kiểm tra ngày 13/11/2026: clone độc lập từ Git cục bộ, bổ sung gói artifact và cài môi trường Python mới đã chạy qua hash, replay điểm và fit mới TriG-LDA. Xem [bằng chứng clone](docs/evidence/clean_clone/summary.json). Việc cung cấp artifact ngoài máy cho người chấm vẫn cần chốt.
+
+> Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Xem `docs/RA_SOAT_QUY_DINH_KLTN_2026_11_14.md` (tính từ gốc repository). Hồ sơ chưa được xác nhận đủ điều kiện nộp.
+
+Bổ sung ngày 15/11: bộ cài qua 7 kiểm thử, CLI qua 4 kiểm thử; cài 140 mô hình vào thư mục độc lập, kiểm 375 hash, check/scores và query qua. [Biên bản](docs/evidence/artifact_delivery/RESULT.json). Đây là kiểm tra gói cục bộ, chưa kiểm tra quyền tải của người chấm. DoiT tạm bỏ qua theo yêu cầu tác giả; cấu trúc và phạm vi giữ nguyên.

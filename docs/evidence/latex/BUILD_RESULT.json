@@ -1,0 +1,40 @@
+{
+  "status": "compiled",
+  "phases": [
+    {
+      "command": [
+        "pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "thesis.tex"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "bibtex.exe",
+        "thesis"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "thesis.tex"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "thesis.tex"
+      ],
+      "returncode": 0
+    }
+  ],
+  "warnings": []
+}

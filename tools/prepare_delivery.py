@@ -13,7 +13,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / 'KHOA_LUAN_TSSC_2026_10_28/_work'
+BASE = ROOT / 'KHOA_LUAN_TSSC_2026_10_29/_work'
 RUNS = ['replay_20261113_193336_050429', 'replay_20261113_202230_817479',
         'fresh_20261113_202230_954667', 'fresh_20261113_202230_767931']
 

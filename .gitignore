@@ -81,3 +81,37 @@ Skills_Aca.md
 /report/**/*.toc
 /report/**/*.fls
 /report/**/*.fdb_latexmk
+
+# Generated LaTeX previews and checks
+/report/qa/
+/report/package-check/
+/report/template-baseline/
+/report/template-review/*
+!/report/template-review/README.md
+!/report/template-review/inspection.json
+/report/latex/*.pdf
+/report/latex/*.lof
+/report/latex/*.lot
+/report/latex/*.bbl
+/report/latex/*.blg
+/report/latex/build-*.txt
+/report/latex/BUILD_RESULT.json
+/report/template-original/*
+!/report/template-original/SOURCE_MANIFEST.json
+!/report/template-original/official-template.zip
+!/submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_14.zip
+
+# Local source-comparison extracts, superseded delivery and rebuild cache
+/report/pre_final_audit/
+/report/package-check-prefinal/
+
+# Academic copies with verified redistribution terms
+!/references/duckworth2017.pdf
+!/references/vmeasure2007.pdf
+!/references/chua2022.pdf
+
+/report/package-check-20261115/
+!/submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip
+
+# Private local conversation handoff
+/chatgpt.md

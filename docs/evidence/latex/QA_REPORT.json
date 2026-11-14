@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-15",
+  "pages": 60,
+  "counts": {
+    "equations": 29,
+    "figures": 7,
+    "tables": 13,
+    "algorithms": 4,
+    "cited_references": 17,
+    "bibtex_entries": 19
+  },
+  "template_source_hashes_preserved": true,
+  "protected_font_layout_lines_preserved": [
+    "\\documentclass[a4paper,13pt]{report}",
+    "\\usepackage[utf8]{vietnam}",
+    "\\changefontsizes{13pt}",
+    "\\usepackage[left=3cm,right=2cm,top=2.5cm,bottom=3cm]{geometry}",
+    "\\sectionfont{\\fontsize{15}{15}\\selectfont}",
+    "\\subsectionfont{\\fontsize{13}{15}\\selectfont}",
+    "\\renewcommand{\\baselinestretch}{1.3}",
+    "\\setlength{\\parskip}{0.4em}",
+    "\\setlength{\\parindent}{0pt}"
+  ],
+  "custom_style_files_in_zip": [],
+  "compile_warnings": [],
+  "outside_page": [],
+  "font_families": [
+    "CMBX12",
+    "CMEX10",
+    "CMEX9",
+    "CMMI12",
+    "CMMI6",
+    "CMMI8",
+    "CMMI9",
+    "CMMIB10",
+    "CMMIB9",
+    "CMR12",
+    "CMR6",
+    "CMR8",
+    "CMR9",
+    "CMSY10",
+    "CMSY8",
+    "CMSY9",
+    "F74",
+    "MSBM10",
+    "VNBX12",
+    "VNR12"
+  ],
+  "visual_review": "All pages reviewed as contact sheets; table/algorithm/equation and changed pages also opened individually.",
+  "remaining": [
+    "personal information and supervisor details",
+    "student confirmation of contribution and AI disclosure",
+    "DoiT and GVHD/Khoa approvals"
+  ]
+}

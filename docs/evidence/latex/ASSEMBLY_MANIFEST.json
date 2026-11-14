@@ -1,0 +1,52 @@
+{
+  "template": "Thesis___Template.zip",
+  "chapters": [
+    {
+      "source": "report/content/markdown/chuong1.md",
+      "destination": "chapters/c1/c1_introduction.tex",
+      "tables": 1,
+      "figures": 1,
+      "equations": 0
+    },
+    {
+      "source": "report/content/markdown/chuong2.md",
+      "destination": "chapters/c2/c2_chapter.tex",
+      "tables": 2,
+      "figures": 0,
+      "equations": 6
+    },
+    {
+      "source": "report/content/markdown/chuong3.md",
+      "destination": "chapters/c3/c3_chapter.tex",
+      "tables": 2,
+      "figures": 2,
+      "equations": 18
+    },
+    {
+      "source": "report/content/markdown/chuong4.md",
+      "destination": "chapters/c4/c4_chapter.tex",
+      "tables": 7,
+      "figures": 4,
+      "equations": 5
+    },
+    {
+      "source": "report/content/markdown/chuong5.md",
+      "destination": "chapters/conclusion.tex",
+      "tables": 0,
+      "figures": 0,
+      "equations": 0
+    }
+  ],
+  "original_sty_files": [],
+  "authoritative_source": "KHOA_LUAN_TSSC_2026_10_29\\Pre_final.docx",
+  "authoritative_source_sha256": "686c9b7498a7b20ee00c5f96fcfee7df60919506a69808b0d7be47ba1f168b83",
+  "changes": [
+    "29 October body; abstract extracted directly from Pre_final.docx",
+    "English cover and abstract omitted by author request",
+    "content only; no font or style file edits",
+    "remove duplicate trailing bibliography style",
+    "add support for longtable and generated content",
+    "retain blank personal information",
+    "four numbered chapters and unnumbered conclusion"
+  ]
+}

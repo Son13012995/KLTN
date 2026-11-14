@@ -1,0 +1,30 @@
+KIỂM TRA/REPLAY; không huấn luyện benchmark mới.
+Python: C:\KLTN\.venv-delivery-clean-20261113\Scripts\python.exe
+CHẾ ĐỘ: REPLAY — ĐỐI CHIẾU KẾT QUẢ ĐÃ LƯU, KHÔNG HUẤN LUYỆN MỚI.
+Điểm được tính lại từ dự đoán cũ; query chỉ suy luận bằng mô hình đã học. Học mới cần --fresh.
+Kết quả mới: C:\KLTN\KLTN_REVIEWER_CHECK_20261115\thesis_protocol\results\replay_20261115_005441_740076
+Tính toàn vẹn: 11 mục mã/dữ liệu/hồ sơ khớp bản đã khóa.
+
+Đang kiểm tra phần: scores
+
+Bảng initial (V; toàn tập / trung bình đều ngày; seed):
+  source_gibbs                    0.61491 / 0.56575 ; 5
+  map_joint_spectral_r1           0.70806 / 0.61467 ; 5
+  map_joint_spectral              0.65920 / 0.62425 ; 5
+  map_overlap_spectral_r1         0.69856 / 0.58727 ; 5
+  map_duration_spectral_r1        0.69802 / 0.60023 ; 5
+  spectral_native                 0.71271 / 0.59030 ; 5
+  pam_l2                          0.66903 / 0.68942 ; 5
+
+Bảng confirmation (V; toàn tập / trung bình đều ngày; seed):
+  source_gibbs                    0.61491 / 0.56575 ; 5
+  map_joint_spectral_r1           0.70806 / 0.61503 ; 10
+  map_joint_spectral              0.65920 / 0.62489 ; 10
+  map_overlap_spectral_r1         0.69856 / 0.58784 ; 10
+  map_duration_spectral_r1        0.69802 / 0.60005 ; 10
+  spectral_native                 0.71271 / 0.59061 ; 10
+  pam_l2                          0.66903 / 0.69029 ; 10
+
+LƯỢT NÀY: 0 lượt huấn luyện benchmark mới; 0 checkpoint cũ được tối ưu tiếp.
+HOÀN TẤT ĐỐI CHIẾU/KIỂM TRA — chưa huấn luyện lại benchmark.
+Kết quả: C:\KLTN\KLTN_REVIEWER_CHECK_20261115\thesis_protocol\results\replay_20261115_005441_740076

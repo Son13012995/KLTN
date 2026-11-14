@@ -1,33 +1,50 @@
-# Chuẩn bị báo cáo LaTeX
+# Báo cáo LaTeX theo template chính thức
 
-`content/chapters/chuong1.tex`…`chuong5.tex` là fragment chuyển từ bản nguồn nền 28/10, giữ nguyên nội dung khoa học. `content/markdown/` là đầu vào trung gian, `figures/` là ảnh nguồn, `references.bib` có đủ các khóa được dùng. `conversion_manifest.json` ghi hash bản nguồn.
+Bản cập nhật 14/11/2026 đã ghép và biên dịch bằng **pdfLaTeX/BibTeX**: **60 trang**, 4 chương đánh số và Kết luận riêng. Đã duyệt bố cục toàn bộ và kiểm tra bản ZIP nguồn độc lập.
 
-**Trạng thái: chưa ghép template, chưa biên dịch, chưa kiểm tra trang PDF. Đây chưa phải bản nộp.**
+- [PDF để rà soát](../submission/KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf).
+- [ZIP nguồn tự chứa](../submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip).
+- [Biên bản QA](../docs/evidence/latex/QA_REPORT.json) và [kiểm tra tái biên dịch ZIP](../docs/evidence/latex/PACKAGE_REBUILD.json).
 
-## Template chính thức
+## Cấu trúc
 
-Nguồn: https://www.overleaf.com/read/bdhkzjskdjqt#af8b28
+| Đường dẫn | Vai trò |
+|---|---|
+| `latex/thesis.tex` | Tệp chính, theo cây include của mẫu gốc |
+| `latex/chapters/` | 4 chương, Kết luận, các phần đầu và khai báo AI |
+| `latex/cover.tex` | Bìa theo mẫu; giữ trống thông tin cá nhân |
+| `latex/content-support.tex` | Hỗ trợ bảng, giả mã, ký hiệu và dẫn chéo; không thay font của mẫu |
+| `latex/references.bib` | 19 mục BibTeX, 17 mục được trích trong bản hiện hành |
+| `template-original/official-template.zip` | ZIP chính thức do người dùng cung cấp, giữ nguyên |
+| `template-original/SOURCE_MANIFEST.json` | Hash ZIP và từng tệp nguồn mẫu |
+| `content/` | Nội dung trung gian từ bản 29/10, chưa áp style riêng; không phải bộ nguồn build cuối |
+| `qa/` | Render và contact sheet cục bộ, không đưa cache ảnh lên Git |
 
-Đã đọc trên trình duyệt ngày 13/11/2026. Project ID `6955ef76cca7d5b121923e95`, tệp chính `thesis.tex`, có `cover.tex`, `chapters/`, `figures/`, `references.bib`. Phần đầu dùng `report`, `vietnam`, cỡ 13pt qua `scrextend`, `natbib` và `unsrt`, `listings`. Các chi tiết này chỉ ghi nhận từ trang; chưa lưu đủ nguồn để tái tạo mẫu.
+## Cách build
 
-URL source quan sát trực tiếp: `https://www.overleaf.com/project/6955ef76cca7d5b121923e95/download/zip`. Download qua trình duyệt bị treo; HTTP trực tiếp trả 403. Cần ZIP chính thức để tiếp tục. Không dựng một template gần giống rồi nhận là mẫu gốc.
+Đưa ZIP nguồn lên Overleaf và chọn pdfLaTeX, hoặc dùng TeX Live có vntex/vietnam và các package trong preamble. Trong thư mục nguồn, chạy:
 
-## Khi có ZIP
-
-1. Giữ bản ZIP nguyên trạng và SHA-256; giải nén vào bản gốc riêng và cây làm việc `latex/`.
-2. Đọc README/cấu hình compiler, biên dịch mẫu nguyên bản và lưu log/PDF.
-3. Giữ nguyên font, style và các phần tự động. Ghép fragment vào các điểm include của mẫu, điền tiêu đề chính thức; để trống thông tin cá nhân chưa cung cấp.
-4. Kiểm tra dependency của fragment (`longtable`, `array`, `calc`, `booktabs`, `graphicx`, `listings`…), bảng rộng/dài, ký tự tiếng Việt và giả mã. Chỉ bổ sung package được phép, không tự sửa `.sty` hoặc font.
-5. Chuyển các tiêu đề bảng/chú thích còn gõ số từ nguồn sang caption/label tự động. So sánh công thức và tham chiếu trên PDF.
-6. Ghép tuyên bố hỗ trợ AI sau khi sinh viên kiểm chứng; chốt nội dung 28/10 và các sửa mở đầu 29/10 với GVHD.
-7. Build toàn bộ, đọc từng trang và kiểm tra trùng lặp theo quy trình Khoa.
-
-Không có `thesis.tex` thay thế trong thư mục này vì chưa tải được mẫu gốc. Chỉ có fragment chưa gắn font/style.
-
-## Tái tạo fragment
-
-```powershell
-.\.venv-thesis\Scripts\python.exe tools/prepare_delivery.py --pandoc <duong-dan-pandoc.exe>
+```text
+pdflatex -interaction=nonstopmode -halt-on-error thesis.tex
+bibtex thesis
+pdflatex -interaction=nonstopmode -halt-on-error thesis.tex
+pdflatex -interaction=nonstopmode -halt-on-error thesis.tex
 ```
 
-Script dùng các lượt thực nghiệm được ghi cố định trong mã để lập hồ sơ lần triển khai này. Khi chuyển sang lượt khác, cập nhật danh sách nguồn có chủ đích và không trộn các giao thức.
+Trên máy hiện tại, TinyTeX portable ở `C:/KLTN/.tex-tools/tinytex/TinyTeX/bin/windows`. Có thể chạy từ gốc repository:
+
+```powershell
+.\.venv-thesis\Scripts\python.exe -X utf8 -B tools/build_thesis.py --tex-bin C:/KLTN/.tex-tools/tinytex/TinyTeX/bin/windows
+```
+
+`tools/assemble_thesis_latex.py` tái tạo bản làm việc từ Markdown trung gian và template đã giải nén. `tools/package_thesis.py` đóng gói PDF/nguồn và xác thực hash/font/layout. Script assemble sẽ ghi đè các tệp nội dung do nó sinh; nếu sửa trực tiếp bản LaTeX, phải lưu chỉnh sửa đó trước khi chạy lại assemble.
+
+## Thay đổi so với template
+
+Giữ nguyên font tiếng Việt, cỡ 13, lề, giãn dòng và định nghĩa tiêu đề của mẫu; không sửa `.sty`/`.cls`. Mẫu không chứa style custom. Trong bản làm việc đã bỏ khai báo bibliography style `plain` trùng ở cuối, giữ `unsrt` ban đầu. Thêm package hỗ trợ nội dung, đánh số tự động và anchor mục lục; điều chỉnh vị trí khối chữ ký, ngắt dòng tiêu đề dài và giữ hai bảng ngắn liền khối. Tất cả nguồn mẫu gốc được bảo toàn theo manifest.
+
+## Việc sinh viên cần hoàn tất
+
+Thông tin cá nhân/GVHD và lời cảm ơn đang để trống. Sinh viên cần kiểm chứng nội dung, xác nhận đóng góp/AI, chốt các sửa phần mở đầu 29/10 với GVHD nếu sử dụng, và hoàn tất DoiT cùng thủ tục Khoa. QA kỹ thuật không thay thế các xác nhận này.
+
+> Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Xem `docs/RA_SOAT_QUY_DINH_KLTN_2026_11_14.md` (tính từ gốc repository). Hồ sơ chưa được xác nhận đủ điều kiện nộp.

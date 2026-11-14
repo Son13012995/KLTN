@@ -1,0 +1,44 @@
+{
+  "root": "C:\\KLTN\\KLTN_REVIEWER_CHECK_20261115",
+  "environment": "C:/KLTN/.venv-delivery-clean-20261113/Scripts/python.exe",
+  "archive_source": "local supplied ZIP, not network download",
+  "checks": [
+    {
+      "command": [
+        "tools/verify_delivery_data.py"
+      ],
+      "returncode": 0,
+      "seconds": 4.781,
+      "log": "check-1.log"
+    },
+    {
+      "command": [
+        "src/run_thesis.py",
+        "check"
+      ],
+      "returncode": 0,
+      "seconds": 3.969,
+      "log": "check-2.log"
+    },
+    {
+      "command": [
+        "src/run_thesis.py",
+        "scores"
+      ],
+      "returncode": 0,
+      "seconds": 16.343,
+      "log": "check-3.log"
+    },
+    {
+      "command": [
+        "CHAY_THUC_NGHIEM.py",
+        "--section",
+        "query"
+      ],
+      "returncode": 1,
+      "seconds": 6.532,
+      "log": "check-4.log"
+    }
+  ],
+  "all_passed": false
+}

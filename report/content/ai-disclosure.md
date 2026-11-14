@@ -1,0 +1,3 @@
+Trong quá trình thực hiện khóa luận, tôi sử dụng Codex để hỗ trợ rà soát cách diễn đạt, đối chiếu nội dung với mã nguồn và chuẩn bị bản báo cáo LaTeX. Công cụ còn hỗ trợ xây dựng lớp lệnh chạy demo, viết các kiểm tra bổ sung, tổ chức hồ sơ tái lập và đóng gói tài liệu bàn giao. Phạm vi hỗ trợ và các lượt kiểm tra được ghi trong nhật ký của dự án.
+
+Tôi là người thực hiện nghiên cứu và chịu trách nhiệm về nội dung khóa luận, cách sử dụng mã nguồn cũng như việc giải thích phương pháp và kết quả. Các công trình, thư viện và dữ liệu kế thừa được dẫn nguồn trong báo cáo. Phần mã và tài liệu có AI hỗ trợ được ghi rõ trong hồ sơ đóng góp, không được trình bày là phần do tôi tự viết toàn bộ.
