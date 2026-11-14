@@ -132,5 +132,3 @@ nay chi xac nhan computational reference, khong xac nhan tai lap paper goc.
 Them 6 tests cho expanded-candidate search: tong 20 tests pass trong venv sach.
 Phep thu support 0.1 co 909 boxes kha thi, 75 loi da ghi ro; verifier khong goi
 search module, doi chieu support, cohort chung, weighted metrics va paired CI.
-
-
