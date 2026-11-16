@@ -338,8 +338,13 @@
   "line_endings_restored_only": "DUCKWORTH_EOL_RESTORATION.json",
   "evidence_date": "2026-11-15",
   "portable_raw_delivery_integration": {
-    "status": "running",
+    "status": "passed",
     "date": "2026-11-16",
-    "note": "Idempotent install resumed after interrupted session; previous full local raw rebuild passed, full portable candidate run pending. Update only from final pipeline proof."
+    "evidence": "RAW_DELIVERY_INTEGRATION.json",
+    "installed_files_verified": 135466,
+    "fresh_clips": 493,
+    "new_benchmark_fits": 1,
+    "raw_features_and_model_exact_registered": true,
+    "resumed_after_interrupted_install": true
   }
 }

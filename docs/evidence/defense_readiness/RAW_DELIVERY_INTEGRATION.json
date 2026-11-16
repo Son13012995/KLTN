@@ -1,0 +1,278 @@
+{
+  "date": "2026-11-16",
+  "status": "passed",
+  "implementation": "Python 3 reproduction; original author Python2/ROS execution not claimed",
+  "code_commit_before_evidence": "3d650f359e0a77655d1b754568a5ddf8086cec4c",
+  "archive": {
+    "schema_version": 1,
+    "archive": "KLTN_RAW_OBSERVATIONS_2026_11_15.zip",
+    "sha256": "db6e25c75e446c0bb8fe4c9c1f27b30f8882e0cd7550f6ecc4ec31c0b56aa4c7",
+    "bytes": 72435444,
+    "files": 135466,
+    "clips": 493,
+    "counts": {
+      "robot": 67486,
+      "skeleton": 67486,
+      "label": 493,
+      "objects": 1
+    },
+    "uncompressed_bytes": 118079834,
+    "manifest": {
+      "path": "RAW_OBSERVATIONS_MANIFEST.csv",
+      "bytes": 19272066,
+      "sha256": "c66d83bd47f14d944236a28852e781d9cf0671d80ae1040056dd2aa38522a8a8"
+    },
+    "attribution": {
+      "path": "RAW_OBSERVATIONS_ATTRIBUTION.txt",
+      "bytes": 832,
+      "sha256": "4dbd85e6bf53ec71bed1b7949ce2c61aeeb26845513dafff33114ed6bb83dcee"
+    },
+    "scope": "Original skeleton/robot text, labels and derived 14 automatic object centroids; no video, credentials or author code",
+    "observation_text_bytes_modified": false,
+    "source": {
+      "title": "Mobile robot observing kitchen activities – University of Leeds",
+      "creators": [
+        "Duckworth, Paul",
+        "Alomari, Muhannad",
+        "Cohn, Anthony G."
+      ],
+      "doi": "10.5518/86",
+      "record": "https://archive.researchdata.leeds.ac.uk/235/",
+      "archive": "https://archive.researchdata.leeds.ac.uk/235/27/segmented_dataset.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provenance": "research/duckworth-reproduction/source_manifest.json",
+      "changes": "Subset of dataset: existing text bytes preserved; objects.json is the existing derived 14-centroid representation with source archive hash recorded inside it"
+    },
+    "distribution": "Published to existing private GitHub Release; see RAW_OBSERVATION_DISTRIBUTION.json for download URL and verified network SHA-256"
+  },
+  "network_distribution": "../../RAW_OBSERVATION_DISTRIBUTION.json",
+  "install": {
+    "status": "passed",
+    "install": {
+      "status": "installed",
+      "files": 135466,
+      "installed": 17278,
+      "archive_sha256": "db6e25c75e446c0bb8fe4c9c1f27b30f8882e0cd7550f6ecc4ec31c0b56aa4c7",
+      "destination": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115"
+    },
+    "source": "C:\\KLTN\\KLTN",
+    "candidate": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115",
+    "files_compared": 135466,
+    "bytes_compared": 118079834,
+    "comparison": "Every delivered file byte-for-byte equal to original local source and SHA-256 equal to embedded manifest",
+    "preexisting_identical_files_skipped": 118188,
+    "total_seconds": 1824.5
+  },
+  "interrupted_install_recovery": {
+    "path": "research/duckworth-reproduction/raw/text/vid457/robot/00047.txt",
+    "candidate_bytes": 122,
+    "expected_bytes": 122,
+    "candidate_sha256": "1171666c3e0af069667251bbb8dbac52aeff187a6866daa07c597c813aa289e0",
+    "expected_sha256": "42a93266a874ef4952c3a71723a684599e7c4a1a08b0365e8859015a74242ada",
+    "source_equals_zip": true,
+    "action": "Preserved partial test-install file in local quarantine; target now absent, installer may create it normally. Original source unchanged.",
+    "candidate_all_zero": true,
+    "additional_candidate_files_preserved": 242,
+    "additional_all_zero_files": 242,
+    "total_candidate_files_preserved": 243,
+    "coverage": "Previous public installer verified all existing destinations before failure at research/duckworth-reproduction/raw/text/vid457/robot/00048.txt; this read-only continuation verifies every remaining existing file. No raw writes occurred between checks except quarantine of prior failed 00047 file."
+  },
+  "fresh_run": {
+    "status": "passed",
+    "output": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\duckworth_raw_20261116_225743_560700",
+    "workers": 4,
+    "seed": 1,
+    "implementation": "Python 3 reproduction of Duckworth source conditions",
+    "cached_feature_reuse": false,
+    "original_frozen_outputs_overwritten": false,
+    "new_benchmark_fits": 1,
+    "source_script_sha256": "2313cc4e442ccf5c00ae988ab715f18f339e53bc18689265eb0de4527f3efc25",
+    "environment": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "packages": {
+        "numpy": "2.3.5",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "lda": "3.0.2",
+        "igraph": "0.11.9"
+      }
+    },
+    "source_hashes": {
+      "run_lda_control.py": "8a9bb0fa74682dc626eb436e25e0d692a9f4aed4616a3f7e3f7b2fad9cca8d35",
+      "src/duckworth/features.py": "e44d4853f077cb6601a7c69f10f1ebb7a5cb71f0e03f503e440e22aa6fec7152",
+      "src/duckworth/learning.py": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a",
+      "configs/author_2017.json": "c6d9979dbe3229868a151a57af000e7c2074c2e6dd2f2963efb74c6e445eaa61",
+      "configs/lda_control.json": "360b9ebec059950f43a6f6ae8821c4dc0099bd0a9c7ff40a9591c8b656d0b994",
+      "raw/objects.json": "745e8758dd55fa308e00103d08108057cecd1fe417ff48135732477aa8455f5f"
+    },
+    "seconds": 616.0150000000001,
+    "extraction_config": {
+      "name": "author_2017",
+      "reference": "Pinned thesis_repo ch6_2/scripts/qsr_ecai.py and learn_topics.py",
+      "selected_object_ids": [
+        "21",
+        "13",
+        "17",
+        "19",
+        "4",
+        "22",
+        "18",
+        "15",
+        "23",
+        "3",
+        "11",
+        "24",
+        "16",
+        "12"
+      ],
+      "pose_median_window": 11,
+      "qsr_median_window": 5,
+      "map_joints": [
+        "left_hand",
+        "right_hand"
+      ],
+      "tpcc_joints": [
+        "left_hand",
+        "right_hand",
+        "left_shoulder",
+        "right_shoulder",
+        "left_knee",
+        "right_knee"
+      ],
+      "qdc_thresholds": {
+        "Touch": 0.25,
+        "Near": 0.5,
+        "Away": 1.0,
+        "Ignore": 10.0
+      },
+      "qtc_quantisation_factor": 0.1,
+      "map_graphlet_params": {
+        "min_rows": 1,
+        "max_rows": 2,
+        "max_eps": 4
+      },
+      "camera_graphlet_params": {
+        "min_rows": 1,
+        "max_rows": 2,
+        "max_eps": 4
+      },
+      "effective_args_note": "The shared qstag dictionary is overwritten to max_eps=4 before both source map and TPCC requests.",
+      "minimum_document_frequency": 6,
+      "lsa_components": 11,
+      "lsa_assignment_threshold": 0.01,
+      "acceptance": {
+        "v_measure": [
+          0.65,
+          0.71
+        ],
+        "homogeneity": [
+          0.63,
+          0.69
+        ],
+        "completeness": [
+          0.67,
+          0.73
+        ],
+        "clips": 493
+      },
+      "result_label": "Author-code condition; source/text discrepancies must be reconciled before claiming faithful thesis reproduction"
+    },
+    "extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+    "fresh_clips": 493,
+    "frames": 67486,
+    "matrix_shape": [
+      493,
+      20647
+    ],
+    "fresh_histograms_exact_registered": true,
+    "extraction_seconds": 571.3590000000002,
+    "gibbs_config": {
+      "name": "within_source_lda_control",
+      "source": "Supplied Duckworth 2017 thesis Figure 6.13a; pinned learn_topics.py run_topic_model",
+      "n_topics": 11,
+      "n_iter": 1000,
+      "alpha": 0.5,
+      "eta": 0.03,
+      "class_threshold": 0.3,
+      "minimum_document_frequency": 6,
+      "source_primary_seed": 1,
+      "robustness_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_target": {
+        "classified": 487,
+        "v_measure": 0.63,
+        "homogeneity": 0.62,
+        "completeness": 0.63,
+        "mutual_information": 1.4
+      },
+      "diagnostic_acceptance": {
+        "v_measure": [
+          0.6,
+          0.66
+        ],
+        "homogeneity": [
+          0.59,
+          0.65
+        ],
+        "completeness": [
+          0.6,
+          0.66
+        ],
+        "classified": [
+          482,
+          492
+        ]
+      },
+      "interpretation": "An existing within-thesis control, not an improvement, not an automatic replacement for unresolved primary LSA"
+    },
+    "kept_words": 2875,
+    "source_threshold_score": {
+      "classified": 486,
+      "v_measure": 0.6218485354957448,
+      "homogeneity": 0.6140220117652664,
+      "completeness": 0.6298771540121887,
+      "mutual_information": 1.376650274129041,
+      "nmi_geometric": 0.6218990571399385,
+      "nmi_arithmetic": 0.6218485354957448
+    },
+    "all_clip_diagnostic": {
+      "classified": 493,
+      "v_measure": 0.6176069437380668,
+      "homogeneity": 0.6095390155833581,
+      "completeness": 0.6258913127693861,
+      "mutual_information": 1.3691020968919132,
+      "nmi_geometric": 0.6176610515870555,
+      "nmi_arithmetic": 0.6176069437380667
+    }
+  },
+  "clip_id_order_sha256": "d2d938af939411372538b6c0caa289c3328fae0a3a5305a59840e20bba060d05",
+  "registered_model_exact": {
+    "assignments": true,
+    "accepted": true,
+    "document_topics": true,
+    "topic_words": true
+  },
+  "registered_features_exact": {
+    "counts": true,
+    "clip_ids": true,
+    "words": true
+  },
+  "pipeline_seconds": 617.391,
+  "limitations": [
+    "Specific reviewer account not tested",
+    "Independent Python environment reused, not reinstalled",
+    "Dataset is segmented; K is given; labels used for scoring only",
+    "No original Python2/ROS runtime execution"
+  ]
+}

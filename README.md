@@ -146,7 +146,7 @@ Chỉ clone Git và cài gói 140 mô hình chưa có 134.972 tệp skeleton/rob
 .\.venv-thesis\Scripts\python.exe tools/run_duckworth_reproduction.py --workers 4 --seed 1
 ```
 
-Gói raw có 135.466 tệp dữ liệu, kích thước 72.435.444 byte; đã tải lại từ Release bằng tài khoản chủ kho và kiểm đúng SHA-256. [Bằng chứng phân phối](docs/RAW_OBSERVATION_DISTRIBUTION.json). Repository giữ chế độ riêng tư; tài khoản người chấm cần quyền đọc và chưa được thử trực tiếp.
+Gói raw có 135.466 tệp dữ liệu, kích thước 72.435.444 byte; đã tải lại từ Release bằng tài khoản đang có quyền truy cập và kiểm đúng SHA-256. [Bằng chứng phân phối](docs/RAW_OBSERVATION_DISTRIBUTION.json). Repository giữ chế độ riêng tư; tài khoản người chấm cần quyền đọc và chưa được thử trực tiếp.
 
 Bộ cài raw kiểm hash ZIP, manifest và từng tệp; giữ tệp giống hệt, từ chối ghi đè tệp khác nội dung. Thêm `--check-only` để chỉ kiểm tra. Gói giữ nguyên byte quan sát hiện có, không chứa video. Dữ liệu có nguồn [University of Leeds, DOI 10.5518/86](https://archive.researchdata.leeds.ac.uk/235/) theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); ghi công Duckworth, Alomari và Cohn. `objects.json` là biểu diễn tâm vật thể đã suy ra trong dự án.
 
@@ -210,3 +210,5 @@ Gói Release giữ đường dẫn trước refactor để bảo toàn hash ZIP.
 Kiểm tra sau refactor: 375 tệp qua kiểm hash; bản mã sạch cài đủ 140 mô hình, chạy check/scores/query và 15 kiểm thử; huấn luyện mới seed 501 cho Gibbs, TSSC, PAM và TriG-LDA thành công. [Bằng chứng](docs/evidence/refactor/RESULT.json).
 
 Bổ sung kiểm tra sẵn sàng bảo vệ ngày 15/11: bản mã tách riêng dùng môi trường độc lập đã cài mô hình, kiểm 375 hash, chạy 9 test lõi, fit riêng TSSC/Gibbs-LDA/TriG-LDA và query. Lượt raw 493 clip trích đặc trưng mới và Gibbs khớp hồ sơ đã đăng ký. [Bằng chứng hiện hành](docs/evidence/defense_readiness/RESULTS.json) ghi rõ phạm vi, lệnh và thời gian; đây không phải bằng chứng DoiT hoặc khả năng truy cập của tài khoản người chấm.
+
+Kiểm tra đầy đủ từ gói raw ngày 16/11: cài và so byte đủ 135.466 tệp trong bản mã tách riêng; trích mới 493 clip, fit Gibbs seed 1 và đối chiếu ma trận, phân phối chủ đề cùng phân hoạch đều khớp hồ sơ đăng ký. Lượt cài được tiếp tục sau gián đoạn; các tệp kiểm thử ghi dở đã được giữ riêng rồi cài lại qua bộ kiểm hash. [Bằng chứng bàn giao raw](docs/evidence/defense_readiness/RAW_DELIVERY_INTEGRATION.json).
