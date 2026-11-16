@@ -1,9 +1,202 @@
 {
-  "source_zip": "submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip",
-  "source_zip_sha256": "394a2d38f70b43e2c9958b31723bb57159a02a24c94ce7d2736dfb1a00398573",
+  "date": "2026-11-15",
   "status": "passed",
-  "pages": 60,
-  "different_text_or_pixel_pages": [],
-  "commands": "pdfLaTeX, BibTeX, pdfLaTeX x2",
-  "source": "Pre_final 29 October; contribution and AI disclosure updated 15 November"
+  "source_zip": "C:\\KLTN\\KLTN\\submission\\KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip",
+  "source_zip_sha256": "a098f0bfbb77743aeb0cd8d19719b2e180c9eb0719d9cc6f03bcf0f103fe2ba8",
+  "submission_pdf": "C:\\KLTN\\KLTN\\submission\\KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf",
+  "submission_pdf_sha256": "669cccfe630c15a51ee8423ea03a3169657d1eb39a35d992e4063d1f03696fbf",
+  "rebuilt_pdf": "C:\\KLTN\\KLTN\\local-learning\\thesis-audit\\package-rebuild\\thesis.pdf",
+  "rebuilt_pdf_sha256": "3d932d8d05595b98b2b3dd887fa45d595395bd6d1ce343d83c2b267fce5fb6b7",
+  "work_directory": "C:\\KLTN\\KLTN\\local-learning\\thesis-audit\\package-rebuild",
+  "fresh_extraction": true,
+  "submission_pages": 60,
+  "rebuilt_pages": 60,
+  "all_page_text_equal": true,
+  "text_differing_pdf_pages": [],
+  "all_page_pixels_equal": true,
+  "pixel_differing_pdf_pages": [],
+  "pixel_comparison": {
+    "matrix": [
+      1,
+      1
+    ],
+    "alpha": false,
+    "render_engine": "PyMuPDF",
+    "dpi": 72
+  },
+  "source_files_modified_by_build": [],
+  "build": {
+    "status": "compiled",
+    "phases": [
+      {
+        "command": [
+          "pdflatex.exe",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "thesis.tex"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "bibtex.exe",
+          "thesis"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "pdflatex.exe",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "thesis.tex"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "pdflatex.exe",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "thesis.tex"
+        ],
+        "returncode": 0
+      }
+    ],
+    "errors": [],
+    "warnings": [
+      "Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)",
+      "LaTeX Warning: Command \\@footnotemark  has changed.",
+      "LaTeX Warning: Command \\underbar  has changed.",
+      "LaTeX Warning: Command \\underline  has changed.",
+      "LaTeX Warning: Unused global option(s):",
+      "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available",
+      "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available",
+      "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available",
+      "Underfull \\hbox (badness 2334) in paragraph at lines 6--6",
+      "Underfull \\hbox (badness 3058) in paragraph at lines 17--17",
+      "LaTeX Font Warning: Font shape `TS1/cmr/m/n' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available",
+      "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <6.5> not available",
+      "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <13> not available",
+      "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <6.5> not available",
+      "LaTeX Font Warning: Size substitutions with differences"
+    ],
+    "diagnostics": [
+      {
+        "line": 342,
+        "severity": "review",
+        "message": "Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)"
+      },
+      {
+        "line": 473,
+        "severity": "review",
+        "message": "LaTeX Warning: Command \\@footnotemark  has changed."
+      },
+      {
+        "line": 694,
+        "severity": "review",
+        "message": "LaTeX Warning: Command \\underbar  has changed."
+      },
+      {
+        "line": 698,
+        "severity": "review",
+        "message": "LaTeX Warning: Command \\underline  has changed."
+      },
+      {
+        "line": 844,
+        "severity": "review",
+        "message": "LaTeX Warning: Unused global option(s):"
+      },
+      {
+        "line": 946,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available"
+      },
+      {
+        "line": 950,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available"
+      },
+      {
+        "line": 954,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available"
+      },
+      {
+        "line": 958,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available"
+      },
+      {
+        "line": 962,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available"
+      },
+      {
+        "line": 966,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available"
+      },
+      {
+        "line": 1013,
+        "severity": "review",
+        "message": "Underfull \\hbox (badness 2334) in paragraph at lines 6--6"
+      },
+      {
+        "line": 1018,
+        "severity": "review",
+        "message": "Underfull \\hbox (badness 3058) in paragraph at lines 17--17"
+      },
+      {
+        "line": 1038,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `TS1/cmr/m/n' in size <13> not available"
+      },
+      {
+        "line": 1050,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available"
+      },
+      {
+        "line": 1054,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available"
+      },
+      {
+        "line": 1059,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <13> not available"
+      },
+      {
+        "line": 1063,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <6.5> not available"
+      },
+      {
+        "line": 1067,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <13> not available"
+      },
+      {
+        "line": 1071,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <6.5> not available"
+      },
+      {
+        "line": 1138,
+        "severity": "review",
+        "message": "LaTeX Font Warning: Size substitutions with differences"
+      }
+    ]
+  },
+  "limits": [
+    "Same local machine and TeX installation; this is an isolated source ZIP rebuild, not a recipient-machine install.",
+    "PDF byte hashes may differ due to timestamps, IDs or engine metadata; all 60 page text and rendered pixels were compared."
+  ]
 }

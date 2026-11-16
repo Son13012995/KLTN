@@ -149,6 +149,8 @@ Bảng 4.5 Phân tích bóc tách các thành phần kỹ thuật của mô hìn
 | Ghép | Phổ | 1 (TriG-LDA) | 0,70806 |
 | Ghép | Phổ | 10 | 0,62504 |
 
+Các cấu hình MAP ở Bảng 4.5 được so sánh với cùng ngân sách tối đa 600 vòng; một số cấu hình dừng ở giới hạn này khi chưa đạt tiêu chí hội tụ. Vì vậy, bảng không thể được diễn giải như so sánh giữa toàn bộ các nghiệm đã hội tụ. Giới hạn này cũng áp dụng cho cấu hình $\rho=0$ được báo cáo lại ở Bảng 4.6.
+
 Khi khởi tạo ngẫu nhiên và bỏ phạt đồ thị, chuyển từ toàn clip sang ba đoạn làm V tăng từ 0,61198 lên 0,62899. Với biểu diễn ghép, khởi tạo phổ nâng V từ 0,62180 lên 0,65920. Thêm phạt đồ thị ở $\rho=1$ đưa điểm lên 0,70806; tăng tiếp lên $\rho=10$ làm điểm giảm còn 0,62504. Các cặp đối chiếu cho thấy lợi ích phụ thuộc cách kết hợp biểu diễn, khởi tạo và mức điều chuẩn, thay vì tăng theo từng thành phần một cách độc lập.
 
 ### Đối sánh với nghiên cứu cơ sở

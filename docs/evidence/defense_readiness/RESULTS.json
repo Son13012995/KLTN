@@ -1,0 +1,350 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "54b1007f8796e4fd276bd0bfdcca93f2097dc197",
+  "candidate": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115",
+  "snapshot_kind": "Current tracked working-tree bytes, including uncommitted changes; no Git history, ignored raw observations, author repository, existing runtime or artifacts copied",
+  "tracked_files": 13533,
+  "tracked_bytes": 1070663253,
+  "python": "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+  "archive": {
+    "path": "C:\\KLTN\\KLTN_ARTIFACTS_2026_11_15.zip",
+    "bytes": 413220607,
+    "sha256": "362ec4209973553ac642eeb8960b3113905e84709e0d6e24a64c24a43248384f"
+  },
+  "commands": [
+    {
+      "name": "install",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "tools/install_delivery_artifacts.py",
+        "--archive",
+        "C:\\KLTN\\KLTN_ARTIFACTS_2026_11_15.zip"
+      ],
+      "exit_code": 0,
+      "seconds": 3.2180000000000746,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\install.log",
+      "runs": []
+    },
+    {
+      "name": "data_hashes",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "tools/verify_delivery_data.py"
+      ],
+      "exit_code": 0,
+      "seconds": 4.0629999999998745,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\data_hashes.log",
+      "runs": []
+    },
+    {
+      "name": "check",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "seconds": 4.0470000000000255,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\check.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\replay_20261115_074557_343055\\run_manifest.json",
+          "status": "passed",
+          "mode": "replay",
+          "new_benchmark_fits": 0,
+          "seconds": 1.7009118000000853,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tests",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "tests"
+      ],
+      "exit_code": 0,
+      "seconds": 27.812999999999874,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\tests.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\replay_20261115_074602_323959\\run_manifest.json",
+          "status": "passed",
+          "mode": "replay",
+          "new_benchmark_fits": 0,
+          "seconds": 24.40965920000008,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            },
+            {
+              "section": "tests",
+              "suite": "gt_test.py",
+              "exit_code": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "train_tssc",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "train",
+        "--model",
+        "tssc",
+        "--seed",
+        "501"
+      ],
+      "exit_code": 0,
+      "seconds": 11.952999999999975,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\train_tssc.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\fresh_20261115_074629_000899\\run_manifest.json",
+          "status": "passed",
+          "mode": "fresh",
+          "new_benchmark_fits": 1,
+          "seconds": 9.646386699999994,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            },
+            {
+              "section": "fresh",
+              "family": "controls",
+              "fits": 1,
+              "source_gibbs_transfer": "historical_source_5NN_adapter",
+              "source_cache_reused": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "train_gibbs_lda",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "train",
+        "--model",
+        "gibbs-lda",
+        "--seed",
+        "501"
+      ],
+      "exit_code": 0,
+      "seconds": 57.2030000000002,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\train_gibbs_lda.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\fresh_20261115_074641_058878\\run_manifest.json",
+          "status": "passed",
+          "mode": "fresh",
+          "new_benchmark_fits": 1,
+          "seconds": 54.67521529999999,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            },
+            {
+              "section": "fresh",
+              "family": "controls",
+              "fits": 1,
+              "source_gibbs_transfer": "historical_source_5NN_adapter",
+              "source_cache_reused": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "train_trig_lda",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "train",
+        "--model",
+        "trig-lda",
+        "--seed",
+        "501"
+      ],
+      "exit_code": 0,
+      "seconds": 42.937000000000126,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\train_trig_lda.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\fresh_20261115_074738_877981\\run_manifest.json",
+          "status": "passed",
+          "mode": "fresh",
+          "new_benchmark_fits": 1,
+          "seconds": 39.57790819999991,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            },
+            {
+              "section": "fresh",
+              "family": "topic",
+              "fits": 1,
+              "historical_overwritten": false,
+              "source_cache_reused": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "query",
+      "argv": [
+        "C:\\KLTN\\.venv-delivery-clean-20261113\\Scripts\\python.exe",
+        "src/run_thesis.py",
+        "query",
+        "--day",
+        "2016-04-08"
+      ],
+      "exit_code": 0,
+      "seconds": 14.640999999999849,
+      "log": "C:\\KLTN\\KLTN\\local-learning\\runtime\\query.log",
+      "runs": [
+        {
+          "path": "C:\\KLTN\\KLTN\\local-learning\\runtime\\candidate_20261115\\thesis_protocol\\results\\replay_20261115_074821_836944\\run_manifest.json",
+          "status": "passed",
+          "mode": "replay",
+          "new_benchmark_fits": 0,
+          "seconds": 11.314494999999852,
+          "sections": [
+            {
+              "section": "integrity",
+              "deep": false,
+              "checked_registration_prepared_cache_groups": 11,
+              "status": "passed"
+            },
+            {
+              "section": "query",
+              "day": "2016-04-08",
+              "seed": 501,
+              "clips": 31,
+              "max_saved_theta_error": 0.0,
+              "singleton_batch_error": 2.669987765602233e-09,
+              "train_unchanged": true,
+              "v": 0.2600134096788326,
+              "ari": 0.1419188365001173,
+              "ami": 0.17280196387687002
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_hashes": {
+    "src/thesis_app/cli.py": "fb1f7ad82db2ca42099c2bb5e60e7b11a9821ef116159f167f962b69ab548af3",
+    "thesis_protocol/runner.py": "7d7793f5cd4b4f1e13cfc4219c5db1220ee683af9910d663409abbc6e2a2b086"
+  },
+  "status": "passed",
+  "source_hashes_after": {
+    "src/thesis_app/cli.py": "fb1f7ad82db2ca42099c2bb5e60e7b11a9821ef116159f167f962b69ab548af3",
+    "thesis_protocol/runner.py": "7d7793f5cd4b4f1e13cfc4219c5db1220ee683af9910d663409abbc6e2a2b086"
+  },
+  "candidate_source_changed_during_audit": false,
+  "raw_rebuild": {
+    "status": "passed",
+    "workers": 4,
+    "scope": "Actual fresh graphlet extraction for all493 clips from original skeleton/robot files; cached histograms read only after fresh extraction for equality verification; Gibbs fit on newly rebuilt counts.",
+    "output": "C:\\KLTN\\KLTN\\local-learning\\runtime\\duckworth_fresh_raw",
+    "extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+    "cached_feature_reuse": false,
+    "original_frozen_outputs_overwritten": false,
+    "fresh_clips": 493,
+    "elapsed_seconds": 419.09299999999985,
+    "extraction_seconds": 420.46799999999985,
+    "frames": 67486,
+    "matrix_shape": [
+      493,
+      20647
+    ],
+    "graphlet_occurrences": 198230,
+    "fresh_matrix_words_clip_order_exact_registered": true,
+    "gibbs_fit_seconds": 38.452999999999975,
+    "fresh_gibbs_distributions_and_assignments_exact_registered": true,
+    "gibbs_seed": 1,
+    "gibbs_source_threshold_score": {
+      "classified": 486,
+      "v_measure": 0.6218485354957448,
+      "homogeneity": 0.6140220117652664,
+      "completeness": 0.6298771540121887,
+      "mutual_information": 1.376650274129041,
+      "nmi_geometric": 0.6218990571399385,
+      "nmi_arithmetic": 0.6218485354957448
+    },
+    "gibbs_all493_score": {
+      "classified": 493,
+      "v_measure": 0.6176069437380668,
+      "homogeneity": 0.6095390155833581,
+      "completeness": 0.6258913127693861,
+      "mutual_information": 1.3691020968919132,
+      "nmi_geometric": 0.6176610515870555,
+      "nmi_arithmetic": 0.6176069437380667
+    },
+    "total_seconds": 458.9839999999999
+  },
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "total": 26,
+    "passed": 25,
+    "skipped": 1,
+    "skip_reason": "OS link creation unavailable; Windows reparse-attribute guard separately tested"
+  },
+  "thesis": {
+    "audit_file": "THESIS_AUDIT.json",
+    "pdf_sha256": "669cccfe630c15a51ee8423ea03a3169657d1eb39a35d992e4063d1f03696fbf",
+    "pages": 60,
+    "package_rebuild": "../latex/PACKAGE_REBUILD.json"
+  },
+  "limitations": [
+    "Original author Python2/ROS runtime not executed; Python3 reproduction verified",
+    "Specific reviewer account access not tested",
+    "DoiT, genuine push cadence and personal authorship not certified",
+    "Independent environment was reused, not newly pip-installed in this run"
+  ],
+  "current_source_hashes": {
+    "src/thesis_app/cli.py": "fb1f7ad82db2ca42099c2bb5e60e7b11a9821ef116159f167f962b69ab548af3",
+    "thesis_protocol/runner.py": "7d7793f5cd4b4f1e13cfc4219c5db1220ee683af9910d663409abbc6e2a2b086",
+    "tools/run_duckworth_reproduction.py": "2313cc4e442ccf5c00ae988ab715f18f339e53bc18689265eb0de4527f3efc25",
+    "tools/install_raw_observations.py": "60915dfe60fdde659beb1945d128181848f6456d470c2f721b24aaa714e5950e",
+    "tools/build_raw_observation_bundle.py": "6ad81a2e5ad2501fcef0d16ada976d0b131217f57d771db77a5ddacfc5458b71"
+  },
+  "numerical_research_sources_modified": false,
+  "line_endings_restored_only": "DUCKWORTH_EOL_RESTORATION.json",
+  "evidence_date": "2026-11-15",
+  "portable_raw_delivery_integration": {
+    "status": "passed",
+    "date": "2026-11-16",
+    "evidence": "RAW_DELIVERY_INTEGRATION.json",
+    "installed_files_verified": 135466,
+    "fresh_clips": 493,
+    "new_benchmark_fits": 1,
+    "raw_features_and_model_exact_registered": true,
+    "resumed_after_interrupted_install": true
+  }
+}

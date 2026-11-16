@@ -754,15 +754,15 @@
       "old_path": "thesis_protocol/runner.py",
       "new_path": "thesis_protocol/runner.py",
       "before_sha256": "1e880fc62de9313befccf6a583e0d1fd8bb512bef9f228c649584135f0bebaf1",
-      "after_sha256": "587d6bf57497aaba6817ffe52f74432fb5d738cc83c7e25140574645d97386e1",
-      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+      "after_sha256": "7d7793f5cd4b4f1e13cfc4219c5db1220ee683af9910d663409abbc6e2a2b086",
+      "reason": "Path relocation and historical-metadata adapter; defense CLI adds optional single-control selection using the existing unchanged fit implementations."
     },
     {
       "old_path": "tools/assemble_thesis_latex.py",
       "new_path": "tools/assemble_thesis_latex.py",
       "before_sha256": "a7d40790de67b461a0110e2b7f498b67a9423b8094e4f454e1a30efa9f696cdc",
-      "after_sha256": "0a4c95fd694fe5846f4d69ca4b7e26fb151126e3bc21df84dc62e0e3cbd2e019",
-      "reason": "Path relocation and explicit historical-metadata adapter; no numerical method changes"
+      "after_sha256": "c8b8251b7a1463e92221059641998bfba44514c212bb2919811a69dc78534265",
+      "reason": "Path relocation; defense-readiness fixes for duplicate chapter labels and PDF bookmarks. No numerical method changes."
     },
     {
       "old_path": "tools/build_artifact_bundle.py",

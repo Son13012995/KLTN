@@ -14,8 +14,10 @@ def main(argv=None):
     sub.add_parser('check', help='Kiểm tra môi trường/hash; không học mới')
     sub.add_parser('scores', help='Replay điểm từ dự đoán đã lưu; không học mới')
     sub.add_parser('tests', help='Chạy 9 kiểm thử lõi')
+    query = sub.add_parser('query', help='Suy luận bằng mô hình đã học; không fit lại')
+    query.add_argument('--day', default='2016-04-08', choices=['2016-04-05', '2016-04-06', '2016-04-07', '2016-04-08', '2016-04-11'])
     fresh = sub.add_parser('train', help='Fit mới trên toàn tập; không trích lại dữ liệu thô')
-    fresh.add_argument('--model', choices=['tssc-controls', 'trig-lda'], required=True)
+    fresh.add_argument('--model', choices=['tssc', 'gibbs-lda', 'pam', 'tssc-controls', 'trig-lda'], required=True)
     fresh.add_argument('--seed', type=int, default=501)
     report = sub.add_parser('report', help='Xuất bảng toàn tập từ một lượt scores đạt')
     report.add_argument('--run', required=True)
@@ -31,9 +33,12 @@ def main(argv=None):
         if args.seed < 0 or args.seed >= 2**32:
             parser.error('Seed phải nằm trong [0, 2**32).')
         arguments = ['--fresh', '--split', 'full', '--seeds', str(args.seed)]
-        arguments += ['--family', 'controls'] if args.model == 'tssc-controls' else ['--profiles', 'map_joint_spectral_r1']
+        families = {'tssc': 'tssc', 'gibbs-lda': 'gibbs', 'pam': 'pam', 'tssc-controls': 'controls'}
+        arguments += ['--family', families[args.model]] if args.model in families else ['--profiles', 'map_joint_spectral_r1']
         print('HUẤN LUYỆN MỚI trên đặc trưng đã chuẩn bị.', flush=True)
     else:
         arguments = ['--check'] if args.command == 'check' else ['--section', args.command]
+        if args.command == 'query':
+            arguments += ['--query-day', args.day]
         print('KIỂM TRA/REPLAY; không huấn luyện benchmark mới.', flush=True)
     return run_protocol(arguments)

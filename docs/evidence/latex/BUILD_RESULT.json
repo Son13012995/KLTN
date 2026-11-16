@@ -36,5 +36,135 @@
       "returncode": 0
     }
   ],
-  "warnings": []
+  "errors": [],
+  "warnings": [
+    "Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)",
+    "LaTeX Warning: Command \\@footnotemark  has changed.",
+    "LaTeX Warning: Command \\underbar  has changed.",
+    "LaTeX Warning: Command \\underline  has changed.",
+    "LaTeX Warning: Unused global option(s):",
+    "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available",
+    "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available",
+    "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available",
+    "Underfull \\hbox (badness 2334) in paragraph at lines 6--6",
+    "Underfull \\hbox (badness 3058) in paragraph at lines 17--17",
+    "LaTeX Font Warning: Font shape `TS1/cmr/m/n' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available",
+    "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <6.5> not available",
+    "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <13> not available",
+    "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <6.5> not available",
+    "LaTeX Font Warning: Size substitutions with differences"
+  ],
+  "diagnostics": [
+    {
+      "line": 342,
+      "severity": "review",
+      "message": "Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)"
+    },
+    {
+      "line": 473,
+      "severity": "review",
+      "message": "LaTeX Warning: Command \\@footnotemark  has changed."
+    },
+    {
+      "line": 694,
+      "severity": "review",
+      "message": "LaTeX Warning: Command \\underbar  has changed."
+    },
+    {
+      "line": 698,
+      "severity": "review",
+      "message": "LaTeX Warning: Command \\underline  has changed."
+    },
+    {
+      "line": 844,
+      "severity": "review",
+      "message": "LaTeX Warning: Unused global option(s):"
+    },
+    {
+      "line": 946,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available"
+    },
+    {
+      "line": 950,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available"
+    },
+    {
+      "line": 954,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available"
+    },
+    {
+      "line": 958,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available"
+    },
+    {
+      "line": 962,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available"
+    },
+    {
+      "line": 966,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available"
+    },
+    {
+      "line": 1013,
+      "severity": "review",
+      "message": "Underfull \\hbox (badness 2334) in paragraph at lines 6--6"
+    },
+    {
+      "line": 1018,
+      "severity": "review",
+      "message": "Underfull \\hbox (badness 3058) in paragraph at lines 17--17"
+    },
+    {
+      "line": 1038,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `TS1/cmr/m/n' in size <13> not available"
+    },
+    {
+      "line": 1050,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available"
+    },
+    {
+      "line": 1054,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available"
+    },
+    {
+      "line": 1059,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <13> not available"
+    },
+    {
+      "line": 1063,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OML/cmm/b/it' in size <6.5> not available"
+    },
+    {
+      "line": 1067,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <13> not available"
+    },
+    {
+      "line": 1071,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Font shape `OMS/cmsy/b/n' in size <6.5> not available"
+    },
+    {
+      "line": 1138,
+      "severity": "review",
+      "message": "LaTeX Font Warning: Size substitutions with differences"
+    }
+  ]
 }

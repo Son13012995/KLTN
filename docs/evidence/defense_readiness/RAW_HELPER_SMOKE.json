@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "source_script_sha256": "2313cc4e442ccf5c00ae988ab715f18f339e53bc18689265eb0de4527f3efc25",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lda": "3.0.2",
+      "igraph": "0.11.9"
+    }
+  },
+  "extraction_signature": "90e9d1338af5977008a50127e2b166903c8556201aefa00a10ee1c715952f8a7",
+  "cached_feature_reuse": false,
+  "new_benchmark_fits": 0,
+  "fresh_clips": 1,
+  "frames": 316,
+  "matrix_shape": [
+    1,
+    156
+  ],
+  "fresh_histograms_exact_registered": true,
+  "seconds": 13.547000000000025,
+  "command": "C:/KLTN/.venv-delivery-clean-20261113/Scripts/python.exe tools/run_duckworth_reproduction.py --clips vid1 --extract-only --workers 1",
+  "scope": "One-clip smoke after removing undeclared networkx metadata dependency; full candidate integration tracked separately",
+  "date": "2026-11-16"
+}
