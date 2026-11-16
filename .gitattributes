@@ -305,3 +305,60 @@
 /tools/install_delivery_artifacts.py text eol=lf
 /tools/verify_delivery_data.py text eol=lf
 /tests/test_project_layout.py text eol=lf
+
+# Preserve Duckworth frozen extraction signature and source-model registrations.
+/research/duckworth-reproduction/extension/learning.py text eol=lf
+/research/duckworth-reproduction/manifold/__init__.py text eol=lf
+/research/duckworth-reproduction/manifold/model.py text eol=lf
+/research/duckworth-reproduction/src/duckworth/__init__.py text eol=lf
+/research/duckworth-reproduction/src/duckworth/features.py text eol=lf
+/research/duckworth-reproduction/src/duckworth/learning.py text eol=lf
+/research/duckworth-reproduction/src/duckworth/observations.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib/qsrlib.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_io/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_io/world_qsr_trace.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_io/world_trace.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_arg_prob_relations_distance.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_arg_relations_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_arg_relations_distance.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_cardinal_direction.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_dyadic_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_monadic_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_moving_or_stationary.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_new_mwe.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_qtc_b_simplified.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_qtc_bc_simplified.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_qtc_c_simplified.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_qtc_simplified_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_ra.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc2.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc3_rectangle_bounding_boxes_2d.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc4.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc5.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc8.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_rcc_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_tpcc.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qsrs/qsr_triadic_abstractclass.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qstag/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qstag/qstag.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_qstag/utils.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_ros/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_ros/qsrlib_ros_client.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/__init__.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/combinations_and_permutations.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/filters.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/ros_utils.py text eol=lf
+/research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/utils.py text eol=lf
+
+# Keep raw bundle duplicates byte-identical across Windows/Linux checkouts
+/research/duckworth-reproduction/raw/text/**/label.txt text eol=crlf
+/research/duckworth-reproduction/raw/objects.json text eol=crlf
+
+# Stable byte-level provenance for the defense commands
+/src/thesis_app/cli.py text eol=lf
+/tools/run_duckworth_reproduction.py text eol=lf
+/tools/build_raw_observation_bundle.py text eol=lf
+/tools/install_raw_observations.py text eol=lf

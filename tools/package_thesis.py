@@ -20,18 +20,18 @@ def main():
     work=ROOT/'report/latex';original=ROOT/'report/template-original';baseline=ROOT/'report/template-baseline'
     baseline.mkdir(exist_ok=True)
     # Build tools overwrite source .lof/.lot files; archive those outputs, then restore ZIP bytes.
-    with ZipFile(ROOT/'Thesis___Template.zip') as z:
+    template_zip=original/'official-template.zip'
+    with ZipFile(template_zip) as z:
         for name in ['thesis.pdf','thesis.log','thesis.blg','thesis.bbl','thesis.aux','thesis.lof','thesis.lot']:
             if (original/name).exists():shutil.copy2(original/name,baseline/name)
         for item in z.infolist():
             if item.is_dir():continue
             p=(original/item.filename).resolve();assert p.is_relative_to(original.resolve())
             if p.read_bytes()!=z.read(item):p.write_bytes(z.read(item))
-    shutil.copy2(ROOT/'Thesis___Template.zip',original/'official-template.zip')
     source_manifest=json.loads((original/'SOURCE_MANIFEST.json').read_text(encoding='utf-8'))
     assert all(sha(original/name)==value for name,value in source_manifest['files'].items())
     build=json.loads((work/'BUILD_RESULT.json').read_text(encoding='utf-8'))
-    assert build['status']=='compiled' and not build['warnings']
+    assert build['status']=='compiled' and not build.get('errors', []), 'Resolve blocking LaTeX errors before packaging'
     main_tex=(work/'thesis.tex').read_text(encoding='utf-8')
     original_tex=(original/'thesis.tex').read_text(encoding='utf-8')
     protected=[r'\documentclass[a4paper,13pt]{report}',r'\usepackage[utf8]{vietnam}',r'\changefontsizes{13pt}',r'\usepackage[left=3cm,right=2cm,top=2.5cm,bottom=3cm]{geometry}',r'\sectionfont{\fontsize{15}{15}\selectfont}',r'\subsectionfont{\fontsize{13}{15}\selectfont}',r'\renewcommand{\baselinestretch}{1.3}',r'\setlength{\parskip}{0.4em}',r'\setlength{\parindent}{0pt}']
@@ -79,7 +79,7 @@ Giao thức báo cáo: toàn tập493clip; TSSC chính, TriG-LDA mở rộng; ra
     evidence=ROOT/'docs/evidence/latex';evidence.mkdir(parents=True,exist_ok=True)
     for rel in ['BUILD_RESULT.json','ASSEMBLY_MANIFEST.json']:
         shutil.copy2(work/rel,evidence/rel)
-    report=dict(date='2026-11-15',pages=len(doc),counts=counts,template_source_hashes_preserved=True,protected_font_layout_lines_preserved=protected,custom_style_files_in_zip=[n for n in source_manifest['files'] if n.endswith(('.sty','.cls'))],compile_warnings=build['warnings'],outside_page=layout['outside_page'],font_families=layout['fonts'],visual_review='All pages reviewed as contact sheets; table/algorithm/equation and changed pages also opened individually.',remaining=['personal information and supervisor details','student confirmation of contribution and AI disclosure','DoiT and GVHD/Khoa approvals'])
+    report=dict(date='2026-11-15',pdf_sha256=sha(pdf),pages=len(doc),counts=counts,template_source_hashes_preserved=True,protected_font_layout_lines_preserved=protected,custom_style_files_in_zip=[n for n in source_manifest['files'] if n.endswith(('.sty','.cls'))],compile_errors=build.get('errors',[]),compile_warnings=build['warnings'],compile_diagnostics=build.get('diagnostics',{}),outside_page=layout['outside_page'],font_families=layout['fonts'],visual_review='All pages reviewed as contact sheets; table/algorithm/equation and changed pages also opened individually.',remaining=['personal information and supervisor details','student confirmation of contribution and AI disclosure','DoiT and GVHD/Khoa approvals'])
     (evidence/'QA_REPORT.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (dest/'FILE_MANIFEST.json').write_text(json.dumps(dict(date='2026-11-15',files={p.name:dict(bytes=p.stat().st_size,sha256=sha(p)) for p in [pdf,zip_path]},source_files=sorted(files)),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(dict(pdf=str(pdf),source_zip=str(zip_path),pages=len(doc),counts=counts),ensure_ascii=False))

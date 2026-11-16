@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checked_index_checkout_files": 543,
+  "failures": [],
+  "purpose": "Verify staged .gitattributes reproduces exact frozen-source and bundled duplicate observation bytes",
+  "source": "git checkout-index from staged index",
+  "raw_duplicates": 494
+}

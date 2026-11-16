@@ -158,6 +158,19 @@ Bảng~\ref{tab:software-checks} mô tả các đường thực thi đã đượ
         for phrase,label in sorted(all_labels.items(),key=lambda kv:-len(kv[0])):
             tex=re.sub(re.escape(phrase)+r'(?![\d.])',lambda m:phrase.rsplit(' ',1)[0]+r'~\ref{'+label+'}',tex)
         p.write_text(tex,encoding='utf-8')
+    # Pandoc derives identical IDs for repeated headings in separate chapters.
+    # Scope collisions to the chapter without changing visible headings or text.
+    from collections import Counter
+    label_counts=Counter(label for destination in mappings
+                         for label in re.findall(r'\\label\{([^}]+)\}',(WORK/destination).read_text(encoding='utf-8')))
+    for chapter,destination in enumerate(mappings,1):
+        p=WORK/destination;tex=p.read_text(encoding='utf-8')
+        for label,count in label_counts.items():
+            if count>1:
+                scoped=f'{label}-chapter-{chapter}'
+                tex=tex.replace(r'\label{'+label+'}',r'\label{'+scoped+'}')
+                tex=tex.replace(r'\ref{'+label+'}',r'\ref{'+scoped+'}')
+        p.write_text(tex,encoding='utf-8')
     for image in (ROOT/'report/content/figures').glob('*'):shutil.copy2(image,WORK/'figures'/image.name)
     shutil.copy2(ROOT/'report/content/references.bib',WORK/'references.bib')
     main_tex=(original/'thesis.tex').read_text(encoding='utf-8-sig')
@@ -169,6 +182,11 @@ Bảng~\ref{tab:software-checks} mô tả các đường thực thi đã đượ
     main_tex=main_tex.replace('% Abstract Vietnamese',r'\input{chapters/ai-disclosure}\newpage\cleardoublepage'+'\n% Abstract Vietnamese')
     main_tex=main_tex.replace(r'\addcontentsline{toc}',r'\phantomsection\addcontentsline{toc}')
     main_tex=main_tex.replace(r'\begin{document}',r'\hypersetup{pdftitle={'+title+r'},pdfauthor={}}'+'\n'+r'\begin{document}')
+    # The template suppresses front-matter page numbers; unique internal anchors
+    # prevent every unnumbered page from receiving the same PDF destination.
+    main_tex=main_tex.replace(r'pdfauthor={}}',r'pdfauthor={},hypertexnames=false}')
+    main_tex=main_tex.replace(r'\addcontentsline{toc}{chapter}{\listtablename}',
+                            r'\addcontentsline{toc}{chapter}{\texorpdfstring{\listtablename}{Danh sách bảng}}')
     main_tex=main_tex.replace('% Abstract English\n'+r'\input{chapters/abtract_en}\newpage\cleardoublepage','% Vietnamese thesis: English abstract omitted by author request.')
     write('thesis.tex',main_tex)
     write('content-support.tex',r'''% Compatibility for generated content; original font/style definitions are unchanged.

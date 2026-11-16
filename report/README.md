@@ -1,6 +1,6 @@
 # Báo cáo LaTeX theo template chính thức
 
-Bản cập nhật 14/11/2026 đã ghép và biên dịch bằng **pdfLaTeX/BibTeX**: **60 trang**, 4 chương đánh số và Kết luận riêng. Đã duyệt bố cục toàn bộ và kiểm tra bản ZIP nguồn độc lập.
+Bản cập nhật 15/11/2026 đã ghép và biên dịch bằng **pdfLaTeX/BibTeX**: **60 trang**, 4 chương đánh số và Kết luận riêng. Đã duyệt bố cục toàn bộ và kiểm tra bản ZIP nguồn độc lập.
 
 - [PDF để rà soát](../submission/KHOA_LUAN_TSSC_LATEX_2026_11_15.pdf).
 - [ZIP nguồn tự chứa](../submission/KHOA_LUAN_TSSC_LATEX_SOURCE_2026_11_15.zip).
@@ -45,6 +45,8 @@ Giữ nguyên font tiếng Việt, cỡ 13, lề, giãn dòng và định nghĩa
 
 ## Việc sinh viên cần hoàn tất
 
-Thông tin cá nhân/GVHD và lời cảm ơn đang để trống. Sinh viên cần kiểm chứng nội dung, xác nhận đóng góp/AI, chốt các sửa phần mở đầu 29/10 với GVHD nếu sử dụng, và hoàn tất DoiT cùng thủ tục Khoa. QA kỹ thuật không thay thế các xác nhận này.
+Thông tin cá nhân/GVHD vẫn để trống. Lời cảm ơn đã có theo Pre_final. Sinh viên cần kiểm chứng nội dung, xác nhận đóng góp/AI và hoàn tất DoiT cùng thủ tục Khoa. Cấu trúc, phạm vi và nguồn Pre_final 29/10 được giữ theo lựa chọn hiện hành. QA kỹ thuật không thay thế các xác nhận này.
 
-> Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Xem `docs/RA_SOAT_QUY_DINH_KLTN_2026_11_14.md` (tính từ gốc repository). Hồ sơ chưa được xác nhận đủ điều kiện nộp.
+> Rà soát lại ngày 14/11: đã sửa nguồn từ bản 28/10 sang **Pre_final.docx 29/10**, bỏ bìa/abstract tiếng Anh. Hồ sơ chưa được xác nhận đủ điều kiện nộp.
+
+Build hiện hành phân biệt lỗi chặn với cảnh báo cần rà soát. Cảnh báo font của template và Underfull được lưu trong QA_REPORT.json; không tuyên bố bản build không có cảnh báo.

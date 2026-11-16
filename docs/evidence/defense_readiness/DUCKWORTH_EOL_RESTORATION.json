@@ -1,0 +1,40 @@
+{
+  "reason": "All-LF source signature exactly equals frozen signature90e9d1338af59770; no code content changes",
+  "files": [
+    {
+      "path": "research/duckworth-reproduction/extension/learning.py",
+      "before": "99b7e163b9d7e24039698b93f5ada59b2eafdf156d34423dafa268967fc4458b",
+      "restored": "b248ae44216dce05e9fbf17843d067e506dbbde78d0754ef0527a65bd9135f5d"
+    },
+    {
+      "path": "research/duckworth-reproduction/manifold/__init__.py",
+      "before": "a51a372920e9053eba4ae79df32586e272de92c18f34e2e1298bf1c4adfd6245",
+      "restored": "3c995e9487820f3f79b79a2beae89641cb1e49b39b941fa738325ce9832d694c"
+    },
+    {
+      "path": "research/duckworth-reproduction/manifold/model.py",
+      "before": "4137c97a0fb69ba4247d68fb963a7e9e366d9d801733790bf425c0277e56c38e",
+      "restored": "db0b8671cc9a42809f322a910b5e600b47d118d05dfb9dd1b9e179dd25319185"
+    },
+    {
+      "path": "research/duckworth-reproduction/src/duckworth/learning.py",
+      "before": "9ee011ca489766ce307ca2bd0cb3dd8642e0b5a3d4e6bfdffc01bc63aa8fcd9f",
+      "restored": "be1abb2ad85f58511d8040bd4b3e68c2f9dc7d66fb7cd3099acb2750ff51b90a"
+    },
+    {
+      "path": "research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_ros/__init__.py",
+      "before": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "restored": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_ros/qsrlib_ros_client.py",
+      "before": "4390fc5a6ac98a77eed70d8b9f6b68ae3d4d19cc6bfde430df7583a79fb1b12b",
+      "restored": "61808dee95f46e22212bc1f6f09a6171c386e10543889c4f7785e4abc2130b30"
+    },
+    {
+      "path": "research/duckworth-reproduction/vendor/qsrlib/src/qsrlib_utils/ros_utils.py",
+      "before": "510275177bdd93041a56c54aae06dc463632cf12e975161d0543e5312c474a67",
+      "restored": "02885e4d5e0936e0b6894ab498357a50d07e58ce7758260a64a3cc56e7ae6c5c"
+    }
+  ]
+}

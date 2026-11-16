@@ -1,9 +1,27 @@
-"""Compile with pdfLaTeX/BibTeX, retain logs and fail on compilation errors."""
+"""Compile with pdfLaTeX/BibTeX and retain classified diagnostics.
+
+Link, reference, missing-glyph and overflow defects fail the build. Ordinary
+template/font-substitution and underfull warnings remain visible for review.
+"""
 from pathlib import Path
 import argparse
 import json
 import os
 import subprocess
+
+
+def log_diagnostics(log):
+    blocking = ['overfull', 'undefined', 'missing character', 'float too large',
+                'multiply defined', 'multiply-defined', 'same identifier',
+                'duplicate ignored', 'glyph not defined', 'token not allowed']
+    findings=[]
+    for number,line in enumerate(log.splitlines(),1):
+        lower=line.lower()
+        if any(token in lower for token in blocking):
+            findings.append(dict(line=number,severity='error',message=line.strip()))
+        elif 'warning' in lower or 'underfull' in lower:
+            findings.append(dict(line=number,severity='review',message=line.strip()))
+    return findings
 
 
 def main():
@@ -22,10 +40,12 @@ def main():
             (work/'BUILD_RESULT.json').write_text(json.dumps(dict(status='failed',phases=records),indent=2)+'\n',encoding='utf-8')
             return result.returncode
     log=(work/'thesis.log').read_text(encoding='utf-8',errors='replace')
-    warnings=[line.strip() for line in log.splitlines() if any(t in line for t in ['Overfull','undefined','Missing character','Float too large'])]
-    (work/'BUILD_RESULT.json').write_text(json.dumps(dict(status='compiled',phases=records,warnings=warnings),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(str(work/'thesis.pdf'));print(json.dumps(warnings,ensure_ascii=False,indent=2))
-    return 0
+    diagnostics=log_diagnostics(log)
+    errors=[item['message'] for item in diagnostics if item['severity']=='error']
+    warnings=[item['message'] for item in diagnostics if item['severity']=='review']
+    (work/'BUILD_RESULT.json').write_text(json.dumps(dict(status='compiled_with_errors' if errors else 'compiled',phases=records,errors=errors,warnings=warnings,diagnostics=diagnostics),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(str(work/'thesis.pdf'));print(json.dumps(dict(errors=errors,warnings=warnings),ensure_ascii=False,indent=2))
+    return 1 if errors else 0
 
 
 if __name__=='__main__':raise SystemExit(main())

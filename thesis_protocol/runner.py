@@ -423,8 +423,9 @@ class Protocol:
         if family == "segments":
             self.fresh_segments(splits, seeds)
             return
-        if family == "controls":
-            self.fresh_controls(splits, seeds)
+        if family in {"controls", "tssc", "gibbs", "pam"}:
+            selected = {"tssc": ["spectral_native"], "gibbs": ["source_gibbs"], "pam": ["pam_l2"]}
+            self.fresh_controls(splits, seeds, selected.get(family))
             return
         if family == "convergence":
             self.fresh_convergence()
@@ -475,7 +476,7 @@ class Protocol:
         if split_names == ["all"] and profiles == ["all"]:
             self.fresh_nested()
 
-    def fresh_controls(self, splits, seeds):
+    def fresh_controls(self, splits, seeds, methods=None):
         self.data()
         import sg_common
         from sg_model import SoftCentroidModel
@@ -490,7 +491,7 @@ class Protocol:
         for split in splits:
             if split["name"].startswith("inner_"):
                 continue
-            for method in ["source_gibbs", "spectral_native", "pam_l2"]:
+            for method in (methods if methods is not None else ["source_gibbs", "spectral_native", "pam_l2"]):
                 for seed in seeds:
                     if method == "source_gibbs" and seeds == list(range(501,506))+list(range(601,606)) and seed >= 601:
                         continue
@@ -750,7 +751,7 @@ def run(root, default_section):
     parser.add_argument("--section", choices=SECTIONS, default=default_section)
     parser.add_argument("--check", action="store_true", help="Chỉ kiểm tra môi trường và hash mã/dữ liệu chính")
     parser.add_argument("--fresh", action="store_true", help="Học mô hình mới từ đặc trưng đã lưu, ghi kết quả vào thư mục mới")
-    parser.add_argument("--family", choices=["topic", "segments", "controls", "convergence", "chapter4"], default="topic", help="Học mới: topic=MAP/Gibbs, segments=Spectral m1..8, controls=Gibbs nguồn/Spectral/PAM, convergence=tiếp tục4MAPfull tới2000vòng, chapter4=kết hợp và chọn lồng")
+    parser.add_argument("--family", choices=["topic", "segments", "controls", "tssc", "gibbs", "pam", "convergence", "chapter4"], default="topic", help="Học mới: topic=MAP/Gibbs, segments=Spectral m1..8, controls=Gibbs nguồn/Spectral/PAM; tssc/gibbs/pam=chỉ một phương pháp; convergence=tiếp tục4MAPfull tới2000vòng, chapter4=kết hợp và chọn lồng")
     parser.add_argument("--profiles", default=MAIN, help="Học mới: tên profile phân cách dấu phẩy, hoặc all (20 cấu hình)")
     parser.add_argument("--split", default="full", help="Học mới: full, 2016-04-08, danh sách cách dấu phẩy, outer (6 tập), hoặc all (16 tập)")
     parser.add_argument("--seeds", default="501", help="Học mới: 501, danh sách seed, initial (5), confirmation (10)")

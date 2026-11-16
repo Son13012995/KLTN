@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "archive": "KLTN_RAW_OBSERVATIONS_2026_11_15.zip",
+  "sha256": "db6e25c75e446c0bb8fe4c9c1f27b30f8882e0cd7550f6ecc4ec31c0b56aa4c7",
+  "bytes": 72435444,
+  "files": 135466,
+  "clips": 493,
+  "counts": {
+    "robot": 67486,
+    "skeleton": 67486,
+    "label": 493,
+    "objects": 1
+  },
+  "uncompressed_bytes": 118079834,
+  "manifest": {
+    "path": "RAW_OBSERVATIONS_MANIFEST.csv",
+    "bytes": 19272066,
+    "sha256": "c66d83bd47f14d944236a28852e781d9cf0671d80ae1040056dd2aa38522a8a8"
+  },
+  "attribution": {
+    "path": "RAW_OBSERVATIONS_ATTRIBUTION.txt",
+    "bytes": 832,
+    "sha256": "4dbd85e6bf53ec71bed1b7949ce2c61aeeb26845513dafff33114ed6bb83dcee"
+  },
+  "scope": "Original skeleton/robot text, labels and derived 14 automatic object centroids; no video, credentials or author code",
+  "observation_text_bytes_modified": false,
+  "source": {
+    "title": "Mobile robot observing kitchen activities – University of Leeds",
+    "creators": [
+      "Duckworth, Paul",
+      "Alomari, Muhannad",
+      "Cohn, Anthony G."
+    ],
+    "doi": "10.5518/86",
+    "record": "https://archive.researchdata.leeds.ac.uk/235/",
+    "archive": "https://archive.researchdata.leeds.ac.uk/235/27/segmented_dataset.zip",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "research/duckworth-reproduction/source_manifest.json",
+    "changes": "Subset of dataset: existing text bytes preserved; objects.json is the existing derived 14-centroid representation with source archive hash recorded inside it"
+  },
+  "distribution": "Published to existing private GitHub Release; see RAW_OBSERVATION_DISTRIBUTION.json for download URL and verified network SHA-256"
+}
